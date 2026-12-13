@@ -45,6 +45,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 </style><main>
 <header>FLORINIDA FR &nbsp; / &nbsp; SERIES X &nbsp; 1.0.2.1</header>
 <h1>Event library</h1>
+<p><a href="Scenario-links.html">Scenario definitions and animation chains</a> &nbsp; <a href="Scenario-links-notes.md">Local source checks</a> &nbsp; <a href="Scenario-story-clips.csv">256 additional story clips</a></p>
 <p><a href="Global-parts-notes.md">Global vehicle parts and performance evidence</a> &nbsp; <a href="Global-part-slots.csv">699 slot IDs</a> &nbsp; <a href="Global-vehicle-parts.csv">32,804 records</a></p>
 <p><a href="Menu-catalogs.html">Animations, spawners and menu catalogs</a> &nbsp; <a href="Menu-notes.md">What was missing and what was checked</a></p>
 <p><a href="ViceHook.html">ViceHook research, SDK and catalogs</a> &nbsp; <a href="ViceHook-notes.md">Imported findings and local cross-checks</a></p>
@@ -113,6 +114,7 @@ presets.unshift(['ViceHook research','CHANGE_PLAYER_PED','upstream'],['Player sw
 presets.unshift(['Named cash props','cash_bundle','namedplacement'],['Firefighter placements','firefighter','namedplacement']);
 presets.unshift(['Scenario animations','Dance','menuanimation'],['Animal spawners','alligator','menuspawner'],['Menu wardrobe','T-Shirts','menuwardrobe']);
 presets.unshift(['Performance evidence','','performancecheck'],['Global engine parts','Engine','globalpart'],['Model part links','Lowline','partmodel']);
+presets.unshift(['Local scenario definitions','','scenariodef'],['Fishing animation links','fishing','animroute'],['Story character clips','tyrone','storyclip']);
 function choose(q,k){el('query').value=q;el('kind').value=k;start=0;show()}
 for(const [label,q,k] of presets){const b=document.createElement('button');b.textContent=label;b.onclick=()=>choose(q,k);el('topics').append(b)}
 el('search').oninput=()=>{start=0;show()};el('search').onsubmit=e=>e.preventDefault();el('search').onreset=()=>{start=0;setTimeout(show,0)};

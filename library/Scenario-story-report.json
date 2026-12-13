@@ -1,0 +1,2306 @@
+{
+  "dictionaries": 255,
+  "clips": 256,
+  "verified_clips": 256,
+  "flagged_clips": 0,
+  "repeated_occurrences": 0,
+  "tool": "SixNG 0.38.1 and ViceRPF 0.3.3",
+  "archive": "pack/story000/story000.rpf",
+  "sources": [
+    {
+      "id": "020ec5b8",
+      "source": "pack/story000/story000.rpf@89fde010",
+      "hash": "332a67c8b54a13c9",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@jason@itemuse@sit@bench@leanfwd@lhandonlthigh@relbowonrthigh@male_a@base@lod.zcd",
+      "bytes": 9152,
+      "raw_sha256": "4f355d2131c60985acd7ceed4b0d876b0efd642ebc77fabf40bfdace9b736df4",
+      "cache_sha256": "d6684ce1ccaaf393c1b7faece3ddb5bafd3b8b011d3fd1724ddca9e0f20bfe62"
+    },
+    {
+      "id": "022e4b38",
+      "source": "pack/story000/story000.rpf@94279010",
+      "hash": "5141f6721abacde7",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/5141f6721abacde7.zcd",
+      "bytes": 9712,
+      "raw_sha256": "c8af9bf731766c5d295b0b3f5a8128c6b70c4e7d72b74e1a31d3b59f0f0eda85",
+      "cache_sha256": "39715eae6d0434c887a3917b9752e54f9d3e23f0602b09ceb2656a7a4105d66e"
+    },
+    {
+      "id": "028c428e",
+      "source": "pack/story000/story000.rpf@89e23010",
+      "hash": "559e544d85241f33",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/559e544d85241f33.zcd",
+      "bytes": 8272,
+      "raw_sha256": "f7f6d863397311ff98f78b431e61d70f0a0b5fae3382bde709c437b1d9d5bed2",
+      "cache_sha256": "6d0697fab7cab3654fc30870e6d328ea6c5207b100d268f420d9948113373036"
+    },
+    {
+      "id": "030a2a0d",
+      "source": "pack/story000/story000.rpf@8fab3010",
+      "hash": "6079e75f97e34e20",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6079e75f97e34e20.zcd",
+      "bytes": 10480,
+      "raw_sha256": "239d76de904cc600ca545c470fb9774c704a141faa95976d0aff203af7a445a5",
+      "cache_sha256": "231cf0cdbc4a09cc9c78e7632133dc9d1bea28d73cc19eb98419c3c6c9094e4c"
+    },
+    {
+      "id": "034afefd",
+      "source": "pack/story000/story000.rpf@8e624010",
+      "hash": "3da16717205b1d9c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/3da16717205b1d9c.zcd",
+      "bytes": 10048,
+      "raw_sha256": "53deb4d961918400ab2d78825fb3fe2676d17488fc87af8a48603def8d996ed6",
+      "cache_sha256": "e7f4851968a7532fd71b5a3930865cb7f1fef624635d49a71da2f3a922350363"
+    },
+    {
+      "id": "044c41bc",
+      "source": "pack/story000/story000.rpf@895f0010",
+      "hash": "e2370011b8d81727",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e2370011b8d81727.zcd",
+      "bytes": 8656,
+      "raw_sha256": "89efcd5b8abd4dfab4dd9f0a23e6c1019f91c65e705d326f10e86c2cdc9b2483",
+      "cache_sha256": "deab65fc72f8d1be95e0dc22d7aca477512158bda9c1b0011a58a98947e23479"
+    },
+    {
+      "id": "04ddf576",
+      "source": "pack/story000/story000.rpf@921f8010",
+      "hash": "662159c5a42d0b2c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/662159c5a42d0b2c.zcd",
+      "bytes": 8752,
+      "raw_sha256": "4452e0f5a5c01af5bcd8d9c69e8ba7ece1bc942583907128243e724ebcd39065",
+      "cache_sha256": "49c3edcabdfde5bc64e38f39f4e07cab89128fd124c2e36df9b1449923a1b891"
+    },
+    {
+      "id": "053773ce",
+      "source": "pack/story000/story000.rpf@90b66010",
+      "hash": "6acdb952e2f645a2",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6acdb952e2f645a2.zcd",
+      "bytes": 8624,
+      "raw_sha256": "24ea5b3321e930b7fbde57ba3fe3b5fa85964b7db19b30ebf1d518cce21a567a",
+      "cache_sha256": "cd2eadbcd6ef35c6ab84f6e31a3cd578521cac3ff102215086dabb50d57de357"
+    },
+    {
+      "id": "05d43707",
+      "source": "pack/story000/story000.rpf@8a2d1010",
+      "hash": "08672f6d300a972c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/08672f6d300a972c.zcd",
+      "bytes": 8400,
+      "raw_sha256": "43c4e3ca5b53158c7eab8312bc3623e4b0b72814b96ee16b57e29338c633d310",
+      "cache_sha256": "39cc68b928ca77b5bcb2958cf8c484a67f44303dea67a58e57cdea092de0eef7"
+    },
+    {
+      "id": "0824e0aa",
+      "source": "pack/story000/story000.rpf@89c66010",
+      "hash": "e156729e126ee454",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e156729e126ee454.zcd",
+      "bytes": 9216,
+      "raw_sha256": "31fe9d4a971e4290440bb5b0163cfbbeecff1d5fba84124fb7385a8d544e4764",
+      "cache_sha256": "05f16b9a8675034c0778e4c113164985487c708ebefaa13cb9f99e999412654b"
+    },
+    {
+      "id": "09c122cf",
+      "source": "pack/story000/story000.rpf@8a454010",
+      "hash": "598b3a29bc0c27d4",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/598b3a29bc0c27d4.zcd",
+      "bytes": 8640,
+      "raw_sha256": "47b15fac9067eddeb7f9dc7e94a4ede38b8012b9ebf016799ad6dda982b9570b",
+      "cache_sha256": "8837613b0eb6ac71ac5dbd45bf110d78f876d69ea5c0bf3e64909afae5873f9a"
+    },
+    {
+      "id": "0a257bff",
+      "source": "pack/story000/story000.rpf@89ed1010",
+      "hash": "d760818c0c516bc8",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@jason@itemuse@sit@barstool@withback@atbar@leanfwd@bhonbar@male_a@base@lod.zcd",
+      "bytes": 8160,
+      "raw_sha256": "40bc22a838619ca6a6fa7f8a8dd189110a0a935542ef6cfb83a712575aad85c6",
+      "cache_sha256": "8d28038a887298e1469b294e50246be775f15daf4c1f8795e7708e76907b7b5e"
+    },
+    {
+      "id": "0bd524fa",
+      "source": "pack/story000/story000.rpf@90c1a010",
+      "hash": "e87f4fb0b0596378",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e87f4fb0b0596378.zcd",
+      "bytes": 8768,
+      "raw_sha256": "5db97e291c6067dba82511d99c5cd72a23d6130f00ca020a8e7c439223d36604",
+      "cache_sha256": "447648fd1e242d4abaa80edae9b2ed361686e548a80166a5b7dc7d6fc7cb756e"
+    },
+    {
+      "id": "0c759902",
+      "source": "pack/story000/story000.rpf@9133a010",
+      "hash": "8b313b979fd5f5bd",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@itemuse@sit@barstool@wback@atbar@leanfwd@bhonbar@female_a@base@lod.zcd",
+      "bytes": 9008,
+      "raw_sha256": "0d4348747f22caf87b5fc3facb5cb9ee9dfcf7b4b1c3525c7bdd808efd465a98",
+      "cache_sha256": "fb081ce531c8884a17e351232be8813156edcae927c7734c080c94a52c7304a1"
+    },
+    {
+      "id": "1019535f",
+      "source": "pack/story000/story000.rpf@8a379010",
+      "hash": "707a855bcd445265",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/707a855bcd445265.zcd",
+      "bytes": 15648,
+      "raw_sha256": "c5e5eada8759d961303d9502d8ec857f2ab7a76d954df638e817918d9a6c71f3",
+      "cache_sha256": "4c404e6ab3b1a3fe8bc608d70c981364530b357256a779fe281ebb77ec0e741d"
+    },
+    {
+      "id": "10c1e35a",
+      "source": "pack/story000/story000.rpf@929ac010",
+      "hash": "c15360ea25b81720",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/c15360ea25b81720.zcd",
+      "bytes": 9344,
+      "raw_sha256": "48863c78fd990d929fde64b6b10800ebe346a636f0fd1b70361b24e7d46ef8ab",
+      "cache_sha256": "0cf435db20ad5e97f83acd875f5e7782c7abc5835fbe65f860fc818940ea8dc5"
+    },
+    {
+      "id": "11204975",
+      "source": "pack/story000/story000.rpf@8938f010",
+      "hash": "54c7fef51f7ff923",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/54c7fef51f7ff923.zcd",
+      "bytes": 8912,
+      "raw_sha256": "13b8a9c07637a9daa4448f7f24e0d8c8a56f910245c8c0be6b790113def6f2be",
+      "cache_sha256": "b59139efcb1a6d0a0996244a3eb87c9e67aed8302f43bfb50851f4fbf4687cd8"
+    },
+    {
+      "id": "11569b47",
+      "source": "pack/story000/story000.rpf@8833e010",
+      "hash": "2111d71417a4c635",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/2111d71417a4c635.zcd",
+      "bytes": 9440,
+      "raw_sha256": "9cb8b03e1d4e7a6180153207990728d71604a5f76a7b7a33b4a6ec2a3b3b74b0",
+      "cache_sha256": "390681b8ce8b66d76f78670747a74b49b8bf7f572f79b40fed1056e08ae8038e"
+    },
+    {
+      "id": "123b9b27",
+      "source": "pack/story000/story000.rpf@8d744010",
+      "hash": "efcaa802f5aab0c9",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/efcaa802f5aab0c9.zcd",
+      "bytes": 9088,
+      "raw_sha256": "da10cdfb5b8af3ef8f69e240387895ea734a0541ef318438b2dc510c556b1a1e",
+      "cache_sha256": "10c8a764fdc0c4ba9705c45548faaa0acd127675a18de94c1c6e8faf5a0aabc3"
+    },
+    {
+      "id": "126a07a6",
+      "source": "pack/story000/story000.rpf@8f819010",
+      "hash": "bd5b5aeda758d1ce",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/bd5b5aeda758d1ce.zcd",
+      "bytes": 9600,
+      "raw_sha256": "cdde614872230a39282663e8054914c438f42d3cc9955696b60c6e8e6a6a70cc",
+      "cache_sha256": "45d4b6a0b757a44cf04a1a75c365fe9c704f27984dda1b0814829d301b92ed6a"
+    },
+    {
+      "id": "149a354e",
+      "source": "pack/story000/story000.rpf@8cb72010",
+      "hash": "c7680d249f778610",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/c7680d249f778610.zcd",
+      "bytes": 9056,
+      "raw_sha256": "e8f2a54372dbb51408e4ba2bf574712e29b9bd5d2f9cef22e00c9906addd9c2e",
+      "cache_sha256": "96c0ead6656f3ae6978052844aa286f27243e80796e3e8fe971cac827250a802"
+    },
+    {
+      "id": "163ebca3",
+      "source": "pack/story000/story000.rpf@94635010",
+      "hash": "da1b84ff08bcac65",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/da1b84ff08bcac65.zcd",
+      "bytes": 8896,
+      "raw_sha256": "efc3e4eb1195f16a558e853ddd1c445a35db0fc777ed38aa74d5a1d92e423748",
+      "cache_sha256": "e44a637a323aaaf80e7579198c59244e1d365ec5ff3bd15fe864d608b0cb8b48"
+    },
+    {
+      "id": "166332f7",
+      "source": "pack/story000/story000.rpf@91f64010",
+      "hash": "0c053681486a86ec",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/0c053681486a86ec.zcd",
+      "bytes": 9584,
+      "raw_sha256": "146e9afb88e01976dfd9850863930c10b32d9595cac9b08325483bff1bb707bd",
+      "cache_sha256": "0d581f4f53cbe05e98ef292a85bda85fb75315ee64b843c2ba28b66737b90e21"
+    },
+    {
+      "id": "177f9816",
+      "source": "pack/story000/story000.rpf@91fff010",
+      "hash": "d770b9faefafb692",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/d770b9faefafb692.zcd",
+      "bytes": 8384,
+      "raw_sha256": "9237c317e2b3bd2eb6288b3d728f97aa73574b6178c2ea16c4166f4a2d7e7854",
+      "cache_sha256": "27a6087ca8050f4c6ddce37c07c305468476f9f4fe7d3dc74ef39b80ca70d406"
+    },
+    {
+      "id": "182d890e",
+      "source": "pack/story000/story000.rpf@8bcd1010",
+      "hash": "8e8def7c608783b3",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/8e8def7c608783b3.zcd",
+      "bytes": 8224,
+      "raw_sha256": "e2c8c565b5b7d78239d79ef3d6e532079ca94921df84cc3d4af62407bace127b",
+      "cache_sha256": "327aa6f1959142f9f8ca9263b71dad3762edaee49ff3227328bca023a436f6a2"
+    },
+    {
+      "id": "18729130",
+      "source": "pack/story000/story000.rpf@8dd69010",
+      "hash": "0ebdb9f28a4d8a0a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/0ebdb9f28a4d8a0a.zcd",
+      "bytes": 9120,
+      "raw_sha256": "6c3fe2c336b7444cbf6f97c11bbf750ffbb581914d8140b7c2903e2edcd7528d",
+      "cache_sha256": "2b161605b9e1832c042d90ca7f42cda8c9108aebf74086e8c7751488f5cf06b3"
+    },
+    {
+      "id": "19a07a53",
+      "source": "pack/story000/story000.rpf@92636010",
+      "hash": "8c32ccbd1c2b108f",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/8c32ccbd1c2b108f.zcd",
+      "bytes": 8688,
+      "raw_sha256": "5afbfb22769040bc8b6cee824df50745111c3b3394545c75242034c753ddb5b1",
+      "cache_sha256": "a82460c11977af945fd45b2b0c7bd7483e266ed71d2953d2eb0dfde2c6cae705"
+    },
+    {
+      "id": "1c493904",
+      "source": "pack/story000/story000.rpf@93e13010",
+      "hash": "861133411a0a2070",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/861133411a0a2070.zcd",
+      "bytes": 8560,
+      "raw_sha256": "c049ccb56c5ccf354684c323a7bd2e3f3994a5793a54543a1a4e33e4a820d5ce",
+      "cache_sha256": "2858d3ebfb225c5a8605f84e918b4f2caa58733996a37d71673b1465de804adc"
+    },
+    {
+      "id": "1d30bf76",
+      "source": "pack/story000/story000.rpf@8b86d010",
+      "hash": "5f87dfe0ca98131a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/5f87dfe0ca98131a.zcd",
+      "bytes": 8448,
+      "raw_sha256": "4e89c692d618e9fc8a1d88543d0d5551035e31dd1bc6a99d942bef1f52147dd1",
+      "cache_sha256": "3f9420a3cd282dd9d55786335936b6fccdc39b8c4f7c24819b3f948215e5fd62"
+    },
+    {
+      "id": "1d9f4900",
+      "source": "pack/story000/story000.rpf@88925010",
+      "hash": "841e41d1c501fade",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/841e41d1c501fade.zcd",
+      "bytes": 9760,
+      "raw_sha256": "04c9baed006c37be4e4b153d5ccfca6a489b5d033c26f1357bc10b39f4866c1c",
+      "cache_sha256": "41707377e8c4b2a2da0c7276cb9015dfa900bf304ace12770fedb7ae314ed6ab"
+    },
+    {
+      "id": "1dff42f5",
+      "source": "pack/story000/story000.rpf@8db81010",
+      "hash": "9fd1dd9d760c5925",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9fd1dd9d760c5925.zcd",
+      "bytes": 8432,
+      "raw_sha256": "ae895585934dc7cc54a56c21582326d0538feffda6d4d5c5a47664c43a297e44",
+      "cache_sha256": "202b367ac632dfad84844028abdb7ae1a755629a8bf7d8c1691c2ac2385420a2"
+    },
+    {
+      "id": "1ec98bb8",
+      "source": "pack/story000/story000.rpf@910b7010",
+      "hash": "146a19b1f268b20a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/146a19b1f268b20a.zcd",
+      "bytes": 9632,
+      "raw_sha256": "20bb4512bf1897396dadda39afa3e011caafb8e8325ab051b42da654e1d1b18c",
+      "cache_sha256": "c1a8cddc4443bae675b259cc40fddfe2424e60efa4cef8467b386326cfc43cbf"
+    },
+    {
+      "id": "2139ca19",
+      "source": "pack/story000/story000.rpf@94a6f010",
+      "hash": "cfd858e6ae19066e",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/cfd858e6ae19066e.zcd",
+      "bytes": 8896,
+      "raw_sha256": "b711cd7ef3d3d07573e6231409fdbebb7826fdfccbc3cdaa6ae16af5208650f8",
+      "cache_sha256": "7630ed318fd1aa0adfd1d7f9a31b5acd9e08d09b6339d2995542ea8495162eeb"
+    },
+    {
+      "id": "2249f1d0",
+      "source": "pack/story000/story000.rpf@90087010",
+      "hash": "5c51f846e6b1b9f2",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@sit@sofa@ch4@rightside@drink@beer@female_a@average@base@lod.zcd",
+      "bytes": 8576,
+      "raw_sha256": "183ce5513fffdfbee3130db264787519a0cbebd34beeb9b89c5de646a012e959",
+      "cache_sha256": "67120bc6870fb911edf033a7e0abc7821c678073685299efc1407458c26b994c"
+    },
+    {
+      "id": "22bfe4a8",
+      "source": "pack/story000/story000.rpf@95203010",
+      "hash": "b85f29863f33d03c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/b85f29863f33d03c.zcd",
+      "bytes": 8608,
+      "raw_sha256": "715733204c8b10510740540758beb6736f480eaf50898e1be06eb13c860fefd2",
+      "cache_sha256": "6e1310e85014b6d6287e79b3f76f4beded68506dd302a2d350db47daf1e8d995"
+    },
+    {
+      "id": "234dc152",
+      "source": "pack/story000/story000.rpf@93d65010",
+      "hash": "c6838e2540a54134",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/c6838e2540a54134.zcd",
+      "bytes": 8816,
+      "raw_sha256": "0a9e1a3b5f0e7676882c7a20988bf24f1e8b709fed453a08976d34ce0ad73631",
+      "cache_sha256": "9eda25be33a515c4d993de17cfbbcab3afdbf178128924405e16fe57eaa4b184"
+    },
+    {
+      "id": "2443465a",
+      "source": "pack/story000/story000.rpf@92285010",
+      "hash": "6598f827ba2300d5",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6598f827ba2300d5.zcd",
+      "bytes": 9328,
+      "raw_sha256": "55563d9262deff80fd4c8c7b494405e8951bfdce1e9e482d8de37a5f8a214816",
+      "cache_sha256": "ba3a4dd12debf7b50e413cc5957e125fb281d45252b640954ef8520c570c61a8"
+    },
+    {
+      "id": "27ea0e03",
+      "source": "pack/story000/story000.rpf@8c36b010",
+      "hash": "1185f83386ef07fa",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1185f83386ef07fa.zcd",
+      "bytes": 9200,
+      "raw_sha256": "f513fc96abd7b79a2bbd1a32bb9509a1e911df2bb88f06d804fee1670a946948",
+      "cache_sha256": "cd77b0e0a529cebce4e33ba5d42e8831b0759776757949e4d67a496f6bb5f664"
+    },
+    {
+      "id": "291af2de",
+      "source": "pack/story000/story000.rpf@94fa5010",
+      "hash": "c8d5fe2059bf3038",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/c8d5fe2059bf3038.zcd",
+      "bytes": 8800,
+      "raw_sha256": "e9241b11b90ff9c649a574a27fb34e629941199eb74f78ebb9ed9de84d1319d7",
+      "cache_sha256": "7068b6855b43ffd64ef76709064d1c05a8ad3958f061a8cce51a8e3ef1579b3f"
+    },
+    {
+      "id": "2946f520",
+      "source": "pack/story000/story000.rpf@8b6cf010",
+      "hash": "167bf42743c00cca",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/167bf42743c00cca.zcd",
+      "bytes": 8560,
+      "raw_sha256": "c4c7f2008c6a80f5886ce80d42f6f715b8cc23d8cfa8a36818b919747794394d",
+      "cache_sha256": "b3eef56b2a14e8865fd48c2d0fe5e8018c138b1678af76d232e7bcd3c804aa54"
+    },
+    {
+      "id": "29fbabc7",
+      "source": "pack/story000/story000.rpf@940be010",
+      "hash": "ee47d79f121ef22d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ee47d79f121ef22d.zcd",
+      "bytes": 11456,
+      "raw_sha256": "2899c19318cc85c42bf89f250e9286584609ff48bb9ad97f6d5f54e9ce65bb84",
+      "cache_sha256": "3cbc8d2a574e0cbbabf086d6e4ca45d25cf66685de0e092da5b918105d2570fa"
+    },
+    {
+      "id": "2a63fa18",
+      "source": "pack/story000/story000.rpf@8a9fe010",
+      "hash": "a69735819e7f69b3",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/a69735819e7f69b3.zcd",
+      "bytes": 9248,
+      "raw_sha256": "a12934c249a047d27556275c82d2c36360d5ff57ad26c8b696850b737ec91e68",
+      "cache_sha256": "d425ae24a415afeea40f0f675ea6e50069893894aed1ba465ee718cef49f6d77"
+    },
+    {
+      "id": "2ac555c9",
+      "source": "pack/story000/story000.rpf@88b78010",
+      "hash": "19afbeac0a806982",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/19afbeac0a806982.zcd",
+      "bytes": 8048,
+      "raw_sha256": "2d7020b4c407c939ce11c0192cab9ed1f56b6fbc3fcd0e71339c05ce8ba48896",
+      "cache_sha256": "207612d5c7aaf0fd198387c07d92e7193017db9dfee5d0aef07c9c3c4bc31e1c"
+    },
+    {
+      "id": "2b194f18",
+      "source": "pack/story000/story000.rpf@892a2010",
+      "hash": "3ba3fb99a7644426",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/3ba3fb99a7644426.zcd",
+      "bytes": 8864,
+      "raw_sha256": "650c6ea0ae9549270284983aab7e99e1c1eae42af6f6262870c728e196d4d590",
+      "cache_sha256": "b26f99c96ccc855c381e4b5fc305b101ead9e6bb372be161f4e96871afdcb388"
+    },
+    {
+      "id": "2bc36ad8",
+      "source": "pack/story000/story000.rpf@8e3fb010",
+      "hash": "52e9a865e6d1d787",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@lying@sofa@ch2@onrightside@armrest@female_a@average@base@lod.zcd",
+      "bytes": 9952,
+      "raw_sha256": "bbec664028d8cafa98eb8f91b5ee01c2ad8141331e1ad4d0e0cd3fc9e090a21d",
+      "cache_sha256": "3d72f4a9f2ca3b70ea4ab3e4288541ee8c9159165ec02f2a241ec107a4d7320b"
+    },
+    {
+      "id": "2c5fb209",
+      "source": "pack/story000/story000.rpf@8f6f2010",
+      "hash": "cd4fe85ba76bf4d8",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/cd4fe85ba76bf4d8.zcd",
+      "bytes": 8560,
+      "raw_sha256": "95b8d95fe613abc16d32491d067864975a0b699a3ba5fb077b90c3fa23e07243",
+      "cache_sha256": "de1910d0997f742f225aed8c59b02cce76d58e6637376ffc7d89ccb896562bdb"
+    },
+    {
+      "id": "2d1190cc",
+      "source": "pack/story000/story000.rpf@91caf010",
+      "hash": "9e50c0238f625705",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9e50c0238f625705.zcd",
+      "bytes": 9024,
+      "raw_sha256": "66723079dbf9b0a6f1f78562552a8504b658feb8b4eba1e83e35fdd325753357",
+      "cache_sha256": "b805167853a7dc56b3367de38789d396165c057899a9f5ff6506cf6253219c76"
+    },
+    {
+      "id": "2ed95939",
+      "source": "pack/story000/story000.rpf@88101010",
+      "hash": "487b322dc01dab94",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/487b322dc01dab94.zcd",
+      "bytes": 8448,
+      "raw_sha256": "7fb4fa6b17dfe29f56f45a578c887aab0e897e2dfcf94053b4275fcee3cedd22",
+      "cache_sha256": "ab7663cef2a22c1e22e61daca452278c0e49438def95e9170f6de89745a9c4b8"
+    },
+    {
+      "id": "2eedb79f",
+      "source": "pack/story000/story000.rpf@90154010",
+      "hash": "a544eedb29d052db",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/a544eedb29d052db.zcd",
+      "bytes": 8704,
+      "raw_sha256": "2586b14e00fbd3c8020d2a8064b79763434c1aa044f7655b589810e38bda9333",
+      "cache_sha256": "8e528b9dd6163a47430f8de09bccc8517c04cf6d6fb472e6c62dd557df85f847"
+    },
+    {
+      "id": "2f45e602",
+      "source": "pack/story000/story000.rpf@8c97a010",
+      "hash": "d674be578cbd576c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/d674be578cbd576c.zcd",
+      "bytes": 9056,
+      "raw_sha256": "53227e0b50a22cb068f874574a5225c082eefb1eab4318d312e4f59248dd6772",
+      "cache_sha256": "65dbc67546e9750202adfe0a52a0da63e9c24dd2cd2ea11bdefacb6b07b0a48f"
+    },
+    {
+      "id": "320940bd",
+      "source": "pack/story000/story000.rpf@8968e010",
+      "hash": "60f48a7e0dfa9267",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/60f48a7e0dfa9267.zcd",
+      "bytes": 8432,
+      "raw_sha256": "095a8814dcfffafa9957fc19ca5158d789af0ae2232905c25635ace0f5aa623c",
+      "cache_sha256": "ee3a414b72e497a8380f02ba1f023c6fad539397ae3751809e592cf3e1af38ca"
+    },
+    {
+      "id": "32680759",
+      "source": "pack/story000/story000.rpf@8ffcd010",
+      "hash": "e6b9c1b50dbffcc4",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@sit@sofa@ch4@rightside@armrest@female_a@average@base@lod.zcd",
+      "bytes": 8176,
+      "raw_sha256": "d90bab1b70eca1310e82e5167f12fecd2af6728ea4867e5fa008919ceca8bb86",
+      "cache_sha256": "007b5a707e829724a722559f4f183c1635396af9b71b54feb2aa9adb71b70136"
+    },
+    {
+      "id": "32996835",
+      "source": "pack/story000/story000.rpf@90735010",
+      "hash": "4f4fcfd6ddc85772",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/4f4fcfd6ddc85772.zcd",
+      "bytes": 9632,
+      "raw_sha256": "f97fd02223f304f64bd370ceaab1f2920b9d53bdd374d14a75ee3390dca2f7e6",
+      "cache_sha256": "a15fcd52e5765e5bf2312686ac9c7f87e992d53ce3bed69c1308cd34a9ce168f"
+    },
+    {
+      "id": "34e39dfa",
+      "source": "pack/story000/story000.rpf@93bd3010",
+      "hash": "f350e8b7badaac25",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/f350e8b7badaac25.zcd",
+      "bytes": 8992,
+      "raw_sha256": "3e6e1ae3e665575c74b8fbaeddd209df1f2ebf7af2b5fd5910b3141cdfcf47a7",
+      "cache_sha256": "6e6f3db0efbaa5eea8b76b89a8a95276048b8a8e197f1b762cf07667c3111b46"
+    },
+    {
+      "id": "37e63042",
+      "source": "pack/story000/story000.rpf@8afb9010",
+      "hash": "43caf8e5326ce64a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/43caf8e5326ce64a.zcd",
+      "bytes": 9392,
+      "raw_sha256": "b8646c0be24266dfc531a457110b221b880c5f9e4fb51e30eb894c9395667ca9",
+      "cache_sha256": "1adad06bd580c3b6548215f6e144ce3bdfbca0a1e1dfcee4bf3cdf4a7b4f99fe"
+    },
+    {
+      "id": "3857af66",
+      "source": "pack/story000/story000.rpf@8b7ab010",
+      "hash": "1e96bc684f097f9e",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1e96bc684f097f9e.zcd",
+      "bytes": 8928,
+      "raw_sha256": "c1ed2b0493dff9a1245b28eaf3bb2b1c4e9c03839b35379a1336883e842a48cb",
+      "cache_sha256": "e8aeec25e35fe09d8fb454fd8d88f3f53d49aeec5fc6b359104aa84cb51978e8"
+    },
+    {
+      "id": "39f85dbd",
+      "source": "pack/story000/story000.rpf@88763010",
+      "hash": "ad77c130af24b953",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@jason@buddy@lying@sofa@ch2@onleftside@armrest@male_a@average@base@lod.zcd",
+      "bytes": 8768,
+      "raw_sha256": "e39bd00ac2271f6a9c9dd40a4b1148dbcf9809ca19508b2c782a5a847d31450b",
+      "cache_sha256": "2602ab2836b76ae516b0d51a940bdc2b099a9a932967b3fa48ce14441833cba3"
+    },
+    {
+      "id": "3aeccf78",
+      "source": "pack/story000/story000.rpf@95218010",
+      "hash": "7876ca4183b2104b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/7876ca4183b2104b.zcd",
+      "bytes": 8496,
+      "raw_sha256": "b5a3dad7e189d98a0a340908054801eedd349fe2648155e515ff733480a20004",
+      "cache_sha256": "57bd07934b9938d6f28673d7056b42f132116d0c22f83fafbbbee816e873dee2"
+    },
+    {
+      "id": "3d132a39",
+      "source": "pack/story000/story000.rpf@88c48010",
+      "hash": "1598c7c0ee49d61e",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1598c7c0ee49d61e.zcd",
+      "bytes": 8464,
+      "raw_sha256": "262a00fcfb4c8169c0689b2ad788ca4f109df90013032853c6684fd232032867",
+      "cache_sha256": "4c72361a9e33e219c39ed9e923f779159902ec3b34f3abff26f20f36c6cd8020"
+    },
+    {
+      "id": "3fec9d12",
+      "source": "pack/story000/story000.rpf@8be45010",
+      "hash": "682d0014bd2cf7b7",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/682d0014bd2cf7b7.zcd",
+      "bytes": 8816,
+      "raw_sha256": "5d343227b515b56f52a2ff64582e7c161d516a2e173745506ec7035936f51767",
+      "cache_sha256": "97487519105cdc3839f892cd2a6e9802e0c9a5c6cdf5a6f03f04d6f4bf4adfee"
+    },
+    {
+      "id": "419ac299",
+      "source": "pack/story000/story000.rpf@916ca010",
+      "hash": "8e5f4e1cdbe2c099",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/8e5f4e1cdbe2c099.zcd",
+      "bytes": 8208,
+      "raw_sha256": "9c21fb449312eeaef48263e5224bf6eef62ceb618eb427d2c7b16bf481c1c6a3",
+      "cache_sha256": "21e1a4ee63ff994b51a60475c3e273b83b3118d1b5144d7944abccca3f35d00a"
+    },
+    {
+      "id": "42963f1f",
+      "source": "pack/story000/story000.rpf@89ad4010",
+      "hash": "350f89fc571f3e1c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/350f89fc571f3e1c.zcd",
+      "bytes": 8320,
+      "raw_sha256": "1c6ebe527e02ce41266d6aa0290bc6f51c1b5c7cebdfdd9de64e007367194392",
+      "cache_sha256": "4aea5072456ee2a2ba5f8c126d7532a14c749eba36853e1d4c9e428640213e2f"
+    },
+    {
+      "id": "42e28f0e",
+      "source": "pack/story000/story000.rpf@8dc06010",
+      "hash": "03a35fc6ed93b2a8",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/03a35fc6ed93b2a8.zcd",
+      "bytes": 9296,
+      "raw_sha256": "328407f873bbcf716d775a68f836edd7e612bac3a9170eb24ec97a85e5fc042a",
+      "cache_sha256": "91f88986fb6f5d35814420d5706efcd7a8ac2b56518de0cb22da71933c7bcb64"
+    },
+    {
+      "id": "44abd125",
+      "source": "pack/story000/story000.rpf@89426010",
+      "hash": "706349581d07be0c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/706349581d07be0c.zcd",
+      "bytes": 8352,
+      "raw_sha256": "33079158e3df6f443bd2074087e8d946af3da55c479f2b931faf797d7d933734",
+      "cache_sha256": "a15c4ca7e9098a0faee4834049fd799b1aa41abfdbb9a6b4b6cd27b8f72f5b9f"
+    },
+    {
+      "id": "45176f36",
+      "source": "pack/story000/story000.rpf@8f956010",
+      "hash": "9645946ea029ef34",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9645946ea029ef34.zcd",
+      "bytes": 8832,
+      "raw_sha256": "3ef90d0b411efd1992c1154175cb7da332e05d94676fcd47fefa7315600b6092",
+      "cache_sha256": "821517b7cbb9c5377c96fe3e13ddef69c5bd2372fb518636a0e03fdc38abcaf2"
+    },
+    {
+      "id": "45218457",
+      "source": "pack/story000/story000.rpf@8ad32010",
+      "hash": "68a1d4e81dcd00a1",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/68a1d4e81dcd00a1.zcd",
+      "bytes": 9008,
+      "raw_sha256": "1110e951c01c57f64dbd21e1c6c537345e49ed2f62941cc7bc9c61a048da86df",
+      "cache_sha256": "f8bc82cb280e8f8681b63c2899ac31186959bfd1bf2dd2606226714575523fb6"
+    },
+    {
+      "id": "47b3451b",
+      "source": "pack/story000/story000.rpf@94854010",
+      "hash": "35aeee1b6f8298e7",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/35aeee1b6f8298e7.zcd",
+      "bytes": 9264,
+      "raw_sha256": "b8307096e7cb40cb21c8d47e4b3aca63a2dd1c189b5359251ab3b32f0adcdeb9",
+      "cache_sha256": "208ad8e0b44cab9fd29af982d42acf2648afa59612b8d18ebccc730dbe0712f9"
+    },
+    {
+      "id": "47e8a173",
+      "source": "pack/story000/story000.rpf@8ce0b010",
+      "hash": "52539858c00829b8",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/52539858c00829b8.zcd",
+      "bytes": 8672,
+      "raw_sha256": "f77da258b1e6cd2ad172184b57509d03f7a1e53a80814380faca0c327385fc3f",
+      "cache_sha256": "eca79af273a3dc74808c6de6392a61ae6a56c35002699c233c08bfc0b6653004"
+    },
+    {
+      "id": "48079ffe",
+      "source": "pack/story000/story000.rpf@90fc7010",
+      "hash": "099290c5408456f4",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/099290c5408456f4.zcd",
+      "bytes": 9936,
+      "raw_sha256": "1956408e7849b4e48584efd79eb678722a5d41e50d543db05b2443a6a59e70f2",
+      "cache_sha256": "f09d54dfe2ac717fa98f8d258174a0c423d7b98aa9ab8b14c8c1e1550f79ca90"
+    },
+    {
+      "id": "48090126",
+      "source": "pack/story000/story000.rpf@88e7c010",
+      "hash": "6f7549f811458932",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6f7549f811458932.zcd",
+      "bytes": 9568,
+      "raw_sha256": "7a3219197b2aba625d6caae51a1f5495a897068a1828a905e2338fbd4aa6e1a0",
+      "cache_sha256": "8d1be5a746f7a2514447321e0466d278e417e96a55396b880054521c2be1ee77"
+    },
+    {
+      "id": "4883b5a1",
+      "source": "pack/story000/story000.rpf@8ed4a010",
+      "hash": "721e09ed4da70920",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/721e09ed4da70920.zcd",
+      "bytes": 9072,
+      "raw_sha256": "481c7c72016d61c4e396b61db3a2f96b42b359f1c987c4205c2fbb172cc1a80c",
+      "cache_sha256": "fef5930a86a065c0977a3565a0fdba14149bc8a4c5bc4deba3fa80ffd3a50260"
+    },
+    {
+      "id": "4a74c8a0",
+      "source": "pack/story000/story000.rpf@8e11a010",
+      "hash": "6a3fd7c4a709bb1d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@lying@sofa@ch1@onrightside@armrest@cellphone@female_a@average@base@lod.zcd",
+      "bytes": 8368,
+      "raw_sha256": "32d69c7216483107c3d630c511d9890f17e24a02ab0a2b6dcf883b0de257a1e8",
+      "cache_sha256": "dff0771ffdba5d248c0383fc755d5f93444a7842843f70bbd8dc5fe015923121"
+    },
+    {
+      "id": "4ab1f4ba",
+      "source": "pack/story000/story000.rpf@8971f010",
+      "hash": "7048ea516869527c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/7048ea516869527c.zcd",
+      "bytes": 9520,
+      "raw_sha256": "d78c254eb800a90ecbe368858d54bca3d21c23a5a4949f7c2b1153989fa9ab37",
+      "cache_sha256": "763ddda1f1d6a40595421484ecdd43879c9d5b3f5290f9bd917de6670d20d907"
+    },
+    {
+      "id": "4ac550a0",
+      "source": "pack/story000/story000.rpf@94d36010",
+      "hash": "5bf63fba219c0f90",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/5bf63fba219c0f90.zcd",
+      "bytes": 9120,
+      "raw_sha256": "9def1737f22e0ceaaf57d56e942f4d2d36c99d000e8d04a48385e8899a07913f",
+      "cache_sha256": "ee3a43dfceac10adb4574b077e919123b4dfa89d1f520a037c27724e50332d84"
+    },
+    {
+      "id": "4b459063",
+      "source": "pack/story000/story000.rpf@8d039010",
+      "hash": "20f67ab8098ea5d4",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/20f67ab8098ea5d4.zcd",
+      "bytes": 8992,
+      "raw_sha256": "b0bc7b14b790d6dcedd2dbc49ee259cccdf6cc0bd4b12a7903c9130da9516b0b",
+      "cache_sha256": "66b9bbb3b93d0dd6f468a4edd7d042f4d30270059d0a5725a6838ddcf254c2bc"
+    },
+    {
+      "id": "4bb05ae0",
+      "source": "pack/story000/story000.rpf@8dae0010",
+      "hash": "3f05ed9461752d0d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/3f05ed9461752d0d.zcd",
+      "bytes": 8816,
+      "raw_sha256": "5c38c01277c6598ff9da4d019cfbf086a23b01f4cdba81f223d80264bf38b466",
+      "cache_sha256": "e631e55abdb85e8a886562d66c3e77d7353e7e086db2a691f34bd0868d294621"
+    },
+    {
+      "id": "4c8201cd",
+      "source": "pack/story000/story000.rpf@89b6c010",
+      "hash": "3ec0bfeb73a695a9",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/3ec0bfeb73a695a9.zcd",
+      "bytes": 8496,
+      "raw_sha256": "f2d76d725a14eb9165e7eddeb77696c74e65df113fb5bf52adda5ce0f00d1dc7",
+      "cache_sha256": "57e4f095aeedcba0a2e3da36ed449c11baae90e106612cbec7c5e0e317426d01"
+    },
+    {
+      "id": "4ccc0f79",
+      "source": "pack/story000/story000.rpf@92904010",
+      "hash": "44c4d6886808bcbf",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/44c4d6886808bcbf.zcd",
+      "bytes": 9424,
+      "raw_sha256": "56cf1f80a51d8359832bd066f238c3e6ab3a58867649f2b80317bb9e7973ad53",
+      "cache_sha256": "f95a761aa96cc54b499c0928da102ac80d3c051fae7a6da56d5fefa2d8628f39"
+    },
+    {
+      "id": "4d390082",
+      "source": "pack/story000/story000.rpf@90f06010",
+      "hash": "bb10269f5d4dba6d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/bb10269f5d4dba6d.zcd",
+      "bytes": 9120,
+      "raw_sha256": "c3ded41398f0747d5ac48ee1d28c1490f0c1560caa9033fa6e26b6fb1279d696",
+      "cache_sha256": "99e2b4e718ebff6a9b1689aa04ab4e42d0741018f13d7d2ad7023b1449f511f9"
+    },
+    {
+      "id": "4ef3f637",
+      "source": "pack/story000/story000.rpf@8885f010",
+      "hash": "5d05732d23fca47d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@jason@buddy@lying@sofa@ch3@onleftside@armrest@cellphone@male_a@base@lod.zcd",
+      "bytes": 8512,
+      "raw_sha256": "f236657ec4bf8c9e9860d5f9c020c15198fb01ddf6003498953186f2468dbef7",
+      "cache_sha256": "55d652a79dd015163256c255197f719a56a49f1b17df21d57b50f7d28857f8da"
+    },
+    {
+      "id": "541b70e5",
+      "source": "pack/story000/story000.rpf@92afe010",
+      "hash": "be2ffae939b11176",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/be2ffae939b11176.zcd",
+      "bytes": 9552,
+      "raw_sha256": "33aa5e09dc0c47ba0e31b433fb8103d53374c0e69207023842b8344fd5e06c50",
+      "cache_sha256": "1d55a19d2f482ac8bdf988525aba9f3f4e33bc119b56d5cb99aa572411b7877c"
+    },
+    {
+      "id": "546b81c7",
+      "source": "pack/story000/story000.rpf@9522f010",
+      "hash": "5c3ec4402eb93a2b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/5c3ec4402eb93a2b.zcd",
+      "bytes": 9568,
+      "raw_sha256": "99c563f1c5f77aa483ed8faf6b7b3f8f6ad4fb20b3e1475640d1928bf8743c7a",
+      "cache_sha256": "b39b12d03d093702545e1958ba06ecffd93f7dc92a5192944bad7d80b434e3b4"
+    },
+    {
+      "id": "56cb3bf1",
+      "source": "pack/story000/story000.rpf@8ae13010",
+      "hash": "86356a57656e9a01",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/86356a57656e9a01.zcd",
+      "bytes": 9056,
+      "raw_sha256": "763a3149e8fa9d0fb04aa84913246dbd54623d33414c0877922bee85c6c9627d",
+      "cache_sha256": "1ca205ef7fc07647adba21caa3e35ecb6daf3afda3984842082457f910971674"
+    },
+    {
+      "id": "5b675d04",
+      "source": "pack/story000/story000.rpf@89555010",
+      "hash": "a44af28d3dc62b00",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/a44af28d3dc62b00.zcd",
+      "bytes": 9488,
+      "raw_sha256": "acf7b4660fff3e8c076c6f77f09510b3154fbc24470c364f8bd36624108308de",
+      "cache_sha256": "bf9b20f7d371694ea4247c5f749785fe2ec16d3304f77d43eccc40934af9519b"
+    },
+    {
+      "id": "5ca8d4bb",
+      "source": "pack/story000/story000.rpf@88072010",
+      "hash": "538de782dae42134",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/538de782dae42134.zcd",
+      "bytes": 8528,
+      "raw_sha256": "021375114e754c51fc10960e0d03e37202708318b277ccabc294a2666c635984",
+      "cache_sha256": "6fec385e42fc091a69c7d45fb3e71c7e02179ddacaae3f44bb4f663fe22b9d4e"
+    },
+    {
+      "id": "620e8068",
+      "source": "pack/story000/story000.rpf@913db010",
+      "hash": "fbce5ff3b46c91f5",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/fbce5ff3b46c91f5.zcd",
+      "bytes": 8592,
+      "raw_sha256": "06491fcfc3e0fe826a5ecafbf597aa6217021fc7e65674f5fc359c647f4f71f3",
+      "cache_sha256": "0e528862967513b9c2baf27d3db45f878e5eaaa8d7750fd295ce35d78ef2452d"
+    },
+    {
+      "id": "635c269e",
+      "source": "pack/story000/story000.rpf@8b1e9010",
+      "hash": "9ebb8f4c30dac468",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9ebb8f4c30dac468.zcd",
+      "bytes": 9632,
+      "raw_sha256": "da9c362722a5b58c32de726ef8bd04db2fe8f416cbf4cdf865725e064a90ef40",
+      "cache_sha256": "47680999ae55e8dc7237b7cc9c6c035224836090d3ad2057c383b93e472d25ed"
+    },
+    {
+      "id": "63e827a7",
+      "source": "pack/story000/story000.rpf@902c8010",
+      "hash": "8ea7cbaeda5ef55a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/8ea7cbaeda5ef55a.zcd",
+      "bytes": 9536,
+      "raw_sha256": "17dc15dd0723e2d2fdd98faba2e0c6c26e7087de867f9764ff4606167caa501e",
+      "cache_sha256": "82f65ecbca93b3ad5c84729c9033dbb10b913007cc306e2bf32db7cc8fd75242"
+    },
+    {
+      "id": "641d452f",
+      "source": "pack/story000/story000.rpf@8fe85010",
+      "hash": "f3ddcd5ae482c0f2",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/f3ddcd5ae482c0f2.zcd",
+      "bytes": 8800,
+      "raw_sha256": "b4db3c3fc12b95f71fd81755164c28f4a7772eabb02c228c6437bd6fe2dbe503",
+      "cache_sha256": "33c350eac41281544124a3591f3c44e0688774f5739010b75f19c7d46b6beffc"
+    },
+    {
+      "id": "68a9fb3c",
+      "source": "pack/story000/story000.rpf@8998e010",
+      "hash": "a0e113410df916e1",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/a0e113410df916e1.zcd",
+      "bytes": 8512,
+      "raw_sha256": "6a10bb0fbfd7af5b94bda62fae09c174e11300d6ce736678fb8150cc9c043452",
+      "cache_sha256": "e53b458f43da58b02feac5f1c902e10d1e61461a843ae7da24bb435dee0e0ade"
+    },
+    {
+      "id": "69e04cde",
+      "source": "pack/story000/story000.rpf@8fdc7010",
+      "hash": "8677508b13f77bb8",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/8677508b13f77bb8.zcd",
+      "bytes": 9600,
+      "raw_sha256": "736e7a8afc1a4899ba01765b41ff5295f446e284ba60f8484b240d41bb1189bb",
+      "cache_sha256": "d1388f1446983131ee8d7e3c1cc17e904c3b275392da79c8b638ef84201fe077"
+    },
+    {
+      "id": "6ba930bd",
+      "source": "pack/story000/story000.rpf@90214010",
+      "hash": "91d940e4d7b4b698",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/91d940e4d7b4b698.zcd",
+      "bytes": 9632,
+      "raw_sha256": "eca8461df4da8b82f5dee0d8ccc288f57519c5725b0c43442070909449b39bbb",
+      "cache_sha256": "cd79add889769c61103a4e29c17a9c01186290a40dee08cd115b168bdd85e4a8"
+    },
+    {
+      "id": "6bfb088a",
+      "source": "pack/story000/story000.rpf@8e7d7010",
+      "hash": "33fca4bb75122017",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/33fca4bb75122017.zcd",
+      "bytes": 11472,
+      "raw_sha256": "44eef2ee1a931e177f4758f5592199604a1e25557aa5d0f03effa470261c01e9",
+      "cache_sha256": "bbf2f6b7b3cfdbc09a96d36f98fc599cd343c85704d772428135f63e5700b0f3"
+    },
+    {
+      "id": "6c65d3c1",
+      "source": "pack/story000/story000.rpf@9038a010",
+      "hash": "1c864996fc016bd7",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1c864996fc016bd7.zcd",
+      "bytes": 8816,
+      "raw_sha256": "0471036d0a22b5c64354b672c276f5c892bf2fdc79d1e169213e2a4b4cbe38df",
+      "cache_sha256": "d809ef3af7d303b662d143102eb93c9ecafb1359df36c597d1adee7827896513"
+    },
+    {
+      "id": "6d9b62a6",
+      "source": "pack/story000/story000.rpf@94fe1010",
+      "hash": "e15f277a1371b197",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e15f277a1371b197.zcd",
+      "bytes": 9104,
+      "raw_sha256": "b7c157f1ddb7fcad1c4dec9d0f7ae502cce547d31bf50b0954fd69bc6d830941",
+      "cache_sha256": "96a8efecd3c6ee4b51d651b6a5b9bf9b99b714e66b2272f4118e1d2119b555a9"
+    },
+    {
+      "id": "6e636dd1",
+      "source": "pack/story000/story000.rpf@89a3f010",
+      "hash": "fc15a2d80d262315",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/fc15a2d80d262315.zcd",
+      "bytes": 9424,
+      "raw_sha256": "22d536e7a28c74d4cc7f7ec62f7f47937f2d78e11412735c3f383250d0b5ac6b",
+      "cache_sha256": "3a3259a6072890eabf7bc0425bcc2e3983b1c0a33698f2244ae64428eb540a91"
+    },
+    {
+      "id": "6e6a2380",
+      "source": "pack/story000/story000.rpf@8c8e1010",
+      "hash": "ec9448f958636f9d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ec9448f958636f9d.zcd",
+      "bytes": 9376,
+      "raw_sha256": "5b045e444010d848833516e9d373943e1aa11cbe066df6f9c54b289130affd41",
+      "cache_sha256": "339c775560b9215620e545249311b21d30c0f3ee844ac183e1e412d19d433272"
+    },
+    {
+      "id": "6e83af43",
+      "source": "pack/story000/story000.rpf@894c6010",
+      "hash": "fc0afeec9a76c4e5",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/fc0afeec9a76c4e5.zcd",
+      "bytes": 9728,
+      "raw_sha256": "44a9ca78c2e87015d833d9a8fa1ed969e4375a49e760b264eba2138860add44a",
+      "cache_sha256": "31d308dab42625296f95588daa671c20df4f3a61598cf2bde83dc40e562d2a34"
+    },
+    {
+      "id": "6f2bdcb3",
+      "source": "pack/story000/story000.rpf@8c347010",
+      "hash": "6053bca845dfcd3a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6053bca845dfcd3a.zcd",
+      "bytes": 9104,
+      "raw_sha256": "b7c917471b6fb9afe668d35aae4302d30cf94a7faa1a8efc7615c94fc3317b3c",
+      "cache_sha256": "49e032c4d8b31bc02e6b5014eed291403bf57b1cfc0308e72cab050eed4de596"
+    },
+    {
+      "id": "6ffb4065",
+      "source": "pack/story000/story000.rpf@926ea010",
+      "hash": "8c18b866afae0592",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/8c18b866afae0592.zcd",
+      "bytes": 8736,
+      "raw_sha256": "110e5b02dd3edd574ebf9f93eca60d4902738fecc79a0d337472d840371741b2",
+      "cache_sha256": "a2e7c4dc3f46483cd0bb2a75cc21c652d101705a0046a64e3d03de5795a3e22f"
+    },
+    {
+      "id": "7085dee6",
+      "source": "pack/story000/story000.rpf@88194010",
+      "hash": "50599fc1d7e0a675",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/50599fc1d7e0a675.zcd",
+      "bytes": 8752,
+      "raw_sha256": "91b1f99efbf3c5140a1e0451d375681c22afbd3986b225a3b0a63a6580e5c56e",
+      "cache_sha256": "9b6cec0feee99a6248f2bcdd1b6ee98ddaa2054c2cf8a99b316c2f88fa792b18"
+    },
+    {
+      "id": "72dd0b8e",
+      "source": "pack/story000/story000.rpf@897be010",
+      "hash": "c11c112cd8e54f91",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/c11c112cd8e54f91.zcd",
+      "bytes": 8656,
+      "raw_sha256": "bc2fc314c0bcf879b716cfff62376cf4da8d7f60b24911c55ed2ca6b8ce51fb3",
+      "cache_sha256": "cafb297cdbf1beae157dbaa26e14de28c42ae691f473e41bb480d3d4b99bae34"
+    },
+    {
+      "id": "73b304df",
+      "source": "pack/story000/story000.rpf@891ae010",
+      "hash": "e853a20ab8e34df1",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e853a20ab8e34df1.zcd",
+      "bytes": 8960,
+      "raw_sha256": "5175163d0e32920a08b3d2e4cbfabc75434d6cec1386ac62abdd8ae8bfe677a0",
+      "cache_sha256": "5a9a1a2554cf363c8a52a0b4eab2035f95465c556448cfd6007b056d84353be5"
+    },
+    {
+      "id": "747a65ed",
+      "source": "pack/story000/story000.rpf@89029010",
+      "hash": "58a6258026e6f2e7",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/58a6258026e6f2e7.zcd",
+      "bytes": 10960,
+      "raw_sha256": "1599c40c6e3dccda4ac1915d380551c5ca519b11c534b34a7e768de9c8401500",
+      "cache_sha256": "8b95a584a844ff212b8c979a9d5c8f26e3f50ac253725a20439fdcde2816e915"
+    },
+    {
+      "id": "76483b43",
+      "source": "pack/story000/story000.rpf@91788010",
+      "hash": "4dd74036e49aefa6",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/4dd74036e49aefa6.zcd",
+      "bytes": 8240,
+      "raw_sha256": "6e0f150cc1f3463d1d0e665560e1d9e9a035f2bf59a8295fa377ea42981c1662",
+      "cache_sha256": "c47fb046c3e08f93c008c5dfeb7ff0337d88b529b2ab39ffc68ccbceead4c7fa"
+    },
+    {
+      "id": "77cb2e87",
+      "source": "pack/story000/story000.rpf@89c10010",
+      "hash": "cd9b138f8d1de206",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/cd9b138f8d1de206.zcd",
+      "bytes": 9696,
+      "raw_sha256": "36e4a2e8e0cb5340b215d7849be0d802314a4d28c2d24f9bbe85d989472e02f6",
+      "cache_sha256": "ea6d2f5f36944ad731ddec0a55d726b1bf01aa86e6c67467b0c2c6e96aa85b7f"
+    },
+    {
+      "id": "780742eb",
+      "source": "pack/story000/story000.rpf@9211c010",
+      "hash": "419faf2ef7b2f06f",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/419faf2ef7b2f06f.zcd",
+      "bytes": 8576,
+      "raw_sha256": "d6933630137681a3213d18fd411835e2ceda32a79c9ca0193754178901038ac0",
+      "cache_sha256": "08e3117476bc3ad0a6df87edf41743a94f7bd372054910027604d8318403e200"
+    },
+    {
+      "id": "78b296c2",
+      "source": "pack/story000/story000.rpf@9111e010",
+      "hash": "d66a5304a078dbc5",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/d66a5304a078dbc5.zcd",
+      "bytes": 8672,
+      "raw_sha256": "cbe70746be5ec6b7228c1ace595a9c393e190a1d83fb7d7e3b7c997ead925b4e",
+      "cache_sha256": "a4471958e1ec6aad43d72bcb28eb3fe120729586b23d7d09f3f4024f11da2abd"
+    },
+    {
+      "id": "79130c96",
+      "source": "pack/story000/story000.rpf@91b6f010",
+      "hash": "3fb9aed2b01e3a82",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/3fb9aed2b01e3a82.zcd",
+      "bytes": 8352,
+      "raw_sha256": "d71639990de25624451a4049521b85aa525d7dbc0b9b90130cd6d1fc56a12797",
+      "cache_sha256": "c958c3015798f41281dc2c56fdbf1ad03bccbfce24a486d5ac401bf7555b3d99"
+    },
+    {
+      "id": "79d83700",
+      "source": "pack/story000/story000.rpf@932bf010",
+      "hash": "67e4ccf204f6e1d7",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/67e4ccf204f6e1d7.zcd",
+      "bytes": 8384,
+      "raw_sha256": "aec99f8f2771c2b1e86405755890dbb28f38a714e28960d7cdd1061ebbfb0c8b",
+      "cache_sha256": "3d88401fb394261dfea5af3e84307b0fcde494cbca1bf8f421878fa9a3774bd4"
+    },
+    {
+      "id": "79dde894",
+      "source": "pack/story000/story000.rpf@8f4ea010",
+      "hash": "c8ba2a365cac77fc",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/c8ba2a365cac77fc.zcd",
+      "bytes": 8784,
+      "raw_sha256": "c78a794a70cb6eeb238793314b5f55a7d62bc84dde421f893820115630d2190c",
+      "cache_sha256": "af2554090454bdcffc2b6c903dcad2ca9df3ba8ed780fef51d9176d7a69c2be7"
+    },
+    {
+      "id": "7bbcb150",
+      "source": "pack/story000/story000.rpf@8e70b010",
+      "hash": "f6530df6a69d6182",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@lying@sofa@ch4@onrightside@armrest@cellphone@female_a@base@lod.zcd",
+      "bytes": 8336,
+      "raw_sha256": "39974fb2d8b77a37b3b33f4c496a84fc6c9f18ea061a7d05c0436030805a4684",
+      "cache_sha256": "098eb37c379faca3909c9b6722f788353b16a4d506274175bc94900af066d3fe"
+    },
+    {
+      "id": "7d161a40",
+      "source": "pack/story000/story000.rpf@92301010",
+      "hash": "0b06a747670d5427",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/0b06a747670d5427.zcd",
+      "bytes": 9808,
+      "raw_sha256": "090cf36355e4e8fe12db75e734b82e528704c1a5f1569faef12d7443716f968a",
+      "cache_sha256": "6601838f8038523854c1f72b3f91431aa79dc08656a8ee496dc1fd85f5d5a850"
+    },
+    {
+      "id": "7d22d296",
+      "source": "pack/story000/story000.rpf@950a2010",
+      "hash": "2da9fd162e0be71b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/2da9fd162e0be71b.zcd",
+      "bytes": 8432,
+      "raw_sha256": "be613a9c70dad25830d9e0c89b22d225aa6b248ad38294ae236e9333c0f8cfeb",
+      "cache_sha256": "82a22e2f8877886c42fd0ae1c21318b5dd30c661c5e674f43e34ff068c221460"
+    },
+    {
+      "id": "800fee02",
+      "source": "pack/story000/story000.rpf@892f4010",
+      "hash": "97a60c5111bf1edf",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/97a60c5111bf1edf.zcd",
+      "bytes": 8256,
+      "raw_sha256": "a92416778e312ab226d88f76ac9f9b28c0e2ce0d8417bb9b14703a28487d6910",
+      "cache_sha256": "91725f22ce0bab5deff23b2a79386114e9bb68857a7847624ab6cfdaf6b019f2"
+    },
+    {
+      "id": "80b718e1",
+      "source": "pack/story000/story000.rpf@93345010",
+      "hash": "edcac1938e7ecc69",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/edcac1938e7ecc69.zcd",
+      "bytes": 8336,
+      "raw_sha256": "cb34a138540aa7f470f5f059b629f941cdc4a88adc3daeec85dd3f6685672dda",
+      "cache_sha256": "318e13d838c65525982bb3986bc2f630b4147c07dfef6953d66c71f3cb8818d3"
+    },
+    {
+      "id": "828f5c3a",
+      "source": "pack/story000/story000.rpf@88dc1010",
+      "hash": "65e8e10848e6a5cc",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/65e8e10848e6a5cc.zcd",
+      "bytes": 8432,
+      "raw_sha256": "4c6f0c308ba0fca1ea3d5d1fd2dedb97d5d060da897e02478e2946140de6ec9f",
+      "cache_sha256": "862d1ff42c0170790ec7c6215fdb743b234b7ce9fc9fce6850250f00a83d0cae"
+    },
+    {
+      "id": "8461fe1b",
+      "source": "pack/story000/story000.rpf@8af23010",
+      "hash": "0c9c03140fe5dd17",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/0c9c03140fe5dd17.zcd",
+      "bytes": 8752,
+      "raw_sha256": "b0413652bd47112d4253caa0bde700f12107d67d1c24d5c9d352d6750ad667e8",
+      "cache_sha256": "1fd0d7936c82d180c61b9d7548d774137bd33467e9e9a2c88644babd5ba31382"
+    },
+    {
+      "id": "84affc55",
+      "source": "pack/story000/story000.rpf@8acc5010",
+      "hash": "b2bcec33bf87aa2b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/b2bcec33bf87aa2b.zcd",
+      "bytes": 8640,
+      "raw_sha256": "e6e537e55fffc68dc59dbdfc47aee06347977d8e1d632490be9dc9ec7eee361a",
+      "cache_sha256": "e105b0e86c68bcebc1e1031f66c550ac55a5f4ff99f17225545f9c36fe59d184"
+    },
+    {
+      "id": "85f657a1",
+      "source": "pack/story000/story000.rpf@88647010",
+      "hash": "2b23902a2561f962",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/2b23902a2561f962.zcd",
+      "bytes": 8416,
+      "raw_sha256": "e26a2941b3c8411e1843c2a96c97a60e8c25fafd06de1e8c2b833693e64a3e52",
+      "cache_sha256": "5396628c058daaa77242314cb47d246a945f55f927b358f98b3e7577f748bb39"
+    },
+    {
+      "id": "86a6d233",
+      "source": "pack/story000/story000.rpf@8f2bc010",
+      "hash": "9e68b3cd7039d8b2",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9e68b3cd7039d8b2.zcd",
+      "bytes": 8688,
+      "raw_sha256": "94b336667d31e7d488590f355de0e8bbd20ffffe96b9b19ee8afe53f4ac2ddac",
+      "cache_sha256": "a3062e28d346e4a84cbf7814ff51767049f1bca36cad739d3c07726e46cb72a8"
+    },
+    {
+      "id": "87c006e6",
+      "source": "pack/story000/story000.rpf@8c4df010",
+      "hash": "58208e920bd6e8b0",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/58208e920bd6e8b0.zcd",
+      "bytes": 8784,
+      "raw_sha256": "38cbad077e47032da201e0fc46472d89c1713a7d089c68068aa05a4ee7e99dc7",
+      "cache_sha256": "25898b4973a15c54ba1dd3d35dda1bf1302d1fd3e4b89e30d0c6c8d046d21286"
+    },
+    {
+      "id": "88166dae",
+      "source": "pack/story000/story000.rpf@94f6a010",
+      "hash": "c86897c1f27f812a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/c86897c1f27f812a.zcd",
+      "bytes": 9040,
+      "raw_sha256": "466c46b735219591674c291f7ad439efbc0939862a796ddf1c4dee9224fb79ac",
+      "cache_sha256": "d6aa6a03b4d542df409fde6ee6d6ce2f7a6d0389fb3b311707d218527fec0a39"
+    },
+    {
+      "id": "88e35383",
+      "source": "pack/story000/story000.rpf@92378010",
+      "hash": "409ef96984f02af4",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/409ef96984f02af4.zcd",
+      "bytes": 9184,
+      "raw_sha256": "27c80b2a1a352d092b55f4cca0c143cdbd2995d51889576aa66af9f624cc405c",
+      "cache_sha256": "cf62f554e23e478784d15cc7255061427d8caa829c04f159e57bae4189184e2d"
+    },
+    {
+      "id": "88fdd3ef",
+      "source": "pack/story000/story000.rpf@8bf3b010",
+      "hash": "b21cf21c341dbc7c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/b21cf21c341dbc7c.zcd",
+      "bytes": 9232,
+      "raw_sha256": "c11dcdff3a6b5fd299100d70009e7e5b44d034ca6d650d1b807e3965ae1950a2",
+      "cache_sha256": "5c47fa7e5fff8be141e818b29cc13739bbec097564725fa5d1ac22653b8289a4"
+    },
+    {
+      "id": "89031a29",
+      "source": "pack/story000/story000.rpf@923d4010",
+      "hash": "329fe55d60acca77",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/329fe55d60acca77.zcd",
+      "bytes": 8688,
+      "raw_sha256": "ba3f786bad8f4446da4b813d11655281170e19094996b813315fb972062de774",
+      "cache_sha256": "51187d8181dbcdc7166975ee64fcf63b73022f4990417a9e02488added889867"
+    },
+    {
+      "id": "89685469",
+      "source": "pack/story000/story000.rpf@951db010",
+      "hash": "88bd88741b2af3f5",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/88bd88741b2af3f5.zcd",
+      "bytes": 8032,
+      "raw_sha256": "7e223f3440c6d03655d9e19779f59c6cc9fcda7a54ae70efc520720e5c8aa9a1",
+      "cache_sha256": "ccc8ea2a088f067c2ab25f6fd4151949bd8b629ec10ad349cc410fc6666d9951"
+    },
+    {
+      "id": "89b4788a",
+      "source": "pack/story000/story000.rpf@9437d010",
+      "hash": "32ff5b35c08eeb16",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/32ff5b35c08eeb16.zcd",
+      "bytes": 9008,
+      "raw_sha256": "34ca16ae8f00e868c2472cb42c56ecc8a3ed7eadb05febacd7d14ab4e522d3c9",
+      "cache_sha256": "395156d2861f78cae080f392f701b47949f4ed9059368384c41137b911d89b8a"
+    },
+    {
+      "id": "8aabae3b",
+      "source": "pack/story000/story000.rpf@93eee010",
+      "hash": "1a7cdfcf3b4913aa",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1a7cdfcf3b4913aa.zcd",
+      "bytes": 9008,
+      "raw_sha256": "b4b5e26df9c4c8866389b1967141a9d8e85f03c4f938608edfdc3f654cd307d4",
+      "cache_sha256": "4d97601902373b0f3d715d10be663d14326e3882539a7d774f87344445ddce75"
+    },
+    {
+      "id": "8e105737",
+      "source": "pack/story000/story000.rpf@8c213010",
+      "hash": "f82767d1ed546651",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/f82767d1ed546651.zcd",
+      "bytes": 9104,
+      "raw_sha256": "47124000a1e62cd9f021aa2d4020eaf95f3e3400194dfcb56abf344f24766a31",
+      "cache_sha256": "6b86c868f6401baf8787ecb9705f2641c34e2d141322059942a53feb19d3b3f8"
+    },
+    {
+      "id": "8e69fc9e",
+      "source": "pack/story000/story000.rpf@8f884010",
+      "hash": "daac4933aa3b3a56",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/daac4933aa3b3a56.zcd",
+      "bytes": 9568,
+      "raw_sha256": "deaa915f3f72dee5d20c102f06a92fd28f474226564efdf07a3ee92991468538",
+      "cache_sha256": "11cccf8a3aaea9043b698257e8e5fa1f73556268bfd24113d9426715d5766539"
+    },
+    {
+      "id": "8e9c2e61",
+      "source": "pack/story000/story000.rpf@91eb9010",
+      "hash": "238dbc4deeec4923",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/238dbc4deeec4923.zcd",
+      "bytes": 8576,
+      "raw_sha256": "f97d2c40b41fcc41317060b200400d0ec6f00fd7f03c64ba0fa6e0e02ea741aa",
+      "cache_sha256": "39732fd19524d6bbcdeb2d6636b4d92917034d4d7b56ecffff114cc263636f09"
+    },
+    {
+      "id": "8f9940f2",
+      "source": "pack/story000/story000.rpf@941f5010",
+      "hash": "6f56bcb632d87f0f",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6f56bcb632d87f0f.zcd",
+      "bytes": 8736,
+      "raw_sha256": "9a9255c41362b25319fde15eba75d11dc32f0649ff3d4847ca3e64e5f44ecd6a",
+      "cache_sha256": "1ebed5714a93996ae769bb01fa1c1ac91359388ab136f62662465533641ae7f8"
+    },
+    {
+      "id": "90e600a1",
+      "source": "pack/story000/story000.rpf@93415010",
+      "hash": "e70c24efc303533e",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e70c24efc303533e.zcd",
+      "bytes": 8752,
+      "raw_sha256": "bd8faf651b4e866fe924afc024c1436f64bbba3a6aa8752950413eddb5252b2d",
+      "cache_sha256": "bc312068f807e287a84f7cf114064c6e71d0d97eebc0843d09b08533a647e5f5"
+    },
+    {
+      "id": "91426dc7",
+      "source": "pack/story000/story000.rpf@8ca2a010",
+      "hash": "659c1c0fe1c0c813",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/659c1c0fe1c0c813.zcd",
+      "bytes": 8784,
+      "raw_sha256": "85cf642913b42cb6de6ea9da0e62c59cd6963e8fd311bc10d7914b203e3a28d4",
+      "cache_sha256": "d6051fa69b68f7384aea9b417cd50d33349911632c94223d0ca4d2f8c61a61a8"
+    },
+    {
+      "id": "918f18d5",
+      "source": "pack/story000/story000.rpf@8f12a010",
+      "hash": "80a0e38035a9c1a8",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@sit@sofa@ch1@rightside@armrest@female_a@average@base@lod.zcd",
+      "bytes": 8256,
+      "raw_sha256": "a810e26c3adc00178f55b2325ff98527f2c74591050a94c0cf6bbd80799a21c3",
+      "cache_sha256": "396026c73b6f2f1d9c1f9b943d4d2dd966798cc22dcf3f26cdad15d2bbe8012d"
+    },
+    {
+      "id": "92b6ba1d",
+      "source": "pack/story000/story000.rpf@90ce3010",
+      "hash": "670e1c8d855f0750",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/670e1c8d855f0750.zcd",
+      "bytes": 9712,
+      "raw_sha256": "fee6f222930e1abf894b5058c1dfd2a9c1973773c7b1e3533ed6f52590302280",
+      "cache_sha256": "02d5af652bbc6f31dc97346a478bee68fe73f0ae8b27c1f3df30f02d380baff3"
+    },
+    {
+      "id": "95cb7255",
+      "source": "pack/story000/story000.rpf@8fb74010",
+      "hash": "429d7615246a8911",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/429d7615246a8911.zcd",
+      "bytes": 8480,
+      "raw_sha256": "ad80215d2b775f2bdae4b658abd7e1b2c39c918cc4812b3c92d91480eb568d7d",
+      "cache_sha256": "3b0a417f434264b6b9e71f4cdcf3e098e5314e94affd84571502ac53775603f8"
+    },
+    {
+      "id": "97d47c59",
+      "source": "pack/story000/story000.rpf@94171010",
+      "hash": "5b7cdc8da0c0ddc0",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/5b7cdc8da0c0ddc0.zcd",
+      "bytes": 8736,
+      "raw_sha256": "4a24dde02bc1d77e19c9ea69075078edaaa949b29ad530d8bc18941547752aab",
+      "cache_sha256": "d5402c36e2f9ecae732751536eb26c4c0c7bc95afc185f3d777f3668309f1b7a"
+    },
+    {
+      "id": "98032652",
+      "source": "pack/story000/story000.rpf@90675010",
+      "hash": "f0f66869034c4468",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/f0f66869034c4468.zcd",
+      "bytes": 8704,
+      "raw_sha256": "af2f16e231bbfe32f02fd86bcb72c43df90080bd67f4a890c048c79f97369455",
+      "cache_sha256": "9a761217d47e0054671f56a3622549902a1c33f513c2bc7518fd33e7934d262b"
+    },
+    {
+      "id": "98489a2f",
+      "source": "pack/story000/story000.rpf@8c84d010",
+      "hash": "9b594cd82f67a24a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9b594cd82f67a24a.zcd",
+      "bytes": 8576,
+      "raw_sha256": "9c30e2946af0532d812fd344f09b55828f9de3aa16cc0e278615b4d2cb65b36f",
+      "cache_sha256": "e45cdb8c695f76c1acb89d7bf8f65709485f9d4c9d8506968787ad529e9bed17"
+    },
+    {
+      "id": "99519c29",
+      "source": "pack/story000/story000.rpf@92801010",
+      "hash": "aeb64b7ef5775206",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/aeb64b7ef5775206.zcd",
+      "bytes": 8992,
+      "raw_sha256": "1723100542ef030dacc5c5aab4db82e1cf1aa7ef787d5485d03fc7195be76d03",
+      "cache_sha256": "8d5f186695a0edaa9a7dd557ed1af72657ac706f0a88f292ed5eacd3188e34bb"
+    },
+    {
+      "id": "9a029666",
+      "source": "pack/story000/story000.rpf@93f84010",
+      "hash": "436cd1894e10e11b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/436cd1894e10e11b.zcd",
+      "bytes": 8112,
+      "raw_sha256": "b464ac863c75bfa94c4157c6bf937e021bd7486354cb238f3e820134ea96ccf3",
+      "cache_sha256": "9a029098aecec788ba1a25b40e752b004dcacc9e1e8cdb2c2405d61fcdc2317a"
+    },
+    {
+      "id": "9c277550",
+      "source": "pack/story000/story000.rpf@8880a010",
+      "hash": "1f789b210a742dd6",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1f789b210a742dd6.zcd",
+      "bytes": 8400,
+      "raw_sha256": "dfdc91689b91878d72c5d7cc71734c12fe65679775208b4e31947e465cabd57a",
+      "cache_sha256": "001f2a5b5db91aef71dcb662587e6c128ef48f578d2661b50eb21df6886f1f92"
+    },
+    {
+      "id": "9c52f001",
+      "source": "pack/story000/story000.rpf@8ccbe010",
+      "hash": "04559ee520456b97",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/04559ee520456b97.zcd",
+      "bytes": 8784,
+      "raw_sha256": "072541ddb29c43d625bfd2c704c3549b76aff5a47a9dd8267035e031ff134dcb",
+      "cache_sha256": "e8d6c450b6cd246471e34199f3a96df417a5f745ff9a692d83749726666d62a6"
+    },
+    {
+      "id": "9c5b21dc",
+      "source": "pack/story000/story000.rpf@8f748010",
+      "hash": "1bf1621fe09e60ba",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1bf1621fe09e60ba.zcd",
+      "bytes": 8720,
+      "raw_sha256": "55c48cff30744eef05229842c3fbf9dbcc885ae5553b03d8499b9f2d8d8bd81c",
+      "cache_sha256": "db1d4d2f08c5def55ad3be8ece88b63de40a6d51b20d99d271ee7e6146bda821"
+    },
+    {
+      "id": "9f12b7d2",
+      "source": "pack/story000/story000.rpf@8d994010",
+      "hash": "25dcd0dcc7599552",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/25dcd0dcc7599552.zcd",
+      "bytes": 8640,
+      "raw_sha256": "729756c6095aed860f4424fbe09735db751f0b59af7fd642042b7c018c5e4718",
+      "cache_sha256": "e0c66257b998c3c3969012c311078d05a6529dc47f412aabb03dd61a9f5a2ea3"
+    },
+    {
+      "id": "9fed61c6",
+      "source": "pack/story000/story000.rpf@8ac5c010",
+      "hash": "48124195e83234bf",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/48124195e83234bf.zcd",
+      "bytes": 8400,
+      "raw_sha256": "050bde4bc0a18c181b9b4bb2ea693ca53284d8ec827d4e57fece5303b2ad3b81",
+      "cache_sha256": "189eaf1ed06a4af04f724e376fe0b6a5bc90a0c9d178b1a342231356261cdbfc"
+    },
+    {
+      "id": "a1388b50",
+      "source": "pack/story000/story000.rpf@8b0e8010",
+      "hash": "cee27f5ad7a0f4bd",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/cee27f5ad7a0f4bd.zcd",
+      "bytes": 8992,
+      "raw_sha256": "cf1d4d8e05410408d0286c2d422afd341eeb4199a86afd6a06df9defef84c66f",
+      "cache_sha256": "118b07c9fcee61ac251ccc46b9a57abb9cc61d30e148db039e19688fb238acd9"
+    },
+    {
+      "id": "a2a51aa5",
+      "source": "pack/story000/story000.rpf@8f639010",
+      "hash": "a30add123498a048",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@sit@sofa@ch2@rightside@armrest@female_a@average@base@lod.zcd",
+      "bytes": 8224,
+      "raw_sha256": "5b121dc97d4f43d3ecb9958cf57a3293d986e59d39a679ab21a1e644eff26e05",
+      "cache_sha256": "eca8dbe21d75510b98d08d382b4d4a5f66c4182073698c83bb9fc2a903551dbc"
+    },
+    {
+      "id": "a35fed38",
+      "source": "pack/story000/story000.rpf@8e552010",
+      "hash": "0d520733a828c036",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@lying@sofa@ch3@onrightside@armrest@cellphone@female_a@base@lod.zcd",
+      "bytes": 8272,
+      "raw_sha256": "973b61bace495b34b55e3cce311e048766c52805ab3cb5cea435fda3b7616f18",
+      "cache_sha256": "b658e164231a8961cc9184956b8a63dd5c4fcadd282c5fa6dd79ea6752d8002c"
+    },
+    {
+      "id": "a5800d4d",
+      "source": "pack/story000/story000.rpf@88f3c010",
+      "hash": "9a3d359ddf50a145",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9a3d359ddf50a145.zcd",
+      "bytes": 11472,
+      "raw_sha256": "c73cd8a59adefdc84c374d4767bb0984747795cff9a6f0fa7fb3431e3544df6e",
+      "cache_sha256": "e4c1ad7f6f830f0a8ff05c6e459aaec6defdc75cb0f49587e9465c7719ea8ee5"
+    },
+    {
+      "id": "a6693555",
+      "source": "pack/story000/story000.rpf@8f42d010",
+      "hash": "e338da897efbf9f5",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e338da897efbf9f5.zcd",
+      "bytes": 9568,
+      "raw_sha256": "e36295f4cced9bb4a37d3344e2fe568c0d47e8976599c5349f5b3f03bb2beb83",
+      "cache_sha256": "79d9f928e783ddbf3eba6c62f096ffc7ad4f563356edf6e1a97abaa27a273700"
+    },
+    {
+      "id": "a706d34a",
+      "source": "pack/story000/story000.rpf@907eb010",
+      "hash": "a6771e70e4a8d4cf",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/a6771e70e4a8d4cf.zcd",
+      "bytes": 9536,
+      "raw_sha256": "202e9736e9acba8517062acb82a22400dca36790627268ed390467ee5323de25",
+      "cache_sha256": "13c50c5e5c937bf245cbe28cfe1d726adf92b46631284b3c4d335311c6de9b02"
+    },
+    {
+      "id": "a7151f73",
+      "source": "pack/story000/story000.rpf@8985e010",
+      "hash": "568dde7328c1c23e",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/568dde7328c1c23e.zcd",
+      "bytes": 8432,
+      "raw_sha256": "53fc40dea0865700a1017b118164dd030dc5d415ac58d024be8587cbbc26b35a",
+      "cache_sha256": "9312ce6fe8cb5ace16c460e82842e1a459683c7a9311b9353cc964a585cff8e5"
+    },
+    {
+      "id": "a83ae851",
+      "source": "pack/story000/story000.rpf@8c2cb010",
+      "hash": "cef65c8ffa89585d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/cef65c8ffa89585d.zcd",
+      "bytes": 8096,
+      "raw_sha256": "0b0fc72a5445ba5cf666ab00c995b0401db824b289da66c352df2b5bfa51340c",
+      "cache_sha256": "3b93c0ba36d692a3af706e9d997b753e36a6ea76b397c0445bbc99458d663e18"
+    },
+    {
+      "id": "a91b406a",
+      "source": "pack/story000/story000.rpf@905a6010",
+      "hash": "d26c31d33eacb44c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/d26c31d33eacb44c.zcd",
+      "bytes": 8544,
+      "raw_sha256": "642978969f0ecb743e0a89bb5c3866a69473ce342746bd69124c6321251f447f",
+      "cache_sha256": "5c8d0ba0a3042569f7ee741adbe2dab614ab5cab5baa4247346a0a818289770b"
+    },
+    {
+      "id": "aa3df395",
+      "source": "pack/story000/story000.rpf@8ae71010",
+      "hash": "33c05c11d2625e30",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/33c05c11d2625e30.zcd",
+      "bytes": 9216,
+      "raw_sha256": "45daafe80fdf6410ccb83b779a0931aa16cb3ddc58b037aeb75919ec6392d074",
+      "cache_sha256": "f29c08b955a8b459f2865c75ea2fcb936125430a84da3e1904f30c15223af770"
+    },
+    {
+      "id": "aa5f431a",
+      "source": "pack/story000/story000.rpf@87f8f010",
+      "hash": "05a7ba227cab6892",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/05a7ba227cab6892.zcd",
+      "bytes": 8592,
+      "raw_sha256": "bcc7ed4354e1840fe05e476e4741b57af343f4536a1033c4505b73eaedbe7f3f",
+      "cache_sha256": "22d2dec2fd028b051f46511ae636283ca5b7a2e700e0116b2f8720da4b280880"
+    },
+    {
+      "id": "ab2a0542",
+      "source": "pack/story000/story000.rpf@9095e010",
+      "hash": "027ed988d74fed78",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/027ed988d74fed78.zcd",
+      "bytes": 9312,
+      "raw_sha256": "bed05e895fd22ff3f34becd55346fbbfbe34c18dcc2631304f67cfb0fd7631db",
+      "cache_sha256": "e18893a9c86530b37c6adcda0cf4b4b51f584489363be15248a580f5506a228b"
+    },
+    {
+      "id": "ac66c61e",
+      "source": "pack/story000/story000.rpf@89dad010",
+      "hash": "71501ed62f788f40",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/71501ed62f788f40.zcd",
+      "bytes": 8624,
+      "raw_sha256": "f5a85b8744556dcb2e5434794ef36dbfb8d450e9596243ab0d4cd224ae8f6826",
+      "cache_sha256": "372d13cbc0c4af9724b7fc494aff748f88231d47f66a32867cc07b92b94dac70"
+    },
+    {
+      "id": "ad5a89f3",
+      "source": "pack/story000/story000.rpf@8effc010",
+      "hash": "21bdd31c4e11a394",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/21bdd31c4e11a394.zcd",
+      "bytes": 8560,
+      "raw_sha256": "2f2740581e65f6f70475e9682060d6dc80b74a2c568828d07a53b38a97169e4d",
+      "cache_sha256": "5acd45b7e88e8a83ba8bbd56a15ab660c76d34c0427aaace4a63ce14a03ee69a"
+    },
+    {
+      "id": "adda4fe5",
+      "source": "pack/story000/story000.rpf@8b55a010",
+      "hash": "7eb83a8526295b37",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/7eb83a8526295b37.zcd",
+      "bytes": 9680,
+      "raw_sha256": "9e2b381db87c6bcb108eef2d5948813066a6592a267711c29461a8ae41b6c8e1",
+      "cache_sha256": "9a890b72847229dddb856f8f2d493bf8b7704bbc1e067204cfe6374783ffa835"
+    },
+    {
+      "id": "ae850a54",
+      "source": "pack/story000/story000.rpf@8d275010",
+      "hash": "9f13fddf3f5d92fc",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9f13fddf3f5d92fc.zcd",
+      "bytes": 8672,
+      "raw_sha256": "f6936c3a7d6c72dd0f2ab4925d28942a2cf686834e5c79e73ed1680fe171a7e5",
+      "cache_sha256": "3afea722e60311643ba755699645eb8c25d0b7540db055cf28db1519ae1d2160"
+    },
+    {
+      "id": "af388c9e",
+      "source": "pack/story000/story000.rpf@8aecd010",
+      "hash": "bde9e6e24bc1fbb6",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/bde9e6e24bc1fbb6.zcd",
+      "bytes": 8992,
+      "raw_sha256": "bb6a1415a2d94c4735e8cc70e3f575b9c15206beb92654c0c8e4f4f11c135171",
+      "cache_sha256": "583a30521e71111f68e404c4f402cdcc03b6174e896568b1483a158a77bc23ea"
+    },
+    {
+      "id": "afb577ba",
+      "source": "pack/story000/story000.rpf@8eecf010",
+      "hash": "e9fb59c1fff64712",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e9fb59c1fff64712.zcd",
+      "bytes": 10944,
+      "raw_sha256": "a484f14feff79fd4d30a5a31c142177570cb432e70ac94bc97a52396769981ae",
+      "cache_sha256": "7e03f517c8b1f5088860832b8b2db05c690955e5d09b9375d4f8bb79fe41b54c"
+    },
+    {
+      "id": "b093dbf6",
+      "source": "pack/story000/story000.rpf@8abf9010",
+      "hash": "eb4c8bc18a448cfe",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/eb4c8bc18a448cfe.zcd",
+      "bytes": 8512,
+      "raw_sha256": "9e3e1fa589084ae9430b92e662940714d967ec216f35e30b883157a7ffd15a31",
+      "cache_sha256": "7389ec19b9f132bdde0d96cb65069a799bec48fdb3245bb2593b335a856c73de"
+    },
+    {
+      "id": "b1107a56",
+      "source": "pack/story000/story000.rpf@8c78a010",
+      "hash": "bf075416c1b4a4f2",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/bf075416c1b4a4f2.zcd",
+      "bytes": 9424,
+      "raw_sha256": "96116edd8cbf482433f81872aac1625bea8defdb2f242319bf61d1dc3acabe2c",
+      "cache_sha256": "bee176edc9605b3cc346cf8ac2842e909fed052c21735b6ba976f350cb2c40bc"
+    },
+    {
+      "id": "b1fe8f01",
+      "source": "pack/story000/story000.rpf@90e6a010",
+      "hash": "ba629bf7d4f3c9c3",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ba629bf7d4f3c9c3.zcd",
+      "bytes": 8864,
+      "raw_sha256": "a2aae99ccbb1affc070e0370d6657562c7bab82efb3b917f7e13b9c603b20a70",
+      "cache_sha256": "2c82acde5cb5351f3ff8b774db3651d25b84b7b3a3fd499a3e6bc4138276394a"
+    },
+    {
+      "id": "b20056fb",
+      "source": "pack/story000/story000.rpf@8d7b1010",
+      "hash": "77f41b404206bb73",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/77f41b404206bb73.zcd",
+      "bytes": 8688,
+      "raw_sha256": "b415c6d2c4c327dca9e66df59d28f6a9d373f1aa53109f95784b9e6bce92df44",
+      "cache_sha256": "b7e0b5f2d294e0cedcb1093f526a6e5d9520e27566cd58f6cfb6a7871f0f4627"
+    },
+    {
+      "id": "b28c9920",
+      "source": "pack/story000/story000.rpf@938b4010",
+      "hash": "1cd049fa45f9fda0",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1cd049fa45f9fda0.zcd",
+      "bytes": 9104,
+      "raw_sha256": "0e5e07c097580ec8271660e77a8fd5b338277ecc8dc4e88732c8324301f15a6c",
+      "cache_sha256": "e73c94951a21f3b81f2a596dc977402cbe87acd70edced8806e82c9398938e0d"
+    },
+    {
+      "id": "b2a9e799",
+      "source": "pack/story000/story000.rpf@8d7f7010",
+      "hash": "7f918e3a95576aec",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@jason@vehicle@interior@bus@handrail@vertical@onleft@male_a@average@base@lod.zcd",
+      "bytes": 8224,
+      "raw_sha256": "925bf23d842717c0bf6cfa53c98a44f69b6205dcdde177c5f1dc86fac3efcbd7",
+      "cache_sha256": "d0d97f7e4874cb9e8a7c751bf579bf48f2157494a7b839e33a837468d7c7297c"
+    },
+    {
+      "id": "b4a67220",
+      "source": "pack/story000/story000.rpf@8c505010",
+      "hash": "8834c8e67efddbd7",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/8834c8e67efddbd7.zcd",
+      "bytes": 9104,
+      "raw_sha256": "3a20b750d942f64422fe286bb4661d6e15810e14b43317ef89d3ffc27837a037",
+      "cache_sha256": "6ce2d9b8ee8849377bc88d91da320a57e22b40cc2ec54ea98526d4b95fba8061"
+    },
+    {
+      "id": "b4ed1414",
+      "source": "pack/story000/story000.rpf@91a1e010",
+      "hash": "6e23cc89ab2e6651",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6e23cc89ab2e6651.zcd",
+      "bytes": 9216,
+      "raw_sha256": "c566715621140c4d3d254ef19b1daa4e3432704ef6f975d40f138ceaf1d7102b",
+      "cache_sha256": "b48ebb54f1ed21fc4b00045d2b35f1fa9695186c0010f29a6a03698fb7ce6c3c"
+    },
+    {
+      "id": "b52fe633",
+      "source": "pack/story000/story000.rpf@95282010",
+      "hash": "0881d7219abf2ad6",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/0881d7219abf2ad6.zcd",
+      "bytes": 8816,
+      "raw_sha256": "5636940916537ea92af97d6f1b02cbdc0a718c4815bdb3e5aab8057482dcd69a",
+      "cache_sha256": "867700cc99e85b12ccb2692319f7e32d2d1709e5b2258a02c5f39f48dea7c01d"
+    },
+    {
+      "id": "b64b8ad0",
+      "source": "pack/story000/story000.rpf@8b44c010",
+      "hash": "1f955524f78bdbe4",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1f955524f78bdbe4.zcd",
+      "bytes": 9520,
+      "raw_sha256": "1c03e1805f38da020ab04fecac13bbc5eb84961e873c314f886eaf1ce286dbf4",
+      "cache_sha256": "85f6acb67138afc9362398447d3f328585f9f176bbc5146f483e0bbf4914817f"
+    },
+    {
+      "id": "b91bc274",
+      "source": "pack/story000/story000.rpf@88ffa010",
+      "hash": "d7289c6f81b61553",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/d7289c6f81b61553.zcd",
+      "bytes": 11152,
+      "raw_sha256": "487e10bb734a08bda6600c5492d67032e01ce48e2062fc0d8d2d195390f941a3",
+      "cache_sha256": "84e57f69f64847ff0bdc397d45896d8f491c43b0dd894d6da7d3bb535e9c75ec"
+    },
+    {
+      "id": "b97d4d79",
+      "source": "pack/story000/story000.rpf@91e2c010",
+      "hash": "99993e11529e3ffd",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/99993e11529e3ffd.zcd",
+      "bytes": 8592,
+      "raw_sha256": "587012c3ef6f8356237eb450a975ea31a9578ad298d8bf263340320b3e784b3a",
+      "cache_sha256": "9b3726ab1e8582240fdb092aa106cee89aeac74293e127e7e98cbba8bb2a69da"
+    },
+    {
+      "id": "b9fc1de4",
+      "source": "pack/story000/story000.rpf@92b9f010",
+      "hash": "f6046d7326040efe",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/f6046d7326040efe.zcd",
+      "bytes": 9344,
+      "raw_sha256": "06204dc04db0413eab419456075ecf68c04bee3b8b8233e18541d400885d3596",
+      "cache_sha256": "d53d6e6829cfc55af39c25bdd807385f92e4dd3f82d271f1f6afdf6b4a7f541c"
+    },
+    {
+      "id": "bd4def21",
+      "source": "pack/story000/story000.rpf@8fd10010",
+      "hash": "57562af078f695ab",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/57562af078f695ab.zcd",
+      "bytes": 9648,
+      "raw_sha256": "6b8c3d7e8f76b552e1d01273ab115cc72689f6b15f9a0b129dd964cb4a82e973",
+      "cache_sha256": "0533b06525c27864c32fda55e702351f6dc1cf858b5aeb22c9e637826743063a"
+    },
+    {
+      "id": "bdac53ae",
+      "source": "pack/story000/story000.rpf@92a47010",
+      "hash": "4495041f9f4f6e80",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/4495041f9f4f6e80.zcd",
+      "bytes": 9360,
+      "raw_sha256": "27a5d28c8b2a95ce3701a9d9ac59a7dbaabd5aa22b4e91622f1f6cf028fae1b6",
+      "cache_sha256": "f5fda347af6bfa85104d007885fadaf9add52881d836ae9aff1a52e21d46d150"
+    },
+    {
+      "id": "be247593",
+      "source": "pack/story000/story000.rpf@8f1e9010",
+      "hash": "a0381a9d39490cbe",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/a0381a9d39490cbe.zcd",
+      "bytes": 8496,
+      "raw_sha256": "e9e22b535590e51f30e65b8b0190f5ead36094eefe9c0516e412e15992dc6631",
+      "cache_sha256": "9b9b98389050e4996f64ea340ee4fb1eea694ace795c7b211e83bcea78ac60b7"
+    },
+    {
+      "id": "bf25e856",
+      "source": "pack/story000/story000.rpf@8b2a6010",
+      "hash": "b39ad330aee21972",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/b39ad330aee21972.zcd",
+      "bytes": 8672,
+      "raw_sha256": "a2eb2e7ae224db8fcc764de246ec74ff5a55af5d953124d143918c5a9a4768d9",
+      "cache_sha256": "53f05366f347f3ea0df28c132b1ae74799dfb7ffcb348a84b4871a43f8b1b94c"
+    },
+    {
+      "id": "bf5a5a71",
+      "source": "pack/story000/story000.rpf@917be010",
+      "hash": "9e5222ca4ff263c3",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9e5222ca4ff263c3.zcd",
+      "bytes": 8912,
+      "raw_sha256": "6aadb0397e504d2695bd8074eade31f9c50e60e2cc6714acde27bac54a95831b",
+      "cache_sha256": "69a673fbb6a64247d97a2aecdce76b812af53fef409c4e2d85697dbdbf24be36"
+    },
+    {
+      "id": "bfecb76c",
+      "source": "pack/story000/story000.rpf@93843010",
+      "hash": "aa42d1728a2ce389",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/aa42d1728a2ce389.zcd",
+      "bytes": 8784,
+      "raw_sha256": "b86c048f2ba37f81644767be42d08985d4a64be86b006197ab4ef936b511bd99",
+      "cache_sha256": "a72776181a628fcef88fee2a56204d6ed86996c996142863984ad48e8161463a"
+    },
+    {
+      "id": "c0da673a",
+      "source": "pack/story000/story000.rpf@8ec4b010",
+      "hash": "1bef1f2dabce2dc9",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/1bef1f2dabce2dc9.zcd",
+      "bytes": 8320,
+      "raw_sha256": "97e3694fd9e655ae2bd786fa01a1ca0d55e6a53eafc98199b934364778e34d55",
+      "cache_sha256": "de3bff1f78ba2789c272a658b428464d913b95ae07ae043a2de7aec0265af27a"
+    },
+    {
+      "id": "c1b236fb",
+      "source": "pack/story000/story000.rpf@89120010",
+      "hash": "d2b5ed9ae1310f7b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/d2b5ed9ae1310f7b.zcd",
+      "bytes": 9472,
+      "raw_sha256": "be5fb2deadb870d9274a6419d38871f6a34cb27a27e72c1578b22fdc4759468d",
+      "cache_sha256": "1dd7cefd543a177ecb01f84d29bc5e9d4452d3fe117fc023044b172a29f3c8fe"
+    },
+    {
+      "id": "c34abd2d",
+      "source": "pack/story000/story000.rpf@8e33c010",
+      "hash": "7ea329e0e444c1e3",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@lying@sofa@ch2@onrightside@armrest@cellphone@female_a@base@lod.zcd",
+      "bytes": 8288,
+      "raw_sha256": "c222272fb6406c99b20a24224ec4223860bf784e1cae7a44b0aeadef45c46829",
+      "cache_sha256": "06b6d6a2434377e61a4b6ebfa039c4afdb0a2dc0805c0a040aece76325c3b5ff"
+    },
+    {
+      "id": "c39f2d0e",
+      "source": "pack/story000/story000.rpf@8906e010",
+      "hash": "aa3839950ffcdbb4",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/aa3839950ffcdbb4.zcd",
+      "bytes": 12208,
+      "raw_sha256": "fa57a01df28e67fe0c1e6036ef651cd3cfa4f32433e94f7f60e3fced3300b69f",
+      "cache_sha256": "b3fe39fe8032c13432e3ae2060b944d7801accc0e61989d0fc6057e07ddb16b1"
+    },
+    {
+      "id": "c412ced1",
+      "source": "pack/story000/story000.rpf@952a1010",
+      "hash": "ba0852f0fd6fbe5a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ba0852f0fd6fbe5a.zcd",
+      "bytes": 8896,
+      "raw_sha256": "4cf422cf00b8211699d42618469cfc31e3723dadea790d5bf7cbc8a1e1bcc910",
+      "cache_sha256": "b00e23563fa73cf858c2fa57b7ac7164f925662dd870bdb59c1d19a23e94c616"
+    },
+    {
+      "id": "c537e53f",
+      "source": "pack/story000/story000.rpf@92577010",
+      "hash": "6cdc7270b29be231",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6cdc7270b29be231.zcd",
+      "bytes": 9136,
+      "raw_sha256": "148ee53d120c4e361cbde89e10098cc4213707489a21df7252e2e07f76e58ff9",
+      "cache_sha256": "56796d5bf3269be741712ca3f28b35f5c8282679d819939c5253fe61ddefa801"
+    },
+    {
+      "id": "c55959c8",
+      "source": "pack/story000/story000.rpf@8ff18010",
+      "hash": "a7f2d475ce2b3516",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/a7f2d475ce2b3516.zcd",
+      "bytes": 9136,
+      "raw_sha256": "ac5b3f1cfffb1b7c4d9ada4a0f82f02f1f3d245e189a7f958cb2faae9e60dc65",
+      "cache_sha256": "f1302a45d0497e17102421b12c33e64740993c5bce35b3c9a37486a313b3f582"
+    },
+    {
+      "id": "c55e4e2e",
+      "source": "pack/story000/story000.rpf@94beb010",
+      "hash": "192ab259502ae59d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/192ab259502ae59d.zcd",
+      "bytes": 9072,
+      "raw_sha256": "1fd15a4c39ba9efc7b1fec0e76388b3c635eeb8b9649123c5d40cf8bda26f62f",
+      "cache_sha256": "fd35fd7cf6d87308b04733c364fef3395aef8b1c4bdc8ac3e0962542d0d187f1"
+    },
+    {
+      "id": "c991ba35",
+      "source": "pack/story000/story000.rpf@8c3e1010",
+      "hash": "041cbfc3854b1279",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/041cbfc3854b1279.zcd",
+      "bytes": 8816,
+      "raw_sha256": "6494ac3c04cb5dd667a332060c936e6ea50e60f5d4234a6d5beedb3ee7ed19c9",
+      "cache_sha256": "9de5f9c957862914339034d69ef822a778ba1b957fa390988470904360595847"
+    },
+    {
+      "id": "c995fe24",
+      "source": "pack/story000/story000.rpf@904ec010",
+      "hash": "f903ff566bba5fca",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@sit@sofa@ch5@rightside@armrest@female_a@average@base@lod.zcd",
+      "bytes": 8176,
+      "raw_sha256": "49b84031f42831f30e7d782b09f34e23e62a5b3d8c0e43539d90bb47eac02bf6",
+      "cache_sha256": "9631469f2985d7eed5b5e7edd75d62ea2efcc460fc927f3169231c1cfec5643a"
+    },
+    {
+      "id": "c9dff820",
+      "source": "pack/story000/story000.rpf@93b12010",
+      "hash": "55508c6802e2fd06",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/55508c6802e2fd06.zcd",
+      "bytes": 9440,
+      "raw_sha256": "ef5275e2df38c6a0f9e34f9fa7d25d47ec15f2895f76e64c3c2d114b40b96f92",
+      "cache_sha256": "5a1f03654680c59d4bf2f3b30348a242df614ec8e24e9f453ac0178032c353aa"
+    },
+    {
+      "id": "cc1e3e2c",
+      "source": "pack/story000/story000.rpf@94338010",
+      "hash": "4fa0e607dea6f78c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/4fa0e607dea6f78c.zcd",
+      "bytes": 10400,
+      "raw_sha256": "aef87158c271c5ac11caedef9bb36e6a670e781fd68eda130ef8aacb0cbaaea8",
+      "cache_sha256": "416bf252d8e100db68fd5b43fa798a2e71d8753b948bae4e8319c73c515a31cf"
+    },
+    {
+      "id": "cc2a6cd6",
+      "source": "pack/story000/story000.rpf@8ef44010",
+      "hash": "17aa398bf6a82e2c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/17aa398bf6a82e2c.zcd",
+      "bytes": 12224,
+      "raw_sha256": "a77ac8626c1e359317ad69c4006fecdb72c764222096ae4a08456670b6e3d059",
+      "cache_sha256": "02c68263fac599a6de40b2cd2c7ba191fd65fd141a81e597913721f71a0e0e39"
+    },
+    {
+      "id": "cc4210f3",
+      "source": "pack/story000/story000.rpf@8ab21010",
+      "hash": "72f7364853647a70",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/72f7364853647a70.zcd",
+      "bytes": 9264,
+      "raw_sha256": "b177b14ccfef1414b70f9614810ae581c4cbbf69ee898b4cc25cc5f3008c3725",
+      "cache_sha256": "8016792c99423b6eb0690ff278f1508403a7c887d492eea9d1d63a4d832fea4b"
+    },
+    {
+      "id": "ce468b10",
+      "source": "pack/story000/story000.rpf@93c8e010",
+      "hash": "2572d6e68c3abe62",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/2572d6e68c3abe62.zcd",
+      "bytes": 9072,
+      "raw_sha256": "7470930eb6f218b8c3e05a4268bf51ce3ff79ff5464abf9b7ab32d2418e97e62",
+      "cache_sha256": "48af31f9a72917a61ed08a3fa65c641fec9d83553b2c215689e488a252ccf597"
+    },
+    {
+      "id": "ce9de15e",
+      "source": "pack/story000/story000.rpf@8c6cf010",
+      "hash": "6494055cafa57c74",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6494055cafa57c74.zcd",
+      "bytes": 8624,
+      "raw_sha256": "dad905fd76602c4eb84687875d1f459062381f20a707fceecfd0187ab671391c",
+      "cache_sha256": "f67c8e4a476b3452bf542c52297a50e1ac452c055b0dc28f8865af9464401ce1"
+    },
+    {
+      "id": "cfe88d87",
+      "source": "pack/story000/story000.rpf@90a15010",
+      "hash": "71a762fd30272480",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/71a762fd30272480.zcd",
+      "bytes": 9952,
+      "raw_sha256": "f0d3b485d1fef03e6dfabc20ffb471ef0c2ee877ff5ed7d27bf2b4df12e52577",
+      "cache_sha256": "b7e8fbd8e8516bedeba42c7d9ac07f94202142326f7e55fc4bbbc27f749aca76"
+    },
+    {
+      "id": "d052de71",
+      "source": "pack/story000/story000.rpf@90ab1010",
+      "hash": "d399e9bf71966ec7",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/d399e9bf71966ec7.zcd",
+      "bytes": 8256,
+      "raw_sha256": "6a873c851923660dfcc13f7e892e5ded0429ca8c2f4d44dd90c97aefb893b9ef",
+      "cache_sha256": "4012cb865fb60b83c581d2ec46ab29c858d86436cd36695f10edbf74d663d99b"
+    },
+    {
+      "id": "d0b8ec13",
+      "source": "pack/story000/story000.rpf@8a74d010",
+      "hash": "ca4f8e2a7fec92dc",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ca4f8e2a7fec92dc.zcd",
+      "bytes": 8640,
+      "raw_sha256": "f83f2ed22a755e1971a851ae28c3bef837b5bfb54d4aaee265a7b4b533dfe601",
+      "cache_sha256": "20d42ebe2e55a2ebe82b35d0922767e514779a67e8f1aeb7b13108352e6cb205"
+    },
+    {
+      "id": "d1816700",
+      "source": "pack/story000/story000.rpf@8ca71010",
+      "hash": "6102d4715684a516",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6102d4715684a516.zcd",
+      "bytes": 9088,
+      "raw_sha256": "1d0cd91d264e712f0a862addf051cbf9cc71a4991811559808c42ee47606b85e",
+      "cache_sha256": "933485541474eb4861cf4adc935f2dbb58b960507b6fbdeb03edf2674381dc24"
+    },
+    {
+      "id": "d3575ff0",
+      "source": "pack/story000/story000.rpf@8d8a8010",
+      "hash": "551d5c652a64b27f",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/551d5c652a64b27f.zcd",
+      "bytes": 7808,
+      "raw_sha256": "d3be59ad4dae045ac78b45e1194289cce100bc9c7fa632b97f5e347d52aae133",
+      "cache_sha256": "8a72daeeddbaa3636a0ce7603ed2aeb59877643529713d91f533741c5cdfe8ca"
+    },
+    {
+      "id": "d4183595",
+      "source": "pack/story000/story000.rpf@9248f010",
+      "hash": "479ccde69631c921",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/479ccde69631c921.zcd",
+      "bytes": 8672,
+      "raw_sha256": "4c145a39be424897d1f3ed96dccbec8f763a2762f31687cd3347dc7b365d52b9",
+      "cache_sha256": "a4644e8ba9b5b3f53338116a01d36349efbf4db2ce24976e53e0c1b403584f41"
+    },
+    {
+      "id": "d46de109",
+      "source": "pack/story000/story000.rpf@936ff010",
+      "hash": "ef2deb867c8d5e5b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ef2deb867c8d5e5b.zcd",
+      "bytes": 8704,
+      "raw_sha256": "9ff730067b0084a798d4a7209db9cd9d0d5b54c497852c6f176dc620511736fa",
+      "cache_sha256": "08d3b1c9b978c05209de747aac292b007388f4d3ff2938eda45598f2f2c8f662"
+    },
+    {
+      "id": "d530f9e3",
+      "source": "pack/story000/story000.rpf@8ea76010",
+      "hash": "6e474a3264e347ca",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/6e474a3264e347ca.zcd",
+      "bytes": 11472,
+      "raw_sha256": "5ced5c1e3075d86bbb790bcbc781ba9aaf16b140c650b1b2976ebb7e9a42f9a8",
+      "cache_sha256": "b05418863793fca3572d26eb1beefaccf2710dc259864f0841d6ae30a0554174"
+    },
+    {
+      "id": "d5e7812c",
+      "source": "pack/story000/story000.rpf@8aa94010",
+      "hash": "57edc5e99ea9f4c8",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/57edc5e99ea9f4c8.zcd",
+      "bytes": 8400,
+      "raw_sha256": "bafd2e5c138ade14c467da8f51bd1aeeae923c03983038084143100496e671ff",
+      "cache_sha256": "e0204f248925f29562b0459d5f964ed6a7aeb1d3abfeaeb425424e8093f87e1b"
+    },
+    {
+      "id": "d701272b",
+      "source": "pack/story000/story000.rpf@8e9a8010",
+      "hash": "1b22e97f21dddc9f",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@lying@sofa@ch5@onrightside@armrest@cellphone@female_a@base@lod.zcd",
+      "bytes": 8336,
+      "raw_sha256": "c0fde0556da981ad61d2e3a2781f939abd41c2b30047ac03c78e96109d0979d4",
+      "cache_sha256": "437b55af8f3b7b21e19fd4b52f1c711737dd3d1f41ac3071fdc998376bf93c16"
+    },
+    {
+      "id": "d795810e",
+      "source": "pack/story000/story000.rpf@8f592010",
+      "hash": "bdb962ed4d95e075",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/bdb962ed4d95e075.zcd",
+      "bytes": 9312,
+      "raw_sha256": "549af3591b85bf5a70b0021e3036ae95ab65862b89fc5ad823b9c023edee371f",
+      "cache_sha256": "610557b9b61da90aed7562354bb60a85201cd00d640fdbbb0a9d14ed5c49f586"
+    },
+    {
+      "id": "d79611b3",
+      "source": "pack/story000/story000.rpf@8f378010",
+      "hash": "0b5d828b47029481",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/0b5d828b47029481.zcd",
+      "bytes": 9648,
+      "raw_sha256": "b3d3d37a63fe6b1df5325bd8a925e466ce41e80189c0ae26e6077e9632b1f30a",
+      "cache_sha256": "74949e48332a2df887e4172e202d72783a6d15bf53547396f5064c62ae8b2ba1"
+    },
+    {
+      "id": "d8ff6d82",
+      "source": "pack/story000/story000.rpf@944c1010",
+      "hash": "331c7f9897c6cfdd",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/331c7f9897c6cfdd.zcd",
+      "bytes": 9008,
+      "raw_sha256": "fc689285d4459fcc625f2ccd402eb802e906d2b9db9c34630fa15e2704c0ef5a",
+      "cache_sha256": "ae366d84a1a7804eb1db505eabbfeafc8bce09ebdeb2b7cc371e7f2698a479d7"
+    },
+    {
+      "id": "d9895b36",
+      "source": "pack/story000/story000.rpf@8a8a7010",
+      "hash": "636e4f51aa7172ac",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/636e4f51aa7172ac.zcd",
+      "bytes": 8816,
+      "raw_sha256": "036ba09d9ce5009788948b98bcfebc1209dce2b8a233bfd83e031242e0d15e7c",
+      "cache_sha256": "e487ad525f782f654975f0f78b8af77fb869ce0979c4168ca3dc0d1ecbc20aa0"
+    },
+    {
+      "id": "d9dc8f8c",
+      "source": "pack/story000/story000.rpf@93217010",
+      "hash": "b097ff76c8091a80",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/b097ff76c8091a80.zcd",
+      "bytes": 8240,
+      "raw_sha256": "1b6dcb99a25d88e25fcfc8c76c12349b9f3bd7e5e3c4437906e0bdb509a2d1cb",
+      "cache_sha256": "5b426d87b57e7faf2fc2ade70b83a6b1649edcfa41f99114b7ba2c0916f9f631"
+    },
+    {
+      "id": "db3ca5f9",
+      "source": "pack/story000/story000.rpf@8d513010",
+      "hash": "74bcc673706538ac",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/74bcc673706538ac.zcd",
+      "bytes": 8512,
+      "raw_sha256": "33df47d1cb1159212fadb9c9e2cc081ec7ce76ef360b92f8df803ce642474930",
+      "cache_sha256": "658e3f97769b91848a50d978a00651a2b5d4ff15428b86a53b67869ef466e12c"
+    },
+    {
+      "id": "dc16f076",
+      "source": "pack/story000/story000.rpf@88aef010",
+      "hash": "2cf0226e4fb1d062",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/2cf0226e4fb1d062.zcd",
+      "bytes": 8832,
+      "raw_sha256": "e8f1f5c2d30c3b89ebc4de944dc480ddbe70733f8ea21500bd1f5f6caddc9115",
+      "cache_sha256": "324ec4c00c950fb80b252ac0f902fb36f734c9c30365686df44197d0e42e33ef"
+    },
+    {
+      "id": "dc948bd3",
+      "source": "pack/story000/story000.rpf@8ad9c010",
+      "hash": "a6251572a07c6dbc",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/a6251572a07c6dbc.zcd",
+      "bytes": 9520,
+      "raw_sha256": "0b0303891c2105b5531af6ba9db44f8b7380edefba3122d7d9ca314622db7ae0",
+      "cache_sha256": "e54ac6542e2b2f309f162eb41fef2b1c563fbe4280402dd67b9024b5d9b658ec"
+    },
+    {
+      "id": "dcab3f65",
+      "source": "pack/story000/story000.rpf@8fc42010",
+      "hash": "c6adc268e663dbb5",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/c6adc268e663dbb5.zcd",
+      "bytes": 8704,
+      "raw_sha256": "756dbb163972e845a40a10f2f04fa5e0591a112b442e6c0de5332a99dbb5af0e",
+      "cache_sha256": "1da2a8b81def13dcb7b93e032424fb8f57f79080538aca5d2b15bdae88b0a3e0"
+    },
+    {
+      "id": "dd0e29a5",
+      "source": "pack/story000/story000.rpf@90dab010",
+      "hash": "d4bf36b16fac7b44",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/d4bf36b16fac7b44.zcd",
+      "bytes": 9584,
+      "raw_sha256": "db48752385bcf80ceaa98800dd5849a32c632e9f10187407af0e279d91e7f37c",
+      "cache_sha256": "11408ebc54602155b87ddede21da6c99a7a791b25bf8881c6c134a2ca6f10f7c"
+    },
+    {
+      "id": "de3f123e",
+      "source": "pack/story000/story000.rpf@937dc010",
+      "hash": "9598ba9d1f05feb3",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/9598ba9d1f05feb3.zcd",
+      "bytes": 8640,
+      "raw_sha256": "3b0a416873ae284d7d9a9ebc66f97fb0ccc4e17999301b83f774e5a94b2184c2",
+      "cache_sha256": "8fad8ca48187b8904e39be6c72e0dca15ac967ad84404721906b0fe19e7a377d"
+    },
+    {
+      "id": "debc0146",
+      "source": "pack/story000/story000.rpf@9121c010",
+      "hash": "fbe7158bbd930a2a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/fbe7158bbd930a2a.zcd",
+      "bytes": 8432,
+      "raw_sha256": "4cd9f745cad3bf776d22b8d5883dcefacb690d8758073e100bb14198f67fe6f6",
+      "cache_sha256": "cb3858aefda90dc58d64e396d908cd344a6fc0034bf67b42ef1711a7027895af"
+    },
+    {
+      "id": "df08d8eb",
+      "source": "pack/story000/story000.rpf@898f1010",
+      "hash": "7bf88366f481a537",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/7bf88366f481a537.zcd",
+      "bytes": 9520,
+      "raw_sha256": "53df6a3cbd9a59090476ec56ed7eec625cbc0c7b187040bed8a4aa73ffc165da",
+      "cache_sha256": "541138a94bc96e64b1f6f4d4553e26019b8a65267e79e6264fc3f07dd9218fad"
+    },
+    {
+      "id": "e0f9b302",
+      "source": "pack/story000/story000.rpf@90436010",
+      "hash": "44720c8849d5d5ea",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/44720c8849d5d5ea.zcd",
+      "bytes": 9312,
+      "raw_sha256": "a220ab67bb6beb315ac7409f2d0aecb2ab61a182943a788f6c9c6cff939de52e",
+      "cache_sha256": "4a300be253b0a9c3b0cf04978b230ec746167039b0bc4df2d3f74a398d327fdf"
+    },
+    {
+      "id": "e16d4b19",
+      "source": "pack/story000/story000.rpf@8c465010",
+      "hash": "06c9ec9bb9ac93f5",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/06c9ec9bb9ac93f5.zcd",
+      "bytes": 9136,
+      "raw_sha256": "a04faecdbe7986b02605e774f82a00fef369a5bea7c6c7027c2207c1f11c6fb7",
+      "cache_sha256": "a3199dc7f2de4db51928b0e5f761b973c4f6682671b20208b840f172451a26a2"
+    },
+    {
+      "id": "e2b12448",
+      "source": "pack/story000/story000.rpf@8ab94010",
+      "hash": "f03d44e861546d58",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/f03d44e861546d58.zcd",
+      "bytes": 8480,
+      "raw_sha256": "86f224d6fead5e83caa80772ade7953595475b6fc1aa9ce91970c50aa2256567",
+      "cache_sha256": "705639f280d4c71c81589fd03b04d2243d1fee5bd0d3919b66bc65b68d047ff1"
+    },
+    {
+      "id": "e32b387d",
+      "source": "pack/story000/story000.rpf@8da0c010",
+      "hash": "be68657ad19d6e44",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/be68657ad19d6e44.zcd",
+      "bytes": 9008,
+      "raw_sha256": "0c95197081cf66bc2a6063fbe4357815be61606163feee975be542628262ae92",
+      "cache_sha256": "7dab8569a367c72d8355d2d8796ee0aeb63037005113b2242e6ca7b27db6c5c3"
+    },
+    {
+      "id": "e366dc88",
+      "source": "pack/story000/story000.rpf@8d3b6010",
+      "hash": "0a20cb4bda40b854",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/0a20cb4bda40b854.zcd",
+      "bytes": 8672,
+      "raw_sha256": "cb68b276f0445152d3c001c8f11ec154417b59f2405f948cae9c049722fb46f0",
+      "cache_sha256": "7936172cf54cea62ef5a2cec711fffe800997c471962b7ce680ef2eae4b8e1fd"
+    },
+    {
+      "id": "e63c14d7",
+      "source": "pack/story000/story000.rpf@8bd87010",
+      "hash": "87657733c4ca63ac",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/87657733c4ca63ac.zcd",
+      "bytes": 8368,
+      "raw_sha256": "3c216b9b8945dad5932bd40e8707b431b2b8c37a5099a02b7789295522432f8f",
+      "cache_sha256": "f75f757f19c48af6b2311f782d4a28b509b9c5e6110744d52572b21a456a0983"
+    },
+    {
+      "id": "e7de82ba",
+      "source": "pack/story000/story000.rpf@92d7c010",
+      "hash": "81a2364225b9de22",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/81a2364225b9de22.zcd",
+      "bytes": 8640,
+      "raw_sha256": "628834b752e4b88ac9522c8af7a6eb03aed73691780ebd58909c953d1dc9a9c1",
+      "cache_sha256": "3eda7ab9d36a8d09bd2dc765c3703b95bb13029b60a3a1a78dd53433fcc5ec03"
+    },
+    {
+      "id": "eabd86a0",
+      "source": "pack/story000/story000.rpf@8b621010",
+      "hash": "12594ac8e58a506b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/12594ac8e58a506b.zcd",
+      "bytes": 9504,
+      "raw_sha256": "2646f8c7e69e6513e32dbd4325a7633e9c680e19e1e6b4a853a382440c4e6bd7",
+      "cache_sha256": "7a9671bfaba551ef2902828f31d9f320be3a5b1b05b1990b86bd07552bdd849d"
+    },
+    {
+      "id": "ebc93d42",
+      "source": "pack/story000/story000.rpf@8eeff010",
+      "hash": "78236d96a675a0b2",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/78236d96a675a0b2.zcd",
+      "bytes": 13120,
+      "raw_sha256": "5d99c358594227eb55d49b364a7e40bcccdaf50f05227fc4112bcf23aeb0bfc0",
+      "cache_sha256": "55b8f1346b5c326116757466240e9c40c4f9cf9ee28bbda423ea006f55542b12"
+    },
+    {
+      "id": "ecf0d5a0",
+      "source": "pack/story000/story000.rpf@8d77e010",
+      "hash": "28bedd85f8a5f89d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/28bedd85f8a5f89d.zcd",
+      "bytes": 8816,
+      "raw_sha256": "fb476f5cf7d24df35488cc0c9ea3d98aa52b165117e6c1b21cbc198725938bed",
+      "cache_sha256": "26b70c717a59afd4d9c85f7a70da64042308fafffe8993d1f4c95b1b58a3bca8"
+    },
+    {
+      "id": "ed92a425",
+      "source": "pack/story000/story000.rpf@92e96010",
+      "hash": "756fd54f45847a3b",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/756fd54f45847a3b.zcd",
+      "bytes": 11200,
+      "raw_sha256": "7c88fbea463860cc2d952a8537287d0febf65d88f5d9ecdc2e86a5677736173c",
+      "cache_sha256": "12cb548794eed8e9333ee03ade20120cff6fbec69faffeaa6e9629ec40456fd7"
+    },
+    {
+      "id": "ee7c6f2c",
+      "source": "pack/story000/story000.rpf@8cb38010",
+      "hash": "2b43f11ae8c7c572",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/2b43f11ae8c7c572.zcd",
+      "bytes": 8176,
+      "raw_sha256": "8970f07ef03a2831ee3dfb4b3a728f29c3724227b0affd1e03e12b15ed04f76a",
+      "cache_sha256": "69c868ecee4a89eceea547f1910040b36fe5434d4855c58f08b5283c91c84be3"
+    },
+    {
+      "id": "ef563cb5",
+      "source": "pack/story000/story000.rpf@8924d010",
+      "hash": "861f6401585f8a7f",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/861f6401585f8a7f.zcd",
+      "bytes": 8352,
+      "raw_sha256": "bc8fc146dff0ecf5baf0336956dd7ae896377b76b0d5f2220b5224f125b3ab42",
+      "cache_sha256": "a7e2db8d40bee35b867a0f1dc9bcaa573535ca1e4dfe8a23ea4c2dff57aebe7e"
+    },
+    {
+      "id": "f06acfb5",
+      "source": "pack/story000/story000.rpf@91296010",
+      "hash": "791161dbdbfe376a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@itemuse@sit@armchair@relbowonarmrest@female_a@average@base@lod.zcd",
+      "bytes": 8512,
+      "raw_sha256": "aa51434a5eac91c154eaed24afd144e2bc264fbbed011e4dad523b0f3d2589d9",
+      "cache_sha256": "4b313fca9f13da5e8c666dad8731797f3b7920978ec3584ae5ddd146f63b9b28"
+    },
+    {
+      "id": "f0caebad",
+      "source": "pack/story000/story000.rpf@8f0be010",
+      "hash": "710b36ef4fb67706",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/710b36ef4fb67706.zcd",
+      "bytes": 8640,
+      "raw_sha256": "1262d27b681cd5c0301669da14669ebb77e8af001ede92c032236e7542d87cbb",
+      "cache_sha256": "d9f494564d5dfa5690afd65fde171c22ebc872283611036c90b44b741b257f93"
+    },
+    {
+      "id": "f12a7dfa",
+      "source": "pack/story000/story000.rpf@92083010",
+      "hash": "159f807ec9486dfd",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/159f807ec9486dfd.zcd",
+      "bytes": 8336,
+      "raw_sha256": "86839fadf3cd407d56815de70a70f8b39544cd572a481691f391896e21886cc2",
+      "cache_sha256": "4dcb8e151d9ba586ffc5d82b2f738fec234e78449a9e4b0ab11306e74f54c315"
+    },
+    {
+      "id": "f1661cc5",
+      "source": "pack/story000/story000.rpf@9119e010",
+      "hash": "85e436958ead6296",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/85e436958ead6296.zcd",
+      "bytes": 9392,
+      "raw_sha256": "db50fc2c4831548adbea3c34b27c7813173ee38fe226a4c883fd8e3ecf38f150",
+      "cache_sha256": "19a228723b1768f48faebb77c2fd648519f924465d8e84b52d0d78cad10fd89d"
+    },
+    {
+      "id": "f1a37e19",
+      "source": "pack/story000/story000.rpf@908b1010",
+      "hash": "b1fc3077f4f65c62",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/b1fc3077f4f65c62.zcd",
+      "bytes": 8816,
+      "raw_sha256": "54167a3e6e984c36bcb5c6e82c575ce6987c016725431b218d78b7f08dd3c069",
+      "cache_sha256": "fc01ae32d514ab684a5172a1e722b4d66d332b8178c717f3c5d1dff21d27eca7"
+    },
+    {
+      "id": "f2fcca5d",
+      "source": "pack/story000/story000.rpf@8ee19010",
+      "hash": "52be6408339cd669",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/52be6408339cd669.zcd",
+      "bytes": 11472,
+      "raw_sha256": "b5df46fdda525759b8fa4bb5c09de8b99d0e974931732d6ce3d4b6a3df1f4647",
+      "cache_sha256": "bc89f60885a0743d85a090deb316ecf27bf949845305c17a47296c4b9ed13f1a"
+    },
+    {
+      "id": "f45c8b97",
+      "source": "pack/story000/story000.rpf@8c5fa010",
+      "hash": "39670b357ccc109d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/39670b357ccc109d.zcd",
+      "bytes": 8704,
+      "raw_sha256": "53e80f14992e811761b2e037459170db9dc50fa6e217fe508c0ee20388c57cc3",
+      "cache_sha256": "6443e8dbfc95de5ac5e0da169a4c7cc44d925e5489b33919d3894a42c11dfd64"
+    },
+    {
+      "id": "f51532d3",
+      "source": "pack/story000/story000.rpf@88a74010",
+      "hash": "8aeb1c35b0292a4a",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/8aeb1c35b0292a4a.zcd",
+      "bytes": 8832,
+      "raw_sha256": "e2faa62c319304417750affad4a9334e2771f2dc77007da5d8cba17b687077a6",
+      "cache_sha256": "7e86805469a9ec72ea8fd366d1be20ac3204e5a46fa2bb4eec0d310dbaf42b62"
+    },
+    {
+      "id": "f59c8dd1",
+      "source": "pack/story000/story000.rpf@8f9fe010",
+      "hash": "7852e695e1b7f57c",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/7852e695e1b7f57c.zcd",
+      "bytes": 9280,
+      "raw_sha256": "5d3f2cd39f1b7a2bb1179acf8b0fb59035ee577d07c8d50fd87db541da99b959",
+      "cache_sha256": "2d6b83aab8a396c4d0ce6210b13b2f59c2ee980ddb75b038ba89bf277d1f152f"
+    },
+    {
+      "id": "f7a25b71",
+      "source": "pack/story000/story000.rpf@889d3010",
+      "hash": "07ded48406a81f8d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/07ded48406a81f8d.zcd",
+      "bytes": 8160,
+      "raw_sha256": "24c58165a369b8792d8eba8151620d0a45174871ff447d5f8f07c6b13e7e0879",
+      "cache_sha256": "9caa56371d6621f9b55cffe801004015c59f75e819e67a5024736b79b2f5567c"
+    },
+    {
+      "id": "f956f5d7",
+      "source": "pack/story000/story000.rpf@89cbf010",
+      "hash": "bb5e13e57a7c0527",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/bb5e13e57a7c0527.zcd",
+      "bytes": 8720,
+      "raw_sha256": "5fa0ad6e820bcd012e3b9c524c58c4ac9d5369351b2b03610b6c363ea21d6d1a",
+      "cache_sha256": "49e27d8c58e579f995427c3657f27d63d61a21b8f0a11e4d8095baf934b29683"
+    },
+    {
+      "id": "f9ff7d4b",
+      "source": "pack/story000/story000.rpf@951be010",
+      "hash": "7e39670e7a202e39",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/7e39670e7a202e39.zcd",
+      "bytes": 8464,
+      "raw_sha256": "61a859b334ba1f7727eec4fdef74f74e332e22ec3b8038f1260b217e053c371b",
+      "cache_sha256": "659411571d86a5e6c78dd88bdb6bab690bfe0d394eea9193521f712032c0fd5f"
+    },
+    {
+      "id": "faa0fd56",
+      "source": "pack/story000/story000.rpf@8e1e8010",
+      "hash": "53318ea23b95ee9e",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@buddy@lying@sofa@ch1@onrightside@armrest@female_a@average@base@lod.zcd",
+      "bytes": 9696,
+      "raw_sha256": "6e7922af3e066a2173063bfe235abfa44042dcaafb469778802ee705dc2d16e3",
+      "cache_sha256": "170072ac51545ea12e98d123c8677ac900407f96ee22db79a5bc2b0992e83bae"
+    },
+    {
+      "id": "fca39975",
+      "source": "pack/story000/story000.rpf@8b356010",
+      "hash": "e45d4b65f3448504",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/e45d4b65f3448504.zcd",
+      "bytes": 9088,
+      "raw_sha256": "51968dac388506565f05e7e5b51799c0a71541192c5c326fb6fd2cb6ffa878b8",
+      "cache_sha256": "fdd468435ebe3260e094342e376b44fa02f7e8fb4c9d9f859c707a9344dff917"
+    },
+    {
+      "id": "fcaca177",
+      "source": "pack/story000/story000.rpf@92c67010",
+      "hash": "b70f4f404c26bcc8",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/b70f4f404c26bcc8.zcd",
+      "bytes": 8560,
+      "raw_sha256": "a515e13c53adbf18331ef70d79d6c10d0c035adef7b14efc9820b9941fea1182",
+      "cache_sha256": "3b3db421a234ca2372fcc6c0e4321ce439c5568562e6bcc7c9dd78e7af334b36"
+    },
+    {
+      "id": "fcc270bf",
+      "source": "pack/story000/story000.rpf@88cfb010",
+      "hash": "5780844bf2fc467d",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@jason@buddy@lying@sofa@onleftside@armrest@cellphone@male_a@average@base@lod.zcd",
+      "bytes": 8288,
+      "raw_sha256": "a3e619dc071b656c21fd78fb144d35dcabf2d88a32f1ee589c4f91ed84588302",
+      "cache_sha256": "471e1740e5604bb36d0a775c0e5f6a4c793fd4d0b299c654c4779db041a632ad"
+    },
+    {
+      "id": "fd42f683",
+      "source": "pack/story000/story000.rpf@9501c010",
+      "hash": "90e75dc20de237e2",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/ambient@scenarios@characters@lucia@vehicle@interior@bus@handrail@vertical@onleft@female_a@base@lod.zcd",
+      "bytes": 8672,
+      "raw_sha256": "934cf9b438fe6732c2135754459f0d3c2f93c1263f99f16dca9d0d7f3718aa59",
+      "cache_sha256": "f5414964d219365fd21ba0d60b48a8fbc76f5b05bfa963fde9f5c162e076a00d"
+    },
+    {
+      "id": "fd6e91bd",
+      "source": "pack/story000/story000.rpf@94016010",
+      "hash": "961d23b5f326fe2f",
+      "archive_path": "pack/story000/story000.rpf/anim/ingame/ambient/scenarios/clip_characters.rpf/961d23b5f326fe2f.zcd",
+      "bytes": 8192,
+      "raw_sha256": "2363c7fe19754f26ad901297a3a5b8c10db6c367d1cc4dcae3871f97430d7ab7",
+      "cache_sha256": "76e933e9fe6b237fbf9fc96177abeba80494148c81713fd262f6bcc4eed8f221"
+    }
+  ]
+}

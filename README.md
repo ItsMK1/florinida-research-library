@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**245,412 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**256,662 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Download and use
 
@@ -11,6 +11,7 @@ Download the **full offline pack** from [Releases](https://github.com/ItsMK1/flo
 The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
 
 - [Menu animation and spawner research](library/Menu-notes.md)
+- [Scenario definitions and story animation references](library/Scenario-links-notes.md)
 - [Global vehicle part findings](library/Global-parts-notes.md)
 - [ViceHook reference and checks](library/ViceHook-notes.md)
 - [Dataset inventory](library/Inventory.md) and [verified progress](library/Progress.md)
@@ -26,9 +27,9 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**15.4% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 245,412 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**14.7% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 256,662 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
-**A further 8.0% (19,742 entries) comes from Kerosene's menu catalogs and references.** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
+**A further 7.7% (19,742 entries) comes from Kerosene's menu catalogs and references.** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 
 These percentages count search entries, not code, authorship, bytes or research effort. A model record and its menu membership count as separate entries. Independently checked local metadata is not counted as a direct import, and the remaining percentage is not claimed as wholly original. See [ATTRIBUTION.md](ATTRIBUTION.md) and the reproducible counts in [attribution.json](attribution.json).
 

@@ -24,6 +24,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-13 20:57:00 | Added scenario definitions, reference chains and verified story clips | 256,662 | 0 | 74 + no-match |
+| 2026-12-13 20:53:58 | Added 2,309 scenario definitions, 2,935 reference chains and 256 verified story clips from 255 dictionaries | 256,662 | +11,250 | 74 + no-match |
 | 2026-12-13 19:32:44 | Added 32,804 base part records, 115 corroborated performance references and 7,376 exact model links | 245,412 | +40,994 | 74 + no-match |
 | 2026-12-13 19:09:58 | Compared Kerosene and ViceMenu catalogs: 1,424 scenario references, spawners, wardrobe, appearance and 250 new names | 204,418 | +35,738 | 74 + no-match |
 | 2026-12-13 18:34:58 | Added ViceHook research, 1,438 verified names, 451 native checks and 31,073 named placements | 168,680 | +4,291 | 74 + no-match |
@@ -146,7 +148,15 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | routine_edges | 235,244 |
 | routine_totals | 746 |
 | scanner_topics | 26 |
+| scenario_clip_candidates | 2,884 |
+| scenario_conditionals | 2,611 |
+| scenario_definitions | 2,309 |
+| scenario_dictionary_routes | 2,935 |
 | scenario_families | 1,017 |
+| scenario_group_refs | 2,935 |
+| scenario_sources | 50 |
+| scenario_story_clips | 256 |
+| scenario_story_dictionaries | 255 |
 | scenes | 516,183 |
 | scenes WHERE peds=2 | 48,082 |
 | service_entries | 30,776 |

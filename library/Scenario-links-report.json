@@ -1,0 +1,88 @@
+{
+  "build": "1.0.2.1",
+  "pe_timestamp": 1794606036,
+  "sources": 50,
+  "info_files": 29,
+  "conditional_files": 21,
+  "parsed_records_sha256": "4f6353ecaf058dcc068f87ef3b49d5a07214a85668fba18501614bfda2cf0705",
+  "definitions": 2309,
+  "definition_types": 20,
+  "previous_families": 1017,
+  "additional_definition_ids": 1292,
+  "menu_scenario_ids": 1424,
+  "locally_matched_menu_ids": 1424,
+  "non_menu_definitions": 885,
+  "conditional_records": 2611,
+  "group_references": 2935,
+  "unresolved_group_references": 0,
+  "conditional_statuses": [
+    {
+      "status": "dictionary resolved",
+      "n": 2565
+    },
+    {
+      "status": "set ID unresolved",
+      "n": 3
+    },
+    {
+      "status": "zero reference",
+      "n": 43
+    }
+  ],
+  "route_statuses": [
+    {
+      "status": "dictionary resolved",
+      "n": 2887
+    },
+    {
+      "status": "zero reference",
+      "n": 48
+    }
+  ],
+  "clip_candidate_rows": 2884,
+  "scenarios_with_clip_candidates": 1390,
+  "unresolved_sets": [
+    {
+      "id": "00449b5c",
+      "set_id": "a47fe308",
+      "source": "data.rpf/data/scenario/conditionalanims/animals_mammal_ca.zmt"
+    },
+    {
+      "id": "97313739",
+      "set_id": "67c27ce7",
+      "source": "data.rpf/data/scenario/conditionalanims/animals_mammal_ca.zmt"
+    },
+    {
+      "id": "70b6b08f",
+      "set_id": "40aea183",
+      "source": "data.rpf/data/scenario/conditionalanims/lean_ca.zmt"
+    }
+  ],
+  "dictionary_routes_without_clip_candidate": [
+    {
+      "ordinal": 144,
+      "scenario": "ca72b278",
+      "group_id": "ca72b278",
+      "dictionary": "ad8e337c",
+      "dict_name": "ambient@scenarios@creatures@land@mammal@boar@eating_carcass@base@lod",
+      "reference_label": "Base"
+    },
+    {
+      "ordinal": 371,
+      "scenario": "59775bef",
+      "group_id": "ca72b278",
+      "dictionary": "ad8e337c",
+      "dict_name": "ambient@scenarios@creatures@land@mammal@boar@eating_carcass@base@lod",
+      "reference_label": "Base"
+    },
+    {
+      "ordinal": 708,
+      "scenario": "edd0c1e6",
+      "group_id": "ba18bb0b",
+      "dictionary": "13ccabd7",
+      "dict_name": "ambient@scenarios@itemuse@sit@chair@leanback@bhandonbthigh@male_a@xxl@base@lod",
+      "reference_label": "0x47F15368"
+    }
+  ],
+  "additional_story_dictionaries": 255
+}

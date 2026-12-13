@@ -160,6 +160,7 @@ console.log('Integrity, counts, file joins, vehicle links, page links, '+tests.l
 if(fs.existsSync('ViceHook-snapshot.json'))require('./verify-vicehook.cjs')(db);
 if(fs.existsSync('Menu-import.json'))require('./verify-menus.cjs')(db);
 if(fs.existsSync('Global-parts-report.json'))require('./verify-global-parts.cjs')(db);
+if(fs.existsSync('Scenario-links-report.json'))require('./verify-scenarios.cjs')(db);
 if(fs.existsSync('Named-placements.json')){
  const named=JSON.parse(fs.readFileSync('Named-placements.json','utf8'));
  assert.equal(count('named_placements'),named.placementRows);

@@ -16,6 +16,8 @@ Examples: `9bd450a8`, **Fishing (Male)**, matches local family `stand` and 118 i
 
 The browser organizes entries into Stand, Sit, Lean, Lying Down, Dance, Smoke & Drink, Phone & Camera, Workout, Work & Chores, Jason, Lucia, Buddies, Kneel & Squat, Cower, Props & Items, Vehicles, Swim and Animals. The source declares an Other group with no entries in this snapshot.
 
+**Later local follow-up:** [Scenario links](Scenario-links-notes.md) now corroborates all 1,424 IDs against 2,309 local definitions, including those 413 references absent from the earlier narrow family table. It traces conditional and clip-set references and adds independently checked metadata for 255 story dictionaries. The original menu-import comparison remains a record of the earlier scope.
+
 The implementation in [animations.cpp](https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/animations.cpp) starts scenarios through TASK_START_SCENARIO_IN_PLACE_HASH or TASK_START_SCENARIO_AT_POSITION. It exposes player/nearby-ped targets, repeat, random and stop controls. It does not provide a verified general-purpose clip/dictionary playback path. The separate NPC Inspector **Play Animation** row is explicitly marked unavailable in `npc.cpp`; a visible label alone is not an implemented feature. The bundled `scenarios.txt` contains instructions and a commented, made-up example hash, so **no scenario was imported from that placeholder**.
 
 ## Spawner and catalog comparison

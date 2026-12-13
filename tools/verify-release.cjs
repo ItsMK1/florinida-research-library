@@ -15,6 +15,11 @@ assert.equal(+(100*(vice+native)/credit.denominator).toFixed(1),credit.vicehook.
 assert.equal(count('SELECT count(*) FROM performance_part_evidence p LEFT JOIN global_vehicle_parts g ON g.ordinal=p.global_ordinal WHERE g.ordinal IS NULL OR p.part<>g.part OR p.slot<>g.slot'),0);
 assert.equal(count('SELECT count(*) FROM menu_identity_matches m LEFT JOIN verified_names v USING(kind,id,hash) WHERE v.name IS NULL OR v.name<>m.name'),0);
 const resources=new DatabaseSync(path.join(lib,'Resources.sqlite'),{readOnly:true});assert.equal(resources.prepare('PRAGMA quick_check').get().quick_check,'ok');assert.equal(resources.prepare('SELECT count(*) n FROM files').get().n,1255039);resources.close();
+if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='scenario_definitions'")){
+ assert.equal(count('SELECT count(*) FROM scenario_group_refs r LEFT JOIN scenario_conditionals c ON c.id=r.group_id WHERE c.id IS NULL'),0);
+ assert.equal(count("SELECT count(*) FROM scenario_clip_candidates c LEFT JOIN clip_inventory p ON p.source=c.dict_source AND p.id=c.clip_id AND p.variant=c.clip_variant LEFT JOIN scenario_story_clips s ON s.source=c.dict_source AND s.id=c.clip_id AND s.variant=c.clip_variant WHERE (c.inventory_table='clip_inventory' AND (p.id IS NULL OR p.seconds<>c.seconds)) OR (c.inventory_table='scenario_story_clips' AND (s.id IS NULL OR s.verified<>1 OR s.seconds<>c.seconds))"),0);
+ assert.equal(count('SELECT count(*) FROM scenario_story_clips WHERE verified<>1 OR seconds<0 OR missing_windows<>0'),0);
+}
 for(const name of fs.readdirSync(lib).filter(n=>n.endsWith('.html'))){const html=fs.readFileSync(path.join(lib,name),'utf8');for(const m of html.matchAll(/href="([^"]+)"/g)){const link=m[1];if(/^(https?:|#|mailto:)/.test(link))continue;assert(fs.existsSync(path.resolve(lib,link.split('#')[0])),name+': '+link)}for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(m[1]);assert(html.includes('KLVS and Z-ROX'),name+' visible credits')}
 const html=fs.readFileSync(path.join(lib,'Library.html'),'utf8'),ui={},element=()=>({children:[],value:'',replaceChildren(){this.children=[]},append(...x){this.children.push(...x)}});
 new Function('document',html.split('<script>')[1].split('</script>')[0])({createElement:element,getElementById:id=>ui[id]??=element()});

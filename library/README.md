@@ -1,5 +1,11 @@
 # Florinida FR research library
 
+## Local scenario and animation chains
+
+[Scenario links](Scenario-links.html) connects 2,309 locally decoded definitions to conditional records, clip sets and dictionary-scoped clip candidates. [Evidence notes](Scenario-links-notes.md) explain the 50 source resources, 20 record types and checks that corroborate every one of the 1,424 menu scenario IDs. The separate [story clip export](Scenario-story-clips.csv) adds 255 dictionary records and 256 verified clip timings from the story archive without rewriting the primary animation inventory.
+
+Use `node --no-warnings find.cjs animroute fishing`, `node --no-warnings find.cjs animcandidate watchtv` or `node --no-warnings find.cjs storydictionary tyrone`. Three unresolved conditional set IDs, zero references and three missing clip-ID matches remain explicit. File references and clip lengths do not establish runtime selection or playback.
+
 ## Global vehicle part metadata
 
 [Global part research](Global-parts-notes.md) indexes 32,804 local base-resource part records across 699 slots and corroborates all 115 ViceMenu performance part/slot pairs. [Model links](Global-part-model-links.csv) contains 7,376 exact matches to existing model-attached options. Three decal-slot discrepancies and three repeated part IDs remain explicit instead of being merged. Effects and runtime acceptance remain untested.

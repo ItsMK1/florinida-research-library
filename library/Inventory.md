@@ -2,7 +2,7 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-13 19:32:44 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-13 20:57:00 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
@@ -17,13 +17,15 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | Motion graphs | 443 | 18,934 nodes. |
 | [Fleet](Fleet-and-uniforms.html) | 373 models, 3,879 factory configurations | 81 service or utility candidates. Equipment and livery records require compatibility checks. |
 | [Uniforms](Service-notes.md) | 22 kits, 493 outfit records | 429 kit-specific item variants. Includes additional outfit variations. |
-| Animation dictionaries | 52,922 with verified detail | 0 pending, 6 excluded after validation. |
+| Primary animation dictionaries | 52,922 with verified detail | 0 pending, 6 excluded after validation. Additional story dictionaries are reported separately. |
 | [Unverified clip IDs](Unverified-clip-IDs.csv) | 3,905 records | Separate from timing and preview results because the source failed validation. |
 | Clip occurrences | 294,829 | 7,514 repeat a clip ID within a dictionary. |
 
 | [ViceHook reference](ViceHook.html) | 92 source files | Commit-pinned upstream research, SDK and catalogs; runtime claims not repeated locally. |
 | [Menu catalogs](Menu-catalogs.html) | 35,173 records | Kerosene scenario animations, spawners and other catalogs plus ViceMenu hierarchy and appearance labels. Menu candidates are not runtime confirmations. |
 | [Global vehicle part metadata](Global-parts-notes.md) | 32,804 records | 115 performance part/slot pairs corroborated; duplicate IDs and three decal-slot discrepancies retained. Effects untested. |
+| [Local scenario definitions](Scenario-links.html) | 2,309 | 50 info/conditional resources; all 1,424 menu IDs corroborated. Conditions and playback untested. |
+| [Additional story clips](Scenario-story-clips.csv) | 256 clips in 255 dictionaries | Dictionary identifiers, clip-name hashes, durations and missing-window checks passed. |
 | [Named placements](Named-placements.csv) | 37,790 | Names match both identifiers; script/layout links remain candidates. |
 
 The inventory describes the files available to these tools for this exact build. A hash is not a verified behavior. See Progress.md for the complete dataset list. No assets were bundled and no game session was started.
