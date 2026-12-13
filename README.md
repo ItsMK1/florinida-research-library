@@ -1,0 +1,49 @@
+# Florinida Research Library
+
+An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
+
+**245,412 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+
+## Download and use
+
+Download the **full offline pack** from [Releases](https://github.com/ItsMK1/florinida-research-library/releases/latest), verify its SHA-256 against the accompanying checksum file, extract it and open **library/Library.html**. The pack includes the SQLite databases. No server or game launch is needed for browsing.
+
+The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
+
+- [Menu animation and spawner research](library/Menu-notes.md)
+- [Global vehicle part findings](library/Global-parts-notes.md)
+- [ViceHook reference and checks](library/ViceHook-notes.md)
+- [Dataset inventory](library/Inventory.md) and [verified progress](library/Progress.md)
+- [Original research findings](library/Findings.md) and [next research gaps](library/Research-queue.md)
+
+With **Node.js 24 or newer**, run these from the pack's library directory:
+
+```text
+node --no-warnings find.cjs menuanimation fishing
+node --no-warnings find.cjs globalpart 13910c13
+node --no-warnings find.cjs native TASK_HANDS_UP
+```
+
+## Credit and the requested percentage
+
+**15.4% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 245,412 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+
+**A further 8.0% (19,742 entries) comes from Kerosene's menu catalogs and references.** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
+
+These percentages count search entries, not code, authorship, bytes or research effort. A model record and its menu membership count as separate entries. Independently checked local metadata is not counted as a direct import, and the remaining percentage is not claimed as wholly original. See [ATTRIBUTION.md](ATTRIBUTION.md) and the reproducible counts in [attribution.json](attribution.json).
+
+## Validation and scope
+
+The working snapshot passed database integrity checks, coverage counts, relationship checks, source hashes, field comparisons and offline search tests. It includes **32,804** locally decoded base part records and **115** corroborated performance part/slot pairs. Effects and cross-model compatibility remain untested. Explicit discrepancies remain documented instead of being overwritten.
+
+Run the portable checks from the extracted pack:
+
+```text
+node --no-warnings tools/verify-release.cjs
+```
+
+The research importers and full internal audit additionally require the original private research cache layout. They are included for inspection and adaptation, not presented as a one-command rebuild from a clone. No game archives, executable script bodies, game executable, mod binaries, credentials or private lab caches are shipped.
+
+## Licences
+
+This is a mixed-source collection. Original project code/documentation and GPL-derived portions are provided under **GPL-3.0-or-later**; retained upstream MIT material and **CC BY 4.0** datasets keep their own terms. See [LICENSE](LICENSE), [DATA-LICENSE.md](DATA-LICENSE.md) and [NOTICE.md](NOTICE.md). In particular, credit **KLVS and Z-ROX**, SixNG by holdmysocks, and the additional contributors listed in those notices. GTA VI and related trademarks belong to their owners; this is an independent research reference.

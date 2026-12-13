@@ -1,0 +1,38 @@
+# Florinida FR · Series X 1.0.2.1 research inventory
+
+Offline inventory and consistency checks complete. Runtime behavior still needs testing.
+
+2026-12-13 19:32:44 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+
+| Coverage | Indexed | Unresolved or qualified |
+| --- | ---: | --- |
+| Files in 22 archives | 1,255,039 | 643,935 entries named by the offline vocabulary. Search Resources.sqlite for the rest by ID. |
+| [Programs](Programs.csv) | 746 | 284 unnamed. All decoded to end. |
+| Procedures | 572,590 | 965 without a readable frame declaration. |
+| [Native functions](Native-reference.csv) | 6,829 | 4,776 unnamed. Other labels include provisional identifications. 29 lack a direct call. |
+| Native call sites | 1,310,990 | Recorded slot counts and references. Static order does not prove execution. |
+| [Layouts](Layouts.csv) | 2,275 | 6 without a direct script ID reference. |
+| Scenes | 516,183 | 48,082 two-person entries. The role of each person needs context. |
+| Ambient points | 478,746 | Location and scenario IDs. Some positions are relative. |
+| Motion graphs | 443 | 18,934 nodes. |
+| [Fleet](Fleet-and-uniforms.html) | 373 models, 3,879 factory configurations | 81 service or utility candidates. Equipment and livery records require compatibility checks. |
+| [Uniforms](Service-notes.md) | 22 kits, 493 outfit records | 429 kit-specific item variants. Includes additional outfit variations. |
+| Animation dictionaries | 52,922 with verified detail | 0 pending, 6 excluded after validation. |
+| [Unverified clip IDs](Unverified-clip-IDs.csv) | 3,905 records | Separate from timing and preview results because the source failed validation. |
+| Clip occurrences | 294,829 | 7,514 repeat a clip ID within a dictionary. |
+
+| [ViceHook reference](ViceHook.html) | 92 source files | Commit-pinned upstream research, SDK and catalogs; runtime claims not repeated locally. |
+| [Menu catalogs](Menu-catalogs.html) | 35,173 records | Kerosene scenario animations, spawners and other catalogs plus ViceMenu hierarchy and appearance labels. Menu candidates are not runtime confirmations. |
+| [Global vehicle part metadata](Global-parts-notes.md) | 32,804 records | 115 performance part/slot pairs corroborated; duplicate IDs and three decal-slot discrepancies retained. Effects untested. |
+| [Named placements](Named-placements.csv) | 37,790 | Names match both identifiers; script/layout links remain candidates. |
+
+The inventory describes the files available to these tools for this exact build. A hash is not a verified behavior. See Progress.md for the complete dataset list. No assets were bundled and no game session was started.
+
+## Dictionary exceptions
+
+- canonical@legacy · anim.rpf@105af8010 · name mismatch
+- canonical@source · anim.rpf@105b03010 · name mismatch
+- gameplay@ai_combat@gang_m@longarm@base@standing@aim_intro@high_int@holstered@idle_turn@stance_lw@rh_2h · anim.rpf@6cf11010 · missing windows
+- generated@source · anim.rpf@105b45010 · name mismatch
+- pipelined@source · anim.rpf@10608b010 · name mismatch
+- standard_poses@male · anim.rpf@105af5010 · name mismatch

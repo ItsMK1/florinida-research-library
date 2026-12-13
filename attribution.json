@@ -1,0 +1,54 @@
+{
+  "snapshot": "2026-12-13",
+  "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
+  "denominator": 245412,
+  "vicehook": {
+    "original_reference_entries": 31004,
+    "nativedb_via_vicehook_entries": 6829,
+    "combined_entries": 37833,
+    "percentage": 15.4,
+    "commit": "39a09cc695c916ca10831816a7c93716db08ffd2",
+    "breakdown": [
+      {
+        "kind": "upstream",
+        "entries": 110
+      },
+      {
+        "kind": "upstreamapi",
+        "entries": 37
+      },
+      {
+        "kind": "upstreammodel",
+        "entries": 14863
+      },
+      {
+        "kind": "upstreampart",
+        "entries": 115
+      },
+      {
+        "kind": "upstreamplace",
+        "entries": 149
+      },
+      {
+        "kind": "upstreammission",
+        "entries": 182
+      },
+      {
+        "kind": "upstreamweapon",
+        "entries": 117
+      }
+    ],
+    "vice_menu_memberships_and_options": 15431
+  },
+  "kerosene": {
+    "entries": 19742,
+    "percentage": 8,
+    "commit": "e185d444912bb926d7f6a9d07d6467403c50535e"
+  },
+  "limitations": [
+    "Separate model identities and menu memberships are separate search entries even when they reference the same model.",
+    "Locally cross-checked calls, independently hashed names and local game-metadata research are not counted as directly imported entries.",
+    "Other records can depend indirectly on upstream names and tools. The remainder is not claimed as wholly original.",
+    "Percentages describe this snapshot only."
+  ]
+}

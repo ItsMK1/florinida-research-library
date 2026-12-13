@@ -1,0 +1,652 @@
+{
+  "repository": "0x000NULL/vicehook",
+  "commit": "39a09cc695c916ca10831816a7c93716db08ffd2",
+  "fetched_utc": "2026-12-13T15:27:06.2934489Z",
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "blob": "f62e4b8ce66e5cd714b56b5b2df31dacc41eb8f1",
+      "sha256": "24a2160ad029b21cf6c362edc26ee664d33ab9ca58e2f2391a1a036613e60417",
+      "bytes": 1342,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/.github/ISSUE_TEMPLATE/bug.yml"
+    },
+    {
+      "path": ".github/workflows/build.yml",
+      "blob": "676f53f31686e103b6dbe477a45012f9868d775b",
+      "sha256": "82ce95b15f9debda631332e5e7fa2bdad13204e23d941b90ea2a3e5d44c1fde0",
+      "bytes": 1610,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/.github/workflows/build.yml"
+    },
+    {
+      "path": ".gitignore",
+      "blob": "11fc8d10610d8fc084516f2fe42e9e24ae3d0538",
+      "sha256": "61f31a50d2d2991a2ebb57ad1c694ccb344ffb7099e8331514bc8d197c9eaf40",
+      "bytes": 63,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/.gitignore"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "blob": "f84cd63c9b7194f8548ef7dacf0c223c4e09f2c4",
+      "sha256": "9732965cdc9d38a6189f2f79024f075988e809c85ffb56ffe7781de53df9f3c7",
+      "bytes": 16158,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/CHANGELOG.md"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "blob": "6132863ede505064302082346ef9e061335ab3b1",
+      "sha256": "d6f08124a2c8e810eb93b3662a04027a60b8e65c464707b27f2be99c2c66ba07",
+      "bytes": 5677,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/CMakeLists.txt"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "blob": "c92231433ad267c03671356fb77c6f64493cd275",
+      "sha256": "3774d7786c01e60219d88b0e786780d43159aa6544ff6ea4c4d237d91f8dcf88",
+      "bytes": 6956,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/CONTRIBUTING.md"
+    },
+    {
+      "path": "LICENSE",
+      "blob": "c93b0f2b7ac4713b6ab8910aa13c2e2cda384fa6",
+      "sha256": "9e8d8a269b27678d68d53ad7bc4289829d007ada86c7d6bd1e9b8234d0905013",
+      "bytes": 1193,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/LICENSE"
+    },
+    {
+      "path": "NOTICE.md",
+      "blob": "20d8431183d2e022f2b4e84dee303fb30bcbe42c",
+      "sha256": "35fac39e45f658daa41dc4fb382c8ef0559ffba883febaef5eb4e4f67ad6931a",
+      "bytes": 2769,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/NOTICE.md"
+    },
+    {
+      "path": "README.md",
+      "blob": "c65b92d677aad82a32769cd927fe993ee94965dd",
+      "sha256": "90fd0e4c71d161377606131e769eec00282a34ec0aed459e254de4a7dbe07f9e",
+      "bytes": 52008,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/README.md"
+    },
+    {
+      "path": "data/LICENSE-nativedb",
+      "blob": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/data/LICENSE-nativedb"
+    },
+    {
+      "path": "data/natives-1794606036.json",
+      "blob": "cd0a6a00e6f1247447e8ddd38632ccf412fdf897",
+      "sha256": "4cf36d398780c4bc669eb61cebbcdf2d92eb7c75423119fa1d4561264198f4f7",
+      "bytes": 1250459,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/data/natives-1794606036.json"
+    },
+    {
+      "path": "docs/MONEY-LOOKS-MOVEMENT.md",
+      "blob": "07598cedc68052c5561b91b9e3e4092210e7efac",
+      "sha256": "69484028b0b6e97413f60045791528250362e930b2ebee2515fe031752cb41e3",
+      "bytes": 11282,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/MONEY-LOOKS-MOVEMENT.md"
+    },
+    {
+      "path": "docs/SPAWNING.md",
+      "blob": "db356b8b3031aa577939dc20e1f81749fca7e6c2",
+      "sha256": "990d99d950cd83714c059f7713889bd8de5945f83f0b7393e905e9b02873e841",
+      "bytes": 15298,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/SPAWNING.md"
+    },
+    {
+      "path": "docs/lua-api.md",
+      "blob": "ace13e078459e65297d9cbd5d9bc9c032a567d12",
+      "sha256": "1fc264ee8e3419b9b0b7ab5ce9b37a64ed46e7a8a5bd913930e41ee9cc854992",
+      "bytes": 10898,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/lua-api.md"
+    },
+    {
+      "path": "docs/release-notes/0.6.0.md",
+      "blob": "1a54985d31c5b336beaa55ffe5fa76f915eefe86",
+      "sha256": "3a2550dcc33f5b3b1313cac1753e2483333b845a62965007b1fdf475d913e6a4",
+      "bytes": 2836,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/release-notes/0.6.0.md"
+    },
+    {
+      "path": "docs/release-notes/0.6.1.md",
+      "blob": "3a9407185c6d520b9547a8b15bb8cba8b6899efa",
+      "sha256": "6cfd4f4b1cb68a0ffec79800bf6dae900d458a21483a2967fb075f98129b16e9",
+      "bytes": 1136,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/release-notes/0.6.1.md"
+    },
+    {
+      "path": "docs/release-notes/0.7.0.md",
+      "blob": "280e6ac91d96e657def34e1e3aa1f9126f314366",
+      "sha256": "07c4eda113e6ccdb7eefa7c486fe1da37979c89a69b09fe59267d2a340bc7882",
+      "bytes": 2657,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/release-notes/0.7.0.md"
+    },
+    {
+      "path": "docs/release-notes/0.8.0.md",
+      "blob": "464b1f48083b7272b2e4e3cedc84cb4d0a6ad2da",
+      "sha256": "f608d57816b9e50f0ef1a88bc7d733ceca66969223f65dbf8b21d702f40dba26",
+      "bytes": 1715,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/release-notes/0.8.0.md"
+    },
+    {
+      "path": "docs/release-notes/0.9.0.md",
+      "blob": "bfb9a7bbe652bb874ba4b3e441f67fb56bb087b5",
+      "sha256": "ad0bb4cd348eb246ef67b519485328c120996ca4a0661146e2bb3929bf122a36",
+      "bytes": 5802,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/release-notes/0.9.0.md"
+    },
+    {
+      "path": "docs/research/garage.md",
+      "blob": "0326868e18cc9dd9c684c770d1c2110c9a2b627c",
+      "sha256": "ef49decc638883ccb703c732e693c06251bfdc36316b61123b1536feada836f0",
+      "bytes": 4505,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/research/garage.md"
+    },
+    {
+      "path": "docs/research/performance-parts.md",
+      "blob": "8ddf1fae31001910c9d56d76c6b7586cf46a4e16",
+      "sha256": "580651a6d7ffb0f08d5c3dc0774f1f0580e8f26f39ac6cbdd0d43448cd4fe335",
+      "bytes": 3011,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/research/performance-parts.md"
+    },
+    {
+      "path": "docs/research/player-model.md",
+      "blob": "39d5cd03e260bc79d6a48c7db3d0b78a6301835e",
+      "sha256": "84f87e3cf7265013c53665ac5297544f714dda4883ebdde7091dd7da50a8b0c0",
+      "bytes": 7519,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/research/player-model.md"
+    },
+    {
+      "path": "docs/research/vehicle-parts.md",
+      "blob": "c40aa2f2f3fd25e55f1baf755c4ac28ab442cc83",
+      "sha256": "cc8bbb73bb2cc77792d142a9fd0c70ecb5609cbf91beeee3ff3215ccff4ab6de",
+      "bytes": 4266,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/docs/research/vehicle-parts.md"
+    },
+    {
+      "path": "examples/garage/.gitignore",
+      "blob": "c768500a9962018dd8ccab7ef6633beced903f8e",
+      "sha256": "8049e36768d736e909fba547c8b252c6d7980c71f6dbad539eeeb5ac5aedf388",
+      "bytes": 12,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/examples/garage/.gitignore"
+    },
+    {
+      "path": "examples/garage/CHANGELOG.md",
+      "blob": "a02ef5b43a432a2af94614bf111aaca6646c4aca",
+      "sha256": "7d0a8188deb37888031af0b2a61f5a8b2a4f0e85ac40cf02a149283284e84c97",
+      "bytes": 1866,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/examples/garage/CHANGELOG.md"
+    },
+    {
+      "path": "examples/garage/LICENSE",
+      "blob": "c93b0f2b7ac4713b6ab8910aa13c2e2cda384fa6",
+      "sha256": "9e8d8a269b27678d68d53ad7bc4289829d007ada86c7d6bd1e9b8234d0905013",
+      "bytes": 1193,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/examples/garage/LICENSE"
+    },
+    {
+      "path": "examples/garage/README.md",
+      "blob": "25c9fe7c8fe3261361df1d0fbeee920a236528c0",
+      "sha256": "b67e2343b5bef36ea4178aa04e055351ae32cabfb5b27529a2da787172f5d81b",
+      "bytes": 3457,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/examples/garage/README.md"
+    },
+    {
+      "path": "examples/garage/mod/main.lua",
+      "blob": "a882dfca903c36ddcfbe53a0ddd2c077013a3c92",
+      "sha256": "94f2039ffd64890b2bf66ea4e77935ee3da32e58175587747a842859eabd10dc",
+      "bytes": 13680,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/examples/garage/mod/main.lua"
+    },
+    {
+      "path": "examples/garage/mod/manifest.ini",
+      "blob": "5dcb627b67a50fb27f5ae955a9806cd86874daa3",
+      "sha256": "02b8482aefe778559ab0e7a07e92b1316a8731248f9933f918c0766ee0e9027b",
+      "bytes": 228,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/examples/garage/mod/manifest.ini"
+    },
+    {
+      "path": "examples/garage/tests/test_garage.lua",
+      "blob": "ec649e7b6e9ab2766346b9dbd6249b7d064ce122",
+      "sha256": "f79c4c024eb56ee05493cb5afbb5b32b45f8e8acab80d66686b0d78dc68ed504",
+      "bytes": 14745,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/examples/garage/tests/test_garage.lua"
+    },
+    {
+      "path": "installer/install.bat",
+      "blob": "54e24fffdf1d6d87d56e653b1154366fed7ae8d6",
+      "sha256": "a378a40654cfde0f397a6c92ef494683fba8fd30849a7d48245eb2c320e30bc6",
+      "bytes": 181,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/installer/install.bat"
+    },
+    {
+      "path": "installer/install.ps1",
+      "blob": "42b0b4874e221ab3caa97ac393706e95c85cf4be",
+      "sha256": "3ee78e127165de7be4a94c77556180182a9c1bbfe4c7ecb77ecbef451b9f027e",
+      "bytes": 9645,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/installer/install.ps1"
+    },
+    {
+      "path": "menu/landmarks.h",
+      "blob": "55058abdb376c4da4052c1608bfd1bb85a02a8b3",
+      "sha256": "b7c1f408ccf8c5c15a7c623126118d2bdf5d1972902acde98eeb54ca09b2d072",
+      "bytes": 7770,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/landmarks.h"
+    },
+    {
+      "path": "menu/lang_zh.h",
+      "blob": "8bc71dee12e61680674ac856ff581676af6e6dcd",
+      "sha256": "d5b58b61f063dfb4fec95be121d78c2c90dbac1cb495918c3db050f183e2b951",
+      "bytes": 17575,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/lang_zh.h"
+    },
+    {
+      "path": "menu/luahost.cpp",
+      "blob": "49744db107e599027a58b8783be2f4625cf30386",
+      "sha256": "be344c47a53a771c3b022f4cd28ae0832c27ac16e53b008362bf4f22cfd7aebe",
+      "bytes": 26784,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/luahost.cpp"
+    },
+    {
+      "path": "menu/luahost.h",
+      "blob": "29e5cc298448b15f7d1de1b6e2ee7d3bee073cad",
+      "sha256": "d1a7dd0f779bfb63e2b65e8a86f49be5770e69cdf009687984890f470331755b",
+      "bytes": 4955,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/luahost.h"
+    },
+    {
+      "path": "menu/luanatives.h",
+      "blob": "64dbfe7dd0e9a23df721cdc75cc6e62bfcf2efc6",
+      "sha256": "24f30114dac66b22cb2f80a6d214ee5f6a44db8d2d5d5a0e84b9eb18a0987676",
+      "bytes": 475916,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/luanatives.h"
+    },
+    {
+      "path": "menu/menu.cpp",
+      "blob": "b544f772731efeca561d0bf8a565277dbce06912",
+      "sha256": "94ffcb5feffbf708848647fd2afdd2ac9224d62f37a8e12c360ee30af011dfd4",
+      "bytes": 158003,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/menu.cpp"
+    },
+    {
+      "path": "menu/perflist.h",
+      "blob": "05e1e26588303b21c9e97a42a6817f54e1de9d57",
+      "sha256": "3ebfab33bf1939cb78188080d5188421f53d6d32b0756dfd690524652352235d",
+      "bytes": 1949,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/perflist.h"
+    },
+    {
+      "path": "menu/places.h",
+      "blob": "8d4cd3b6894aaa5ef393690b4b464690e315f385",
+      "sha256": "10fefccacc854f8e721c16b6b19dfd0e856c0abf2507a882759871a8294a2b1a",
+      "bytes": 6555,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/places.h"
+    },
+    {
+      "path": "menu/settings.h",
+      "blob": "25b63cb6ba3d0ee7a1f2b82421e8c956cbaf6637",
+      "sha256": "c573b298434026b6464c5709d3ba8ac04478dd6a434bd78d5c308d80ff985621",
+      "bytes": 18300,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/settings.h"
+    },
+    {
+      "path": "menu/spawnlist.h",
+      "blob": "8999f5528600fb1826e22bae6a080400463b7af4",
+      "sha256": "24723fe2b6beceb4d2c885882797d8001d10cccb38b1a2b8943d7cd322df7258",
+      "bytes": 930214,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/spawnlist.h"
+    },
+    {
+      "path": "menu/storylist.h",
+      "blob": "b8dbe79fa7cfad17c5b8d3584c6bd605591033cd",
+      "sha256": "5bb97039310a8d46a94c0cba9dfddc188c4c5666648ed2998e1db2ede5d70dda",
+      "bytes": 12569,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/storylist.h"
+    },
+    {
+      "path": "menu/weaponlist.h",
+      "blob": "14e4d2c0535b09100a0403538e4a1599b0579de8",
+      "sha256": "f90aecae2e07a8e92e81ab04f6696726447580c6741ee25a59ac544bfc3acce3",
+      "bytes": 5509,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/menu/weaponlist.h"
+    },
+    {
+      "path": "sdk/inc/main.h",
+      "blob": "e1c3c77e85fd44050695bde57eff1d6f50f6dc39",
+      "sha256": "2608439f0982c9be5c41176694b4ff0bc8075641519e285ea497453ca77fbcf1",
+      "bytes": 10186,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/sdk/inc/main.h"
+    },
+    {
+      "path": "sdk/inc/nativecaller.h",
+      "blob": "e0b55478fbbfc609300d0c8c3d01381dba7a895e",
+      "sha256": "e58040f98946d93a1909ef73e5805b2b33178f2a2e721e7b3b38e311a0c7bfb0",
+      "bytes": 1070,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/sdk/inc/nativecaller.h"
+    },
+    {
+      "path": "sdk/inc/natives.h",
+      "blob": "81a2c5a378b4ed19276f43796f5236174837b9f2",
+      "sha256": "75647ba7e6633c78c773dd7e614bdc5a8bd4e5903a8f1bc55cde946d156cc1d0",
+      "bytes": 899744,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/sdk/inc/natives.h"
+    },
+    {
+      "path": "sdk/inc/types.h",
+      "blob": "a54da6ee31904c3553abfdcead8a8d7c6cd9d478",
+      "sha256": "14e437491598f71cf956cbc17276ff65c70fb1c41847fb15fcf477770fe1d359",
+      "bytes": 1149,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/sdk/inc/types.h"
+    },
+    {
+      "path": "src/console.cpp",
+      "blob": "63571ae999bd6d7ff110c888e2c4317b4105f078",
+      "sha256": "684ff8b5e9bc88502f8e37ba083137f57da565bb204d3d7144be4aab721df87e",
+      "bytes": 38304,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/console.cpp"
+    },
+    {
+      "path": "src/core.cpp",
+      "blob": "93f6c0b29953febca320a202f91780e4e95478df",
+      "sha256": "6de1cd25418e9c7c2abd29db31f4ce6441b366cf29b42c299814d94d489cf05a",
+      "bytes": 34206,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/core.cpp"
+    },
+    {
+      "path": "src/core.h",
+      "blob": "c024173511344c3a99e958023cf58e77d20a1b59",
+      "sha256": "20fe9321bcdf03726075a89aad0c5ba63bdf9648273c91103cdf8ff7759bdf7d",
+      "bytes": 5896,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/core.h"
+    },
+    {
+      "path": "src/flow.cpp",
+      "blob": "ea13498cf767165f8673a60cb738bb202f712473",
+      "sha256": "38497f2cc8206eabfc1da565f70d15952902fc1e519fc4b3045203b6bd15ad17",
+      "bytes": 62188,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/flow.cpp"
+    },
+    {
+      "path": "src/input.cpp",
+      "blob": "4b0e6ba42a73bde87adc9b6d4cf1dc424cd3b761",
+      "sha256": "cbfe4791a4831f326b2e5d34d843c36e82ab6ae9caca88c68f6457e72037dd32",
+      "bytes": 14414,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/input.cpp"
+    },
+    {
+      "path": "src/native_table.inc",
+      "blob": "89cfd803febe46966c3ea9f2d03be8c18bde5d81",
+      "sha256": "f66414ad95ddabb88dffd86f3a2326a7ef7761f800a2011c3941e62e0831400c",
+      "bytes": 497178,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/native_table.inc"
+    },
+    {
+      "path": "src/overlay.cpp",
+      "blob": "095a2fbca3afa7ee382cc6544f7155059372abf1",
+      "sha256": "6c3a5966e5438d3608cbbcd6d65c732f93e3188d0ca31ba7ef2512b770bd4680",
+      "bytes": 29309,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/overlay.cpp"
+    },
+    {
+      "path": "src/patterns.cpp",
+      "blob": "64ac473133df55a2427678396997870fcbef388a",
+      "sha256": "c097a8b5eeb975782be2e29acb9f6807190dc90be49c5f0bec8521e3189d9bc3",
+      "bytes": 8669,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/patterns.cpp"
+    },
+    {
+      "path": "src/spawn.cpp",
+      "blob": "84c5604881279f3994aeff10c411ed8bf3d809b3",
+      "sha256": "7342a15b1df5d2c989ab1d9661dec7c0cb1b317f0c2d6acfd2a998ce417cf190",
+      "bytes": 11677,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/spawn.cpp"
+    },
+    {
+      "path": "src/trace.cpp",
+      "blob": "7fa10771081cb3fce6a2129ff3f750489a635067",
+      "sha256": "48f841bd806eb313ae05b9d65e2263fd4fd75b1d5713975d10f5dd30b08a9dbe",
+      "bytes": 15291,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/trace.cpp"
+    },
+    {
+      "path": "src/vehparts.cpp",
+      "blob": "2189dd0cce73546b859cdbbfdbcd32c58581bf05",
+      "sha256": "dd5a9652fd01a60c344b4c85a0dd17c2ec5f62c39c33f4517b652af0bb0492cf",
+      "bytes": 12631,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/src/vehparts.cpp"
+    },
+    {
+      "path": "template-lua/.github/workflows/test.yml",
+      "blob": "2b67aa78ec082dc6ade7d42f141d5c02b293887a",
+      "sha256": "34f1c1da4e861c8a354bab95569f3816e0ea0d96e5f8d626751a9bbda9e85c28",
+      "bytes": 345,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template-lua/.github/workflows/test.yml"
+    },
+    {
+      "path": "template-lua/.gitignore",
+      "blob": "c768500a9962018dd8ccab7ef6633beced903f8e",
+      "sha256": "8049e36768d736e909fba547c8b252c6d7980c71f6dbad539eeeb5ac5aedf388",
+      "bytes": 12,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template-lua/.gitignore"
+    },
+    {
+      "path": "template-lua/CHANGELOG.md",
+      "blob": "e661c21e6be8e01c0820b5f1b0e83098bb56c1dd",
+      "sha256": "2ca1fb4a5b3d2305a8e5f1e8b229398745f7d2bde1278b24eea9fc354dcd5849",
+      "bytes": 181,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template-lua/CHANGELOG.md"
+    },
+    {
+      "path": "template-lua/LICENSE",
+      "blob": "c93b0f2b7ac4713b6ab8910aa13c2e2cda384fa6",
+      "sha256": "9e8d8a269b27678d68d53ad7bc4289829d007ada86c7d6bd1e9b8234d0905013",
+      "bytes": 1193,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template-lua/LICENSE"
+    },
+    {
+      "path": "template-lua/README.md",
+      "blob": "fc83b14afd9af0c4a36090d701c53dade47c343c",
+      "sha256": "a36abed378cd8b4149d03b10358a7171867e288eb092336ac6e482ddcfa2875e",
+      "bytes": 2887,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template-lua/README.md"
+    },
+    {
+      "path": "template-lua/mod/main.lua",
+      "blob": "85f329adb2a2fe2ba716a3a97eeb3877acd4eef8",
+      "sha256": "efb916fc32bc0a6b4e8a58c9a5e6f9938410ba47e7de438f608ddab0580babaa",
+      "bytes": 1066,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template-lua/mod/main.lua"
+    },
+    {
+      "path": "template-lua/mod/manifest.ini",
+      "blob": "245b180aa6a658583671669160cf59a9105ce7de",
+      "sha256": "bd0581617db99e48aaaba9cd5bd72d712f83935d591fba2392c54b6b7668164f",
+      "bytes": 250,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template-lua/mod/manifest.ini"
+    },
+    {
+      "path": "template-lua/tests/test_main.lua",
+      "blob": "3118abb3e9ecfa0343b08a82f7bc20c698963311",
+      "sha256": "014d54ad69e6fa999759c367332f08698b7205c9086b2773156a8f58362db8b3",
+      "bytes": 897,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template-lua/tests/test_main.lua"
+    },
+    {
+      "path": "template/.github/workflows/build.yml",
+      "blob": "a546b19b9746088c10026993533eb2a90c48ed58",
+      "sha256": "f8b2db34977ec66a12658b811627e48b650d8c61d11ba8581c56b47597f0edae",
+      "bytes": 366,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template/.github/workflows/build.yml"
+    },
+    {
+      "path": "template/.gitignore",
+      "blob": "e1728fab74aad7620bd899520c5f751bde8ca54a",
+      "sha256": "e65192b25153f9bfe1f8de3dc9b3bc44755c1549df9129a96bfde18baf5a1671",
+      "bytes": 19,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template/.gitignore"
+    },
+    {
+      "path": "template/CMakeLists.txt",
+      "blob": "a3f3dbb224ef43d7e6eac37c9895d66cf4fab5d3",
+      "sha256": "b5cc1e9fe6d02d669927507f1c40b3dabdb7f3143f16420fa09f4a1c8535c70e",
+      "bytes": 879,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template/CMakeLists.txt"
+    },
+    {
+      "path": "template/LICENSE",
+      "blob": "c93b0f2b7ac4713b6ab8910aa13c2e2cda384fa6",
+      "sha256": "9e8d8a269b27678d68d53ad7bc4289829d007ada86c7d6bd1e9b8234d0905013",
+      "bytes": 1193,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template/LICENSE"
+    },
+    {
+      "path": "template/NOTICE.md",
+      "blob": "85facd1727cb615afa876b50f9755f30b6a67a89",
+      "sha256": "1c3ccce40c8e6287b37cc65b91a139e36e74b624c115a88deca52b3419e71a1f",
+      "bytes": 473,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template/NOTICE.md"
+    },
+    {
+      "path": "template/README.md",
+      "blob": "4aec9e5cc0be27a43173e45416e7cf78fc8daba7",
+      "sha256": "27831590393b1e2d94e7b1664271d82f8b7d508684737f9d51229c5655660309",
+      "bytes": 3039,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template/README.md"
+    },
+    {
+      "path": "template/src/plugin.cpp",
+      "blob": "6bffcc3e945886f2b3a4c46dbe900fd6a65fea47",
+      "sha256": "6b855eef3d6e974ce9309e344c29f815ebd8471799ef71b261ff35071e85b434",
+      "bytes": 1822,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/template/src/plugin.cpp"
+    },
+    {
+      "path": "tests/luatest.cpp",
+      "blob": "fecc5d02a7e6256fdceae81762eaab1bc63dd5df",
+      "sha256": "5a606a2c106c607e9933edd8e4d33993936fd847c8459b499385100431842b02",
+      "bytes": 16426,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tests/luatest.cpp"
+    },
+    {
+      "path": "tests/overlaytest.cpp",
+      "blob": "3ba4a51e11a857ac1344c4bbd1a5ef419481f939",
+      "sha256": "2bf1c0a692f7f4c2d05b032cd6436ca58d236820a6578c3d987dbdb6d4b1a551",
+      "bytes": 3317,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tests/overlaytest.cpp"
+    },
+    {
+      "path": "tests/reloadtest.cpp",
+      "blob": "5641063b6b511d554c32c9612be7a19fce7f70ef",
+      "sha256": "f569bbf94dcc44f3d2e0dc24ce707c08bafea8e0f93b3191e172c0c460992dde",
+      "bytes": 5165,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tests/reloadtest.cpp"
+    },
+    {
+      "path": "tests/selftest.cpp",
+      "blob": "c9a6988f6a22f377a337b09287bc615cccac5309",
+      "sha256": "639a12373b91441e564432b4257e0cf5d5d6335222a28596e67df9661d1380e3",
+      "bytes": 14196,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tests/selftest.cpp"
+    },
+    {
+      "path": "tests/settingstest.cpp",
+      "blob": "3deee0241e4cba14565cc39d3fc6ee69f4b34611",
+      "sha256": "0af025492cb1fcad9ed3cdd0968051d7292887dda9da512f77282e4e02a7f4b6",
+      "bytes": 18462,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tests/settingstest.cpp"
+    },
+    {
+      "path": "tests/spawnlab.cpp",
+      "blob": "be85f26b55876f2373cf038fbd9ab8ef879f0bc0",
+      "sha256": "d5472f949652c21161a5f89fd77f8344fa782f9fd871ae46de0d24852813e533",
+      "bytes": 19265,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tests/spawnlab.cpp"
+    },
+    {
+      "path": "tests/testplugin.cpp",
+      "blob": "c45f4e1e68a9a516b35cc11ea97e5937b993f6c5",
+      "sha256": "0e53ca32ca6ebaacb40c2bca8ee97228b65908602fce029bcd4a067917f1f4e2",
+      "bytes": 505,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tests/testplugin.cpp"
+    },
+    {
+      "path": "tools/gen_natives.py",
+      "blob": "c1dc68a2995e1cd25a2116c95b9b20a3b79883ec",
+      "sha256": "f72ca1820664af11f57036fd514833cdd3001fc3d5231002013936fac49e3081",
+      "bytes": 3707,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/gen_natives.py"
+    },
+    {
+      "path": "tools/landmarks.py",
+      "blob": "7595fa54cd81a75eb85bed67b3275cfee10c0b9a",
+      "sha256": "f60b3ece12821a5312267b3ff09ef47149e4dff6de16b7d7a778c6e59575a103",
+      "bytes": 2683,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/landmarks.py"
+    },
+    {
+      "path": "tools/langcheck.py",
+      "blob": "55dccd016ef8a9e80b1759adfb681d97a288bf97",
+      "sha256": "5c19921a028928038c3ddffac6da77476a1d6e544317d00516e2573622f6d5a3",
+      "bytes": 2643,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/langcheck.py"
+    },
+    {
+      "path": "tools/luanatives.py",
+      "blob": "d68f47430614b1c7b9c769392720d34bcb1616d4",
+      "sha256": "494b1dc49d417c76356e737bab4df7c60035eeb6b1548c8cacd84e0461a8000e",
+      "bytes": 3030,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/luanatives.py"
+    },
+    {
+      "path": "tools/nativedb_page.py",
+      "blob": "b36af246558d3c62d6f483b385229d92b8d28ceb",
+      "sha256": "69b754f3d0af2dec8a9e976cf9cf261fc4ab9be39eb3db0531815a6cd9ed2285",
+      "bytes": 10690,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/nativedb_page.py"
+    },
+    {
+      "path": "tools/natives.lua",
+      "blob": "25b13d1923f169a03208044925059fb80c22996a",
+      "sha256": "8af5e745836f451eb1e211212f4731ef5edbcdb6a60e77a9bc0f6383c7364469",
+      "bytes": 311950,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/natives.lua"
+    },
+    {
+      "path": "tools/perflist.py",
+      "blob": "0fec9e7242db34e1f2f07ad5aeaeed607e6d1aac",
+      "sha256": "660268cd258fbbfbdbf8cfa387e30af9f74f8e2622a5b107538c167879478a65",
+      "bytes": 1899,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/perflist.py"
+    },
+    {
+      "path": "tools/release.ps1",
+      "blob": "f448db586ef98c22257655e57a7c2185daf876a9",
+      "sha256": "8c3d9586c8e4556c866c52b06f9074c86701bfd8b9a9651c3bb594a1986d2834",
+      "bytes": 6743,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/release.ps1"
+    },
+    {
+      "path": "tools/spawnlist.py",
+      "blob": "a3c6ae010e99d7649e239a8ff79be62db2fed5e4",
+      "sha256": "e6ecad78f3a2e6a4ce612a5a96971a65f3623a755e40597d2c88d8223908ec6d",
+      "bytes": 8111,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/spawnlist.py"
+    },
+    {
+      "path": "tools/storylist.py",
+      "blob": "5513bb21e56b65423b8215d497c4335059d57cda",
+      "sha256": "cdd019c6e659aa4c65b5d30234da6fd6b95d7840451edc97ff1822e3dd13b111",
+      "bytes": 2033,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/storylist.py"
+    },
+    {
+      "path": "tools/weaponlist.py",
+      "blob": "4648da684ca012c533e1f40c3928d3f306dcafeb",
+      "sha256": "e3292d83c24b52485ab111b2bd1e0b4ee15fc3bbeab17d2d6c476add3e8ee967",
+      "bytes": 3441,
+      "url": "https://github.com/0x000NULL/vicehook/blob/39a09cc695c916ca10831816a7c93716db08ffd2/tools/weaponlist.py"
+    }
+  ],
+  "excluded": "Binary artwork and compiled libraries; duplicate template SDK and Lua tool copies; Chinese README. Original upstream code is cached for reference, not executed."
+}

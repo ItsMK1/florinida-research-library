@@ -1,0 +1,78 @@
+{
+  "commit": "39a09cc695c916ca10831816a7c93716db08ffd2",
+  "scope": "746 local programs; static references, not runtime calls",
+  "summaries": [
+    {
+      "label": "CHANGE_PLAYER_PED",
+      "hash": "0ab768c90340657c",
+      "database_name": "_0x0AB768C90340657C",
+      "sites": 9,
+      "programs": 5,
+      "routines": 9,
+      "source": "docs/research/player-model.md"
+    },
+    {
+      "label": "SET_PLAYER_MODEL",
+      "hash": "895ceaf912bfc7ff",
+      "database_name": "SET_PLAYER_MODEL",
+      "sites": 1,
+      "programs": 1,
+      "routines": 1,
+      "source": "docs/research/player-model.md"
+    },
+    {
+      "label": "vehicle add-part",
+      "hash": "f8d9720ab9633c40",
+      "database_name": "_0xF8D9720AB9633C40",
+      "sites": 83,
+      "programs": 26,
+      "routines": 39,
+      "source": "docs/research/vehicle-parts.md"
+    },
+    {
+      "label": "vehicle remove-part",
+      "hash": "baf45734dd937c4e",
+      "database_name": "_0xBAF45734DD937C4E",
+      "sites": 110,
+      "programs": 49,
+      "routines": 82,
+      "source": "docs/research/vehicle-parts.md"
+    },
+    {
+      "label": "VI_GIVE_ITEM_TO_PED_ASYNC",
+      "hash": "f6b90b9a3b4f8493",
+      "database_name": "VI_GIVE_ITEM_TO_PED_ASYNC",
+      "sites": 231,
+      "programs": 88,
+      "routines": 227,
+      "source": "docs/MONEY-LOOKS-MOVEMENT.md"
+    },
+    {
+      "label": "VI_CREATE_OBJECT_ASYNC",
+      "hash": "b5d931480f975ee7",
+      "database_name": "VI_CREATE_OBJECT_ASYNC",
+      "sites": 8,
+      "programs": 5,
+      "routines": 8,
+      "source": "docs/SPAWNING.md"
+    },
+    {
+      "label": "VI_CREATE_PED_ASYNC",
+      "hash": "84fac91ed5fe7b56",
+      "database_name": "VI_CREATE_PED_ASYNC",
+      "sites": 3,
+      "programs": 3,
+      "routines": 3,
+      "source": "docs/SPAWNING.md"
+    },
+    {
+      "label": "VI_CREATE_VEHICLE_ASYNC",
+      "hash": "e964952958def7b3",
+      "database_name": "VI_CREATE_VEHICLE_ASYNC",
+      "sites": 6,
+      "programs": 3,
+      "routines": 6,
+      "source": "docs/SPAWNING.md"
+    }
+  ]
+}

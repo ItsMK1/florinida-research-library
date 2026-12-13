@@ -1,0 +1,173 @@
+{
+  "checked_utc": "2026-12-13T16:22:06.204Z",
+  "checks": {
+    "scenario_id_label_group_and_existing_family": 1424,
+    "kerosene_spawner_source_fields": 2887,
+    "shared_spawner_identity_agrees": 1379,
+    "body_id_name_class_scale": 2208,
+    "weapon_key_label": 289,
+    "location_coordinates_labels_and_flags": 1410,
+    "wardrobe_id_label_variant_gender_flags_categories": 6311,
+    "wardrobe_extra_item_pack_label_gender_kind": 1378,
+    "weather_id_label": 166,
+    "tracker_membership_and_existing_preset_model": 3285,
+    "vice_menu_existing_model_agrees": 14863,
+    "appearance_slot_option_part_and_label": 568,
+    "spawner_name64_recomputed": 2862,
+    "original_native_metadata_unchanged": 6829
+  },
+  "field_mismatches": 0,
+  "shared_weapon_label_differences": [
+    {
+      "key": "01b42dd9",
+      "menu_label": "Kozlov Hind",
+      "existing_label": "Kozlov Hind Assault Rifle"
+    },
+    {
+      "key": "0208ac5f",
+      "menu_label": "Golf Club",
+      "existing_label": "Golf Club (Driver)"
+    },
+    {
+      "key": "1d1eabbb",
+      "menu_label": "Golf Club",
+      "existing_label": "Golf Club (Putter)"
+    },
+    {
+      "key": "1fef3cbd",
+      "menu_label": "Hauners H-AT",
+      "existing_label": "Hauners H-AT (H-AT Launcher) 1"
+    },
+    {
+      "key": "218cbd7d",
+      "menu_label": "Girardi Verro",
+      "existing_label": "Girardi Verro Shotgun"
+    },
+    {
+      "key": "298d4e30",
+      "menu_label": "Duke 556",
+      "existing_label": "Duke 556 Assault Rifle"
+    },
+    {
+      "key": "2ada4ba0",
+      "menu_label": "Pipe Wrench",
+      "existing_label": "Pipe Wrench (Wrench) 2"
+    },
+    {
+      "key": "2b14d923",
+      "menu_label": "Golf Club",
+      "existing_label": "Golf Club (Iron)"
+    },
+    {
+      "key": "2e40179c",
+      "menu_label": "Girardi AZ1200",
+      "existing_label": "Girardi AZ1200 Shotgun"
+    },
+    {
+      "key": "362c337e",
+      "menu_label": "Girardi ES9",
+      "existing_label": "Girardi ES9 Pistol"
+    },
+    {
+      "key": "3a7f4de1",
+      "menu_label": "Shrewsbury Drifter",
+      "existing_label": "Shrewsbury Drifter Shotgun"
+    },
+    {
+      "key": "3b209582",
+      "menu_label": "Deever Tech DSG",
+      "existing_label": "Deever Tech DSG SMG"
+    },
+    {
+      "key": "3bb4edf6",
+      "menu_label": "Claw Hammer",
+      "existing_label": "Claw Hammer (Hammer) 1"
+    },
+    {
+      "key": "42a2194a",
+      "menu_label": "Schlamm DW-9",
+      "existing_label": "Schlamm DW-9 SMG"
+    },
+    {
+      "key": "573fe73a",
+      "menu_label": "Claw Hammer",
+      "existing_label": "Claw Hammer (Hammer) 3"
+    },
+    {
+      "key": "5875b5dc",
+      "menu_label": "Klose K17",
+      "existing_label": "Klose K17 Pistol"
+    },
+    {
+      "key": "58a6daa2",
+      "menu_label": "Klose K17 MCD",
+      "existing_label": "Klose K17 MCD Pistol"
+    },
+    {
+      "key": "63701876",
+      "menu_label": "Duke 1922",
+      "existing_label": "Duke 1922 Pistol"
+    },
+    {
+      "key": "63900e61",
+      "menu_label": "Duke Mustang .357",
+      "existing_label": "Duke Mustang .357 Revolver"
+    },
+    {
+      "key": "6d3c24f6",
+      "menu_label": "Golf Club",
+      "existing_label": "Golf Club (Wedge)"
+    },
+    {
+      "key": "9b1c613c",
+      "menu_label": "Binoculars",
+      "existing_label": "Binoculars (default)"
+    },
+    {
+      "key": "9fcad864",
+      "menu_label": "Schlamm DRX",
+      "existing_label": "Schlamm DRX Pistol"
+    },
+    {
+      "key": "a4c51aae",
+      "menu_label": "Girardi Super400",
+      "existing_label": "Girardi Super400 Shotgun"
+    },
+    {
+      "key": "a96d4140",
+      "menu_label": "Scorpio Akulus",
+      "existing_label": "Scorpio Akulus Revolver"
+    },
+    {
+      "key": "b46f4efe",
+      "menu_label": "Girardi ES18",
+      "existing_label": "Girardi ES18 Pistol"
+    },
+    {
+      "key": "dc972f17",
+      "menu_label": "Pipe Wrench",
+      "existing_label": "Pipe Wrench (Wrench) 1"
+    },
+    {
+      "key": "f59f9d17",
+      "menu_label": "Claw Hammer",
+      "existing_label": "Claw Hammer (Hammer) 2"
+    },
+    {
+      "key": "f6a49c8c",
+      "menu_label": "Shrewsbury Hobo",
+      "existing_label": "Shrewsbury Hobo Shotgun"
+    },
+    {
+      "key": "fb1f3128",
+      "menu_label": "Shovel",
+      "existing_label": "Shovel (01a)"
+    }
+  ],
+  "limits": [
+    "Source agreement checks imported fields; upstream gameplay interpretations are not independently proven.",
+    "Scenario labels/groups supplement original families; raw clip IDs are kept in another namespace.",
+    "Wardrobe inventory IDs and kit/drawable IDs are not merged.",
+    "Weapon labels can differ while the same key identifies the same record; both labels are retained."
+  ]
+}

@@ -1,0 +1,15 @@
+vehicle,model,part,texture,pack,slot,resolution,format,read_status,model_count,part_count,models
+Lowline,57a536c6,4e51be6b,279f0466f19bb39e,ttdb_vehicles_loose_0_1.ttpf,842,1024x256,Bc7Unorm,readable,2,5,57a536c6 e1b7c320
+Lowline,57a536c6,4e51be6b,42db13bbcd58acbc,ttdb_vehicles_loose_0_1.ttpf,1394,1024x256,Bc7Unorm,readable,1,1,57a536c6
+Lowline,57a536c6,4e51be6b,4fbbf5eed3fff666,ttdb_vehicles_loose_0_1.ttpf,1642,256x32,Bc7Unorm,readable,2,5,57a536c6 e1b7c320
+Lowline,57a536c6,4e51be6b,8bb80a5e55515888,ttdb_vehicles_loose_0_1.ttpf,2847,512x64,Bc7Unorm,readable,1,1,57a536c6
+Lowline,57a536c6,4e51be6b,d3239dcf3a7111fc,ttdb_vehicles_loose_0_1.ttpf,4258,256x128,Bc7UnormSrgb,readable,13,24,17b17bf8 33f2dea5 36f2d2cf 3f119114 3fc5d440 57a536c6 6827cf72 825a9f4c 9628879c 9c46d824 a09e15fd e1b7c320 f0e46aee
+Lowline,57a536c6,4e51be6b,f49cb5209a5bd220,ttdb_vehicles_loose_0_1.ttpf,4902,1024x256,Bc7Unorm,readable,2,5,57a536c6 e1b7c320
+Montagne,e1b7c320,95751f71,3e31682b01b62537,ttdb_vehicles_loose_1_1.ttpf,1279,2048x256,Bc7Unorm,readable,1,2,e1b7c320
+Montagne,e1b7c320,95751f71,4b4887f5582e9bfb,ttdb_vehicles_loose_1_1.ttpf,1554,512x64,Bc7Unorm,readable,1,2,e1b7c320
+Montagne,e1b7c320,95751f71,7aaf929ed6624be8,ttdb_vehicles_loose_0_1.ttpf,2502,256x256,Bc7UnormSrgb,readable,5,11,33f2dea5 36f2d2cf 57a536c6 9628879c e1b7c320
+Montagne,e1b7c320,95751f71,7ae646fe6bb6b870,ttdb_vehicles_loose_0_1.ttpf,2505,256x128,Bc7UnormSrgb,readable,3,4,17b17bf8 36f2d2cf e1b7c320
+Montagne,e1b7c320,95751f71,a1e0ab59d0cf1519,ttdb_vehicles_loose_1_1.ttpf,3346,512x512,Bc7Unorm,readable,5,6,17b17bf8 36f2d2cf a09e15fd ce0b9f22 e1b7c320
+Montagne,e1b7c320,95751f71,abdaa2e4043927a1,ttdb_vehicles_loose_1_1.ttpf,3534,2048x256,Bc7Unorm,readable,1,2,e1b7c320
+Montagne,e1b7c320,95751f71,ae250d2137951408,ttdb_vehicles_loose_0_1.ttpf,3544,256x128,Bc7UnormSrgb,readable,3,4,17b17bf8 36f2d2cf e1b7c320
+Montagne,e1b7c320,95751f71,d3239dcf3a7111fc,ttdb_vehicles_loose_0_1.ttpf,4258,256x128,Bc7UnormSrgb,readable,13,24,17b17bf8 33f2dea5 36f2d2cf 3f119114 3fc5d440 57a536c6 6827cf72 825a9f4c 9628879c 9c46d824 a09e15fd e1b7c320 f0e46aee

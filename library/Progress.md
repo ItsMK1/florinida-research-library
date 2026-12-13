@@ -1,0 +1,173 @@
+# Florinida research progress
+
+<!--overall-start-->
+**Overall scan progress 100%** — Final checks passed
+
+52,928 of 52,928 dictionaries processed. 0 in the queue. 6 set aside for review. 100% means the offline scan and final checks passed. The smaller bars track research coverage, including unresolved names.
+<!--overall-end-->
+
+Series X 1.0.2.1 · Times in Riyadh · [Search the library](Library.html) · [Evidence and caveats](Findings.md)
+
+December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,879 configurations, 2,555 livery groups and 22 wardrobe kits with 429 clothing and accessory variants. [Coverage and sources](Service-notes.md).
+
+| Measure | Covered | Scope | Remaining |
+| --- | ---: | ---: | ---: |
+| Dictionaries with clip details | 52,922 | 52,928 | 6 |
+| Script names | 462 | 746 | 284 |
+| Layouts with candidate references | 2,269 | 2,275 | 6 |
+| Native labels including provisional | 2,053 | 6,829 | 4,776 |
+| Project vehicle names linked to models | 268 | 268 | 0 |
+
+The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. The overall bar counts each processed dictionary and the final audit.
+
+## Verified updates
+
+| Time | Addition | Search entries | Change | Search checks |
+| --- | --- | ---: | ---: | --- |
+| 2026-12-13 19:32:44 | Added 32,804 base part records, 115 corroborated performance references and 7,376 exact model links | 245,412 | +40,994 | 74 + no-match |
+| 2026-12-13 19:09:58 | Compared Kerosene and ViceMenu catalogs: 1,424 scenario references, spawners, wardrobe, appearance and 250 new names | 204,418 | +35,738 | 74 + no-match |
+| 2026-12-13 18:34:58 | Added ViceHook research, 1,438 verified names, 451 native checks and 31,073 named placements | 168,680 | +4,291 | 74 + no-match |
+| 2026-12-13 18:33:37 | Added ViceHook reference, 1,438 verified model names and 451 locally checked native sites | 164,389 | +17,462 | 74 + no-match |
+| 2026-12-13 00:51:56 | Verified library refresh | 146,927 | 0 | 74 + no-match |
+| 2026-12-13 00:51:46 | Added 9170 timings from 1477 dictionaries. Total 294829 verified clips, 6 dictionaries flagged, 0 pending. | 146,927 | +1,477 | 74 + no-match |
+| 2026-12-13 00:50:03 | Added 15847 timings from 2000 dictionaries. Total 285659 verified clips, 6 dictionaries flagged, 1477 pending. | 145,450 | +2,000 | 74 + no-match |
+| 2026-12-13 00:47:46 | Added 14259 timings from 1998 dictionaries. Total 269812 verified clips, 6 dictionaries flagged, 3477 pending. | 143,450 | +1,998 | 74 + no-match |
+| 2026-12-13 00:45:29 | Added 18789 timings from 1998 dictionaries. Total 255553 verified clips, 4 dictionaries flagged, 5477 pending. | 141,452 | +1,998 | 74 + no-match |
+| 2026-12-13 00:43:07 | Added 10493 timings from 2000 dictionaries. Total 236764 verified clips, 2 dictionaries flagged, 7477 pending. | 139,454 | +2,000 | 74 + no-match |
+| 2026-12-13 00:40:49 | Added 11360 timings from 2000 dictionaries. Total 226271 verified clips, 2 dictionaries flagged, 9477 pending. | 137,454 | +2,000 | 74 + no-match |
+| 2026-12-13 00:38:25 | Added 10449 timings from 2000 dictionaries. Total 214911 verified clips, 2 dictionaries flagged, 11477 pending. | 135,454 | +2,000 | 74 + no-match |
+| 2026-12-13 00:36:03 | Added 11801 timings from 2000 dictionaries. Total 204462 verified clips, 2 dictionaries flagged, 13477 pending. | 133,454 | +2,000 | 74 + no-match |
+| 2026-12-13 00:33:41 | Added 20603 timings from 2000 dictionaries. Total 192661 verified clips, 2 dictionaries flagged, 15477 pending. | 131,454 | +2,000 | 74 + no-match |
+| 2026-12-13 00:31:18 | Added 4851 timings from 2000 dictionaries. Total 172058 verified clips, 2 dictionaries flagged, 17477 pending. | 129,454 | +2,000 | 74 + no-match |
+| 2026-12-13 00:28:46 | Added 6981 timings from 1998 dictionaries. Total 167207 verified clips, 2 dictionaries flagged, 19477 pending. | 127,454 | +1,998 | 74 + no-match |
+| 2026-12-13 00:26:11 | Added 5134 timings from 2000 dictionaries. Total 160226 verified clips, 0 dictionaries flagged, 21477 pending. | 125,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:23:51 | Added 6176 timings from 2000 dictionaries. Total 155092 verified clips, 0 dictionaries flagged, 23477 pending. | 123,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:21:32 | Added 6581 timings from 2000 dictionaries. Total 148916 verified clips, 0 dictionaries flagged, 25477 pending. | 121,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:19:13 | Added 6532 timings from 2000 dictionaries. Total 142335 verified clips, 0 dictionaries flagged, 27477 pending. | 119,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:16:57 | Added 6196 timings from 2000 dictionaries. Total 135803 verified clips, 0 dictionaries flagged, 29477 pending. | 117,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:14:39 | Added 5440 timings from 2000 dictionaries. Total 129607 verified clips, 0 dictionaries flagged, 31477 pending. | 115,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:12:23 | Added 10355 timings from 2000 dictionaries. Total 124167 verified clips, 0 dictionaries flagged, 33477 pending. | 113,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:09:47 | Added 18039 timings from 2000 dictionaries. Total 113812 verified clips, 0 dictionaries flagged, 35477 pending. | 111,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:07:29 | Added 14415 timings from 2000 dictionaries. Total 95773 verified clips, 0 dictionaries flagged, 37477 pending. | 109,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:05:11 | Added 18760 timings from 2000 dictionaries. Total 81358 verified clips, 0 dictionaries flagged, 39477 pending. | 107,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:02:55 | Added 12966 timings from 2000 dictionaries. Total 62598 verified clips, 0 dictionaries flagged, 41477 pending. | 105,456 | +2,000 | 74 + no-match |
+| 2026-12-13 00:00:40 | Added 13007 timings from 2000 dictionaries. Total 49632 verified clips, 0 dictionaries flagged, 43477 pending. | 103,456 | +2,000 | 74 + no-match |
+| 2026-12-12 23:58:26 | Added 9024 timings from 2000 dictionaries. Total 36625 verified clips, 0 dictionaries flagged, 45477 pending. | 101,456 | +2,000 | 74 + no-match |
+| 2026-12-12 23:54:42 | Added 42 timings from 20 dictionaries. Total 27601 verified clips, 0 dictionaries flagged, 47477 pending. | 99,456 | +20 | 74 + no-match |
+| 2026-12-12 23:52:13 | Cross-checked every program header, 219,189 layout references and 1,310,990 native calls. Added function search. | 99,436 | 0 | 74 + no-match |
+| 2026-12-12 23:50:14 | Added 11268 timings from 2300 dictionaries. Total 27559 verified clips. | 99,436 | +6,009 | 74 + no-match |
+| 2026-12-12 23:47:28 | Indexed 1,255,039 entries in 22 archives and added offline searches across all database tables | 93,427 | 0 | 73 + no-match |
+| 2026-12-12 23:44:34 | Added 3560 timings from 1000 dictionaries. Total 16291 verified clips. | 93,427 | +1,000 | 73 + no-match |
+| 2026-12-12 23:43:06 | Added 619 timings from 5 dictionaries. Total 12731 verified clips. | 92,427 | +5 | 73 + no-match |
+| 2026-12-12 23:42:20 | Added 4077 timings from 645 dictionaries. Total 12112 verified clips. | 92,422 | +645 | 73 + no-match |
+| 2026-12-12 23:41:27 | Added 2347 timings from 650 dictionaries. Total 8035 verified clips. | 91,777 | +650 | 73 + no-match |
+| 2026-12-12 23:40:03 | Built searchable clip index. Added 1009 timings from 150 dictionaries. Total 5688 verified clips. | 91,127 | +150 | 73 + no-match |
+| 2026-12-12 23:36:44 | Added 3,885 clip timings including cuffed movement and resolved 11 bag configurations to the ground pose | 90,977 | +5,695 | 73 + no-match |
+| 2026-12-12 23:31:07 | Separated 208 forwarded escape calls from 156 conditional event references | 85,282 | +209 | 70 + no-match |
+| 2026-12-12 23:29:12 | Verified eight more program names from story flow tags and intro variants using both identifiers | 85,073 | 0 | 68 + no-match |
+| 2026-12-12 23:27:32 | Linked 274,782 script calls to 7,608 shared routines in 15 modules | 85,073 | +1,006 | 66 + no-match |
+| 2026-12-12 23:21:08 | Added 352 driving control sites from 76 programs. Separated backup follow, pursuit chase and cruise speed comparisons. | 84,067 | +352 | 65 + no-match |
+| 2026-12-12 23:18:30 | Added 66 custody comparisons covering surrender retries, arrest roles and walking follow settings. | 83,715 | +66 | 63 + no-match |
+| 2026-12-12 23:13:17 | Matched 62 script sound pairs in 18 programs. Separated the airport alarm from the confirmed business alarm. | 83,649 | +62 | 61 + no-match |
+| 2026-12-12 23:09:36 | Business alarm 0f4ca07f confirmed by listener. Added 46,130 event records and 32 service audio paths. | 83,587 | +41 | 60 + no-match |
+| 2026-12-12 23:04:29 | Baseline after the archive, custody, pursuit, recovery and sound bank imports | 83,546 | Baseline | 58 + no-match |
+
+## Current dataset counts
+
+| Dataset | Rows |
+| --- | ---: |
+| ambient_chains | 3,404 |
+| ambient_clusters | 73,042 |
+| ambient_edges | 14,279 |
+| ambient_points | 478,746 |
+| ambient_refs | 3,989 |
+| animation_refs | 418 |
+| archive_entries | 325,492 |
+| archives | 22 |
+| audio_calls | 2,607 |
+| audio_events | 46,130 |
+| audio_files | 7,180 |
+| audio_links | 340,575 |
+| audio_routes | 32 |
+| carry_fields | 2,369 |
+| carry_keys | 1,075 |
+| carry_refs | 767 |
+| clip_inventory | 294,829 |
+| clip_sets | 65,673 |
+| clips | 4,679 |
+| custody_roles | 66 |
+| dictionaries | 52,928 |
+| direct_calls | 377,163 |
+| dispatch_vehicles | 82 |
+| driving_args | 24 |
+| driving_controls | 352 |
+| encounter_pairs | 908 |
+| escape_patterns | 650 |
+| escape_routes | 364 |
+| event_candidates | 62 |
+| extended_calls | 837 |
+| foot_calls | 1,074 |
+| global_part_comparisons | 21,278 |
+| global_part_labels | 971 |
+| global_part_model_links | 7,376 |
+| global_part_slots | 699 |
+| global_vehicle_parts | 32,804 |
+| handling | 1,097 |
+| layout_refs | 4,359 |
+| layout_sites | 219,189 |
+| layouts | 2,275 |
+| level_links | 1,364 |
+| liveries | 14 |
+| menu_entries | 35,173 |
+| menu_identity_matches | 822 |
+| menu_sources | 192 |
+| module_links | 274,782 |
+| motion_graphs | 443 |
+| motion_inventory | 443 |
+| motion_symbols | 25,223 |
+| named_placements | 37,790 |
+| natives | 6,829 |
+| networks | 190 |
+| performance_part_evidence | 115 |
+| placed_presets | 11,477 |
+| prefetch | 1,099 |
+| presets | 3,879 |
+| procedure_frames | 572,590 |
+| procedures | 572,590 |
+| program_names | 462 |
+| programs | 746 |
+| race_refs | 714 |
+| radio_constants | 17 |
+| radio_rules | 650 |
+| radio_slots | 2,466 |
+| recovery_links | 3,759 |
+| recovery_vectors | 4,235 |
+| routine_calls | 1,310,990 |
+| routine_edges | 235,244 |
+| routine_totals | 746 |
+| scanner_topics | 26 |
+| scenario_families | 1,017 |
+| scenes | 516,183 |
+| scenes WHERE peds=2 | 48,082 |
+| service_entries | 30,776 |
+| service_sounds | 129 |
+| shop_points | 9 |
+| signal_sequences | 16 |
+| sound_constants | 561 |
+| sound_edges | 251,929 |
+| sound_objects | 241,999 |
+| task_checks | 5,879 |
+| task_guards | 964 |
+| tow_links | 2,963 |
+| upstream_call_evidence | 451 |
+| upstream_identity_matches | 1,461 |
+| upstream_native_delta | 0 |
+| upstream_native_links | 80 |
+| upstream_records | 15,463 |
+| upstream_sections | 110 |
+| upstream_sources | 92 |
+| vehicle_configs | 3,879 |
+| vehicle_names | 268 |
+| vehicle_roots | 331 |
+| vehicle_sets | 7,039 |
+| verified_names | 2,638 |

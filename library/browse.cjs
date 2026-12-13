@@ -1,0 +1,128 @@
+const fs=require('node:fs'),{DatabaseSync}=require('node:sqlite');
+process.chdir(__dirname);
+const db=new DatabaseSync('events.sqlite',{readOnly:true});
+const entries=db.prepare("SELECT kind, ref, title FROM catalog ORDER BY CASE kind WHEN 'comparison' THEN 0 WHEN 'event' THEN 1 WHEN 'animation' THEN 2 WHEN 'lead' THEN 3 WHEN 'native' THEN 4 WHEN 'script' THEN 5 WHEN 'dictionary' THEN 8 ELSE 6 END,title").all();
+const uses={},byScript={},names=new Map(db.prepare('select id,name from program_names').all().map(e=>[e.id,e.name]));
+for(const {name,program} of db.prepare('SELECT DISTINCT n.name,c.program FROM natives n JOIN calls c USING(rva) ORDER BY n.name,c.program').all()){
+ (uses[name]??=[]).push(program+(names.has(program)?' ('+names.get(program)+')':''));
+ if(!name.startsWith('0x')&&!/^_?0x/i.test(name))(byScript[program]??=[]).push(name);
+}
+const layouts={},cars={},programs={},points={},shapes={};
+const carNames=new Map(db.prepare("select model,make,label from vehicle_names where model is not null").all().map(e=>[e.model,e.make+' '+e.label]));
+const presets=new Map(db.prepare("select id,model from presets").all().map(e=>[e.id,carNames.get(e.model)]));
+for(const {id,program} of db.prepare('select distinct id,program from ambient_refs order by id,program').all()){
+ (points[id]??=[]).push('Script '+program+(names.has(program)?' ('+names.get(program)+')':''));
+}
+for(const {id,program} of db.prepare('select distinct id,program from carry_refs order by id,program').all()){
+ (shapes[id]??=[]).push('Script '+program+(names.has(program)?' ('+names.get(program)+')':''));
+}
+for(const {layout,program} of db.prepare("select distinct layout,program from layout_refs order by layout,program").all()){
+ (layouts[layout]??=[]).push('Script '+program+(names.has(program)?' ('+names.get(program)+')':''));
+ (programs[program]??=[]).push('Layout '+layout);
+}
+for(const {layout,preset,model} of db.prepare('select distinct layout,preset,model from placed_presets order by layout,preset').all()){
+ (cars[preset]??=[]).push('Layout '+layout);
+ (layouts[layout]??=[]).push('Preset '+preset+' (model '+model+(carNames.has(model)?' '+carNames.get(model):'')+')');
+}
+const rows=entries.map(({kind,ref,title})=>{
+ const related=kind==='native'?uses[title.split(' ')[0]]:kind==='script'?[...(byScript[ref]||[]),...(programs[ref]||[])]:kind==='layout'?layouts[ref]:kind==='preset'?cars[ref]:kind==='ambient'?points[ref]:kind==='carry'?shapes[ref]:null;
+ if(kind==='preset'&&presets.has(ref))title=presets.get(ref)+' / '+title;
+ return [kind,ref,title,related||[]];
+});
+const options=[...new Set(entries.map(e=>e.kind))].sort().map(k=>'<option value="'+k+'">'+k[0].toUpperCase()+k.slice(1)+'</option>').join('');
+db.close();
+const html=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Florinida FR · Event library</title><style>
+body{margin:0;background:#101e27;color:#e3edf1;font:16px/1.5 system-ui}main{max-width:1060px;margin:5vh auto;padding:0 4vw}
+header,button,code,a{color:#85e3c1}header{font-weight:650;letter-spacing:2px;font-size:13px}h1{font-size:2rem;margin:.25em 0}
+p,small{color:#adc2ce}input,select,button{border:1px solid #426776;background:#182e3a;color:inherit;border-radius:6px;padding:11px;font:inherit}
+form{display:flex;gap:8px;flex-wrap:wrap}input{flex:auto;min-width:12em}button{cursor:pointer}button:hover{background:#285065}
+article{padding:13px 4px;border-top:1px solid #30505c;display:grid;grid-template-columns:7em 13em 1fr;gap:10px;align-items:start;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}nav button{padding:5px 10px;font-size:.9em}
+code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{margin:20px 0}button:disabled{opacity:.45}
+@media(max-width:720px){article{display:block}code{margin-left:1em}section{margin-top:6px}}
+.progress{background:#172c38;border:1px solid #365263;border-radius:10px;padding:14px 18px;margin:14px 0;font-size:.92rem}.progress b{color:#a4ecd3}.progress p{margin:5px 0}.meters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0}.meters progress{width:100%;height:9px;accent-color:#6addbd}.progress summary{cursor:pointer;color:#a8cbde}
+</style><main>
+<header>FLORINIDA FR &nbsp; / &nbsp; SERIES X &nbsp; 1.0.2.1</header>
+<h1>Event library</h1>
+<p><a href="Global-parts-notes.md">Global vehicle parts and performance evidence</a> &nbsp; <a href="Global-part-slots.csv">699 slot IDs</a> &nbsp; <a href="Global-vehicle-parts.csv">32,804 records</a></p>
+<p><a href="Menu-catalogs.html">Animations, spawners and menu catalogs</a> &nbsp; <a href="Menu-notes.md">What was missing and what was checked</a></p>
+<p><a href="ViceHook.html">ViceHook research, SDK and catalogs</a> &nbsp; <a href="ViceHook-notes.md">Imported findings and local cross-checks</a></p>
+<p><a href="Named-placements.csv">Named props and characters in layouts</a> &nbsp; Names checked against both identifiers; script/layout associations remain candidates.</p>
+<p><a href="Fleet-and-uniforms.html">Fleet &amp; uniforms</a> &nbsp; 373 models · 3,879 configurations · 22 kits &nbsp; <a href="Service-notes.md">Coverage</a></p>
+<details><summary>How to use the library</summary><p>Pick a topic or enter part of a name, ID or action. Choose Everything to search across categories. A reference like ca6d261c@0266d0 gives the script and the call location. Use Findings for the evidence and limitations. The CSV files contain the corresponding tables. The SQLite database holds the larger indexes.</p><p>Search runs locally in this HTML file. Keep the companion files beside it for working links. This is a research tool. It does not launch or modify the game.</p></details>
+<!--progress-start--><p>Validation pending for this refresh.</p><!--progress-end-->
+<p>746 scripts · ${names.size} verified names · 2,275 layouts · 6,829 native definitions · 443 motion graphs<br>478,746 ambient points · 3,879 vehicle presets · 516,183 scene records</p>
+<p>Search by name, topic or ID. Combine terms such as <b>coppatdown cuff_ped</b>. A reference shows that a script mentions a function. The timing and actor roles still need verification.</p>
+<p><a href="Findings.md">Findings and tool tests</a> &nbsp; <a href="Patrol-liveries.csv">Patrol textures</a> &nbsp; <a href="README.md">Sources and coverage</a></p>
+<p><a href="Archive-coverage.csv">22 archives</a> &nbsp; <a href="Driving-calls.csv">Driving calls</a> &nbsp; <a href="Vehicle-handling.csv">Vehicle handling</a></p>
+<p><a href="README.md">Search all tables</a> &nbsp; Includes 1,255,039 archive entries in Resources.sqlite. Look up a name or ID with find.cjs.</p>
+<p><a href="Clip-index.html">Search all verified clip timings</a> &nbsp; Filter by name, dictionary or clip ID. Keep Clip-data.js next to this page.</p>
+<p><a href="Animation-clips.csv">4,679 animation clips</a> &nbsp; <a href="Radio-events.csv">498 radio events</a> &nbsp; 52,928 named dictionaries</p>
+<p><a href="Task-status.csv">Task status checks</a> &nbsp; 65,673 runtime clip sets in SQLite</p>
+<p><a href="Encounter-pairs.csv">Actor and vehicle references</a></p>
+<p><a href="Task-guards.csv">Status branches</a> &nbsp; <a href="Escape-patterns.csv">Escape argument comparison</a></p>
+<p><a href="Recovery-models.csv">Recovery model lookup</a> &nbsp; Missing records do not rule out custom loading.</p>
+<p><a href="Audio-routes.csv">Service audio paths</a> &nbsp; Business alarm 0f4ca07f confirmed by ear. Native playback untested.</p>
+<p><a href="Audio-usage.csv">Script sound sets and events</a> &nbsp; Keep the sound set and event together.</p>
+<p><a href="Custody-roles.csv">Custody roles and follow settings</a> &nbsp; Flags read left to right in argument order.</p>
+<p><a href="Driving-controls.csv">Cruise, chase and follow controls</a> &nbsp; Direct arguments from 76 programs.</p>
+<p><a href="Escape-routes.csv">Escape calls via shared routines</a> &nbsp; 208 forwarded and 156 conditional references.</p>
+<p><a href="Inventory.md">Build inventory and gaps</a> &nbsp; <a href="Programs.csv">746 programs</a> &nbsp; <a href="Layouts.csv">2,275 layouts</a></p>
+<p><a href="Functions.html">Look up a game function</a> &nbsp; All 6,829 entries, topics, callers and nearby commands. &nbsp; <a href="Native-reference.csv">CSV</a></p>
+<p><a href="Scenario-cross-check.csv">Scenario cross-check</a> &nbsp; Script constants cross-referenced against unique layout keys.</p>
+<p><a href="Shared-routines.csv">Shared routines</a> &nbsp; 7,608 destinations in 15 modules. Search by native name or destination.</p>
+<nav id="topics" aria-label="Quick searches"></nav>
+<form id="search"><input id="query" type="search" placeholder="Try banana, surrender, TASK_ARREST_PED, or 3dbf3026" aria-label="Search library">
+<select id="kind" aria-label="Category"><option value="">Everything</option>${options}</select>
+<button type="reset">Clear</button></form>
+<p id="status" role="status"></p><div id="results"></div><button id="prev">Previous</button> <button id="next">Next</button>
+<p>All 22 archive listings are covered. Detailed results here are selected from the database. All 516,183 scene records, 572,590 procedures and 1,310,990 native calls are in events.sqlite. Native names and confidence come from ViceHook 0.3.2 and ScriptHook VI NativeDB.</p>
+</main><script>
+const rows=${JSON.stringify(rows).replace(/</g,'\\u003c')}, el=id=>document.getElementById(id);
+const searchable=rows.map(([k,r,t,u])=>(r+' '+t+' '+u.join(' ')).toLowerCase());
+let start=0;
+function show(){
+ const q=el('query').value.trim().toLowerCase().replace(/^0x/,''),kind=el('kind').value;
+ const terms=q.split(/\\s+/).map(s=>s.replace(/^0x/,''));
+ const found=!kind&&!q?rows:rows.filter(([k],i)=>(!kind||k===kind)&&terms.every(s=>searchable[i].includes(s)));
+ el('status').textContent=found.length? (start+1)+'–'+Math.min(start+40,found.length)+' of '+found.length:'No match in this snapshot.';
+ el('results').replaceChildren();
+ function add(p,tag,text){const x=document.createElement(tag);x.textContent=text;p.append(x);return x}
+ for(const [k,r,t,u] of found.slice(start,start+40)){
+ const a=add(el('results'),'article','');add(a,'small',k.toUpperCase());add(a,'code',r);const s=add(a,'section',t);
+ if(u.length){const d=add(s,'details','');add(d,'summary',u.length+(k==='native'?' script references':' related entries'));add(d,'small',u.join(' · '))}
+ }
+ el('prev').disabled=!start;el('next').disabled=start+40>=found.length;
+}
+const presets=[['Police kits','montagne marked','preset'],['Surrender','task_hands_up','routine'],['Arrest','task_arrest_ped','routine'],['Dragging','behaviordragged','motion'],['Shop locations','banana nospawn','shop'],['Green Elegy','freewaychallenge 620014af','layout'],['Escape calls','mode 8','driving'],['Parking','vehicle_park','driving'],['Buffalo','buffalo','handling'],['Ambulance','d23ac207','fleet'],['Archives','','archive']];
+presets.unshift(['Test 10 comparison','','comparison'],['Surrender clips','surrender@enter','clip'],['Paired arrest','arrest noncombat','animation'],['Injured carry','carry@injured','animation'],['Shop props','robbery duffle','animation'],['EMT radio','emt','radio']);
+presets.unshift(['Task checks','skips','status'],['Evidence','','evidence'],['Carry configuration','e6e49fba','evidence']);
+presets.unshift(['Vehicle escape','freewaychallenge','flight'],['Impaler','impaler','flight']);
+presets.unshift(['Elegy branches','e27526d0 f9a930dc','pattern'],['Flee checks','task 55 eea36','guard']);
+presets.unshift(['Montagne variants','vapid montagne','recovery'],['Tow truck targets','3f0d910b190db6fc towtruck','connection']);
+presets.unshift(['Sound banks','','soundcheck'],['Alarm streams','alarms.awc direct','sound']);
+presets.unshift(['Business alarm','0f4ca07f confirmed','alarm']);
+presets.unshift(['Airport comparison','airport alarm 11de9f6c','soundusage']);
+presets.unshift(['Surrender retries','task_hands_up status 97','custody'],['Walking escort','task_follow_to_offset','custody']);
+presets.unshift(['Backup follow','task_vehicle_follow','driver'],['Cruise controls','cruise_speed','driver']);
+presets.unshift(['Cuffed movement','male_generic@handcuffed','clip'],['Bag poses','idle_ground_duffle','evidence']);
+presets.unshift(['Robbery on foot','robbery 18, 0','escape']);
+presets.unshift(['Shared calls','task_flee_ped','module']);
+presets.unshift(['ViceHook research','CHANGE_PLAYER_PED','upstream'],['Player switch sites','CHANGE_PLAYER_PED','upstreamcall']);
+presets.unshift(['Named cash props','cash_bundle','namedplacement'],['Firefighter placements','firefighter','namedplacement']);
+presets.unshift(['Scenario animations','Dance','menuanimation'],['Animal spawners','alligator','menuspawner'],['Menu wardrobe','T-Shirts','menuwardrobe']);
+presets.unshift(['Performance evidence','','performancecheck'],['Global engine parts','Engine','globalpart'],['Model part links','Lowline','partmodel']);
+function choose(q,k){el('query').value=q;el('kind').value=k;start=0;show()}
+for(const [label,q,k] of presets){const b=document.createElement('button');b.textContent=label;b.onclick=()=>choose(q,k);el('topics').append(b)}
+el('search').oninput=()=>{start=0;show()};el('search').onsubmit=e=>e.preventDefault();el('search').onreset=()=>{start=0;setTimeout(show,0)};
+for(const [id,step] of [['prev',-40],['next',40]])el(id).onclick=()=>{start+=step;show();window.scrollTo(0,0)};show();
+</script></html>`;
+new Function(html.split('<script>')[1].split('</script>')[0]);
+// Keep the last verified meters visible until the next batch passes its checks.
+const meters=/<!--progress-start-->[\s\S]*?<!--progress-end-->/;
+const prior=fs.existsSync('Library.html')?fs.readFileSync('Library.html','utf8').match(meters)?.[0]:null;
+const nextHtml=prior&&prior.includes('<!--overall-start-->')?html.replace(meters,()=>prior):html;
+fs.writeFileSync('Library.html.pending',nextHtml);
+fs.renameSync('Library.html.pending','Library.html');
+console.log('Indexed',rows.length,'search entries.');

@@ -1,0 +1,89 @@
+{
+  "source": {
+    "archive": "data.rpf",
+    "entry_hash": "4709429e5ea758d5",
+    "entry_offset": "1c396000",
+    "payload_offset": "1c396010",
+    "pe_timestamp": 1794606036,
+    "decoded_entry_bytes": 14876672,
+    "decoded_entry_sha256": "fc00b7674d3418f1ebab8576c20646c5e24954a930103cffdbb67d9b6ceea2c9",
+    "first_16_bytes": "00000000000000007091e25000000000",
+    "sixng_dump": "meta/data/1c396010.json",
+    "scope": "Read-only local archive extraction for metadata research. Raw buffer hashed and discarded.",
+    "decoder": "SixNG 0.38.1 meta --dump --instances",
+    "metadata_sha256": "1d95891dbcc4004d5058c3fef5ba9ded36fbff6f33015ab4f282783fd531da44",
+    "metadata_bytes": 68203516,
+    "record_struct": "0caef606",
+    "label_struct": "000639e9",
+    "visual_options_sha256": "70127299db6af1d72506df8bc45fa8186d6c50a93e0f40b6fde97974c863e30b"
+  },
+  "partRecords": 32804,
+  "distinctPartIds": 32801,
+  "slots": 699,
+  "labelledSlots": 651,
+  "labelRecords": 971,
+  "corroboratedPerformanceParts": 115,
+  "visualOptionRows": 21278,
+  "visualExactLinks": 7376,
+  "visualComparison": [
+    {
+      "status": "exact part and slot",
+      "rows": 7376
+    },
+    {
+      "status": "not in this base resource",
+      "rows": 13899
+    },
+    {
+      "status": "part ID exists under other slot",
+      "rows": 3
+    }
+  ],
+  "repeatedPartIds": [
+    {
+      "part": "9a3e147d",
+      "records": [
+        {
+          "ordinal": 17504,
+          "slot": "dc126c27",
+          "slot_label": "Exterior Roof Accessory Base"
+        },
+        {
+          "ordinal": 17685,
+          "slot": "b9c3d96f",
+          "slot_label": "Exterior Skidplates"
+        }
+      ]
+    },
+    {
+      "part": "ac7038e1",
+      "records": [
+        {
+          "ordinal": 17505,
+          "slot": "dc126c27",
+          "slot_label": "Exterior Roof Accessory Base"
+        },
+        {
+          "ordinal": 17686,
+          "slot": "b9c3d96f",
+          "slot_label": "Exterior Skidplates"
+        }
+      ]
+    },
+    {
+      "part": "76994d34",
+      "records": [
+        {
+          "ordinal": 17506,
+          "slot": "dc126c27",
+          "slot_label": "Exterior Roof Accessory Base"
+        },
+        {
+          "ordinal": 17687,
+          "slot": "b9c3d96f",
+          "slot_label": "Exterior Skidplates"
+        }
+      ]
+    }
+  ]
+}

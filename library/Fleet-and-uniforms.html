@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fleet &amp; uniforms · Florinida FR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1721;color:#f2f5f7;font:15px/1.5 system-ui;color-scheme:dark}main{max-width:1340px;margin:auto;padding:2rem 4%}a,code{color:#7fdec7}a{margin-right:1em}h1,h2,h3{margin:.3em 0}h1{font-size:clamp(26px,4vw,40px)}p,small{color:#b4c7d4}input,button,select{background:#152939;border:1px solid #355369;border-radius:7px;padding:10px 14px;font:inherit;color:inherit}button,select,summary{cursor:pointer}button:hover,button[aria-pressed=true]{background:#18535b;border-color:#5ed6c0}input{width:100%;margin:8px 0}nav{display:flex;flex-wrap:wrap;gap:8px}#grid{display:grid;grid-template-columns:minmax(220px,26%) minmax(0,1fr);gap:1.4rem;margin:1rem 0}#list{max-height:72vh;overflow:auto}#list button{display:block;width:100%;text-align:left;margin-bottom:6px}small{display:block}article{min-width:0;overflow-wrap:anywhere}section,details{padding:12px 15px;background:#122330;margin:7px 0;border-radius:8px}section{border-left:3px solid #5fc9b0}details details{background:#182e3f}summary{font-weight:600}code{font-size:.9em}td,th{padding:.45em;text-align:left;vertical-align:top;border-bottom:1px solid #294457}table{width:100%;border-collapse:collapse;font-size:14px}i{display:inline-block;width:20px;height:20px;border-radius:5px;vertical-align:middle;border:1px solid #83929d;margin:2px}label{display:block;margin:10px 0}select{max-width:100%}.tag{color:#ffc276}.hint{border-left:3px solid #ffc276;padding-left:.8rem}footer{font-size:14px;padding:1rem 0;border-top:1px solid #375165}@media(max-width:760px){#grid{grid-template-columns:1fr}#list{max-height:22vh}table{font-size:12px}td,th{padding:4px}section,details{padding:9px}}
+</style>
+<main><a href="Library.html">← Research library</a> <span>Florinida FR / Series X 1.0.2.1</span>
+<h1>Fleet &amp; uniforms</h1><p id="intro"></p>
+<nav><button id="service">Emergency &amp; utility</button><button id="fleet">All vehicles</button><button id="duty">Uniforms &amp; accessories</button></nav>
+<input id="filter" type="search" aria-label="Search records" placeholder="Find a model, role, part, outfit or ID">
+<nav id="shortcuts"></nav><small id="count" role="status"></small>
+<div id="grid"><aside id="list"></aside><article id="card"></article></div>
+<footer><a href="Vehicle-options.csv">Vehicle options</a><a href="Livery-options.csv">Livery records</a><a href="Uniform-items.csv">Uniform items</a><a href="Service-notes.md">Sources &amp; limits</a></footer></main>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>15.4% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.0% Kerosene</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Service-data.js"></script><script>
+const $=k=>document.getElementById(k),{summary:s,duty,fleet}=serviceData;
+const add=(p,t,v='',cl='')=>{let x=document.createElement(t);x.textContent=v;x.className=cl;p.append(x);return x};
+const button=(p,t,f)=>{let b=add(p,'button',t);b.onclick=f;return b};
+function details(p,t){let d=add(p,'details');add(d,'summary',t);return d}
+function table(p,head,rows){let t=add(p,'table'),h=add(t,'tr');for(let v of head)add(h,'th',v);for(let a of rows){let r=add(t,'tr');for(let v of a)add(r,'td',v??'—')}}
+function color(p,hex){if(!/^#[a-f0-9]{6}$/i.test(hex))return;let i=add(p,'i');i.style.background=hex;i.title=hex}
+function select(p,text,values,run){const l=add(p,'label',text+' '),s=add(l,'select');for(let [k,v] of values)add(s,'option',v).value=k;s.onchange=()=>run(s.value);s.value=values[0][0];return s}
+const name=v=>v.label||[v.make,v.display].filter(Boolean).join(' ');
+const keys=new Map([...duty,...fleet].map(v=>[v,JSON.stringify(v).toLowerCase()]));
+let mode='service',active='57a536c6';
+const go=(m,id)=>{mode=m;active=id;$('filter').value='';show()};
+function vehicle(p,v){
+ add(p,'h2',name(v));add(p,'code',v.id+' · '+(v.asset||'No direct chassis ID linked'));
+ add(p,'p',[v.role,...v.tags.filter(t=>!v.role.toLowerCase().includes(t))].join(' / ')+' · '+v.configs.length+' configurations · '+v.brands.length+' livery groups');
+ if(['e1b7c320','9d45fc69'].includes(v.id)){
+ add(p,'p','Compare police configuration 2 with the base Montagne. They share marking options. Factory preset 38332f67 includes 95751f71 and roof bar b7ec0dd7. FR base b6213fb3 lacks both.','hint');
+ button(p,'Compare other Montagne',()=>go('fleet',v.id==='9d45fc69'?'e1b7c320':'9d45fc69'))}
+ const opt=v.parts,marks=opt.filter(t=>t.slot==='805d8f10'),bar=opt.filter(t=>t.slot==='3b15e7e2');
+ const fmt=t=>[t.desc,t.part].filter(Boolean).join(' · ');
+ if(v.configs.length){
+ let d=add(p,'section'),view;
+ const variant=c=>'#'+c.i+' · '+c.colour+(c.parts.includes('b7ec0dd7')?' · patrol bar':'')+' · '+c.presets.join(', ');
+ let first=v.configs.find(c=>c.parts.includes('b7ec0dd7')&&marks.some(m=>m.desc&&c.parts.includes(m.part)))||v.configs[0];
+ const cfg=select(d,'Factory configuration',v.configs.map(c=>[c.i,variant(c)]),k=>{
+ view.replaceChildren();let c=v.configs[+k];color(view,c.colour);add(view,'code',c.colour+' · parts key '+c.partsKey);
+ add(view,'div','Livery slot · '+(marks.filter(t=>t.cfg.includes(c.i)).map(fmt).join(', ')||'unresolved'));
+ add(view,'div','Roof equipment · '+(bar.filter(t=>t.cfg.includes(c.i)).map(fmt).join(', ')||'none identified'));
+ let q=details(view,c.parts.length+' factory item IDs · '+c.lights.length+' light pattern IDs');
+ add(q,'code',c.parts.join(' '));add(q,'p','Light patterns');add(q,'code',c.lights.join(' '));
+ });view=add(d,'div');cfg.value=first.i;cfg.onchange()
+ }
+ add(p,'small','Stored colors are approximate. Factory references use zero-based configuration numbers. Engine acceptance and workshop availability need a live check.');
+ if(marks.length){const d=details(p,'Livery slot · '+marks.length+' items');d.open=true;
+ table(d,['Marking / part','Factory #','Evidence'],marks.map(t=>[fmt(t),t.cfg.join(', ')||'—',t.via.join(' / ')]))}
+ if(v.brands.length){let d=details(p,'Decals & variants · '+v.brands.length+' groups');
+ add(d,'small','Required and blocked tags apply to this group. Stickers may be badges or wear overlays. A group can contain several options.');
+ for(let b of v.brands){let a=details(d,b.brand+' · '+b.choices.length+' options'+(b.required.length?' · '+b.required.join(', '):''));
+ add(a,'small','Required '+(b.required.join(', ')||'—')+' / Blocked '+(b.blocked.join(', ')||'—'));
+ for(let c of b.choices){add(a,'p','Part '+c.part+' · slot '+c.slot+' · option index '+c.option+' · weight '+(c.probability??'unknown'));table(a,['Sticker','Texture','Layer'],c.stickers.map(r=>r.slice(0,3)))}}}
+ let options=opt.filter(t=>t.slot!=='805d8f10');
+ if(options.length){let d=details(p,'Equipment & cosmetic options · '+options.length);table(d,['Slot','Item','Factory #','Evidence'],options.sort((a,b)=>(a.label||'~').localeCompare(b.label||'~')).map(t=>[[t.label,t.slot].filter(Boolean).join(' '),fmt(t),t.cfg.join(', ')||'—',t.via.join(' / ')]))}
+ if(v.colors.length){let d=details(p,'Stored paint colors · '+v.colors.length);for(let c of v.colors)color(d,c)}
+}
+function uniform(p,v){
+ add(p,'h2',v.label);add(p,'code',v.name+' · '+v.id+' · '+v.asset);
+ add(p,'p','Fit '+v.fit+' · '+v.outfits.filter(o=>o.listed).length+' listed outfits · '+v.parts.length+' clothing and accessory records');
+ let view;const pick=select(p,'Outfit',[['all','Every item in this kit'],...v.outfits.map((o,i)=>[i,'#'+i+' · '+o.id+' · '+(o.listed?'listed':'variation')+' · '+(o.label||'')])],k=>{
+ view.replaceChildren();
+ if(k==='all')add(view,'small','Select a listed outfit for its SixNG preview code.');
+ else if(v.outfits[+k].listed)add(view,'small','View animation.cmd · Uniform input '+v.id+'#'+k+' · Body shape '+v.outfits[+k].body_shape);
+ else add(view,'small','Extra variation · No direct SixNG outfit selection');
+ for(let category of ['clothing','accessory']){
+ const list=v.parts.filter(a=>a.kind===category).map(a=>({...a,variants:a.variants.filter(t=>k==='all'||t.outfits.includes(+k))})).filter(a=>a.variants.length);
+ add(view,'h3',(category==='clothing'?'Clothes':'Accessories')+' · '+list.length);
+ for(let a of list){let d=details(view,a.slot+' · '+a.drawable.split('_')[0]+' · '+a.variants.length);d.open=k!=='all';add(d,'code',a.drawable);
+ for(let t of a.variants){let r=add(d,'section');add(r,'div',[t.colour_tag,t.item,t.guid].filter(Boolean).join(' · '));for(let rgb of t.preset_colours||[])color(r,'#'+rgb.map(x=>x.toString(16).padStart(2,'0')).join(''));add(r,'small','Outfits '+(t.outfits.map(i=>'#'+i+' '+v.outfits[i].id).join(' / ')||'unassigned'));if(t.tint)add(r,'small','Tint '+(t.tint.spec||t.tint.palette||'unknown'));if(t.tex_remap) add(r,'code',t.tex_remap.map(x=>x.join(' → ')).join(' / '))}}
+ }
+ });view=add(p,'div');pick.onchange();add(p,'small','Each combination comes from this kit. A matching slot name alone cannot establish that an item fits a different body.');
+}
+function show(){
+ for(let id of ['fleet','duty','service'])$(id).setAttribute('aria-pressed',String(id===mode));
+ const q=$('filter').value.trim().toLowerCase().replace(/0x(?=[0-9a-f]{8})/g,'').split(/\s+/).filter(Boolean);
+ const a=(mode==='duty'?duty:fleet).filter(v=>(mode!=='service'||v.role!=='Other')&&q.every(t=>keys.get(v).includes(t))).sort((a,b)=>name(a).localeCompare(name(b)));
+ const picked=a.find(v=>v.id===active)||a[0];$('list').replaceChildren();$('card').replaceChildren();$('count').textContent=a.length+' matches';
+ for(let v of a){let b=button($('list'),name(v),()=>{active=v.id;show()});add(b,'small',(v.role||v.fit)+' · '+v.id);b.setAttribute('aria-pressed',String(v===picked))}
+ if(!picked){add($('card'),'p','No matches. Try a shorter term or switch to All vehicles.');return}
+ (mode==='duty'?uniform:vehicle)($('card'),picked)
+}
+$('intro').textContent=s.models+' vehicle records · '+s.configurations.toLocaleString()+' configurations · '+s.crew+' outfit kits · '+s.variants+' clothing and accessory variants. Utility candidates include civilian work vehicles.';
+for(let id of ['service','fleet','duty'])$(id).onclick=()=>go(id,id==='duty'?'04db886a':'57a536c6');
+for(let [t,id] of [['Lowline','57a536c6'],['Police Montagne','9d45fc69'],['Ambulance','45d56ada'],['Pumper','65bca221'],['Tow','b12314e0'],['Patrol uniform','04db886a'],['EMT','5488e259']])button($('shortcuts'),t,()=>go(duty.some(d=>d.id===id)?'duty':'service',id));
+$('filter').oninput=show;show()
+</script></html>

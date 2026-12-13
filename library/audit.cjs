@@ -1,0 +1,78 @@
+process.chdir(require('node:path').resolve(__dirname,'../Lab/bench'));process.env.FRLIB=__dirname;
+const fs=require("fs"),{DatabaseSync}=require("node:sqlite"),db=new DatabaseSync(process.env.FRLIB+'/events.sqlite',{readOnly:true}),loadFile=p=>fs.readFileSync(p,"utf8").replace(/^\ufeff/,"").trim(),json=p=>JSON.parse(loadFile(p)),rows=p=>loadFile(p).split(/\r?\n/).map(s=>JSON.parse(s)),out=console.log;
+const assert=require('node:assert/strict');
+
+process.chdir(__dirname);
+require('./verify-services.cjs');
+require('./viewer.cjs').test();
+const preview=process.argv.includes('--preview');
+const fileDB=new DatabaseSync('Resources.sqlite',{readOnly:true});
+const scalar=(sql,d=db)=>Object.values(d.prepare(sql).get())[0],n=table=>scalar('select count(*) from '+table);
+const num=x=>x.toLocaleString('en-US');
+const write=(file,body)=>{fs.writeFileSync(file+'.pending',body);fs.renameSync(file+'.pending',file)};
+for(let d of [fileDB,db])assert.equal(scalar('pragma integrity_check',d),'ok');
+for(let [table,count] of Object.entries({programs:746,natives:6829,procedures:572590,procedure_frames:572590,routine_calls:1310990,module_links:274782,layouts:2275,scenes:516183,ambient_points:478746,dictionaries:52928,motion_graphs:443,archives:22,layout_sites:219189}))assert.equal(n(table),count,table);
+assert.equal(scalar('select count(*) from files',fileDB),1255039);
+assert.equal(scalar('select count(*) from checked',fileDB),22);
+assert.equal(scalar("select count(*) from files where kind='zscript'",fileDB),746);
+assert.equal(n('scenes s left join scene_paths p using(source) where p.source is null'),0);
+assert.equal(n('programs where not json_extract(metadata,\'$.decoded_to_end\')'),0);
+assert.equal(n('routine_calls c left join natives n using(rva) where n.rva is null'),0);
+assert.equal(n('procedure_frames f left join procedures p using(program,routine) where p.routine is null'),0);
+assert.equal(n('direct_calls c left join procedures p on p.program=c.callee_program and p.routine=c.callee where p.routine is null'),0);
+assert.equal(n('layout_refs where layout not in (select id from layouts)'),0);
+assert.equal(n('clip_inventory where seconds<0 or variant<1'),0);
+const reviewed=json('Clip-review.json'),known=n('(select distinct source from clip_inventory)'),missing=db.prepare("select source,name from dictionaries where source not in (select source from clip_inventory) order by name").all();
+assert.equal(known+missing.length,52928);
+const pending=missing.filter(d=>!Object.hasOwn(reviewed,d.source)),issues=Object.keys(reviewed).length;
+assert.equal(missing.length,pending.length+issues);
+const rawIDs=require('./clip-exceptions.cjs')(missing,reviewed,write);
+const last=json('Progress.json').at(-1);
+assert.equal(last.metrics.sampled,known);
+assert.equal(last.metrics.searches,n('catalog'));
+assert.equal(last.snapshot.clip_inventory,n('clip_inventory'));
+assert(fs.readFileSync('Library.html','utf8').includes(last.when));
+assert(fs.readFileSync('Progress.md','utf8').includes(last.when));
+const files=['Library.html','Functions.html','Function-data.js','Native-reference.csv','Clip-index.html','Clip-data.js','Scenario-cross-check.csv','Findings.md','README.md','Progress.md'];
+for(let file of files)assert(fs.statSync(file).size>100);
+assert.equal(loadFile('Native-reference.csv').split(/\r?\n/).length,6830);
+const scriptRows=db.prepare("select p.id,coalesce(s.name,'') as name,t.routines,t.calls,coalesce(d.n,0) as natives,coalesce(l.qty,0) as layouts,p.source from programs p join routine_totals t on t.program=p.id left join program_names s on s.id=p.id left join (select program,count(distinct rva) as n from routine_calls group by program)d on d.program=p.id left join (select program,count(distinct layout) as qty from layout_refs group by program)l on l.program=p.id order by p.id").all();
+assert.equal(scriptRows.length,746);assert.equal(scriptRows.reduce((s,r)=>s+r.calls,0),1310990);
+const lrows=db.prepare("select l.id,l.source,l.metadata,coalesce(r.scripts,'') as scripts from layouts l left join (select layout,group_concat(distinct program) as scripts from layout_refs group by layout) r on r.layout=l.id order by l.id").all();
+assert.equal(lrows.length,2275);
+const scenarios=['layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres'];
+for(let row of lrows){
+ const m=JSON.parse(row.metadata);scenarios.push([row.id,row.source,row.scripts.replaceAll(',',' '),...['stage_hashes','peds','vehicles','objects','waypoints','volumes','spheres'].map(k=>m[k].length)].join(','));
+}
+write('Programs.csv',['id,name,routines,direct_native_sites,distinct_natives,layout_ids,source',...scriptRows.map(r=>Object.values(r).join(','))].join('\r\n')+'\r\n');
+write('Layouts.csv',scenarios.join('\r\n')+'\r\n');
+const progress=['# Florinida FR · Series X 1.0.2.1 research inventory','',preview||pending.length?'Interim audit. Scanning is incomplete. See Progress.md for the current batch.':'Offline inventory and consistency checks complete. Runtime behavior still needs testing.','',last.when+' · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)','',
+'| Coverage | Indexed | Unresolved or qualified |','| --- | ---: | --- |',
+'| Files in 22 archives | 1,255,039 | 643,935 entries named by the offline vocabulary. Search Resources.sqlite for the rest by ID. |',
+'| [Programs](Programs.csv) | 746 | '+(746-n('program_names'))+' unnamed. All decoded to end. |',
+'| Procedures | 572,590 | '+n('procedure_frames where inputs is null')+' without a readable frame declaration. |',
+'| [Native functions](Native-reference.csv) | 6,829 | '+num(n("natives where confidence='unnamed'"))+' unnamed. Other labels include provisional identifications. 29 lack a direct call. |',
+'| Native call sites | 1,310,990 | Recorded slot counts and references. Static order does not prove execution. |',
+'| [Layouts](Layouts.csv) | 2,275 | '+lrows.filter(r=>!r.scripts).length+' without a direct script ID reference. |',
+'| Scenes | 516,183 | 48,082 two-person entries. The role of each person needs context. |',
+'| Ambient points | 478,746 | Location and scenario IDs. Some positions are relative. |',
+'| Motion graphs | 443 | 18,934 nodes. |',
+'| [Fleet](Fleet-and-uniforms.html) | 373 models, 3,879 factory configurations | 81 service or utility candidates. Equipment and livery records require compatibility checks. |',
+'| [Uniforms](Service-notes.md) | 22 kits, 493 outfit records | 429 kit-specific item variants. Includes additional outfit variations. |',
+'| Animation dictionaries | '+num(known)+' with verified detail | '+num(pending.length)+' pending, '+num(issues)+' excluded after validation. |',
+'| [Unverified clip IDs](Unverified-clip-IDs.csv) | '+num(rawIDs)+' records | Separate from timing and preview results because the source failed validation. |',
+'| Clip occurrences | '+num(n('clip_inventory'))+' | '+num(n('clip_inventory where variant>1'))+' repeat a clip ID within a dictionary. |','',
+...(fs.existsSync('ViceHook-import.json')?['| [ViceHook reference](ViceHook.html) | '+num(n('upstream_sources'))+' source files | Commit-pinned upstream research, SDK and catalogs; runtime claims not repeated locally. |']:[]),
+...(fs.existsSync('Menu-import.json')?['| [Menu catalogs](Menu-catalogs.html) | '+num(n('menu_entries'))+' records | Kerosene scenario animations, spawners and other catalogs plus ViceMenu hierarchy and appearance labels. Menu candidates are not runtime confirmations. |']:[]),
+...(fs.existsSync('Global-parts-report.json')?['| [Global vehicle part metadata](Global-parts-notes.md) | '+num(n('global_vehicle_parts'))+' records | 115 performance part/slot pairs corroborated; duplicate IDs and three decal-slot discrepancies retained. Effects untested. |']:[]),
+...(fs.existsSync('Named-placements.json')?['| [Named placements](Named-placements.csv) | '+num(n('named_placements'))+' | Names match both identifiers; script/layout links remain candidates. |','']:[]),
+'The inventory describes the files available to these tools for this exact build. A hash is not a verified behavior. See Progress.md for the complete dataset list. No assets were bundled and no game session was started.','',
+'## Dictionary exceptions','',...(issues?missing.filter(d=>reviewed[d.source]).map(d=>'- '+d.name+' · '+d.source+' · '+reviewed[d.source].split(/\r?\n/)[0]):['No excluded dictionaries.'])];
+write('Inventory.md',progress.join('\r\n')+'\r\n');
+out('Audit',preview?'preview':'final',known,'with clip details,',issues,'excluded,',pending.length,'pending');
+db.close();fileDB.close();
+if(!preview)assert.equal(pending.length,0,'Incomplete scan, no shutdown');
+if(!preview){
+ const s=require('./overall.cjs').save(last,issues,fs.readFileSync('Library.html','utf8'),fs.readFileSync('Progress.md','utf8'),write,true);
+ out('Overall progress',s.percent+'%',s.checked,'processed,',s.flagged,'documented separately.');
+}

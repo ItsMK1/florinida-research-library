@@ -1,0 +1,35 @@
+{
+  "commit": "39a09cc695c916ca10831816a7c93716db08ffd2",
+  "sources": 92,
+  "sections": 110,
+  "records": [
+    {
+      "kind": "landmark",
+      "n": 149
+    },
+    {
+      "kind": "mission",
+      "n": 182
+    },
+    {
+      "kind": "model",
+      "n": 14863
+    },
+    {
+      "kind": "performance",
+      "n": 115
+    },
+    {
+      "kind": "sdk",
+      "n": 37
+    },
+    {
+      "kind": "weapon",
+      "n": 117
+    }
+  ],
+  "nativeLinks": 80,
+  "nativeDifferences": 0,
+  "independentlyMatchedNames": 1461,
+  "newNames": 1438
+}

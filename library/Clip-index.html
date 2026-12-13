@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animation clips · Florinida Research Library</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 system-ui;color:#e3edf2;background:#0c1822}body{margin:3rem auto;padding:0 5%;max-width:72rem}a,code{color:#83ddcb}h1{line-height:1.2;margin:.6em 0 .2em}p{color:#b7cad8}input,button{padding:.75rem 1rem;border-radius:.5rem;border:1px solid #37546a;background:#172c3c;font:inherit;color:white}button{cursor:pointer;margin:.45rem .3rem .3rem 0}input{box-sizing:border-box;width:100%;margin-top:.4rem}button:disabled{opacity:.45;cursor:auto}table{width:100%;text-align:left;border-collapse:collapse;font-size:.95rem}td,th{padding:.7rem;border-bottom:1px solid #253b4c;overflow-wrap:anywhere}td:last-child,th:last-child{text-align:right;white-space:nowrap}td:first-child{width:58%}code{display:block;font-size:.85rem}
+</style>
+<a href="Library.html">← Research library</a>
+<h1>Animation clips</h1>
+<p><a href="Menu-catalogs.html">Browse menu scenario animations</a> · <a href="Menu-notes.md">Scenario IDs and clip IDs are different</a></p>
+<p>Choose <strong>Copy clip</strong> to copy its dictionary/clip reference. Previewing requires your own game installation and SixNG; the viewer executable and game files are not bundled. Some clips require a different rig or scene. Repeated names share a viewer reference.</p>
+<p>Series X 1.0.2.1 · Local metadata only. A clip name can occur in several dictionaries. Use both IDs when comparing scripts.</p>
+<label>Search names and IDs<input type="search" placeholder="Try handcuffed walk or 8ec49363" id="q"></label>
+<button id="escort">Cuffed movement</button><button id="carry">Injured carry</button><button id="bag">Bag on ground</button><button id="clear">Clear</button>
+<p role="status" id="status">Loading the local index…</p>
+<button id="prev">Previous</button><button id="next">Next</button>
+<table><thead><tr><th>Dictionary</th><th>Clip</th><th>Seconds</th><th>SixNG</th></tr></thead><tbody id="results"></tbody></table>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>15.4% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.0% Kerosene</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Clip-data.js"></script>
+<script>
+const el=k=>document.getElementById(k),fmt=n=>n.toLocaleString('en-US'),size=60;
+let start=0;
+function render(){
+ const words=el('q').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ let matches=0;
+ el('results').replaceChildren();
+ for(const [src,dict,id,clips] of indexRows){
+  const title=(src+' '+dict+' '+id).toLowerCase(),rest=words.filter(w=>!title.includes(w));
+  for(const [hash,clip,s,variant] of clips){
+   if(rest.length&&!rest.every(w=>(hash+' '+clip).toLowerCase().includes(w)))continue;
+   if(matches++<start||matches>start+size)continue;
+   const row=document.createElement('tr');
+   for(let [v,k] of [[dict,id+' · '+src],[clip,hash+(variant>1?' · occurrence '+variant:'')],[s.toFixed(3)]]){
+    const cell=document.createElement('td');cell.textContent=v;
+    if(k){const code=document.createElement('code');code.textContent=k;cell.append(code)}
+    row.append(cell)
+   }
+   const action=document.createElement('td'),button=document.createElement('button');
+   button.textContent='Copy clip';
+   button.onclick=async()=>{
+    const ref=dict+'/'+clip;
+    try{await navigator.clipboard.writeText(ref);button.textContent='Copied'}
+    catch{window.prompt('Copy the SixNG reference',ref)}
+   };
+   action.append(button);row.append(action);
+   el('results').append(row)
+  }
+ }
+ el('status').textContent=fmt(matches)+' matches · '+fmt(indexRows.length)+' dictionaries indexed'+(matches?' · Showing '+fmt(start+1)+'–'+fmt(Math.min(start+size,matches)):'');
+ el('prev').disabled=start===0;el('next').disabled=start+size>=matches
+}
+el('prev').onclick=()=>{start-=size;render()};el('next').onclick=()=>{start+=size;render()};
+el('q').oninput=()=>{start=0;render()};
+for(const [k,w] of Object.entries({escort:'male_generic@handcuffed',carry:'carry@injured',bag:'idle_ground_duffle',clear:''}))el(k).onclick=()=>{el('q').value=w;el('q').oninput()};
+render()
+</script></html>

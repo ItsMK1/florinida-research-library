@@ -1,0 +1,709 @@
+{
+  "repository": "ACDevkit/Kerosene",
+  "ref": "v0.11.0-alpha",
+  "commit": "e185d444912bb926d7f6a9d07d6467403c50535e",
+  "fetched_utc": "2026-12-13T16:01:34.0859946Z",
+  "files": [
+    {
+      "path": "LICENSE",
+      "blob": "47d4586b8f01e0d9df6e378bcbf61ce963c5cadb",
+      "sha256": "b02fe5bfe7a3d44c52223b68621d5455e01a3e0e5694893b59c42a4f1e9ecd18",
+      "bytes": 1155,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/LICENSE"
+    },
+    {
+      "path": "README.md",
+      "blob": "001f2ea8ae95fd1c94c6b3cdfbb73a9361847013",
+      "sha256": "bb89e8e22e0e37abb2705dcdb5967840e9df5e7abf0b40b599e45a33d3a0c29d",
+      "bytes": 13304,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/README.md"
+    },
+    {
+      "path": "data/locales/en-US.ini",
+      "blob": "05a76f1e2ea797cb8ae5e5784db0ff298b8a977b",
+      "sha256": "dbd73afda6019a3a0179cde49500f181dcbf88dd35c0c0bb197662d68b63e96f",
+      "bytes": 931754,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/data/locales/en-US.ini"
+    },
+    {
+      "path": "data/locations.txt",
+      "blob": "4077de7566fd5159c145eb57a7c49cf215ea91e3",
+      "sha256": "e522c91b1dcfad41f8a5bf358ed011f378d6dfc12cf9811d56bb9da9d7138eb0",
+      "bytes": 143638,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/data/locations.txt"
+    },
+    {
+      "path": "data/peds.txt",
+      "blob": "7d51c93014e8e4e42fd16f2c84b7f5115d82e5d8",
+      "sha256": "fab3f8a239f85ecabedecde959c9f17947e007e0f055cb8a9ba5e6395d11484d",
+      "bytes": 110561,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/data/peds.txt"
+    },
+    {
+      "path": "data/scenarios.txt",
+      "blob": "5a5a699adcabd10618087d90df5087db48a4cd26",
+      "sha256": "39515a2c3b1048191f356ba6e0fc1dec51168efe8694e368382eda0ef39e4ab3",
+      "bytes": 534,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/data/scenarios.txt"
+    },
+    {
+      "path": "data/vehicles.txt",
+      "blob": "173ff50abd9e059dde7196cfa73da5015d1f844c",
+      "sha256": "3f65fefe131bfa3a9ef4c50f95290405a0072e57630742afbd75688e07733d15",
+      "bytes": 11221,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/data/vehicles.txt"
+    },
+    {
+      "path": "data/weapons.txt",
+      "blob": "5ac904cee2014ef3a4b1e9cf5c10bc00aa4c95f2",
+      "sha256": "948706b455f635fcb5314b73e3a72bf998e55e6aa6ffa7210957f226a02f0259",
+      "bytes": 7456,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/data/weapons.txt"
+    },
+    {
+      "path": "release/THIRD-PARTY.txt",
+      "blob": "7450a5e223038fd87a8870a96fcc5986b1249e7f",
+      "sha256": "5c86a842e3a36245f9ce36f58d137034d561549f84f6d61e201edca006a35695",
+      "bytes": 12308,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/release/THIRD-PARTY.txt"
+    },
+    {
+      "path": "research/animals/NOTES.md",
+      "blob": "247c7bd438eeb1f27d9cd2bff9b4286fe1e4ec0c",
+      "sha256": "f2281a485ff1d4764d3d2c8d5adfafc0f43f9687b8ba98f6b92ccb3bbb50ae12",
+      "bytes": 3330,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/animals/NOTES.md"
+    },
+    {
+      "path": "research/camera/NOTES.md",
+      "blob": "22a58cb83c09cccac606876c54a79dea0e896176",
+      "sha256": "b1320b83717567d8eb5821f3e791a43dbb980ae90d44533555194d12a3d8e5bc",
+      "bytes": 3508,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/camera/NOTES.md"
+    },
+    {
+      "path": "research/cash/NOTES.md",
+      "blob": "31a314868c1074482ed1fe724a7a51a63b0f590c",
+      "sha256": "3dd4fd4f10666af62eba511250a84f64250d2e515e15c550cd3cc4fa9f6ea019",
+      "bytes": 12467,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/cash/NOTES.md"
+    },
+    {
+      "path": "research/criminal/NOTES.md",
+      "blob": "a61349fce834955c8ce4ed1f8f1e46a323a8f7bc",
+      "sha256": "e6e4bbf44af468542d8802089e55e0488440524527badb4fb624724bfc426a28",
+      "bytes": 5164,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/criminal/NOTES.md"
+    },
+    {
+      "path": "research/heat/NOTES.md",
+      "blob": "6b86647c45623c6114538a9a6c2785b20a1a5b1b",
+      "sha256": "b7850022b1cecd34f5b9cd9a2cab33a26a0696e88b88acfc887f139ca4f84121",
+      "bytes": 11991,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/heat/NOTES.md"
+    },
+    {
+      "path": "research/larp/NOTES.md",
+      "blob": "85d2dbacdb684d7d9d79a507aae3308acbbd1dc9",
+      "sha256": "070cf38a7fb191f135bbe1388cd1b6602916770be9c5cb0aef542b61aa32153b",
+      "bytes": 10928,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/larp/NOTES.md"
+    },
+    {
+      "path": "research/map/NOTES.md",
+      "blob": "827d232736dafadec22968d7b776dc631d9d7372",
+      "sha256": "25491c269e7e309d08881b3693892cf76324320e4045b56c632f685ac51ec0c7",
+      "bytes": 3198,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/map/NOTES.md"
+    },
+    {
+      "path": "research/oceandrive/NOTES.md",
+      "blob": "e4c85d892651227c3d3bb5cfae8c446c4d40bfaa",
+      "sha256": "5eec09ce418d9c7640323d408a149ee7c2f75acae87eba2170876ad91064d0c6",
+      "bytes": 1893,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/oceandrive/NOTES.md"
+    },
+    {
+      "path": "research/paint/NOTES.md",
+      "blob": "3fd45d1eccf9b2efacddead894843da70d8cb6a3",
+      "sha256": "6cfcd61a47b88951bba9851fb191fd01ef271c7ce623dbd1c3f476ccf3025534",
+      "bytes": 9509,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/paint/NOTES.md"
+    },
+    {
+      "path": "research/relationship/NOTES.md",
+      "blob": "1db040ef58a1bdcceb9131a67441641b13ba807e",
+      "sha256": "2b03d67e1be5ac49fcda97235f83584b2d6d17761f99f6220e629e5a6142fba3",
+      "bytes": 1143,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/relationship/NOTES.md"
+    },
+    {
+      "path": "research/relationships/NOTES.md",
+      "blob": "454cb116e374c22a52fb14bb82f0b5979b7c96f3",
+      "sha256": "91860e05c8b324e0a0259430a69991d0c62d8820228b24cff56aee578c8f955c",
+      "bytes": 3894,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/relationships/NOTES.md"
+    },
+    {
+      "path": "research/temperament/NOTES.md",
+      "blob": "8d5476643e781e4b993a056797720e74a85055a7",
+      "sha256": "43df9ed154c2f57d448605db83450b2e055bae7bc439100f876d51d644beb010",
+      "bytes": 3017,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/temperament/NOTES.md"
+    },
+    {
+      "path": "research/vehicles/NOTES.md",
+      "blob": "303a31dc3df8f88173329d6331a91add840430cf",
+      "sha256": "87ab835bb0cc91a7cefdace2b09f1289178621a823f9d799906545b404f17927",
+      "bytes": 21482,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/vehicles/NOTES.md"
+    },
+    {
+      "path": "research/visuals/NOTES.md",
+      "blob": "621ffdbb93f23411144ace37325fe93ae13d648a",
+      "sha256": "07a1feb3156c7aa7edf84daef33b45ad999f7870c99c98970dde1be7129d122a",
+      "bytes": 4310,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/visuals/NOTES.md"
+    },
+    {
+      "path": "research/wanted/NOTES.md",
+      "blob": "819e3a2ea58ac09ef5d38c91ea4ef067f6e9ab39",
+      "sha256": "b1c9a94d7ba379fcaf851f71078a7036d2f367bd7036669f0b268f86b88c5ee9",
+      "bytes": 2971,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/wanted/NOTES.md"
+    },
+    {
+      "path": "research/wardrobe/NOTES.md",
+      "blob": "8a7ea5e8decf8cd3a37da8d3322399fd5e4518d7",
+      "sha256": "33ad5d65a9be4421a13e7fed3d9467ee2f1d845427121e57c0f37c304f41a8c2",
+      "bytes": 31761,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/wardrobe/NOTES.md"
+    },
+    {
+      "path": "research/weapons/NOTES.md",
+      "blob": "a7666660648ec1ee74e679846be8bb142781f2e9",
+      "sha256": "20b78c76fa2c308b52c31c3262bb847adf50a7850489d834587459c1e8abf161",
+      "bytes": 6782,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/weapons/NOTES.md"
+    },
+    {
+      "path": "research/weather/NOTES.md",
+      "blob": "cad516c49761bbb457ddbb036fec3683d912f1b6",
+      "sha256": "ba542982bfd0ee2d750eb932fbe8ecddea9fa087ad39cef19f38df43f586a244",
+      "bytes": 6677,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/research/weather/NOTES.md"
+    },
+    {
+      "path": "sdk/vicehook/LICENSE",
+      "blob": "c93b0f2b7ac4713b6ab8910aa13c2e2cda384fa6",
+      "sha256": "9e8d8a269b27678d68d53ad7bc4289829d007ada86c7d6bd1e9b8234d0905013",
+      "bytes": 1193,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/sdk/vicehook/LICENSE"
+    },
+    {
+      "path": "sdk/vicehook/NOTICE.md",
+      "blob": "56c61e863cf9d8df4924b35132e6fd345b4eb872",
+      "sha256": "a5815198372ac36adeea0e5dbf32534482264b064567351b66c2068980b575f0",
+      "bytes": 1522,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/sdk/vicehook/NOTICE.md"
+    },
+    {
+      "path": "src/ENGINE.md",
+      "blob": "67653c3cdd022cfb7f7aaa36ea055c6099e2e6ad",
+      "sha256": "6eee35ab32c37d0f344cf5a6f48328be29227c3e6a302e9eab31d9b058bf6edb",
+      "bytes": 2907,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/ENGINE.md"
+    },
+    {
+      "path": "src/addons.cpp",
+      "blob": "12a8031422fc557efdb69467df4df23f2fbc432b",
+      "sha256": "828fa6de11fc174f759e45ace5ab4d62bf014303e105e0e0cf6df22d97e755b2",
+      "bytes": 60102,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/addons.cpp"
+    },
+    {
+      "path": "src/animals.cpp",
+      "blob": "d59304b7e210eb3dd5056ba736b1b8c07c267d4f",
+      "sha256": "91e8ee2edc5a7ff4ca1ff6960c6a11ef9d1a8fd353ea7b4e01879e51a3ec47ea",
+      "bytes": 24925,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/animals.cpp"
+    },
+    {
+      "path": "src/animations.cpp",
+      "blob": "cde7e53ae04a5d0b21407ea1e1c4aea081d9abf9",
+      "sha256": "b4ba1256703a6df91e41017a155746009ddaed630fb6dd2c0b853f4b95395bd4",
+      "bytes": 7033,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/animations.cpp"
+    },
+    {
+      "path": "src/animations_data.inc",
+      "blob": "f5edf2283c74d73b57f81795d63dbd4c62489dd2",
+      "sha256": "75195e8345bd108c853c75d7a06d4032814f17284f28b059ecd7c922ca475c0d",
+      "bytes": 84180,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/animations_data.inc"
+    },
+    {
+      "path": "src/asplayer.cpp",
+      "blob": "bc5d2e8ab0aef4ee6dbd1c54edd61a8cbd06b456",
+      "sha256": "2c2e6fdfc5bb6e5faaa3777881ffeb2bfcda9c74841c19bf3ac36c3598f40908",
+      "bytes": 13145,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/asplayer.cpp"
+    },
+    {
+      "path": "src/autodrive.cpp",
+      "blob": "53ead8f23f916d7c88bec0ebdf4b601dea88c674",
+      "sha256": "7f31034a0020e51e7a48e85d6cc8af34a96e2d80f5698adb046ed28227b81eca",
+      "bytes": 25391,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/autodrive.cpp"
+    },
+    {
+      "path": "src/bodyguards.cpp",
+      "blob": "c5c00f00396c9bd0bc3c46ce2f0e8e23c05a7e37",
+      "sha256": "e7fd61fae98c00d30d0533ffac9d4b83d4be5509ee7efba0545f526dd77cb40e",
+      "bytes": 48460,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/bodyguards.cpp"
+    },
+    {
+      "path": "src/bodyshape.cpp",
+      "blob": "106f4bb0f84aa64bbb3929efafd3e1be50cbf0e2",
+      "sha256": "a3699e318b42e99f0c708a504bad80eb330ba86e7eb2c2449953da5f23292bf1",
+      "bytes": 103812,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/bodyshape.cpp"
+    },
+    {
+      "path": "src/bookmarks.cpp",
+      "blob": "7a94560615eb58687e396f6cc5fb66d0a0eb4170",
+      "sha256": "54cc9518800f406a43941aa42eba36693e88cd535743682cb196c8f9abfc682a",
+      "bytes": 10919,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/bookmarks.cpp"
+    },
+    {
+      "path": "src/builds/b1794606036.h",
+      "blob": "50e66c0d0964261165e71c82af933ab0a2384492",
+      "sha256": "bb280f4211d92298b70316ae3ff816b3d40f35ec455cf2ec3cf8987d85bad7a1",
+      "bytes": 3260,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/builds/b1794606036.h"
+    },
+    {
+      "path": "src/builds/build_data.h",
+      "blob": "7423b910c30234df336d107719bda1479d36ec86",
+      "sha256": "0da30c79be8821ba0661f853ee418150d1579cc76d58c6b46b763c8ebd17d485",
+      "bytes": 1761,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/builds/build_data.h"
+    },
+    {
+      "path": "src/builds/builds.h",
+      "blob": "eeb3c6418da6cbad40565fc91428b6ae74bd97bc",
+      "sha256": "2842d5367cac21d47b5d28742a5423c29248552bc3923ced3a3d7cd5c410f09a",
+      "bytes": 793,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/builds/builds.h"
+    },
+    {
+      "path": "src/carry.cpp",
+      "blob": "534a9c2e027c658a264c19b68c9e1e1d9aa40e14",
+      "sha256": "61bd18f35036c37a7ef929b75c17e16f956de41b72cbb451787fa2529206ec36",
+      "bytes": 12327,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/carry.cpp"
+    },
+    {
+      "path": "src/core.h",
+      "blob": "3296d584c963a91a179d74c2b97e72896380a3f1",
+      "sha256": "c59a3fc394b06b173075fd437e359bdc9b47a5b223f67282e6ab8e4edb8328cc",
+      "bytes": 26338,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/core.h"
+    },
+    {
+      "path": "src/criminal.cpp",
+      "blob": "b56661d35195c1fc1825651fe079ed38af51f985",
+      "sha256": "2780c45b4f75cb6359e295645c546fab903add7caf946ed4758d4a7f2b3c6971",
+      "bytes": 10000,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/criminal.cpp"
+    },
+    {
+      "path": "src/engine.h",
+      "blob": "37419cb6abd1b40a35c1e53a488d2ceed9772e1f",
+      "sha256": "c679c666ac5ab2d72c16695e3be10801233abe1f912ea7e4008228de1ba1f454",
+      "bytes": 12071,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/engine.h"
+    },
+    {
+      "path": "src/engine_vicehook.cpp",
+      "blob": "8b9076e523215ffa51c488f9b1c5eaac13e20a7e",
+      "sha256": "f6f5b1ce6526ed94ccb1d5157608561f0a0268ea136ed4573489086d05ce2224",
+      "bytes": 15106,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/engine_vicehook.cpp"
+    },
+    {
+      "path": "src/firstperson.cpp",
+      "blob": "146a464c3faf0a00901c13fc1720fe843113fe5e",
+      "sha256": "b74061f4ba2ec9f0c0198c953163abc2b5ec4cf163b857448e6e73dfff6cd929",
+      "bytes": 19259,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/firstperson.cpp"
+    },
+    {
+      "path": "src/freecam.cpp",
+      "blob": "d377b173010baa1c4299b1f6d06bbb1a36ac737a",
+      "sha256": "bfb58c92414f0c11ab98cf788065a061f24e254a7ba906dd9401caae21d8575e",
+      "bytes": 12788,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/freecam.cpp"
+    },
+    {
+      "path": "src/fuel.cpp",
+      "blob": "fec4af2ddc2835c09dac40d01670c3961c377603",
+      "sha256": "db5ae4f4e616f0482224be150e6420e30ba44214488cbcb0e2a75dca510cf3f7",
+      "bytes": 3449,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/fuel.cpp"
+    },
+    {
+      "path": "src/game.cpp",
+      "blob": "f9adbaededfaf81abe6cd5be1861ebbebd7f49d3",
+      "sha256": "6154e6bf4c620f459179817b271e5877f2c06c500647eb3318bbf36e8303c980",
+      "bytes": 77792,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/game.cpp"
+    },
+    {
+      "path": "src/heat.cpp",
+      "blob": "ab2820875b66ee635a61ebb1c544fa9b7fc12bb7",
+      "sha256": "2765b8fae4adc00bc52c292860c2c281168fe37b90b46faa5695ec81cb34ed72",
+      "bytes": 15742,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/heat.cpp"
+    },
+    {
+      "path": "src/i18n.cpp",
+      "blob": "095402e285261cbadce15c0b4a97402c412fa7a7",
+      "sha256": "421513426df832f371afc2c468b52974f045fe8e735c94c74319d982cc9cbc42",
+      "bytes": 9512,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/i18n.cpp"
+    },
+    {
+      "path": "src/instance.cpp",
+      "blob": "936c36027ec8941923cbd72516caca384822290c",
+      "sha256": "69b49e76da0e239ec1c249754021406da1a380b4e3fb2fbbffb69106cc89d18c",
+      "bytes": 12499,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/instance.cpp"
+    },
+    {
+      "path": "src/jobs.cpp",
+      "blob": "b8be9f8d7c3cf5f76983ab53cc5d0c91fa554bd7",
+      "sha256": "a68ca2af022ac52236de34b820e36096c4a33545ffa603fa33091f11b067c45f",
+      "bytes": 1807,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/jobs.cpp"
+    },
+    {
+      "path": "src/kerosene.h",
+      "blob": "3b5cde2b0805f7104ac941ab791b5b0af79416f8",
+      "sha256": "da2aa05c744c3bc19db29493c12b031ea0d7e362ede43d9599b101598239a8e2",
+      "bytes": 51532,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/kerosene.h"
+    },
+    {
+      "path": "src/keybinds.cpp",
+      "blob": "9cb88e07d795edf627f84b5ab6d0c09bf2c87093",
+      "sha256": "637611e3c2d1d5d2425934dc3d4141fc1d8bcb53a1042f758417f9b8dcd9b930",
+      "bytes": 24257,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/keybinds.cpp"
+    },
+    {
+      "path": "src/lab.cpp",
+      "blob": "c4f027524e94d8f971d327f83b99412f208d3020",
+      "sha256": "037a446881b9d9dd0f0b895afbea44cb8fb54a2e9ebe11fc8ec1c9754cd348df",
+      "bytes": 83438,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/lab.cpp"
+    },
+    {
+      "path": "src/locations.cpp",
+      "blob": "8b3430802e394fd2bff2eca9ac3ff4814cc85fd0",
+      "sha256": "cd2c93e93a991b2edd286396ce1c6fbcad4ccfee1f9afc8d0459b89ce4987f97",
+      "bytes": 20457,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/locations.cpp"
+    },
+    {
+      "path": "src/looks.cpp",
+      "blob": "d59bce75ea96a41185ee98ec5acf77982ef845bd",
+      "sha256": "35ad1d55498c988f679628a2ff02ae64e747e5d91c3c7fc9194289ef23a7fda4",
+      "bytes": 28992,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/looks.cpp"
+    },
+    {
+      "path": "src/main.cpp",
+      "blob": "7d85b41f36c0cc23afbe37ccb0ea03287dc24ef3",
+      "sha256": "0f6219a94ebe64f9b284b9077af40ae11ae4f3c5fe53d59cbad383425b578281",
+      "bytes": 10386,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/main.cpp"
+    },
+    {
+      "path": "src/metaped.cpp",
+      "blob": "d85491936c4592893639098b9d980c3137e1f624",
+      "sha256": "5e07d06ba782b4cfaae6d5911dacda2b4c3f6e305263c6f8fc820d1f33fb1481",
+      "bytes": 47717,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/metaped.cpp"
+    },
+    {
+      "path": "src/models.cpp",
+      "blob": "04081f83d1f2075cc5029ade1ea196861a187298",
+      "sha256": "a3e453711f95f212caa79efa5d5dbd34bf5d793fec349fab3ad5d7dba9e423ae",
+      "bytes": 7254,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/models.cpp"
+    },
+    {
+      "path": "src/models_default.inc",
+      "blob": "f7e34f4620fb68df01ddea715ffa05d1a1a67168",
+      "sha256": "9800dfe77dff99b87d62594504aec2755f72c3f07e913334c6cece2bd4b0ccb6",
+      "bytes": 134736,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/models_default.inc"
+    },
+    {
+      "path": "src/noclip.cpp",
+      "blob": "4c335d34d5dde7415c2ba1c2989d3f735fc9da52",
+      "sha256": "0295afb03805c9d0b7a8e59a4a7f4b40210baa202350cb283aa968b45d50d93f",
+      "bytes": 10869,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/noclip.cpp"
+    },
+    {
+      "path": "src/nokey.cpp",
+      "blob": "4779c96b889506bc5768ab1939738e3fa722655c",
+      "sha256": "265f981527d26b69f09860b4fee83d45fa95ab2675d97c6b83ef07678cedd083",
+      "bytes": 3360,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/nokey.cpp"
+    },
+    {
+      "path": "src/npc.cpp",
+      "blob": "369099f17e1a160feb74b7a1e208240664942bff",
+      "sha256": "1fcd9ee4ac153e9b54688aadf8ce2efd1447c35a58900198960bff9fab66f920",
+      "bytes": 15466,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/npc.cpp"
+    },
+    {
+      "path": "src/pads.cpp",
+      "blob": "f8f45f545f40c7c9b23fcc08c02ed676c1fb4533",
+      "sha256": "6023515208c0eb8a1ea3739ffe3ff4ffb2a79c1102fc4e1203741df4c670d723",
+      "bytes": 106110,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/pads.cpp"
+    },
+    {
+      "path": "src/ped_bodies.inc",
+      "blob": "8e067539eba282bc3f9e40672594568f922378af",
+      "sha256": "9a3908ff03394dbe6ce5b72a1999e91f5802ca8faeea4ee80dbaa822acda6e77",
+      "bytes": 119033,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/ped_bodies.inc"
+    },
+    {
+      "path": "src/peds.cpp",
+      "blob": "a1d4382c5d7e3abecac23e5ef44fd7c9086ba087",
+      "sha256": "bf8c0c9e658064df6555adf55e269da78649b754006ada6d2425abf5e86cc6a1",
+      "bytes": 57406,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/peds.cpp"
+    },
+    {
+      "path": "src/player.cpp",
+      "blob": "7906169008257ee2dc627ff93b907624bf1572c0",
+      "sha256": "6812792a0257aaf441e556a2923a69c3ab862a3d440b98100c4efe7171255505",
+      "bytes": 62359,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/player.cpp"
+    },
+    {
+      "path": "src/relationship.cpp",
+      "blob": "04324b7da31e21be1591fca3cd10b88861fe05f1",
+      "sha256": "d94bbebdcf0457d7a6298fafef14d98f826bae72f9a3842e26bfe1ea15b86e81",
+      "bytes": 9475,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/relationship.cpp"
+    },
+    {
+      "path": "src/remember.cpp",
+      "blob": "45580b84f503958d8ac7ed8cfbebdc18d18d1b69",
+      "sha256": "6f67001ae6b9a9f5a927556f6405384cbeaa52ccd24b34ceff8e5ac2228ff915",
+      "bytes": 14796,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/remember.cpp"
+    },
+    {
+      "path": "src/selftest.cpp",
+      "blob": "8963c6520f5cbc2bffdb7cb0932795c7a23eef99",
+      "sha256": "08d4ded340fdeb7afccc876a7f6d6903071b7af5eac87e54a96bcf9ac74a9a13",
+      "bytes": 8835,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/selftest.cpp"
+    },
+    {
+      "path": "src/settings.cpp",
+      "blob": "e050d67784a768fa271b0a6d689935098d1f2247",
+      "sha256": "e947b9a8c0dfc1a74f83168608af51fe018ec2ad9d9d8781bac5a868db0fd658",
+      "bytes": 41750,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/settings.cpp"
+    },
+    {
+      "path": "src/siren.cpp",
+      "blob": "45909a0342cf9a28109f518a56bc18542d5f87bb",
+      "sha256": "007d483033e9b84c967ac9d39f2ae360c9ef1f1269ef3d61dd15208eb88ba715",
+      "bytes": 10863,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/siren.cpp"
+    },
+    {
+      "path": "src/spawn.cpp",
+      "blob": "86197bba5aa7af265c885616a578cf4392141fee",
+      "sha256": "ef4f718140e79310c3c8418c85ab6557d929769a687648ff838c94d9bd3265f7",
+      "bytes": 11783,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/spawn.cpp"
+    },
+    {
+      "path": "src/speedometer.cpp",
+      "blob": "a6cd94ddeb33c41ddf5f9e4c87c7bc111781c3bc",
+      "sha256": "7c22cab0ea8ad47b4700e6e5399a8b6a6edd741bde1a2285478d162ba9df34f4",
+      "bytes": 10532,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/speedometer.cpp"
+    },
+    {
+      "path": "src/teleport.cpp",
+      "blob": "7924b8552a86b3f720450072c6181f4b10342fb0",
+      "sha256": "075e81be079ea37e5f24c0a4476aced45e3d3ba078530fb45601fa6bfb15f115",
+      "bytes": 15307,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/teleport.cpp"
+    },
+    {
+      "path": "src/tracker_presets.inc",
+      "blob": "29e97fe20f9b1aee22a51066895cdafe373024f6",
+      "sha256": "329b12c6cb638125fffef3849ee98bf05650158a9a3d8d033266fb5f733f87e0",
+      "bytes": 57855,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/tracker_presets.inc"
+    },
+    {
+      "path": "src/trackers.cpp",
+      "blob": "b7012f3ceb45956ef6504e3cfe6d93f79551b6a4",
+      "sha256": "9538eee650d98c9e02ed2d2eae8ffb018b220ac6e46a0a08147e07719de2c041",
+      "bytes": 10947,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/trackers.cpp"
+    },
+    {
+      "path": "src/ui.cpp",
+      "blob": "332f02d143d00c8da00aa1f7f8f93f7248335494",
+      "sha256": "a686509c1acd909d32732113fb77b6a94498d8ee71fa8f2dcd2bb1341d43ddc0",
+      "bytes": 128932,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/ui.cpp"
+    },
+    {
+      "path": "src/updates.cpp",
+      "blob": "05dcf534faf1a1cd1bb38740511ffbf920d6e176",
+      "sha256": "daf4a55d7009938a62316bb6b570840085646a693f90111f42639288e799b10e",
+      "bytes": 13259,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/updates.cpp"
+    },
+    {
+      "path": "src/util.cpp",
+      "blob": "7b33a042ca31165d2fc3ba9a56bed754b3edfb8b",
+      "sha256": "28381b17bbadeb528871b10d2e4f41f304b23643915b1c8f40f11649e79da907",
+      "bytes": 15566,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/util.cpp"
+    },
+    {
+      "path": "src/vehcustom.cpp",
+      "blob": "4ed06d620fcc84220bce8678df01dbae56b6084a",
+      "sha256": "bd3a37ea24ef64cd6422daa2cd3f921918de1fb7e4031fc333856d4a0ff66bcc",
+      "bytes": 17101,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/vehcustom.cpp"
+    },
+    {
+      "path": "src/vehicles.cpp",
+      "blob": "ac0b3425b2d05af074523c973cc341c7069cfe25",
+      "sha256": "8681bca65087025be24d65ec842e936d165506040be92f475e341fc93ec24a42",
+      "bytes": 60729,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/vehicles.cpp"
+    },
+    {
+      "path": "src/vehmods.cpp",
+      "blob": "aad205038d7c41d015b19a3648ed78a9d5f090bb",
+      "sha256": "c326da35f2c3ae9e9c41ca99f71ecffe862407b3ba8807a8e723d181a7f1858b",
+      "bytes": 16581,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/vehmods.cpp"
+    },
+    {
+      "path": "src/vehpresets.cpp",
+      "blob": "a8203eddf55733fcd4f9b522f67d760f265d0a1a",
+      "sha256": "82c31b80ce43263f90829ba1b006ecd0a9ea0932c0f0d6c99a297313ddd00e2d",
+      "bytes": 10175,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/vehpresets.cpp"
+    },
+    {
+      "path": "src/version.h",
+      "blob": "9a15ce4f01b265ec1fb945172176fd90484fa8f8",
+      "sha256": "34d818d5c3d20077bb10422479b0454acdb87d72f36924020a98f6d13134e1ae",
+      "bytes": 660,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/version.h"
+    },
+    {
+      "path": "src/visuals.cpp",
+      "blob": "f86cffb9394cd2b45dac65029f08db0a62d69377",
+      "sha256": "380c2b705dd5de4d4cd3c97961a38337cdfa14cbb652bbbd38594a354dade33f",
+      "bytes": 75166,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/visuals.cpp"
+    },
+    {
+      "path": "src/wallet.cpp",
+      "blob": "ce8144c9cf2376a7fa1257cb9dc47cc131cecb93",
+      "sha256": "d9a92f8da5b1ddb9980d81d6221f9067396b21dff9c1308dbcb8ba436ff01f27",
+      "bytes": 28636,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/wallet.cpp"
+    },
+    {
+      "path": "src/wardrobe.cpp",
+      "blob": "8c1a8229589c71444752d985ff4895ad01eb6520",
+      "sha256": "79397068c98ef12d4288d3deab531acb1a3a328e7efda328ddc008c1e9f58593",
+      "bytes": 212995,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/wardrobe.cpp"
+    },
+    {
+      "path": "src/wardrobe_catalog.inc",
+      "blob": "8be1e8d5d9105c8d6a54ccc265d49954f21a7bf1",
+      "sha256": "9472802dd590fa5a4afc4bb0fb522d09bd412a2e0142cecffdeb7c563ea1b779",
+      "bytes": 473127,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/wardrobe_catalog.inc"
+    },
+    {
+      "path": "src/weapons.cpp",
+      "blob": "1e38299f46df59f6373205b5ee5a1dda6b20d5fd",
+      "sha256": "8771a9497ba4afe5fe0e53bcad9e0b6839337bc34e303e2d64910e8eada28208",
+      "bytes": 40225,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/weapons.cpp"
+    },
+    {
+      "path": "src/weapons_default.inc",
+      "blob": "301871a8e5ecf6a4b9254bef776468a7d33de1d5",
+      "sha256": "ad75ccbb2dd26b1ca3b046871a97e9e6a5c8d1e84b0dbbb80845b1a03e6f8a9a",
+      "bytes": 10625,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/weapons_default.inc"
+    },
+    {
+      "path": "src/wearlook.cpp",
+      "blob": "9064875af85f3416e7bb0a96c9c8dac7b1f3cdcb",
+      "sha256": "eb029ab3debbefd9f5977657d7b6f7f247cfd472e974fdcb324c425d7fa0d308",
+      "bytes": 50615,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/wearlook.cpp"
+    },
+    {
+      "path": "src/weather.cpp",
+      "blob": "5ae3cf6daf3d4621fc5ad5aa7b58819801173fe4",
+      "sha256": "1df6694885685aefa63936a540840f0d071b62fa62aec281791753bb56ae054b",
+      "bytes": 22530,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/weather.cpp"
+    },
+    {
+      "path": "src/weather_types.inc",
+      "blob": "3db0b9a54c56e0c2a8aeafbb71e0de697abf53ac",
+      "sha256": "507bee4d0067346bdab5aa18634bebf207c3de622a8e672bc1615b9e3f06c270",
+      "bytes": 7745,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/weather_types.inc"
+    },
+    {
+      "path": "src/world.cpp",
+      "blob": "1066d9063c5523b18e9e4503e44c62c0d2a1acb4",
+      "sha256": "0fc9d059425c53199715888831bd90f85b11e0ff71881e4ed83aa36365392421",
+      "bytes": 26089,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/src/world.cpp"
+    },
+    {
+      "path": "tools/animal_models.txt",
+      "blob": "ddfcdae7273b7b154d1167c5a0fd08578f11ee28",
+      "sha256": "a12f92872d66c14c8c88b4bf06be16116464de008e96629c8e7b7e72e7021a39",
+      "bytes": 7950,
+      "url": "https://github.com/ACDevkit/Kerosene/blob/e185d444912bb926d7f6a9d07d6467403c50535e/tools/animal_models.txt"
+    }
+  ],
+  "scope": "Source catalogs, menu implementations, English labels, research and licences. No compiled plugin, artwork, personal settings or saved state."
+}

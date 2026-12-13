@@ -1,0 +1,8 @@
+library/*.sqlite
+*.zip
+*.sha256
+*.log
+*.lock
+*.pending
+Lab/
+release-assets/

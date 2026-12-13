@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Native functions · Florinida Research Library</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 system-ui;color:#e3edf2;background:#0c1822}body{margin:3rem auto;padding:0 5%;max-width:72rem}a,code{color:#83ddcb}h1{line-height:1.2;margin:.6em 0 .2em}p{color:#b7cad8}input,button{padding:.75rem 1rem;border-radius:.5rem;border:1px solid #37546a;background:#172c3c;font:inherit;color:white}button{cursor:pointer;margin:.45rem .3rem .3rem 0}input{box-sizing:border-box;width:100%;margin-top:.4rem}button:disabled{opacity:.45;cursor:auto}table{width:100%;text-align:left;border-collapse:collapse;font-size:.95rem}td,th{padding:.7rem;border-bottom:1px solid #253b4c;overflow-wrap:anywhere}td:last-child,th:last-child{text-align:right;white-space:nowrap}td:first-child{width:58%}code{display:block;font-size:.85rem}
+</style>
+<a href="Library.html">← Research library</a>
+<h1>Native functions</h1>
+<p>Series X 1.0.2.1 · 6,829 entries. Search a native, ID, script name or an FR topic. Use the search modes to separate exact evidence from nearby calls. Arguments and results are VM slots. An entity may use more than one slot.</p>
+<label for="q">Function or topic</label>
+<input type="search" id="q" placeholder="surrender, TASK_HANDS_UP, 865806ef0d154ce6">
+<button id="direct">Names and IDs</button>
+<button id="program">Called by script</button>
+<button id="near">Adjacent unnamed functions</button>
+<button id="reset">Reset</button>
+<div id="topics"></div>
+<p id="status" role="status"></p><button id="prev">Previous</button><button id="next">Next</button>
+<div id="results"></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>15.4% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.0% Kerosene</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Function-data.js"></script>
+<script>
+const $=k=>document.getElementById(k),size=20;
+let mode='direct',start=0;
+const add=(parent,tag,text)=>{let el=document.createElement(tag);el.textContent=text;parent.append(el);return el};
+const topics={surrender:'hands_up handcuff cuff_ped arrest_ped',escort:'follow_to_offset task_carriable attach_entity_to_entity detach_entity',pursuit:'vehicle_mission vehicle_chase driver_racing task_flee drive_task',pullover:'vehicle_park pull_over temp_action',robbery:'play_sound_from_entity play_sound_from_coord stop_sound release_sound_id robbery cash_register',tow:'tow_truck towtruck vehicle_tow',ems:'revive medic injured resuscitat',dispatch:'dispatch police_scanner'};
+const normalize=w=>w.toLowerCase().replace(/^0x/,'').replace(/[ _-]+/g,'');
+function render(){
+ const input=$('q').value.toLowerCase().trim(),aliases=Object.hasOwn(topics,input)&&mode!=='program'?topics[input].split(' '):[input];
+ const parts=aliases.map(a=>a.split(/\s+/).map(normalize));
+ const match=s=>{const t=normalize(s);return parts.some(words=>words.every(x=>t.includes(x)))};
+ const results=functionsByName.filter(f=>mode==='program'?f[11].some(r=>match(r[0]+' '+r[1])):mode==='near'?f[4]==='unnamed'&&f[10].some(r=>match(r[0])):match(f.slice(0,5).join(' ')));
+ $('status').textContent=results.length+' results · '+({program:'script references',near:'unnamed next to a named call in the same routine',direct:'native names, namespaces, confidence and IDs'})[mode]+(aliases.length>1?' · '+aliases.join(' / '):'')+(results.length?' · '+(start+1)+'–'+Math.min(results.length,start+size):'');
+ $('prev').disabled=!start;$('next').disabled=start+size>=results.length;
+ $('results').replaceChildren();
+ for(const [name,ns,hash,rva,confidence,args,params,returns,count,scripts,near,refs] of results.slice(start,start+size)){
+  const box=add($('results'),'section','');
+  box.style='overflow-wrap:anywhere;border-top:1px solid #37546a;padding:1rem 0';
+  add(box,'strong',name+' · '+ns);
+  add(box,'code',hash+' · RVA '+rva+' · '+confidence);
+  add(box,'div',args+' argument slots · '+(params||'no parameter labels')+' · result slots observed '+(returns||'unknown'));
+  add(box,'div',count+' direct calls in '+scripts+' scripts');
+  if(near.length)add(box,'p','Nearby calls in script order, with counts. These are clues only. '+near.map(([s,n])=>s+' ('+n+')').join(' / '));
+  if(refs.length){
+   const details=add(box,'details','');add(details,'summary','Show caller IDs, totals and first example per script');
+   const list=()=>{if(details.children.length>1)return;
+    for(let [p,label,n,r,s] of refs)add(details,'code',(label||'Unnamed')+' '+p+' · '+n+' calls · routine '+r+' · site '+s)};
+   details.ontoggle=list;
+  }
+ }
+}
+function show(m){mode=m;start=0;render()}
+$('q').oninput=()=>show(mode);
+for(const m of ['direct','program','near'])$(m).onclick=()=>show(m);
+for(const t of Object.keys(topics))add($('topics'),'button',t).onclick=()=>{$('q').value=t;show(t==='robbery'?'program':'direct')};
+$('prev').onclick=()=>{start-=size;render()};$('next').onclick=()=>{start+=size;render()};
+$('reset').onclick=()=>{$('q').value='';show('direct')};render()
+</script></html>

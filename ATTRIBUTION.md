@@ -1,0 +1,31 @@
+# Attribution and entry-count methodology
+
+Snapshot: December 13, 2026. Denominator: **245,412 searchable catalog entries** in events.sqlite.
+
+| Direct source category | Entries | Share |
+|---|---:|---:|
+| ViceHook/ViceMenu reference records | 31,004 | 12.6% |
+| ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 2.8% |
+| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **15.4%** |
+| Kerosene catalogs and reference records | 19,742 | **8.0%** |
+
+The combined Vice row is a subtotal, not additional records. Values are rounded independently. This measures this snapshot's search entry composition. It is not a percentage of authorship, original discoveries, source-code lines, bytes, input files or development effort.
+
+The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upstreammodel, upstreampart, upstreamplace, upstreammission and upstreamweapon, plus the ViceMenu rows in menu_entries. The NativeDB subtotal counts catalog kind native. Kerosene counts its rows in menu_entries. Each menu row generates one catalog entry. The JSON breakdown is in attribution.json. The portable verification script recomputes the counts from the database.
+
+Model names and menu membership records can reference the same model but are separate search entries. Locally checked calls, independently recomputed names and locally decoded game metadata are not counted as direct imports. They can still depend on upstream tools or terminology, so the remainder must not be described as entirely original work.
+
+## Authors and sources
+
+- **Ethan Aldrich / 0x000NULL and ViceHook contributors:** [ViceHook](https://github.com/0x000NULL/vicehook), pinned commit 39a09cc695c916ca10831816a7c93716db08ffd2; earlier native table v0.3.2. Original research, SDK references, ViceMenu model memberships, appearance options and generated catalogs. MIT notices are preserved.
+- **modpapi and ScriptHook VI NativeDB contributors:** [ScriptHook VI](https://github.com/modpapi/scripthook-vi), NativeDB supplied through ViceHook, **CC BY 4.0**. Attribution is not assigned solely to ViceHook. Original data notices and licence text are included.
+- **ACDevkit and the Kerosene contributors:** [Kerosene](https://github.com/ACDevkit/Kerosene), v0.11.0-alpha, commit e185d444912bb926d7f6a9d07d6467403c50535e. Scenario labels/groups, spawners, wardrobe, body metadata, controls, locations, weather, presets and research context. Its README credits and third-party notice are included in LICENSES.
+- **KLVS and Z-ROX:** acknowledged research and body-shape source lineage described in Kerosene's notices. Preserve this visible credit in documentation and credits interfaces. GPL-derived mappings retain GPL-3.0-or-later coverage.
+- **holdmysocks / SixNG and contributors; TheoBIET / OpenVI:** [SixNG](https://github.com/holdmysocks/SixNG), notably 0.38.1, for local decoding, model/animation inspection, motion-format documentation and the body-control naming lineage. GPL-3.0 licence text is included.
+- **DurtyFree and contributors:** [GTA VI data dumps](https://github.com/DurtyFree/gta-vi-data-dumps), credited by Kerosene for ped body metadata.
+- **GTADB.ORG and contributors:** copyright 2025–2026, [GTA VI Landmarks Data](https://map.gtadb.org), **CC BY 4.0**. Kerosene reformatted positions and added groups/regions; this library further converts them to searchable database/CSV records. Positions remain community estimates.
+- **ViceViewerVI / OpenVI-CE name-list contributors:** model-name lineage credited by Kerosene and retained here.
+- **RageTools OpenRage, Two-Play OpenRAGE and ViceRPF authors:** tools used for archive-name recovery, independent hash checks and format comparisons. Findings.md records the tested versions and observations. Their executables are not bundled.
+- Additional research contributors, including **letilav0/VISE**, **KillianG/gta6-mod-sdk**, **worldsmith/worldsmithh**, **Modmee**, **nvianin**, **dschmidt10**, **xuanwoa** and the contributors named upstream, retain their original attribution through the included Kerosene notices and source links.
+
+Changes made here: indexing and grouping, typed CSV/SQLite exports, offline search interfaces, normalized identifiers, explicit confidence/source labels, independent hash and metadata checks, and local relationship analysis. Copied labels are not presented as new discoveries. The public package omits the private lab, tools, game files and temporary outputs.

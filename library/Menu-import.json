@@ -1,0 +1,103 @@
+{
+  "keroseneCommit": "e185d444912bb926d7f6a9d07d6467403c50535e",
+  "viceMenuCommit": "39a09cc695c916ca10831816a7c93716db08ffd2",
+  "installedDataFilesMatched": [
+    "peds.txt",
+    "vehicles.txt",
+    "weapons.txt",
+    "locations.txt",
+    "scenarios.txt"
+  ],
+  "counts": [
+    {
+      "menu": "Kerosene",
+      "kind": "body",
+      "n": 2208
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "body-control",
+      "n": 36
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "bodyguard-preset",
+      "n": 8
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "control",
+      "n": 313
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "location",
+      "n": 1410
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "ped",
+      "n": 2535
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "research",
+      "n": 19
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "scenario",
+      "n": 1424
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "tracker-preset",
+      "n": 3285
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "vehicle",
+      "n": 352
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "wardrobe",
+      "n": 6311
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "wardrobe-extra",
+      "n": 1378
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "weapon",
+      "n": 289
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "weather",
+      "n": 166
+    },
+    {
+      "menu": "Kerosene",
+      "kind": "workflow",
+      "n": 8
+    },
+    {
+      "menu": "ViceMenu",
+      "kind": "appearance",
+      "n": 568
+    },
+    {
+      "menu": "ViceMenu",
+      "kind": "spawner",
+      "n": 14863
+    }
+  ],
+  "scenariosWithLocalFamily": 1011,
+  "spawnerRowsAlreadyInViceHook": 1379,
+  "independentlyMatchedNames": 822,
+  "newNames": 250,
+  "newNamesThisRun": 0
+}
