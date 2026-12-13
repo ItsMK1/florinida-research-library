@@ -2,7 +2,7 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-13 20:57:00 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-13 21:09:31 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
@@ -26,6 +26,7 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | [Global vehicle part metadata](Global-parts-notes.md) | 32,804 records | 115 performance part/slot pairs corroborated; duplicate IDs and three decal-slot discrepancies retained. Effects untested. |
 | [Local scenario definitions](Scenario-links.html) | 2,309 | 50 info/conditional resources; all 1,424 menu IDs corroborated. Conditions and playback untested. |
 | [Additional story clips](Scenario-story-clips.csv) | 256 clips in 255 dictionaries | Dictionary identifiers, clip-name hashes, durations and missing-window checks passed. |
+| [Ambient character/weapon sets](Ambient-modelsets.html) | 5,674 sets, 10,291 members | Exact model-set associations with 351,325 world-point records. Character direct asset fields are zero; other references and runtime selection remain unresolved. |
 | [Named placements](Named-placements.csv) | 37,790 | Names match both identifiers; script/layout links remain candidates. |
 
 The inventory describes the files available to these tools for this exact build. A hash is not a verified behavior. See Progress.md for the complete dataset list. No assets were bundled and no game session was started.

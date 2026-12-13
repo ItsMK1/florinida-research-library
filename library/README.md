@@ -1,5 +1,11 @@
 # Florinida FR research library
 
+## Ambient character and weapon sets
+
+[Ambient model sets](Ambient-modelsets.html) indexes 5,392 character sets and 282 weapon sets, containing 10,291 member records. [World usage](Ambient-set-world-usage.csv) groups exact model-set ID matches across 351,325 existing world points. [Evidence notes](Ambient-modelsets-notes.md) describe the source fields, preserved zero character asset fields and unresolved reference semantics. Exact matches do not prove runtime spawn selection or probabilities.
+
+Look up `node --no-warnings find.cjs ambientset e343854a` or `node --no-warnings find.cjs ambientmember prop_am_tool_hammer_01a`. Source resources, every member and field, byte order, symbolic hashes and world-point aggregates are checked by `verify-ambient-modelsets.cjs` and the full verifier.
+
 ## Local scenario and animation chains
 
 [Scenario links](Scenario-links.html) connects 2,309 locally decoded definitions to conditional records, clip sets and dictionary-scoped clip candidates. [Evidence notes](Scenario-links-notes.md) explain the 50 source resources, 20 record types and checks that corroborate every one of the 1,424 menu scenario IDs. The separate [story clip export](Scenario-story-clips.csv) adds 255 dictionary records and 256 verified clip timings from the story archive without rewriting the primary animation inventory.

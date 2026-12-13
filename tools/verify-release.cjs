@@ -22,6 +22,12 @@ if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='scenar
 }
 for(const name of fs.readdirSync(lib).filter(n=>n.endsWith('.html'))){const html=fs.readFileSync(path.join(lib,name),'utf8');for(const m of html.matchAll(/href="([^"]+)"/g)){const link=m[1];if(/^(https?:|#|mailto:)/.test(link))continue;assert(fs.existsSync(path.resolve(lib,link.split('#')[0])),name+': '+link)}for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(m[1]);assert(html.includes('KLVS and Z-ROX'),name+' visible credits')}
 const html=fs.readFileSync(path.join(lib,'Library.html'),'utf8'),ui={},element=()=>({children:[],value:'',replaceChildren(){this.children=[]},append(...x){this.children.push(...x)}});
+if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='ambient_model_sets'")){
+ assert.equal(count('SELECT count(*) FROM ambient_model_members m LEFT JOIN ambient_model_sets s ON s.source=m.source AND s.ordinal=m.set_ordinal WHERE s.id IS NULL OR s.id<>m.set_id OR s.kind<>m.kind'),0);
+ assert.equal(count('SELECT count(*) FROM ambient_model_sets s WHERE s.members<>(SELECT count(*) FROM ambient_model_members m WHERE m.source=s.source AND m.set_ordinal=s.ordinal)'),0);
+ assert.equal(count('SELECT sum(points) FROM ambient_set_usage'),count('SELECT count(*) FROM ambient_points p JOIN ambient_model_sets s ON s.id=p.model_set'));
+ assert.equal(count('SELECT count(*) FROM ambient_model_members m LEFT JOIN verified_names v ON v.hash=m.asset_u64_le WHERE m.asset_name IS NOT NULL AND (v.name IS NULL OR v.name<>m.asset_name)'),0);
+}
 new Function('document',html.split('<script>')[1].split('</script>')[0])({createElement:element,getElementById:id=>ui[id]??=element()});
 assert(ui.status.textContent.endsWith('of '+credit.denominator));for(const [kind,q,expected] of [['menuanimation','9bd450a8','Fishing'],['globalpart','13910c13','Engine'],['native','TASK_HANDS_UP','TASK_HANDS_UP']]){ui.kind.value=kind;ui.query.value=q;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(expected),kind)}
 ui.kind.value='';ui.query.value='__no_public_library_result__';ui.search.oninput();assert.equal(ui.results.children.length,0);

@@ -24,6 +24,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-13 21:09:31 | Added 5,674 ambient model sets, 10,291 members and exact world-point associations | 272,627 | +15,965 | 74 + no-match |
 | 2026-12-13 20:57:00 | Added scenario definitions, reference chains and verified story clips | 256,662 | 0 | 74 + no-match |
 | 2026-12-13 20:53:58 | Added 2,309 scenario definitions, 2,935 reference chains and 256 verified story clips from 255 dictionaries | 256,662 | +11,250 | 74 + no-match |
 | 2026-12-13 19:32:44 | Added 32,804 base part records, 115 corroborated performance references and 7,376 exact model links | 245,412 | +40,994 | 74 + no-match |
@@ -81,8 +82,12 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | ambient_chains | 3,404 |
 | ambient_clusters | 73,042 |
 | ambient_edges | 14,279 |
+| ambient_model_members | 10,291 |
+| ambient_model_sets | 5,674 |
+| ambient_model_sources | 2 |
 | ambient_points | 478,746 |
 | ambient_refs | 3,989 |
+| ambient_set_usage | 42,696 |
 | animation_refs | 418 |
 | archive_entries | 325,492 |
 | archives | 22 |

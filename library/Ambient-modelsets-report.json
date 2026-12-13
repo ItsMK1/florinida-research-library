@@ -1,0 +1,44 @@
+{
+  "build": "1.0.2.1",
+  "pe_timestamp": 1794606036,
+  "parsed_records_sha256": "270741c2aef5fdbd540aa3286ac8d1a4519723407905f65bf1a2a354edf4d144",
+  "sources": 2,
+  "sets": 5674,
+  "members": 10291,
+  "by_kind": [
+    {
+      "kind": "ped",
+      "sets": 5392,
+      "members": 9983
+    },
+    {
+      "kind": "weapon",
+      "sets": 282,
+      "members": 308
+    }
+  ],
+  "zero_asset_members": 9983,
+  "named_asset_members": 8,
+  "usage_rows": 42696,
+  "linked_world_points": 351325,
+  "linked_sets": 2998,
+  "usage_by_kind": [
+    {
+      "kind": "ped",
+      "points": 350693,
+      "sets": 2841
+    },
+    {
+      "kind": "weapon",
+      "points": 632,
+      "sets": 157
+    }
+  ],
+  "unmatched_nonnull_point_sets": 79585,
+  "limitations": [
+    "The 64-bit field is decoded little-endian, retaining the exact stored bytes. Zero is retained as zero.",
+    "CAD4FAD7 and selection fields retain their source field IDs; their semantics are not inferred from numerical coincidences.",
+    "A model_set equality links a world point to a resource record; it does not prove the runtime member or spawn probability.",
+    "Verified names are joined by exact full 64-bit identity. Unknown names remain unknown."
+  ]
+}

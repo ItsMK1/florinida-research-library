@@ -1,0 +1,25 @@
+{
+  "build": "1.0.2.1",
+  "pe_timestamp": 1794606036,
+  "tool": "ViceRPF 0.3.3",
+  "records": [
+    {
+      "path": "data.rpf/data/ai/ambientpedmodelsets.zmt",
+      "hash": "0fe1031a00a066f3",
+      "joaat": "4c5cbe7d",
+      "bytes": 1437272,
+      "raw_sha256": "ffc4d8d74af2a8867134cf840a579f247b3806395d259e3565e785baae4da082",
+      "xml": "0fe1031a00a066f3/data.rpf/0fe1031a00a066f3.zmt.xml",
+      "xml_sha256": "f0b86d6ad5b5d01464af9186b873a140120c9c9675914ff54b074504bf2029c9"
+    },
+    {
+      "path": "data.rpf/data/ai/ambientweaponmodelsets.zmt",
+      "hash": "450c596c524853d0",
+      "joaat": "3c24da57",
+      "bytes": 72368,
+      "raw_sha256": "96211838d796017093526ec24780f9bb6b420c890edeeed41878a57817ef0703",
+      "xml": "450c596c524853d0/data.rpf/450c596c524853d0.zmt.xml",
+      "xml_sha256": "1405b089e6ed9866efa6a1443712577fbce8ca5b2e575c771a30da235f9e588e"
+    }
+  ]
+}
