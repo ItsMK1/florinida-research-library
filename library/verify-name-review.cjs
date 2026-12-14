@@ -1,0 +1,76 @@
+// Portable checks use the release databases. Run directly in the working folder
+// to also compare each native instruction with the 746 saved SixNG listings.
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{DatabaseSync}=require('node:sqlite');
+const read=file=>fs.readFileSync(path.join(__dirname,file),'utf8');
+function joaat(s){
+ let h=0;
+ for(const ch of Buffer.from(s.toLowerCase())){h=Math.imul(h+ch,1025);h^=h>>>6}
+ h=Math.imul(h,9);h^=h>>>11;
+ return (Math.imul(h,32769)>>>0).toString(16).padStart(8,'0');
+}
+function verify(db,resources){
+ const q=s=>db.prepare(s).all(),report=JSON.parse(read('Name-review.json'));
+ const files=new Map(resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscript'").all().map(r=>[r.joaat,r.hash]));
+ const named=new Map(q("SELECT p.id,p.name,p.name64 FROM program_names p JOIN verified_names v ON v.kind='script' AND v.id=p.id AND v.hash=p.name64 AND v.name=p.name JOIN programs s ON s.id=p.id").map(r=>[r.id,r]));
+ assert.equal(named.size,542);
+ for(const r of named.values()){assert.equal(joaat(r.name),r.id);assert.equal(files.get(r.id),r.name64)}
+ const rows=read('Script-name-matches.csv').trim().split(/\r?\n/).slice(1);
+ assert.equal(rows.length,80);assert.equal(new Set(rows.map(s=>s.split(',')[0])).size,80);
+ for(const line of rows){const [id,name,key]=line.split(',');assert.equal(named.get(id).name,name);assert.equal(files.get(id),key)}
+ const programs=new Map(read('Programs.csv').trim().split(/\r?\n/).slice(1).map(l=>l.split(',').slice(0,2)));
+ assert.equal(programs.size,746);for(const [id,name] of programs)assert.equal(name,named.get(id)?.name||'');
+ const reviews=q("SELECT r.* FROM native_label_review r JOIN natives n USING(hash,rva) WHERE n.confidence='unnamed' AND r.args=json_extract(n.metadata,'$.args') ORDER BY hash");
+ assert.equal(reviews.length,4776);
+ const csv=read('Native-label-review.csv').trim().split(/\r?\n/);
+ assert.equal(csv.shift(),Object.keys(reviews[0]).join(','));assert.equal(csv.length,reviews.length);
+ const original=new Set(q("SELECT name FROM natives WHERE confidence<>'unnamed'").map(r=>r.name.toLowerCase().replace(/^_+/,'')));
+ const refs=new Map(JSON.parse(read('Function-data.js').slice('const functionsByName='.length).trim().slice(0,-1)).map(f=>[f[2],f]));
+ const titles=new Map(q("SELECT ref,title FROM catalog WHERE kind='native'").map(r=>[r.ref,r.title]));
+ const totals={estimate:0,provisional:0,review:0};
+ let sites=0;
+ for(const [i,r] of reviews.entries()){
+  assert.equal(csv[i],Object.values(r).map(v=>'"'+v+'"').join(','));
+  const f=refs.get(r.hash);assert.equal(f[4],'unnamed');assert.deepEqual(f[12],{...r});assert.equal(f[3],r.rva);
+  assert.equal(f[8],r.sites);assert.equal(f[9],r.callers);assert.equal(f[5],r.args);
+  if(r.sites)assert.equal(f[7],String(r.results));
+  assert.equal(f[11].reduce((n,v)=>n+v[2],0),r.sites);
+  for(const [program,name] of f[11])assert.equal(name,named.get(program)?.name||'');
+  assert(titles.get(r.hash).includes('OpenRage '+r.status+' '+r.label+' '));
+  assert.equal(r.flags.includes('site count differs'),r.sites!==r.source_sites);
+  assert.equal(r.flags.includes('caller count differs'),r.callers!==r.source_callers);
+  assert.equal(r.flags.includes('no local site'),!r.sites);
+  if(r.status==='provisional'){
+   assert(!r.flags&&r.sites&&r.source_confidence!=='low'&&!r.source_confidence.includes('signature-differs'));
+   assert(!original.has(r.label.split('::')[1].toLowerCase().replace(/^_+/,'')));
+  }else if(r.status==='review')assert(r.flags);
+  else assert.equal(r.source_confidence,'low');
+  totals[r.status]++;sites+=r.sites;
+ }
+ assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
+ assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
+ assert.equal(reviews.filter(r=>!r.sites).length,24);
+ console.log('Checked all script identities and native review rows',totals,sites);
+}
+module.exports=verify;
+if(require.main===module){
+ process.chdir(__dirname);
+ const db=new DatabaseSync('events.sqlite',{readOnly:true});
+ const byProgram=db.prepare('SELECT routine,site,rva,argc,results FROM routine_calls WHERE program=?');
+ let total=0,open=0;
+ const unnamed=new Set(db.prepare("SELECT rva FROM natives WHERE confidence='unnamed'").all().map(r=>r.rva));
+ for(const {id} of db.prepare('SELECT id FROM programs').all()){
+  const expected=new Map(byProgram.all(id).map(r=>[r.site,r]));
+  const listing=fs.readFileSync('../Lab/bench/all-routines/script_code/'+id+'.txt','utf8');
+  let fn;
+  for(const m of listing.matchAll(/^function 0x([0-9a-f]+)|^ +(\w+)\s+08b\s+([0-9a-f]{12})\s+native 0x([0-9a-f]+) args=(\d+) results=(\d+)/gm)){
+   if(m[1]){fn=m[1];continue}
+   const b=Buffer.from(m[3],'hex'),r=expected.get(m[2]);
+   assert(r&&r.routine===fn&&r.rva===m[4]&&r.argc===+m[5]&&r.results===+m[6],id+'@'+m[2]);
+   assert.equal(b.readUInt32LE().toString(16),r.rva);assert.equal(b[4],r.argc);assert.equal(b[5],r.results);
+   expected.delete(m[2]);total++;if(unnamed.has(r.rva))open++;
+  }
+  assert.equal(expected.size,0,id);
+ }
+ assert.equal(total,1310990);assert.equal(open,400605);
+ console.log('Saved instruction bytes and sites checked',total,open);db.close();
+}

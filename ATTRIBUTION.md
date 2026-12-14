@@ -25,6 +25,7 @@ Model names and menu membership records can reference the same model but are sep
 - **DurtyFree and contributors:** [GTA VI data dumps](https://github.com/DurtyFree/gta-vi-data-dumps), credited by Kerosene for ped body metadata.
 - **GTADB.ORG and contributors:** copyright 2025–2026, [GTA VI Landmarks Data](https://map.gtadb.org), **CC BY 4.0**. Kerosene reformatted positions and added groups/regions; this library further converts them to searchable database/CSV records. Positions remain community estimates.
 - **ViceViewerVI / OpenVI-CE name-list contributors:** model-name lineage credited by Kerosene and retained here.
+- **OpenRage contributors** supplied the [OpenRage](https://github.com/openragee/openrage) 0.2.0 proposed labels and estimates used in [4,776 native annotations](library/Name-review.md), under MIT. These annotate existing NativeDB entries and add zero entries to the denominator. See LICENSES/OpenRage-MIT.txt.
 - **RageTools OpenRage, Two-Play OpenRAGE and ViceRPF authors:** tools used for archive-name recovery, independent hash checks and format comparisons. Findings.md records the tested versions and observations. Their executables are not bundled.
 - Additional research contributors, including **letilav0/VISE**, **KillianG/gta6-mod-sdk**, **worldsmith/worldsmithh**, **Modmee**, **nvianin**, **dschmidt10**, **xuanwoa** and the contributors named upstream, retain their original attribution through the included Kerosene notices and source links.
 

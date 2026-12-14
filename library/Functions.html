@@ -7,6 +7,7 @@
 <a href="Library.html">← Research library</a>
 <h1>Native functions</h1>
 <p>Series X 1.0.2.1 · 6,829 entries. Search a native, ID, script name or an FR topic. Use the search modes to separate exact evidence from nearby calls. Arguments and results are VM slots. An entity may use more than one slot.</p>
+<p>OpenRage suggestions appear alongside the original NativeDB IDs. Only provisional labels count toward coverage. Review cases and estimates remain unresolved. <a href="Native-label-review.csv">Download the comparison</a> · <a href="Name-review.md">How labels were checked</a></p>
 <label for="q">Function or topic</label>
 <input type="search" id="q" placeholder="surrender, TASK_HANDS_UP, 865806ef0d154ce6">
 <button id="direct">Names and IDs</button>
@@ -27,15 +28,20 @@ function render(){
  const input=$('q').value.toLowerCase().trim(),aliases=Object.hasOwn(topics,input)&&mode!=='program'?topics[input].split(' '):[input];
  const parts=aliases.map(a=>a.split(/\s+/).map(normalize));
  const match=s=>{const t=normalize(s);return parts.some(words=>words.every(x=>t.includes(x)))};
- const results=functionsByName.filter(f=>mode==='program'?f[11].some(r=>match(r[0]+' '+r[1])):mode==='near'?f[4]==='unnamed'&&f[10].some(r=>match(r[0])):match(f.slice(0,5).join(' ')));
+ const results=functionsByName.filter(f=>mode==='program'?f[11].some(r=>match(r[0]+' '+r[1])):mode==='near'?f[4]==='unnamed'&&f[10].some(r=>match(r[0])):match([...f.slice(0,5),f[12]?.label,f[12]?.status,f[12]?.alternate,f[12]?.flags].join(' ')));
  $('status').textContent=results.length+' results · '+({program:'script references',near:'unnamed next to a named call in the same routine',direct:'native names, namespaces, confidence and IDs'})[mode]+(aliases.length>1?' · '+aliases.join(' / '):'')+(results.length?' · '+(start+1)+'–'+Math.min(results.length,start+size):'');
  $('prev').disabled=!start;$('next').disabled=start+size>=results.length;
  $('results').replaceChildren();
- for(const [name,ns,hash,rva,confidence,args,params,returns,count,scripts,near,refs] of results.slice(start,start+size)){
+ for(const [name,ns,hash,rva,confidence,args,params,returns,count,scripts,near,refs,review] of results.slice(start,start+size)){
   const box=add($('results'),'section','');
   box.style='overflow-wrap:anywhere;border-top:1px solid #37546a;padding:1rem 0';
   add(box,'strong',name+' · '+ns);
   add(box,'code',hash+' · RVA '+rva+' · '+confidence);
+  if(review){
+   add(box,'div','OpenRage '+review.status+' · '+review.label+' · '+review.source_confidence);
+   if(review.alternate)add(box,'div','Alternative estimate · '+review.alternate+' · '+review.alternate_confidence);
+   if(review.flags)add(box,'p',review.flags+' · local / source sites '+review.sites+' / '+review.source_sites+' · scripts '+review.callers+' / '+review.source_callers);
+  }
   add(box,'div',args+' argument slots · '+(params||'no parameter labels')+' · result slots observed '+(returns||'unknown'));
   add(box,'div',count+' direct calls in '+scripts+' scripts');
   if(near.length)add(box,'p','Nearby calls in script order, with counts. These are clues only. '+near.map(([s,n])=>s+' ('+n+')').join(' / '));

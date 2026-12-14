@@ -1,0 +1,20 @@
+{
+  "build": "GTA VI Xbox 1.0.2.1, merged 2026-11-29",
+  "inputs": {
+    "natives-gta6-merged.json": "5256aaaabf2df2302c9f38c0a28f06b32b8a52639a723278e0c5349a4d3d8f50",
+    "natives-gta6-labels.tsv": "8b2c32616b75d7238568440ec729a98252ad2498e8bf5b05be96fb172180365d",
+    "handlers.tsv": "32db4c4e7f801fb5a896c4b8bc511646dc48bdb75b4b41f72715e3f9786d9f6c"
+  },
+  "scripts": 80,
+  "baselineNames": 462,
+  "baselineNativeLabels": 2053,
+  "nativeRows": 4776,
+  "localSites": 400605,
+  "siteDifferences": 199,
+  "withoutSites": 24,
+  "statuses": {
+    "provisional": 2343,
+    "review": 378,
+    "estimate": 2055
+  }
+}

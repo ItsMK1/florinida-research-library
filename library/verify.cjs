@@ -121,6 +121,7 @@ assert.equal(count("vehicle_names where model is not null"),250);
 assert.equal(count("verified_names where kind='ped'")>=337,true);
 tests.push(['banana nospawn','fdc5eec6','shop'],['cower stuntpromoterlaunchparty','2e979f65','ambient'],['doctor','c6315488','role'],['banana','97007209bc5b542b','prop'],['774bf99e','8437','carry']);
 tests.push(['freewaychallenge Sandking','89d1ca03','layout'],['freewaychallenge Cavalcade','a8b65db3','layout'],['Wastelander','37bbc46694970469','fleet'],['d23ac207','cd8cb25b','fleet'],['cs_dirtycop_01','1e3a75e5','identity']);
+tests.push(['clubgetevidence','8035bc3a','script'],['airportheisttrainingmontage','931fa321','script'],['SET_HELI_WAYPOINT_SPEED_MULTIPLIER','004eea922f2370bd','native'],['OVERRIDE_MUSIC_EVENT_STATE','002a59eea87021cf','native']);
 for(const [word,term,kind] of tests){els.kind.value=kind;els.query.value=word;els.search.oninput();assert(JSON.stringify(els.results.children).includes(term),word)}
 els.query.value='no-such-result-for-test';els.search.oninput();assert.equal(els.results.children.length,0);
 console.log('Integrity, counts, file joins, vehicle links, page links, '+tests.length+' positive and 1 negative search passed.');
@@ -153,6 +154,8 @@ console.log('Integrity, counts, file joins, vehicle links, page links, '+tests.l
  assert.equal(ui.results.children.length,1);const box=ui.results.children[0];
  assert(box.children[0].textContent.startsWith('TASK_HANDS_UP'));
  box.children.at(-1).ontoggle();assert(JSON.stringify(box).includes('criminalfail'));
+ ui.q.value='SET_HELI_WAYPOINT_SPEED_MULTIPLIER';ui.direct.onclick();assert(JSON.stringify(ui.results.children).includes('004eea922f2370bd'));
+ ui.q.value='clubgetevidence';ui.program.onclick();assert(ui.results.children.length);
  ui.q.value='dirtracermallrobbery';ui.program.onclick();assert(ui.results.children.length);
  ui.q.value='surrender';ui.near.onclick();assert(ui.results.children.length);
  ui.q.value='__not_in_this_build__';ui.direct.onclick();assert.equal(ui.results.children.length,0);

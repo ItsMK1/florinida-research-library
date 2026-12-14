@@ -50,5 +50,10 @@
     "Locally cross-checked calls, independently hashed names and local game-metadata research are not counted as directly imported entries.",
     "Other records can depend indirectly on upstream names and tools. The remainder is not claimed as wholly original.",
     "Percentages describe this snapshot only."
-  ]
+  ],
+  "openrage": {
+    "version": "0.2.0",
+    "native_annotations": 4776,
+    "additional_catalog_entries": 0
+  }
 }

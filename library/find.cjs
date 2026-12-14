@@ -15,7 +15,7 @@ const topics={
 };
 const queries={
  file:'select path,hash,joaat,kind,bytes from files',
- native:'select name,hash,rva,confidence,metadata from natives',
+ native:'select n.name,n.hash,n.rva,n.confidence,n.metadata,r.label as openrage_label,r.status,r.source_confidence,r.alternate,r.flags from natives n left join native_label_review r using(hash)',
  script:'select p.id,coalesce(n.name,"") as label,t.routines,t.calls,p.source from programs p join routine_totals t on t.program=p.id left join program_names n on n.id=p.id'.replace('""',"''"),
  call:'select n.name,n.hash,c.program,p.name as script,c.routine,c.site,c.argc,c.results from routine_calls c join natives n using(rva) left join program_names p on p.id=c.program',
  routine:'select r.program,p.name as script,r.routine,n.name as native,c.site from procedures r left join program_names p on p.id=r.program left join routine_calls c using(program,routine) left join natives n using(rva)',

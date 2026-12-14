@@ -13,10 +13,12 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
-| Script names | 462 | 746 | 284 unnamed |
+| Script names | 542 | 746 | 204 unnamed |
 | Layouts with candidate references | 2,269 | 2,275 | 6 without candidate references |
-| Native labels including provisional | 2,053 | 6,829 | 4,776 unnamed |
+| Native labels including provisional | 4,396 | 6,829 | 2,433 unresolved (378 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
+
+The native total includes 2,343 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
 
 The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. No overall percentage or completion date has been established.
 
@@ -24,6 +26,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-14 20:50:48 | Recovered 80 dual-hash script names and added 2,343 provisional native labels. 378 review cases and 2,055 estimates remain unresolved. | 317,391 | 0 | 78 + no-match |
 | 2026-12-14 09:01:31 | Completed walking-style and weapon-option batch, including all decoded supporting metadata | 317,391 | +689 | 74 + no-match |
 | 2026-12-14 01:01:41 | Added walking styles, complete identified weapon metadata, attachment options and independently checked preset builds | 316,702 | +44,075 | 74 + no-match |
 | 2026-12-13 21:09:31 | Added 5,674 ambient model sets, 10,291 members and exact world-point associations | 272,627 | +15,965 | 74 + no-match |
@@ -138,6 +141,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | motion_inventory | 443 |
 | motion_symbols | 25,223 |
 | named_placements | 37,790 |
+| native_label_review | 4,776 |
 | natives | 6,829 |
 | networks | 190 |
 | performance_part_evidence | 115 |
@@ -146,7 +150,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | presets | 3,879 |
 | procedure_frames | 572,590 |
 | procedures | 572,590 |
-| program_names | 462 |
+| program_names | 542 |
 | programs | 746 |
 | race_refs | 714 |
 | radio_constants | 17 |
@@ -190,7 +194,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | vehicle_names | 268 |
 | vehicle_roots | 331 |
 | vehicle_sets | 7,039 |
-| verified_names | 2,638 |
+| verified_names | 2,718 |
 | walk_weapon_documents | 154 |
 | walk_weapon_sources | 154 |
 | walking_style_links | 2,005 |

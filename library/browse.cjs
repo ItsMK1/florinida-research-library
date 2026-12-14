@@ -72,6 +72,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 <p><a href="Driving-controls.csv">Cruise, chase and follow controls</a> &nbsp; Direct arguments from 76 programs.</p>
 <p><a href="Escape-routes.csv">Escape calls via shared routines</a> &nbsp; 208 forwarded and 156 conditional references.</p>
 <p><a href="Inventory.md">Build inventory and gaps</a> &nbsp; <a href="Programs.csv">746 programs</a> &nbsp; <a href="Layouts.csv">2,275 layouts</a></p>
+<p><a href="Name-review.md">Script and native name checks</a> &nbsp; <a href="Script-name-matches.csv">Recovered script names</a> &nbsp; <a href="Native-label-review.csv">Native label comparison</a></p>
 <p><a href="Functions.html">Look up a game function</a> &nbsp; All 6,829 entries, topics, callers and nearby commands. &nbsp; <a href="Native-reference.csv">CSV</a></p>
 <p><a href="Scenario-cross-check.csv">Scenario cross-check</a> &nbsp; Script constants cross-referenced against unique layout keys.</p>
 <p><a href="Shared-routines.csv">Shared routines</a> &nbsp; 7,608 destinations in 15 modules. Search by native name or destination.</p>
@@ -80,7 +81,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 <select id="kind" aria-label="Category"><option value="">Everything</option>${options}</select>
 <button type="reset">Clear</button></form>
 <p id="status" role="status"></p><div id="results"></div><button id="prev">Previous</button> <button id="next">Next</button>
-<p>All 22 archive listings are covered. Detailed results here are selected from the database. All 516,183 scene records, 572,590 procedures and 1,310,990 native calls are in events.sqlite. Native names and confidence come from ViceHook 0.3.2 and ScriptHook VI NativeDB.</p>
+<p>All 22 archive listings are covered. Detailed results here are selected from the database. All 516,183 scene records, 572,590 procedures and 1,310,990 native calls are in events.sqlite. Original native IDs and labels come from ViceHook 0.3.2 and ScriptHook VI NativeDB. OpenRage suggestions are separate and untested.</p>
 </main><script>
 const rows=${JSON.stringify(rows).replace(/</g,'\\u003c')}, el=id=>document.getElementById(id);
 const searchable=rows.map(([k,r,t,u])=>(r+' '+t+' '+u.join(' ')).toLowerCase());
