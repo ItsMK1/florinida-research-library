@@ -1,0 +1,20 @@
+hash,peer_rva,before_sites,after_sites,decision
+1042ff45eadb37e1,4508950,1,1,Relationship tier favored. Two calls in gamemodes bracket relationship level setters. Other sites compare the result with 1 or 2. Exact tier values are untested
+59b3347d71b7fbf2,445d440,10,50,Junction ID favored over a general route. Exclusive junction entrance priority follows at 50 sites. Nearest point behavior is untested
+fb9cdd3093f62e7c,3c14850,3,0,Collision cleanup favored. Three sites follow no-collision setup and four precede a collision setter. The scope of the reset is uncertain
+1901fb8088931194,3c067e0,0,14,Frustum creation favored. Fourteen calls precede focus frustum configuration and nine precede timed deletion. Prefetch effects are untested
+2f2c2ddb1f188fc5,3c06830,0,2,Compound completion favored. Two sites precede compound item confirmation. In introboatchase the same two constants are loaded again for confirmation
+cd5634add7be2625,3c0f0e0,0,1,Compound task seen check favored. A shared wrapper passes the same two argument slots to the confirmation check. Seen and confirmed appear distinct
+d86239668556f644,3c0f080,1,1,Compound membership favored. Eleven sites are in compound or enterprise scripts. Two also use the provisional completion check. The checks in the enterprise script repeat the same field loads
+0250a25d02ff11ac,4503610,1,1,Relationship maximum favored. Two sites also check relationship quality. One of these sites also precedes a relationship level setter. The cutoff is unknown
+06e02a93249ae9dd,3c13f90,1,4,Flags favored over a type check. All eleven sites immediately follow single-bit masks and four precede interaction flag updates. Exact flag meanings remain open
+cf5f787e2abf6876,4461520,2,0,Rope cleanup favored. Both observed break and cleanup pairs occur in gangexecution. Other sites use field addresses. Object identity and cleanup effects are untested
+da0e3e5d29e9b856,4500a30,0,1,Model set favored over a single model. The story gamemode stores the result and uses it for a population model lookup. A population size check follows too
+142630b569c4048e,44beaf0,0,2,Progress notifications favored. Two sites gate pickup feed checks and a third precedes a mission feed check. Exact menu setting unknown
+5575cdeb38c8b5a0,4a83710,1,0,Interior dirt favored over mud. One call follows an interior dirt query comparing against the same 0.4 value. All four follow vehicle dirt setters
+bd9503eba72eea97,3e85c20,3,0,Indexed item to persistent character favored. All three calls follow indexed item retrieval and two precede persistent character validation
+c7ae675388554ff1,450a310,0,3,Joint latch state favored. All three calls precede joint unlatching. Branch polarity and exact group semantics remain untested
+1801667a89fc9fd1,4508900,2,0,Upper bound reset favored. Both sites are on the alternative branch to the upper relationship bound setter after a relationship stat read
+415cce4d7fd22084,45088b0,2,0,Lower bound reset favored. Both sites are on the alternative branch to the lower relationship bound setter after a relationship stat read
+b7b70316c9eb9659,4507fd0,1,0,Health recharge reset favored. One of the two calls immediately follows the recharge multiplier setter and a player index lookup. Exact reset behavior unknown
+6a8c223dc7097fb8,445d730,1,0,Road node flag favored over a character flag. The only call reuses the nearest vehicle node result after a sentinel check and passes 8

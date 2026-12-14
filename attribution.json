@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-14",
+  "snapshot": "2026-12-15",
   "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
   "denominator": 317391,
   "vicehook": {

@@ -10,7 +10,7 @@ Download the **full offline pack** from [Releases](https://github.com/ItsMK1/flo
 
 The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
 
-- [Script names and native label checks](library/Name-review.md) · 732 named scripts and 4,632 native labels including provisional names. 14 scripts and 2,197 native IDs remain unresolved.
+- [Script names and native label checks](library/Name-review.md) · 734 named scripts and 4,651 native labels including provisional names. 12 scripts and 2,178 native IDs remain unresolved.
 - [Menu animation and spawner research](library/Menu-notes.md)
 - [Scenario definitions and story animation references](library/Scenario-links-notes.md)
 - [Walking styles and weapon attachments/modifications](library/Walk-weapon-notes.md)

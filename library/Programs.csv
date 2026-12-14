@@ -107,7 +107,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 2687e54e,freewaychase,101,217,44,4,pack/story000/story000_script.rpf@18000@1327000
 26aea22e,acthub,1245,1847,260,17,pack/story000/story000_script.rpf@18000@13000
 274a038c,airportheistscope,339,3705,300,1,pack/story000/story000_script.rpf@18000@194000
-27d41d9c,,77,109,26,1,pack/story000/story000_script.rpf@18000@1c0d000
+27d41d9c,keysgohomeandsleep,77,109,26,1,pack/story000/story000_script.rpf@18000@1c0d000
 28173bc2,compoundcriminalvehiclechopshop,87,256,86,1,pack/story000/story000_script.rpf@18000@d3f000
 28497506,,698,1616,203,12,pack/story000/story000_script.rpf@18000@f71000
 28645789,vanloadrobberymotherdaughter,266,1546,202,3,pack/story000/story000_script.rpf@18000@2f64000
@@ -660,7 +660,7 @@ dfbba237,compoundlapolillanegrafishwarehouse,160,569,116,1,pack/story000/story00
 e01162b1,safehousemovefurniture,280,1613,243,1,pack/story000/story000_script.rpf@18000@2532000
 e0a21f1f,feralpethouse,156,244,88,1,pack/story000/story000_script.rpf@18000@12e0000
 e0ac4c29,frontcriminalbarbershopweed,968,721,146,1,pack/story000/story000_script.rpf@18000@1367000
-e0ba051e,,44,19,12,0,pack/story000/story000_script.rpf@18000@d0c000
+e0ba051e,compoundbikerdrugfacility,44,19,12,0,pack/story000/story000_script.rpf@18000@d0c000
 e0deb6bb,keysbosssalvagedrugsaftermath,108,308,61,1,pack/story000/story000_script.rpf@18000@1bf3000
 e0fa7f78,dirtycopshakedownfounddrugs,947,2339,245,11,pack/story000/story000_script.rpf@18000@101f000
 e15a8196,,89,210,66,1,pack/story000/story000_script.rpf@18000@2b52000
