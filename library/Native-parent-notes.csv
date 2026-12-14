@@ -1,0 +1,20 @@
+hash,parent_peer_rva,parent_count,pattern_count,decision
+b925ded879b99e58,,0,9,Chapter telemetry favored. Nine of ten calls follow chapter hashes including chapter1 through chapter5 in order. The other uses zero
+d3772573bb676ddd,,0,2,Dirt intensity favored over model scale. Both calls have a dirt setter or reset within the next eight instructions
+8355b9036b837360,3c12890,4,0,Movie update on a model favored. Four parent routines set movie time and four set entity movie audio. All five sites follow model lookup as prior native
+b385be27cfc70b7a,3c13210,4,0,Movie update on an entity favored. Four parent routines set entity movie audio and four set movie time. All five routines also call the paired model operation
+12f6388599a76a09,4a89e60,5,0,Vehicle halt favored. Five parent routines and two direct routines also check whether a vehicle has stopped
+e5e82bf5cfc982b5,4466820,39,110,Scoped tag membership. The list lookup occurs in 39 parents. A u32 constant immediately precedes 110 calls
+b7a6fce3c95bf442,44fe410,121,0,Interactive focus area. The focus preset disable operation occurs in 121 parent routines. Exact area and preset arguments remain untested
+53b7109e57a7520a,44fe410,4,12,Entity focus area. Four parent routines disable interactive focus presets. All 12 calls follow a vector load
+fb2f78a04fc0c8ee,,0,14,Mobile phone mode. All 14 calls follow PLAYER_PED_ID and a constant from zero through two. Mode meanings remain untested
+76517b4f83cd27c4,,0,2,Sphere intersection favored over box. Two calls use the area bounding radius before three address loads. Other calls have the same ten input slots
+393274a71ce3067d,,0,2,Vector lookup. Two wrappers load a vector local and return two slots. Exact component count remains unverified
+1883a66f05e02502,,0,2,Scalar lookup favored over vector. Both wrappers load a scalar local and return one slot. Integer type is provisional
+35c71fac24c9d519,,0,3,Light colour setter favored. All three calls follow vector scaling by approximately 1/255 in the gamemodes script
+e8f471ccecc1dda3,,0,2,Light colour getter. Both results have three components multiplied by 255. Managed versus movable terminology remains unresolved
+37bad22ed3ede178,4506930,1,0,Light position lookup. Its parent also sets light direction and tangent. The only direct site discards both result slots. Light subtype untested
+9504a68af6e55dab,,0,1,Junction entrance lookup favored. The sole call immediately follows GET_ENTITY_COORDS and a junction entrance information query follows six instructions later
+e981890a1d04a3a6,,0,22,Interior entity set favored. An array length or element operation follows within 25 instructions at 22 sites. Exact element type unverified
+6e175f50e7ee34e6,,0,27,Registered entity lookup favored over a readiness check alone. At 27 sites a local address precedes the call and the same two-slot local is loaded within eight instructions
+6a1e5d2f30f2398b,,0,22,Fixture count query. An integer branch follows 22 calls within 16 instructions. Twelve routines also query fixture robbery data. Exact filtering unknown

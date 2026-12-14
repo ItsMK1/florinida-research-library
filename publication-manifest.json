@@ -1,6 +1,6 @@
 {
     "snapshot":  "2026-12-14",
-    "release":  "v2026.12.14.6",
+    "release":  "v2026.12.14.7",
     "searchable_entries":  317391,
     "files":  [
                   {
@@ -120,8 +120,8 @@
                   },
                   {
                       "path":  "library/browse.cjs",
-                      "bytes":  15729,
-                      "sha256":  "3d38d51865a1a9ee5d7351856eeea3cf50a0d109f3d920d3fad789b88f5a38de"
+                      "bytes":  15990,
+                      "sha256":  "653fa89c52725de9df8188bb539a4651c399d17b4a01db466e434b65cbfa2c2d"
                   },
                   {
                       "path":  "library/catalog.cjs",
@@ -132,6 +132,11 @@
                       "path":  "library/check-native-sites.cjs",
                       "bytes":  3901,
                       "sha256":  "234b6cf4d6d6e06d02361c2c4eb95903c8eb0d46a186b85611f1c0062ffeb809"
+                  },
+                  {
+                      "path":  "library/check-pattern-sites.cjs",
+                      "bytes":  3030,
+                      "sha256":  "17a597adbc461a64bf60a16965ade3a852c333fb7153e3ae731b3ddc0b292fcb"
                   },
                   {
                       "path":  "library/clip-batches.cjs",
@@ -230,8 +235,8 @@
                   },
                   {
                       "path":  "library/events.sqlite",
-                      "bytes":  1170780160,
-                      "sha256":  "94e44a441a09efa12642a0477b0bf675675146fba82219b527830d08cfb35e5c"
+                      "bytes":  1170788352,
+                      "sha256":  "ec6d5b627c503672d256405457469d792a4c9b403622a7abf1434dd90e8de28a"
                   },
                   {
                       "path":  "library/evidence.cjs",
@@ -250,8 +255,8 @@
                   },
                   {
                       "path":  "library/Findings.md",
-                      "bytes":  39018,
-                      "sha256":  "7012fa1ebf6224d6b577ee74451284e36132c200b3853c328cee03ed85b31299"
+                      "bytes":  39179,
+                      "sha256":  "5566e6bd94847eedcfa7499ae1161a7194b3b0d914a964298b3e5a83e3a698f2"
                   },
                   {
                       "path":  "library/Fleet-and-uniforms.html",
@@ -275,8 +280,8 @@
                   },
                   {
                       "path":  "library/Function-data.js",
-                      "bytes":  10750069,
-                      "sha256":  "2598c2f550cc04f7778a71884b9acdadaf58b8b7f9cf410f642a6953df75a81b"
+                      "bytes":  10769780,
+                      "sha256":  "d4dc14cfea0dd2c111257c7f55969e9a57a575e479e6c7b8d552611a6ffdd899"
                   },
                   {
                       "path":  "library/function-index.cjs",
@@ -356,7 +361,7 @@
                   {
                       "path":  "library/Inventory.md",
                       "bytes":  4640,
-                      "sha256":  "800559767b5abd5a7d7c361d49e12d36254778e29bbcf9d04bdad9191972fb3d"
+                      "sha256":  "d8a77d9459992c63aff69add041be6eca19fa9a194eb127e5d06180999babab5"
                   },
                   {
                       "path":  "library/Kerosene-snapshot.json",
@@ -370,8 +375,8 @@
                   },
                   {
                       "path":  "library/Library.html",
-                      "bytes":  64936865,
-                      "sha256":  "127f45243672d7a0d27129e4c731df8c7f9987436ed24634d8e14dfa1af4e202"
+                      "bytes":  64959764,
+                      "sha256":  "10795b3994d652999bc16d884e60efd6e06cfd596777ff9d5f2322a5419c52e3"
                   },
                   {
                       "path":  "library/links.cjs",
@@ -480,18 +485,18 @@
                   },
                   {
                       "path":  "library/name-review.cjs",
-                      "bytes":  12013,
-                      "sha256":  "4572f4bd8ed00d54450b1c8c33ad530a66086293e6dc63a8184003b3632f7749"
+                      "bytes":  12236,
+                      "sha256":  "1ff28b18bdb1f86c760c3f6cd4d170899af9af75f3fe2aed83b1d5f47a8d0663"
                   },
                   {
                       "path":  "library/Name-review.json",
-                      "bytes":  1192,
-                      "sha256":  "f3585b88f603729563ed8c4665776381a7116913f3b1c3785cfa52e2b56f08cc"
+                      "bytes":  1316,
+                      "sha256":  "7af53e3e6c5a3d84d5055ff7cca8883509dd41af0959830db8e4518d0cdbff81"
                   },
                   {
                       "path":  "library/Name-review.md",
-                      "bytes":  16076,
-                      "sha256":  "85bd9b6ddfbdf83fe15c818934daff2dfa8b3f15b9f93dacc637d916c8784a12"
+                      "bytes":  18929,
+                      "sha256":  "734a91cb825965fc09d2fc4d50a8a6b2def161f4f6cc398cd10a341699842d02"
                   },
                   {
                       "path":  "library/Native-alias-notes.csv",
@@ -510,13 +515,13 @@
                   },
                   {
                       "path":  "library/Native-decisions.csv",
-                      "bytes":  92811,
-                      "sha256":  "a1af3e14f9b7ee355cc63147fce58371aab7a26677bb585ae71aa9fda312ecb8"
+                      "bytes":  94773,
+                      "sha256":  "eaeb1e6516917408df7b76c864b5606527f4e8e454ad6e9f62c48d8d828cec4b"
                   },
                   {
                       "path":  "library/Native-label-review.csv",
-                      "bytes":  682441,
-                      "sha256":  "4a65279c74dba43114d0289f8bec8c375864de12d65d437fe63a4fd6eb372cf1"
+                      "bytes":  682536,
+                      "sha256":  "a2b2174836e37f0f847c5db2876da194cb63df5553baff021193c3084096482d"
                   },
                   {
                       "path":  "library/Native-neighbor-notes.csv",
@@ -532,6 +537,26 @@
                       "path":  "library/Native-neighbors.csv",
                       "bytes":  19220,
                       "sha256":  "ff2ba2e9a7d65357a00e1f296b45caff9519472b82b5ea1c7b5bad8a4cabd49d"
+                  },
+                  {
+                      "path":  "library/Native-parent-checks.csv",
+                      "bytes":  8909,
+                      "sha256":  "6311ba38d9bc0352679667da47ae86168848569d3b92ee1e5c3b159d4a2d985f"
+                  },
+                  {
+                      "path":  "library/Native-parent-notes.csv",
+                      "bytes":  3086,
+                      "sha256":  "ff481846ed0ecf5e68e336f5924088675ea981c58f8fd5df04ff7802658e5da2"
+                  },
+                  {
+                      "path":  "library/native-parents.cjs",
+                      "bytes":  3845,
+                      "sha256":  "3c0840540a5b6b6077d081ed241801a6fd1a02f65dfcb407823f1988c0b234d1"
+                  },
+                  {
+                      "path":  "library/Native-pattern-sites.csv",
+                      "bytes":  7097,
+                      "sha256":  "efa8ac97fc583cf8d681fa76645009549daa2e9d85d6b1f6158f3b96d762fa9e"
                   },
                   {
                       "path":  "library/Native-program-checks.csv",
@@ -581,7 +606,7 @@
                   {
                       "path":  "library/Overall.json",
                       "bytes":  301,
-                      "sha256":  "22eabfa1fc9d281418fd07a89d1bcf2254df614a6dc7a09e7d89ce35c22b6884"
+                      "sha256":  "e56ec2f74b1188b5217ef5f5ff10994a96883f1304748245b2d3e4a9c5153a9a"
                   },
                   {
                       "path":  "library/Patrol-liveries.csv",
@@ -600,8 +625,8 @@
                   },
                   {
                       "path":  "library/Programs.csv",
-                      "bytes":  68681,
-                      "sha256":  "cc687d128192a0cb41b07ec4908cfa1afd1d7ed9ab254e8309865495b4a27c53"
+                      "bytes":  68855,
+                      "sha256":  "d0049ae5143b72b98abe23032bd07ae9fee2c73ac49a1afcf211d28ebb2435c2"
                   },
                   {
                       "path":  "library/progress.cjs",
@@ -610,13 +635,13 @@
                   },
                   {
                       "path":  "library/Progress.json",
-                      "bytes":  179190,
-                      "sha256":  "c73c7cb064f4db7a5a3edd4a041a8375a798d3d6a6f1e0a7a5aa6dd697d270da"
+                      "bytes":  183836,
+                      "sha256":  "b711ea827a76727335b49e9f9e9a1bd39cb79858c2b8f4fa45aac344f0a1abde"
                   },
                   {
                       "path":  "library/Progress.md",
-                      "bytes":  14704,
-                      "sha256":  "6389e3a4b6f61bb8101b243874ee83858ccb5baa440ffed807a26eefa5fdfdb2"
+                      "bytes":  14902,
+                      "sha256":  "004f891e8d18605523424f68e325c7b74fdaabb4f318adc42d1a1d3f7070aff5"
                   },
                   {
                       "path":  "library/progress-live.js",
@@ -625,8 +650,8 @@
                   },
                   {
                       "path":  "library/progress-panel.js",
-                      "bytes":  3645,
-                      "sha256":  "56c9be62b068fae27c088bce12ee99c0bf3a7984f38e17394e6885ea04880890"
+                      "bytes":  3691,
+                      "sha256":  "ad22c0a66e1e3a1646667e42beccef034178574cd26d119382b544e8e4ec5070"
                   },
                   {
                       "path":  "library/radio.cjs",
@@ -641,7 +666,7 @@
                   {
                       "path":  "library/README.md",
                       "bytes":  19066,
-                      "sha256":  "d323a31ef104706b8c27ee95d1c8dd0be40f4ac5c1a0ed34b5c2b0b89681718d"
+                      "sha256":  "22ce5c0fb9c18cf088b4d8a18c29f13e99df09292d292e8a2337815ee6ea5350"
                   },
                   {
                       "path":  "library/recovery.cjs",
@@ -655,8 +680,8 @@
                   },
                   {
                       "path":  "library/Research-queue.md",
-                      "bytes":  5046,
-                      "sha256":  "a36eca3a3638621f35406a9cf922e2dfe04daebe976d651a6b6a046ae876247d"
+                      "bytes":  5160,
+                      "sha256":  "ab4dd96a948c133ea14bddd0cb5dd8be3533838ff90d46816d1a1184f691ef91"
                   },
                   {
                       "path":  "library/resources.cjs",
@@ -749,6 +774,16 @@
                       "sha256":  "9acc5b5730394d9c974fe2bbd31ca63f75553aa585278d465f2d505946430308"
                   },
                   {
+                      "path":  "library/script-layout-checks.cjs",
+                      "bytes":  2801,
+                      "sha256":  "23b2a138718df2d6009fa85dedabc37fbc6ee6cb12898ab5ad89c197ba53c72c"
+                  },
+                  {
+                      "path":  "library/Script-layout-checks.csv",
+                      "bytes":  2250,
+                      "sha256":  "9dee13437010af65fb1f423b2a408dd20813fa73f13208b4d807d0f7687f166e"
+                  },
+                  {
                       "path":  "library/Script-name-families.csv",
                       "bytes":  1934,
                       "sha256":  "8e713d74585ccd96d04febf495ed8058bf5a1c44205513d7e42c48a6fb0af3c2"
@@ -757,6 +792,11 @@
                       "path":  "library/Script-name-followup.csv",
                       "bytes":  5416,
                       "sha256":  "15585d816210752926e27af515acb433e6a3667e226852ee9dc5810f771f3c58"
+                  },
+                  {
+                      "path":  "library/Script-name-layouts.csv",
+                      "bytes":  583,
+                      "sha256":  "6d40f657de79fd213b6ef4939acd45df0904a390d15f87f4c5928439c3e9a2ce"
                   },
                   {
                       "path":  "library/Script-name-matches.csv",
@@ -915,8 +955,8 @@
                   },
                   {
                       "path":  "library/verify-name-review.cjs",
-                      "bytes":  12303,
-                      "sha256":  "7d80e97da0f5ae1fb90a101b4167a457095a69c8c3110860647c89e7b70ed56e"
+                      "bytes":  12743,
+                      "sha256":  "b33ebcf6078d7e78d8a7450e7ee71ca64bfb3b3cf3927a0a6499c147d16242c7"
                   },
                   {
                       "path":  "library/verify-scenarios.cjs",
@@ -1176,12 +1216,12 @@
                   {
                       "path":  "README.md",
                       "bytes":  4587,
-                      "sha256":  "89ec55b9ea6f50de9730d542c0c70776005878cf845200eee6a9c836bd5740aa"
+                      "sha256":  "af0e384d629dcba46663ac53d7ed244fb37aca7935f31a119975aea79681a8f8"
                   },
                   {
                       "path":  "tools/verify-release.cjs",
-                      "bytes":  9665,
-                      "sha256":  "f489024e6b8aff3784ae944d1ac0cc8ea64bdcdaf3929e831ca065955999fcba"
+                      "bytes":  9739,
+                      "sha256":  "e66fa0b6cfd6d643793b17589e9cedaf3e35de83fb2400c0ba44abef5c65bcf5"
                   }
               ],
     "scope":  "Full offline research pack. SQLite databases are release assets, excluded from Git history."

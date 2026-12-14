@@ -67,7 +67,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 1689ef4b,treasurehuntercharter,277,3024,336,1,pack/story000/story000_script.rpf@18000@2e8d000
 16966c32,airportheistdrone,330,3452,388,1,pack/story000/story000_script.rpf@18000@116000
 16cf2774,keysbossplanedinnerdateaftermath,60,166,62,1,pack/story000/story000_script.rpf@18000@1bc9000
-176ea50d,,195,644,87,1,pack/story000/story000_script.rpf@18000@8db000
+176ea50d,bodybuilderhenchmanahenchmanblegpress,195,644,87,1,pack/story000/story000_script.rpf@18000@8db000
 17ca1d94,gamemodes,22439,18072,1455,3,pack/story000/story000_script.rpf@18000@13a8000
 18ec2547,robberkilldriveraftermath,61,50,30,1,pack/story000/story000_script.rpf@18000@24b1000
 1a152111,hauntedfreewaytrunkhaunting,185,375,106,1,pack/story000/story000_script.rpf@18000@1834000
@@ -136,7 +136,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 303574b3,,1411,1998,242,1,pack/story000/story000_script.rpf@18000@4b7000
 3062d9f2,keysbosssalvagedrugs,37,171,53,1,pack/story000/story000_script.rpf@18000@1bf0000
 30696415,dirtracerconvoyrobberyaftermath,99,260,81,1,pack/story000/story000_script.rpf@18000@fc7000
-30cbd02c,,190,673,109,1,pack/story000/story000_script.rpf@18000@8e0000
+30cbd02c,bodybuilderhenchmanaleaderbenchpress,190,673,109,1,pack/story000/story000_script.rpf@18000@8e0000
 315c957c,watercraftdog,787,1983,235,8,pack/story000/story000_script.rpf@18000@3008000
 315f9c5f,freeroamrobbery,129,421,79,1,pack/story000/story000_script.rpf@18000@130b000
 31b22b23,defaultgamemode,2,0,0,0,pack/story000/story000_script.rpf@18000@fa60d0
@@ -242,7 +242,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 528d0f2d,roguedeputyemergent,1116,1016,176,1,pack/story000/story000_script.rpf@18000@24cd000
 52c3c328,bankfleecatequesta,90,235,59,1,pack/story000/story000_script.rpf@18000@4fd000
 530a87aa,discoverables,1779,5653,631,30,pack/story000/story000_script.rpf@18000@1045000
-53144c8a,,187,516,98,1,pack/story000/story000_script.rpf@18000@8ef000
+53144c8a,bodybuilderhenchmanbdips,187,516,98,1,pack/story000/story000_script.rpf@18000@8ef000
 5358dc46,bigwarsecrethatch,211,363,92,1,pack/story000/story000_script.rpf@18000@71e000
 536326ca,passedouthungover,1875,1858,233,1,pack/story000/story000_script.rpf@18000@2263000
 541853b2,introprison,1773,12857,565,1,pack/story000/story000_script.rpf@18000@1af9000
@@ -441,10 +441,10 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 9534292a,getganado,168,983,170,1,pack/story000/story000_script.rpf@18000@177f000
 9571600d,compoundfinalchaptercarwash,38,98,34,1,pack/story000/story000_script.rpf@18000@d49000
 95a73deb,dirtycopshakedowntaillightsmash,712,1432,211,5,pack/story000/story000_script.rpf@18000@1036000
-96780152,,641,630,120,1,pack/story000/story000_script.rpf@18000@8e5000
+96780152,bodybuilderhenchmanasquat,641,630,120,1,pack/story000/story000_script.rpf@18000@8e5000
 96ac78cc,keysbosscarcollateralintro,36,267,116,1,pack/story000/story000_script.rpf@18000@1b71000
 96c8a5c5,compoundkingfishersbreedingcamp,368,1436,201,2,pack/story000/story000_script.rpf@18000@d74000
-96db713f,,136,660,152,1,pack/story000/story000_script.rpf@18000@2d25000
+96db713f,substationspuzzlelocation13,136,660,152,1,pack/story000/story000_script.rpf@18000@2d25000
 96fdb369,visitcow,368,1286,203,2,pack/story000/story000_script.rpf@18000@2fe9000
 974213cc,airportheistfinale,1001,9740,739,2,pack/story000/story000_script.rpf@18000@12c000
 9751caa8,activitypoint,3,0,0,0,pack/story000/story000_script.rpf@18000@485d0
@@ -531,7 +531,7 @@ b30272eb,bankshorefrontoceanbeachsouth,53,51,31,1,pack/story000/story000_script.
 b31cd723,hangoutpartnerkeyscookout,525,3719,316,1,pack/story000/story000_script.rpf@18000@17fa000
 b398ca7a,moteldrink,79,152,40,1,pack/story000/story000_script.rpf@18000@1eb5000
 b407af85,animscript.game,3062,1595,69,0,script.rpf@1000@1000
-b414c0c7,,54,70,46,3,pack/story000/story000_script.rpf@18000@177d000
+b414c0c7,genericprojectcarcomplete,54,70,46,3,pack/story000/story000_script.rpf@18000@177d000
 b48ac667,missingtouristsconclusion,1505,4864,460,1,pack/story000/story000_script.rpf@18000@1cef000
 b49c5821,stuntpromoterdirectedstunt08intro,17,48,37,1,pack/story000/story000_script.rpf@18000@2ccc000
 b4a14a2f,keysbossradarstation,406,7639,436,1,pack/story000/story000_script.rpf@18000@1bcf000
