@@ -77,5 +77,5 @@ db.close();fileDB.close();
 if(!preview)assert.equal(pending.length,0,'Incomplete scan, no shutdown');
 if(!preview){
  const s=require('./overall.cjs').save(last,issues,fs.readFileSync('Library.html','utf8'),fs.readFileSync('Progress.md','utf8'),write,true);
- out('Overall progress',s.percent+'%',s.checked,'processed,',s.flagged,'documented separately.');
+ out('Primary animation inventory',s.percent+'%',s.checked,'processed,',s.flagged,'excluded after validation. Whole-library completion is unknown.');
 }

@@ -1,6 +1,6 @@
 {
     "snapshot":  "2026-12-14",
-    "release":  "v2026.12.14",
+    "release":  "v2026.12.14.1",
     "searchable_entries":  317391,
     "files":  [
                   {
@@ -115,8 +115,8 @@
                   },
                   {
                       "path":  "library/audit.cjs",
-                      "bytes":  10657,
-                      "sha256":  "f1be848459047af4d0f2f6243ccefed9c96fc6352f9da3443d98a137807895c2"
+                      "bytes":  10709,
+                      "sha256":  "17614bc5dc25ffa25eefea8fc6c42e43e13ea34a39f0542d32b032da50db5bed"
                   },
                   {
                       "path":  "library/browse.cjs",
@@ -360,8 +360,8 @@
                   },
                   {
                       "path":  "library/Library.html",
-                      "bytes":  63198333,
-                      "sha256":  "6245eae9c8edad25e5099e39935fbe8ef8a6e6197b33ba5803ac5e38ff40a9fa"
+                      "bytes":  63198480,
+                      "sha256":  "0646d26ff2c65a8f6867bb321604890235ab98a2e81c38c8ca589d965f129c9a"
                   },
                   {
                       "path":  "library/links.cjs",
@@ -485,13 +485,13 @@
                   },
                   {
                       "path":  "library/overall.cjs",
-                      "bytes":  2870,
-                      "sha256":  "2d2495cc4fee13b0d3c396f4e1290c5b817f1076b6369562810cd714fb12240b"
+                      "bytes":  3114,
+                      "sha256":  "f33710c7558fd05e174063542603d93be2d30de5802c7d1ad93721084d3be9d0"
                   },
                   {
                       "path":  "library/Overall.json",
-                      "bytes":  213,
-                      "sha256":  "5f19d992c844e82b7a23ab112a227907f1157e5174f269573c6eaf18184c95a2"
+                      "bytes":  301,
+                      "sha256":  "f53d37ffe1b4aa187c718b6216c27e168315e80e629b248bb424f90f7e1d685f"
                   },
                   {
                       "path":  "library/Patrol-liveries.csv",
@@ -515,8 +515,8 @@
                   },
                   {
                       "path":  "library/progress.cjs",
-                      "bytes":  5861,
-                      "sha256":  "fc3e98ec2fa30c8915471e4204aae82d70ac3438dd2d5a16c300fdfbb8f0a0cb"
+                      "bytes":  6251,
+                      "sha256":  "7688b9d6eff37ccdf4cc895de585b52e7cc7c31dab0c6d278bf33ff829d2e0c9"
                   },
                   {
                       "path":  "library/Progress.json",
@@ -525,8 +525,8 @@
                   },
                   {
                       "path":  "library/Progress.md",
-                      "bytes":  13282,
-                      "sha256":  "82dc3d9e0538fb5f04c80dd4cf1a85b177f040a8fa84a41319437131e07d1909"
+                      "bytes":  13490,
+                      "sha256":  "a8eace89f81c4e13ec35eda560d4d4ebfa11cca5da1be9dbc9a6a6b00743f3a4"
                   },
                   {
                       "path":  "library/progress-live.js",
@@ -535,8 +535,8 @@
                   },
                   {
                       "path":  "library/progress-panel.js",
-                      "bytes":  3087,
-                      "sha256":  "42ea2e132177dabefbc72f4dc0ffc670242de63fbae91d561252c21b8d5d4dd3"
+                      "bytes":  3234,
+                      "sha256":  "a2775a31219c06537718fa6928c0551b63fbcaadca222455aba843d0c85e9cf0"
                   },
                   {
                       "path":  "library/radio.cjs",

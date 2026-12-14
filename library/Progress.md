@@ -1,24 +1,24 @@
 # Florinida research progress
 
 <!--overall-start-->
-**Overall scan progress 100%** — Final checks passed
+**Primary animation inventory: 100% processed** — Primary scan audit passed
 
-52,928 of 52,928 dictionaries processed. 0 in the queue. 6 set aside for review. 100% means the offline scan and final checks passed. The smaller bars track research coverage, including unresolved names.
+52,928 of 52,928 primary dictionaries processed. 0 pending. 6 excluded after validation. Research coverage remains incomplete. No whole-library completion percentage is known. This bar measures only the primary animation inventory; coverage and unresolved findings are tracked below.
 <!--overall-end-->
 
 Series X 1.0.2.1 · Times in Riyadh · [Search the library](Library.html) · [Evidence and caveats](Findings.md)
 
 December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,879 configurations, 2,555 livery groups and 22 wardrobe kits with 429 clothing and accessory variants. [Coverage and sources](Service-notes.md).
 
-| Measure | Covered | Scope | Remaining |
-| --- | ---: | ---: | ---: |
-| Dictionaries with clip details | 52,922 | 52,928 | 6 |
-| Script names | 462 | 746 | 284 |
-| Layouts with candidate references | 2,269 | 2,275 | 6 |
-| Native labels including provisional | 2,053 | 6,829 | 4,776 |
-| Project vehicle names linked to models | 268 | 268 | 0 |
+| Measure | Covered | Scope | Unresolved or excluded |
+| --- | ---: | ---: | --- |
+| Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
+| Script names | 462 | 746 | 284 unnamed |
+| Layouts with candidate references | 2,269 | 2,275 | 6 without candidate references |
+| Native labels including provisional | 2,053 | 6,829 | 4,776 unnamed |
+| Project vehicle names linked to models | 268 | 268 | 0 unmatched |
 
-The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. The overall bar counts each processed dictionary and the final audit.
+The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. No overall percentage or completion date has been established.
 
 ## Verified updates
 

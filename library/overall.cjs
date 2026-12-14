@@ -8,16 +8,16 @@ function calculate(last,flags,final=false) {
  assert(Number.isInteger(done)&&done>=0&&done<=total&&total>0);
  if(final)assert.equal(done,total);
  const pct=final?100:Math.floor(done*1000/(total+1))/10;
- return {verified:last.when,checked:done,withDetails:m.sampled,flagged:flags,total,pending:total-done,percent:pct,complete:final,clips:last.snapshot.clip_inventory,searches:m.searches};
+ return {scope:'Primary animation dictionary inventory',libraryCompletionKnown:false,verified:last.when,checked:done,withDetails:m.sampled,flagged:flags,total,pending:total-done,percent:pct,complete:final,clips:last.snapshot.clip_inventory,searches:m.searches};
 }
 function display(status){
  const {complete,checked,flagged,total,percent,pending}=status;
- const p=percent+'%',title=complete?'Final checks passed':pending?'Indexing animations':'Running final checks';
- const note=fmt(checked)+' of '+fmt(total)+' dictionaries processed. '+fmt(pending)+' in the queue. '+fmt(flagged)+' set aside for review.';
- const rule='100% means the offline scan and final checks passed. The smaller bars track research coverage, including unresolved names.';
+ const p=percent+'%',title=complete?'Primary scan audit passed':pending?'Indexing primary animations':'Checking primary animation inventory';
+ const note=fmt(checked)+' of '+fmt(total)+' primary dictionaries processed. '+fmt(pending)+' pending. '+fmt(flagged)+' excluded after validation.';
+ const rule='Research coverage remains incomplete. No whole-library completion percentage is known. This bar measures only the primary animation inventory; coverage and unresolved findings are tracked below.';
 
- return {html:'<!--overall-start--><section style="margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid #365263"><div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px"><b style="font-size:1.2rem">Overall scan progress</b><span>'+title+'</span><strong style="margin-left:auto;color:#78edcc;font-size:1.7rem">'+p+'</strong></div><progress aria-label="Overall scan progress" max="100" value="'+percent+'" style="display:block;width:100%;height:22px;accent-color:#65e4bb"></progress><p>'+note+'</p><small>'+rule+'</small></section><!--overall-end-->',
- text:'<!--overall-start-->\r\n**Overall scan progress '+p+'** — '+title+'\r\n\r\n'+note+' '+rule+'\r\n<!--overall-end-->'};
+ return {html:'<!--overall-start--><section style="margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid #365263"><div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px"><b style="font-size:1.2rem">Primary animation scan</b><span>'+title+'</span><strong style="margin-left:auto;color:#78edcc;font-size:1.2rem">'+fmt(checked)+' processed</strong></div><progress aria-label="Primary animation dictionaries processed" max="100" value="'+percent+'" style="display:block;width:100%;height:22px;accent-color:#65e4bb"></progress><p>'+note+'</p><small>'+rule+'</small></section><!--overall-end-->',
+ text:'<!--overall-start-->\r\n**Primary animation inventory: '+p+' processed** — '+title+'\r\n\r\n'+note+' '+rule+'\r\n<!--overall-end-->'};
 }
 function save(last,flags,html,md,write,final=false){
  const s=calculate(last,flags,final),bar=display(s);
