@@ -30,5 +30,5 @@ exports.verify=db=>{
  assert.deepEqual([active,inactive,[...on].filter(k=>off.has(k)).length],[2886,2884,961]);
  assert.equal(db.prepare("SELECT hash FROM natives WHERE rva='446a360'").get().hash,'abadde9e489fcd2a');
  return {hash:'abadde9e489fcd2a',note:'Robbery flags favored. At all 129 sites the nearest allocation resolves to native type 624 with byte field writes. At 27 sites the routine contains another proposed robbery operation. Type name and flag meanings remain unknown',
- goal:'The shared type at index 17426 uses slot 8 before 2886 calls and slot 9 before 2884 proposed deactivations with the same literal. The activation result is discarded throughout this subset'};
+ goal:'The shared type at index 17426 uses slot 8 before 2886 calls and slot 9 before 2884 proposed deactivations with the same literal. The activation result is discarded throughout this subset. All eight distinct set-current inputs also appear at 3129 activation sites. The signature conflict remains open'};
 };
