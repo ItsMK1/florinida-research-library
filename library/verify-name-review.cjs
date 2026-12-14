@@ -90,6 +90,12 @@ function verify(db,resources){
  assert.equal(aliases.size,127);assert.deepEqual(report.operandPass,{newScripts:0,reviewed:123,provisional:9,held:114,sites:15709,scriptClues:116});
  require('./native-operands.cjs').checkClues(db,joaat);
  const branchNotes=require('./native-branches.cjs').verify(db);
+const inputEvidence=require('./native-inputs.cjs').verify(db);
+const disputed='bf3072e0cffae89e';
+branchNotes.set(disputed,branchNotes.get(disputed)+'. '+inputEvidence.detail);
+ assert.deepEqual(report.inputPass,{sites:11225,linked:607,queryLinks:47,sharedConstants:420,firstSites:1333});
+ const scriptTitle=db.prepare("SELECT title FROM catalog WHERE kind='script' AND ref=?");
+ for(const [id,keys] of inputEvidence.clues)assert(scriptTitle.get(id).title.endsWith(' / Shared constants '+keys.join(' ')));
  for(const hash of branchNotes.keys())assert(operands.held.has(hash));
 const requests=require('./native-requests.cjs').verify(db);
 for(const [hash,note] of requests){assert(!aliases.has(hash));aliases.set(hash,note)}

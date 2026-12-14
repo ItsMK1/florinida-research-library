@@ -26,6 +26,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 01:10:16 | Traced 607 native input links in 11225 calls and indexed 420 shared constants for the 12 remaining script IDs. The interaction check stays open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-15 01:03:08 | Compared 1456 calls and 9 control key candidates. Three native labels gained provisional support. 111 reviews and 12 script names remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-15 00:50:16 | Checked first branches at 1,923 disputed interaction sites and result use at 3,973 goal context sites. Both cases remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-15 00:42:29 | Checked 116 constant occurrences in 12 unnamed scripts and 15,709 calls across 123 native reviews. Nine labels gained provisional support and 114 remain open. | 317,391 | 0 | 81 + no-match |

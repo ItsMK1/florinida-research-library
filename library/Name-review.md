@@ -28,6 +28,19 @@ Each script match CSV records the discovery hint. The plus signs show a search s
 
 All 12 have [searchable clues](Script-clues.csv) with [116 constant occurrences](Script-clue-sites.csv). Search the script category for `ie_atss`, `ie_tcanm`, `ie_trapf` or `discoscs3`. Each clue word hashes to a constant at the listed site. Common terms such as `main` carry little identifying information. The research leads also draw on local text and layouts. They describe possible topics, and none of these candidates supplied a new dual-hash script name.
 
+### Shared constants for the unnamed scripts
+
+Search the script category by an eight-digit hexadecimal value, such as `d8c2c581`. The [first occurrence table](Script-shared-constants.csv) lists 1,333 program and literal pairs. It covers 420 distinct values from the 12 unnamed scripts and 268 named programs. Across all 746 listings we took only explicit `const.u32` instructions with values from `00010000` through `fffeffff`, shared by two to six programs. Each row gives the first occurrence in listing order within that program. High and low values outside that range include many small integers and masks. A matching constant can represent an unrelated value.
+
+| Search | Unnamed script | Where to compare |
+| --- | --- | --- |
+| `5da34baa` | `57612abc` | The script returns this value. cubancontact compares it in a branch and story000 also contains it. |
+| `d8c2c581` | `6d980871` | This value occurs only here and in clubpromoter. The unnamed script uses it near an audio mix call. |
+| `530a87aa` | `b1501266` | Compare discoverables, bigwarsecrethatch and bigwarpresidentialbunker. They also share `6318303b` and `537a5c2e` with this script. |
+| `f018c8ea` | `e15a8196` | The only other occurrence by program is in swampwitchpreacher. The existing toad clue provides a separate search term. |
+
+The shared values are research leads. A script title still requires both archive identifiers.
+
 ## Native labels
 
 The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,610 provisional additions, or 4,663 of 6,829. The other 2,166 remain unresolved.
@@ -37,6 +50,19 @@ The original NativeDB has 2,053 labels of varying confidence and 4,776 placehold
 | Provisional | 2,610 | The original 2,343 provisional suggestions plus 267 from successive reviews. All have matching call and caller totals from both current readers. |
 | Review | 111 | 72 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
 | Estimate | 2,055 | The merged file itself leaves the name blank or as a hash placeholder and offers a low-confidence guess. |
+
+### What feeds the disputed check
+
+The [input comparison](Native-input-sites.csv) examines 11,225 calls to nine functions. At 607 sites, a native returning one slot immediately precedes the one-input function, sometimes with a single intervening `stloc.peek` that saves the result while leaving it on the stack. We excluded cases where a decoded branch or jump explicitly targeted the intervening instruction or the call. A blank producer means the pattern did not establish an input. This limited test does not trace arbitrary stores, switches or cross-routine assignments.
+
+| Function or group | Sites checked | Matched inputs | Source of the matched inputs |
+| --- | ---: | ---: | --- |
+| `bf3072e0cffae89e` | 1,923 | 47 | 31 proposed interaction options by verb, 14 by name and 2 additions |
+| GET_PLAYER_PED and IS_PLAYER_PLAYING | 187 | 90 | All 90 come from GET_PLAYER_INDEX |
+| Proposed interaction group validity check | 3,026 | 2 | Both come from proposed group registration |
+| The five interaction operations in the branch scan | 6,089 | 468 | 414 option lookups by verb, 45 by name and 9 by index |
+
+The 47 matches span 12 programs. In 24 of them the earlier branch scan also found the saved input reused by one of the five operations on the nonzero path. These are overlapping observations. They favor an interaction option check over the player-control label, but leave the exact condition unresolved. Several peer names are themselves provisional. The [scanner](scan-native-inputs.cjs) and [portable checks](native-inputs.cjs) also cover the shared script constants.
 
 ## Character requests, control keys and ped tags
 
@@ -179,4 +205,4 @@ All 4,776 hashes, RVAs and input slot counts match the baseline. The saved SixNG
 
 [OpenRage](https://github.com/openragee/openrage) 0.2.0 Windows x64, copyright 2026 OpenRage contributors, MIT. The comparison selects names, estimates, confidence and structural fields from `gta6_script_names/natives-gta6-merged.json`, `handlers.tsv` and `natives-gta6-labels.tsv`. [Input hashes and counts](Name-review.json) pin these files. The original ScriptHook VI NativeDB distributed through ViceHook retains its CC BY 4.0 credit. The release includes the OpenRage MIT notice. The comparisons add local statistics and flags. No upstream signature text or executable is included in the comparison.
 
-With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node scan-native-branches.cjs`, `node scan-native-requests.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.
+With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node scan-native-branches.cjs`, `node scan-native-requests.cjs`, `node scan-native-inputs.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.

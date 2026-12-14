@@ -31,6 +31,9 @@ for(const [hash,note] of require('./native-windows.cjs').verify(db)){assert(!ali
 const operands=require('./native-operands.cjs').verify(db);
 for(const [hash,note] of operands.accepted){assert(!aliases.has(hash));aliases.set(hash,note)}
 const branchNotes=require('./native-branches.cjs').verify(db);
+const evidence=require('./native-inputs.cjs').verify(db);
+const disputed='bf3072e0cffae89e';
+branchNotes.set(disputed,branchNotes.get(disputed)+'. '+evidence.detail);
 for(const hash of branchNotes.keys())assert(operands.held.has(hash));
 const requests=require('./native-requests.cjs').verify(db);
 for(const [hash,note] of requests){assert(!aliases.has(hash));aliases.set(hash,note)}
@@ -128,6 +131,7 @@ const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462
  operandPass:{newScripts:0,reviewed:123,provisional:9,held:114,sites:15709,scriptClues:116},
  branchPass:{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225},
  requestPass:{reviewed:3,sites:1456,provisional:3,controlKeys:9,keyMatches:51},
+ inputPass:{sites:11225,linked:607,queryLinks:47,sharedConstants:420,firstSites:1333},
  nativeRows:records.length,localSites:records.reduce((a,r)=>a+r.sites,0),
  siteDifferences:records.filter(r=>r.sites!==r.source_sites).length,withoutSites:records.filter(r=>!r.sites).length,
  statuses:Object.fromEntries(['provisional','review','estimate'].map(k=>[k,records.filter(r=>r.status===k).length]))};
@@ -151,7 +155,7 @@ try{
  const updateClue=db.prepare("UPDATE catalog SET title=? WHERE kind='script' AND ref=?");
  for(const [id,terms,note] of clueRows){
   const old=db.prepare("SELECT title FROM catalog WHERE kind='script' AND ref=?").get(id).title.split(' / Research clues: ')[0];
-  assert.equal(updateClue.run(old+' / Research clues: '+terms+' / '+note,id).changes,1);
+  assert.equal(updateClue.run(old+' / Research clues: '+terms+' / '+note+' / Shared constants '+evidence.clues.get(id).join(' '),id).changes,1);
  }
  const existing=new Map(all('SELECT * FROM program_names').map(r=>[r.id,r]));
  for(const [id,name,key] of scripts){
