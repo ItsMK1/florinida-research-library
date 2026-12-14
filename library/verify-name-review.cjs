@@ -89,7 +89,10 @@ function verify(db,resources){
  for(const [hash,note] of operands.accepted){assert(!aliases.has(hash));aliases.set(hash,note)}
  assert.equal(aliases.size,127);assert.deepEqual(report.operandPass,{newScripts:0,reviewed:123,provisional:9,held:114,sites:15709,scriptClues:116});
  require('./native-operands.cjs').checkClues(db,joaat);
- for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,note);
+ const branchNotes=require('./native-branches.cjs').verify(db);
+ for(const hash of branchNotes.keys())assert(operands.held.has(hash));
+ assert.deepEqual(report.branchPass,{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225});
+ for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,branchNotes.get(h)||note);
  assert.deepEqual(report.routinePass,{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766});
  assert.deepEqual(report.neighborPass,{newScripts:23,reviewed:217,provisional:37,held:180,sites:26731});
  const conflicts=new Map(checks.map(row=>[row[1],{row,previous:new Map(),first:null}]));

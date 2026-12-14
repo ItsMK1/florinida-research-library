@@ -30,6 +30,8 @@ for(const [hash,note] of require('./native-parents.cjs').verify(db)){assert(!ali
 for(const [hash,note] of require('./native-windows.cjs').verify(db)){assert(!aliases.has(hash));aliases.set(hash,note)}
 const operands=require('./native-operands.cjs').verify(db);
 for(const [hash,note] of operands.accepted){assert(!aliases.has(hash));aliases.set(hash,note)}
+const branchNotes=require('./native-branches.cjs').verify(db);
+for(const hash of branchNotes.keys())assert(operands.held.has(hash));
 const fresh=new Map(lines('Native-reader-counts.csv').slice(1).map(l=>l.split(',')).map(([rva,n,p])=>[rva,[+n,+p]]));
 assert.equal(fresh.size,6829);
 const contexts=lines('Native-context-sites.csv').slice(1).map(l=>l.split(','));
@@ -100,7 +102,7 @@ for(const {hash,rva,metadata} of base){
     decision+=' despite '+check[10]+' calls near a text table ID';
    }
   }
-  if(operands.held.has(hash)){assert.equal(status,'review');decision=operands.held.get(hash)}
+  if(operands.held.has(hash)){assert.equal(status,'review');decision=branchNotes.get(hash)||operands.held.get(hash)}
   const sample=example.get(rva);
   decisions.push({hash,rva,label,alternate:different?alt:'',original_flags:flags.join(' / '),status,decision,
    sites:s?.sites||0,source_sites:v.calls,callers:s?.scripts||0,source_callers:+h[7],
@@ -122,6 +124,7 @@ const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462
  parentPass:{newScripts:6,reviewed:161,provisional:19,held:142,sites:16664},
  windowPass:{newScripts:2,reviewed:142,provisional:19,held:123,sites:16096},
  operandPass:{newScripts:0,reviewed:123,provisional:9,held:114,sites:15709,scriptClues:116},
+ branchPass:{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225},
  nativeRows:records.length,localSites:records.reduce((a,r)=>a+r.sites,0),
  siteDifferences:records.filter(r=>r.sites!==r.source_sites).length,withoutSites:records.filter(r=>!r.sites).length,
  statuses:Object.fromEntries(['provisional','review','estimate'].map(k=>[k,records.filter(r=>r.status===k).length]))};

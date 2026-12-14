@@ -48,12 +48,17 @@ if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='ambien
 new Function('document',html.split('<script>')[1].split('</script>')[0])({createElement:element,getElementById:id=>ui[id]??=element()});
 for(const s of ['734 / 746','12 unnamed','4,660 / 6,829','2,169 unresolved','99.99%','6 excluded after validation','Primary scan audit passed'])assert(html.includes(s),s);
 assert(ui.status.textContent.endsWith('of '+credit.denominator));for(const [kind,q,expected] of [['script','multilevelmarketingwarehouse','9e0594ca'],['native','6377bda09140ef83','Prompt label favored'],['native','0aefbbf666eba88c','Keep open'],['script','banklombankoceanbeachnorth','0165a6d2'],['native','bf3072e0cffae89e','Keep open'],['native','27af2b2cb362ac7b','Fuel label supported'],['script','clubgetevidence','8035bc3a'],['native','SET_HELI_WAYPOINT_SPEED_MULTIPLIER','004eea922f2370bd'],['menuanimation','9bd450a8','Fishing'],['globalpart','13910c13','Engine'],['native','TASK_HANDS_UP','TASK_HANDS_UP']]){ui.kind.value=kind;ui.query.value=q;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(expected),kind)}
-for(const [file,kind] of [['Script-name-families.csv','script'],['Native-neighbor-notes.csv','native'],['Script-name-prefixes.csv','script'],['Native-routine-notes.csv','native'],['Script-name-layouts.csv','script'],['Native-parent-notes.csv','native'],['Script-name-references.csv','script'],['Native-window-notes.csv','native'],['Script-clues.csv','script'],['Native-operand-notes.csv','native']]){
+for(const [file,kind] of [['Script-name-families.csv','script'],['Native-neighbor-notes.csv','native'],['Script-name-prefixes.csv','script'],['Native-routine-notes.csv','native'],['Script-name-layouts.csv','script'],['Native-parent-notes.csv','native'],['Script-name-references.csv','script'],['Native-window-notes.csv','native'],['Script-clues.csv','script'],['Native-branch-notes.csv','native']]){
  for(const line of fs.readFileSync(path.join(lib,file),'utf8').trim().split(/\r?\n/).slice(1)){
   const fields=line.split(','),id=fields[0],text=kind==='script'?fields[1]:fields.at(-1);
   ui.kind.value=kind;ui.query.value=kind==='script'?text:id;ui.search.oninput();
   const result=JSON.stringify(ui.results.children);assert(result.includes(id)&&result.includes(text),id);
  }
+}
+for(const line of fs.readFileSync(path.join(lib,'Native-operand-notes.csv'),'utf8').trim().split(/\r?\n/).slice(1)){
+ const [id,status,,,text]=line.split(',');
+ if(status!=='provisional')continue;
+ ui.kind.value='native';ui.query.value=id;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(text),id);
 }
 ui.kind.value='';ui.query.value='__no_public_library_result__';ui.search.oninput();assert.equal(ui.results.children.length,0);
 db.close();console.log('Portable release passed: SQLite checks, dataset counts, source percentages, critical joins, HTML scripts/links, visible credits and offline search.');

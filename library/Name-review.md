@@ -38,6 +38,32 @@ The original NativeDB has 2,053 labels of varying confidence and 4,776 placehold
 | Review | 114 | 75 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
 | Estimate | 2,055 | The merged file itself leaves the name blank or as a hash placeholder and offers a low-confidence guess. |
 
+## Branch and result checks for the two busiest open cases
+
+The follow-up covers [1,923 interaction queries](Native-branch-sites.csv) and [3,973 goal context results](Native-goal-results.csv). Both [decisions](Native-branch-notes.csv) remain open. The two cases are already part of the 114 outstanding reviews.
+
+### What does `bf3072e0cffae89e` check?
+
+Interaction handle validation is a stronger lead than the proposed player control check. A matching input reaches one of five interaction operations on the nonzero path at 1,088 sites in 104 programs. This includes all 175 matches from the earlier immediate-load check. We found zero such matches on the zero path with the same rules.
+
+| Next operation, using provisional peer labels | Nonzero path | Zero path |
+| --- | ---: | ---: |
+| Unregister standalone interaction | 456 | 0 |
+| Check completion | 267 | 0 |
+| Check whether disabled | 142 | 0 |
+| Halt | 124 | 0 |
+| Grant | 99 | 0 |
+
+We took the branch destination and the following instruction as separate paths at 963 zero branches and 951 nonzero branches. Nine sites had no immediate branch of either kind. We checked only the first native reached through up to eight consecutive load or constant instructions in the same routine. A second branch, jump or unrelated operation ends the comparison. The export records every qualifying single-input peer, including peers outside the five above. Blank matches mean the test did not find a qualifying path.
+
+Among the 1,088 sites, 217 repeat one load, 264 repeat a field access chain, 191 repeat indexed loads and 416 read a local saved just before the query. A repeated instruction sequence is static evidence. The same object, exact predicate and execution path still require confirmation.
+
+### Where does the result of `a2bd4f18e965537b` go?
+
+Of 3,973 calls, 3,721 immediately discard the result, 234 write instance fields, six write static fields, eight use indirect stores, three store locals and one feeds a virtual call. At 225 of the 240 field stores, the same program contains a proposed deactivation using a matching field category and offset. These 225 stores span 71 programs. The comparison accepts direct field reads and a field address followed by a zero-offset read. The count in each row is the number of matching deactivation sites. Different objects can share offsets. We have no proof that the stored value reaches that call, and the original signature warning remains.
+
+The [local scanner](scan-native-branches.cjs) needs private SixNG listings. The [portable checks](native-branches.cjs) verify the two reports against hashed exports, routine membership, peer identifiers and input slot counts.
+
 ## Operand review for 123 cases
 
 The [operand comparison](Native-operand-checks.csv) covers 15,709 sites for 109 IDs and 14 IDs without local calls. The four most frequent IDs account for 11,155 sites. [Nine provisional decisions and two holds](Native-operand-notes.csv) leave 114 open cases covering 10,314 sites. The other 112 IDs retain their prior status. We checked the following four first.
@@ -139,4 +165,4 @@ All 4,776 hashes, RVAs and input slot counts match the baseline. The saved SixNG
 
 [OpenRage](https://github.com/openragee/openrage) 0.2.0 Windows x64, copyright 2026 OpenRage contributors, MIT. The comparison selects names, estimates, confidence and structural fields from `gta6_script_names/natives-gta6-merged.json`, `handlers.tsv` and `natives-gta6-labels.tsv`. [Input hashes and counts](Name-review.json) pin these files. The original ScriptHook VI NativeDB distributed through ViceHook retains its CC BY 4.0 credit. The release includes the OpenRage MIT notice. The comparisons add local statistics and flags. No upstream signature text or executable is included in the comparison.
 
-With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.
+With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node scan-native-branches.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.
