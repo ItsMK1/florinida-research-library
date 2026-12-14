@@ -16,11 +16,11 @@ assert.equal(count('SELECT count(*) FROM performance_part_evidence p LEFT JOIN g
 assert.equal(count('SELECT count(*) FROM menu_identity_matches m LEFT JOIN verified_names v USING(kind,id,hash) WHERE v.name IS NULL OR v.name<>m.name'),0);
 const resources=new DatabaseSync(path.join(lib,'Resources.sqlite'),{readOnly:true});assert.equal(resources.prepare('PRAGMA quick_check').get().quick_check,'ok');assert.equal(resources.prepare('SELECT count(*) n FROM files').get().n,1255039);require('../library/verify-name-review.cjs')(db,resources);resources.close();
 assert.equal(credit.openrage.native_annotations,4776);
-assert.equal(count("SELECT count(*) FROM native_label_review WHERE status='provisional'"),2343);
-assert.equal(count("SELECT count(*) FROM native_label_review WHERE status='review'"),378);
+assert.equal(count("SELECT count(*) FROM native_label_review WHERE status='provisional'"),2480);
+assert.equal(count("SELECT count(*) FROM native_label_review WHERE status='review'"),241);
 assert.equal(count("SELECT count(*) FROM natives WHERE confidence='unnamed'"),4776);
-assert.equal(count("SELECT count(*) FROM programs p LEFT JOIN program_names n USING(id) WHERE n.id IS NULL"),204);
-assert.equal(count("SELECT count(*) FROM native_label_review r JOIN natives n USING(hash) WHERE r.status='provisional' AND json_extract(n.metadata,'$.namespace')<>'_UNNAMED' AND json_extract(n.metadata,'$.namespace')<>substr(r.label,1,instr(r.label,':')-1)"),270);
+assert.equal(count("SELECT count(*) FROM programs p LEFT JOIN program_names n USING(id) WHERE n.id IS NULL"),137);
+assert.equal(count("SELECT count(*) FROM native_label_review r JOIN natives n USING(hash) WHERE r.status='provisional' AND json_extract(n.metadata,'$.namespace')<>'_UNNAMED' AND json_extract(n.metadata,'$.namespace')<>substr(r.label,1,instr(r.label,':')-1)"),282);
 assert(fs.existsSync(path.join(root,'LICENSES/OpenRage-MIT.txt')));
 if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='scenario_definitions'")){
  assert.equal(count('SELECT count(*) FROM scenario_group_refs r LEFT JOIN scenario_conditionals c ON c.id=r.group_id WHERE c.id IS NULL'),0);
@@ -46,7 +46,7 @@ if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='ambien
  assert.equal(count('SELECT count(*) FROM ambient_model_members m LEFT JOIN verified_names v ON v.hash=m.asset_u64_le WHERE m.asset_name IS NOT NULL AND (v.name IS NULL OR v.name<>m.asset_name)'),0);
 }
 new Function('document',html.split('<script>')[1].split('</script>')[0])({createElement:element,getElementById:id=>ui[id]??=element()});
-for(const s of ['542 / 746','204 unnamed','4,396 / 6,829','2,433 unresolved','99.99%','6 excluded after validation','Primary scan audit passed'])assert(html.includes(s),s);
-assert(ui.status.textContent.endsWith('of '+credit.denominator));for(const [kind,q,expected] of [['script','clubgetevidence','8035bc3a'],['native','SET_HELI_WAYPOINT_SPEED_MULTIPLIER','004eea922f2370bd'],['menuanimation','9bd450a8','Fishing'],['globalpart','13910c13','Engine'],['native','TASK_HANDS_UP','TASK_HANDS_UP']]){ui.kind.value=kind;ui.query.value=q;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(expected),kind)}
+for(const s of ['609 / 746','137 unnamed','4,533 / 6,829','2,296 unresolved','99.99%','6 excluded after validation','Primary scan audit passed'])assert(html.includes(s),s);
+assert(ui.status.textContent.endsWith('of '+credit.denominator));for(const [kind,q,expected] of [['script','banklombankoceanbeachnorth','0165a6d2'],['native','bf3072e0cffae89e','Keep open'],['native','27af2b2cb362ac7b','Fuel label supported'],['script','clubgetevidence','8035bc3a'],['native','SET_HELI_WAYPOINT_SPEED_MULTIPLIER','004eea922f2370bd'],['menuanimation','9bd450a8','Fishing'],['globalpart','13910c13','Engine'],['native','TASK_HANDS_UP','TASK_HANDS_UP']]){ui.kind.value=kind;ui.query.value=q;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(expected),kind)}
 ui.kind.value='';ui.query.value='__no_public_library_result__';ui.search.oninput();assert.equal(ui.results.children.length,0);
 db.close();console.log('Portable release passed: SQLite checks, dataset counts, source percentages, critical joins, HTML scripts/links, visible credits and offline search.');

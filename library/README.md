@@ -46,7 +46,7 @@ The searchable pages work offline. Clip previews require your own game installat
 
 Open [Library.html](Library.html) locally. Type a topic such as **surrender**, a native such as **TASK_ARREST_PED**, or a program ID such as **3dbf3026**. Expand a native result to see programs referencing it. No server, network connection or game session is needed.
 
-[Name review](Name-review.md) covers the 80 newly recovered script names and OpenRage proposals for 4,776 NativeDB placeholders. Search either browser by label or ID. The original NativeDB identifiers remain available. Read the status before relying on any label.
+[Name review](Name-review.md) covers 147 script names from two follow-up searches and OpenRage proposals for 4,776 NativeDB placeholders. Search either browser by label or ID. The original NativeDB identifiers remain available. Read the status before relying on any label.
 
 Open [Functions](Functions.html) for direct names and IDs. Try **surrender** and expand the callers for TASK_HANDS_UP. Switch to adjacent unnamed functions to find other operations next to the named calls in that routine. The robbery shortcut searches by calling script. Use the script ID, routine and site together when you compare a call with the mod. An adjacent function is a lead only. The generated [inventory](Inventory.md) links every program, layout and native entry and lists any gaps. [Progress](Progress.md) is the most recent verified batch.
 
@@ -85,13 +85,13 @@ Series X 1.0.2.1, executable timestamp 1794606036, SHA-256 e95020b2fa4a721db3df5
 
 - 746 compiled program records. One in script.rpf and 745 in pack/story000/story000_script.rpf. These are metadata and references. They do not include executable script bodies.
 - 2,275 layouts in the story script archive. The layout table includes all indexed stages, waypoints and trigger placements. Only a subset of programs match a layout ID directly.
-- 542 program names match both 32-bit and 64-bit identifiers. Other names need evidence. A descriptive event lead can exist without a verified program name.
+- 609 program names match both 32-bit and 64-bit identifiers. Other names need evidence. A descriptive event lead can exist without a verified program name.
 - 516,183 scene entries across anim.rpf and story000.rpf include 48,082 tagged with exactly two peds. The scene_paths view maps 42,784 indexed files to ViceRPF paths using the archive offset plus the 16-byte scene header. Repeated scene keys are possible. Use the source file alongside the key.
 - 443 motion network files map to 443 verified graphs with 18,934 nodes. SixNG grouped them into 190 ranges. Query motion_graphs for the individual graph and motion_symbols for its references. In motion_inventory the original decoded column indicates a range start. It is not the current graph count.
 - 3,879 factory preset IDs resolve to models by their complete default parts and stored color. The placed_presets view links 11,477 vehicle placements. The layout_refs table links 2,269 layouts through constants. A constant match alone is tentative.
 - Additional data, common and audio archive listings cover 30,776 records. See [Findings.md](Findings.md) for dispatch, vehicle sets, scanner metadata and the archive tool comparison.
 - [Archive coverage](Archive-coverage.csv) includes recursive listings of all 22 RPF archives found in this installation. All 746 program IDs matched their respective archive and 443 motion files were counted. Of 1,255,039 listing entries, 643,935 had names. Listing an archive does not decode all of its contents. Engine-managed behavior and progress saves fall outside this index.
-- The verified_names table contains 542 program names, 147 motion names, 828 ped names and 1,201 prop names checked against both identifiers. The ViceHook addition supplied 1,438 newly verified names, and the menu comparison supplied another 250. Unresolved entries are still available by ID.
+- The verified_names table contains 609 program names, 147 motion names, 828 ped names and 1,201 prop names checked against both identifiers. The ViceHook addition supplied 1,438 newly verified names, and the menu comparison supplied another 250. Unresolved entries are still available by ID.
 - The 6,829 native records include inferred and unnamed entries. Function names have confidence labels. A handler reference does not establish its arguments, branch conditions, or whether the game called it.
 
 ## Useful checks

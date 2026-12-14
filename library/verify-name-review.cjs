@@ -12,11 +12,14 @@ function verify(db,resources){
  const q=s=>db.prepare(s).all(),report=JSON.parse(read('Name-review.json'));
  const files=new Map(resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscript'").all().map(r=>[r.joaat,r.hash]));
  const named=new Map(q("SELECT p.id,p.name,p.name64 FROM program_names p JOIN verified_names v ON v.kind='script' AND v.id=p.id AND v.hash=p.name64 AND v.name=p.name JOIN programs s ON s.id=p.id").map(r=>[r.id,r]));
- assert.equal(named.size,542);
+ assert.equal(named.size,609);
  for(const r of named.values()){assert.equal(joaat(r.name),r.id);assert.equal(files.get(r.id),r.name64)}
  const rows=read('Script-name-matches.csv').trim().split(/\r?\n/).slice(1);
  assert.equal(rows.length,80);assert.equal(new Set(rows.map(s=>s.split(',')[0])).size,80);
  for(const line of rows){const [id,name,key]=line.split(',');assert.equal(named.get(id).name,name);assert.equal(files.get(id),key)}
+ const extra=read('Script-name-followup.csv').trim().split(/\r?\n/).slice(1);
+ assert.equal(extra.length,67);assert.equal(new Set([...rows,...extra].map(s=>s.split(',')[0])).size,147);
+ for(const line of extra){const [id,name,key,hint]=line.split(',');assert.equal(named.get(id).name,name);assert.equal(files.get(id),key);assert.equal(hint.split(' + ').join(''),name)}
  const programs=new Map(read('Programs.csv').trim().split(/\r?\n/).slice(1).map(l=>l.split(',').slice(0,2)));
  assert.equal(programs.size,746);for(const [id,name] of programs)assert.equal(name,named.get(id)?.name||'');
  const reviews=q("SELECT r.* FROM native_label_review r JOIN natives n USING(hash,rva) WHERE n.confidence='unnamed' AND r.args=json_extract(n.metadata,'$.args') ORDER BY hash");
@@ -26,6 +29,32 @@ function verify(db,resources){
  const original=new Set(q("SELECT name FROM natives WHERE confidence<>'unnamed'").map(r=>r.name.toLowerCase().replace(/^_+/,'')));
  const refs=new Map(JSON.parse(read('Function-data.js').slice('const functionsByName='.length).trim().slice(0,-1)).map(f=>[f[2],f]));
  const titles=new Map(q("SELECT ref,title FROM catalog WHERE kind='native'").map(r=>[r.ref,r.title]));
+ const decisions=new Map(q('SELECT * FROM native_review_decisions').map(r=>[r.hash,r]));assert.equal(decisions.size,378);
+ const decisionLines=read('Native-decisions.csv').trim().split(/\r?\n/).slice(1);assert.equal(decisionLines.length,378);
+ const getSite=db.prepare('SELECT rva FROM routine_calls WHERE program=? AND routine=? AND site=?');
+ const hashes=new Map(q('SELECT hash,rva FROM natives').map(r=>[r.hash,r.rva]));
+ const context=read('Native-context-sites.csv').trim().split(/\r?\n/).slice(1);
+ assert.equal(context.length,285);assert.equal(new Set(context.map(l=>l.split(',').slice(1,4).join(','))).size,285);
+ for(const line of context){const [hash,p,fn,s]=line.split(',');assert.equal(getSite.get(p,fn,s).rva,hashes.get(hash))}
+ const ordered=db.prepare('SELECT site,rva,argc,results FROM routine_calls WHERE program=? ORDER BY length(site),site');
+ const byRva=new Map(),checked=new Set();
+ for(const line of read('Native-program-checks.csv').trim().split(/\r?\n/).slice(1)){
+  const [id,file,body,n,k,digest]=line.split(',');
+  assert(!checked.has(id));checked.add(id);assert.equal(files.get(id),file);assert.match(body,/^[0-9a-f]{64}$/);
+  const hasher=require('node:crypto').createHash('sha256'),calls=ordered.all(id),seen=new Set();
+  for(const r of calls){
+   hasher.update([parseInt(r.site,16),r.rva,r.argc,r.results].join(',')+'\n');
+   if(!byRva.has(r.rva))byRva.set(r.rva,[0,0]);
+   byRva.get(r.rva)[0]++;seen.add(r.rva);
+  }
+  assert.equal(hasher.digest('hex'),digest,id);assert.equal(calls.length,+n);assert.equal(seen.size,+k);
+  for(const key of seen)byRva.get(key)[1]++;
+ }
+ assert.equal(checked.size,746);
+ const reader=read('Native-reader-counts.csv').trim().split(/\r?\n/).slice(1);
+ const expected=new Set(hashes.values());
+ for(const line of reader){const [rva,n,p]=line.split(',');assert(expected.delete(rva));assert.deepEqual(byRva.get(rva)||[0,0],[+n,+p])}
+ assert.equal(expected.size,0);
  const totals={estimate:0,provisional:0,review:0};
  let sites=0;
  for(const [i,r] of reviews.entries()){
@@ -39,13 +68,24 @@ function verify(db,resources){
   assert.equal(r.flags.includes('site count differs'),r.sites!==r.source_sites);
   assert.equal(r.flags.includes('caller count differs'),r.callers!==r.source_callers);
   assert.equal(r.flags.includes('no local site'),!r.sites);
+  const d=decisions.get(r.hash);
+  assert.equal(f[13],d?.decision||'');
+  if(d){
+   assert.equal(r.status,d.decision.startsWith('Keep open')?'review':'provisional');
+   assert.equal(Boolean(d.site),r.sites>0);
+   if(d.site)assert.equal(getSite.get(d.example_program,d.routine,d.site).rva,r.rva);
+   const row=[r.hash,r.rva,r.label,r.alternate,r.flags,r.status,d.decision,r.sites,r.source_sites,r.callers,r.source_callers,d.example_program,d.routine,d.site];
+   assert.equal(decisionLines.shift(),row.map(v=>'"'+v+'"').join(','));
+  }
   if(r.status==='provisional'){
-   assert(!r.flags&&r.sites&&r.source_confidence!=='low'&&!r.source_confidence.includes('signature-differs'));
+   if(r.flags){assert(d);assert(['site count differs','site count differs / caller count differs'].includes(r.flags)||['27af2b2cb362ac7b','6fd083ffcf8d1155'].includes(r.hash));assert.notEqual(r.hash,'bf3072e0cffae89e')}
+   assert(r.sites&&r.source_confidence!=='low'&&!r.source_confidence.includes('signature-differs'));
    assert(!original.has(r.label.split('::')[1].toLowerCase().replace(/^_+/,'')));
   }else if(r.status==='review')assert(r.flags);
   else assert.equal(r.source_confidence,'low');
   totals[r.status]++;sites+=r.sites;
  }
+ assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2480);assert.equal(totals.review,241);
  assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
  assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
  assert.equal(reviews.filter(r=>!r.sites).length,24);

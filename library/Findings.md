@@ -13,7 +13,7 @@
 | [Two-Play OpenRAGE 0.8.0](https://github.com/Two-Play/openRAGE/releases/tag/v0.8.0) | Independent inspection of texture pack output | Read both synthetic changes back. Both sampled halves matched the expected colors in each format. |
 | [SixNG 0.38.1](https://github.com/holdmysocks/SixNG) | Structured scene and service data | Decoded the internal tables of nine selected data resources including dispatch, towing and both scanner catalogs. The four vehicle model set files were absent from this PSO selection, so ViceRPF supplied those arrays. |
 
-All three archive CLIs opened copies of script.rpf, story000_script.rpf and textures.rpf and agreed on all 745 nested story program hashes. ViceRPF verified both the JOAAT and name64 values of each of the first 462 recovered names. A [second pass](Name-review.md) verified 80 more names against both identifiers, leaving 204 unnamed program records across both script archives. The program IDs are still searchable.
+All three archive CLIs opened copies of script.rpf, story000_script.rpf and textures.rpf and agreed on all 745 nested story program hashes. ViceRPF verified both the JOAAT and name64 values of each of the first 462 recovered names. A [second pass](Name-review.md) verified 80 more names against both identifiers, and a further pass found 67 more, leaving 137 unnamed program records across both script archives. The program IDs are still searchable.
 
 Eight of these names came from splitting story flow tags and testing matching intro variants. The validated candidates are in Lab/bench/targeted.txt for identify.cjs. A name must match both stored IDs before it enters program_names.
 

@@ -4,6 +4,7 @@ const assert=require('node:assert/strict');
 
 const natives=db.prepare("select * from natives order by name").all(),programs=new Map(db.prepare("select id,name from program_names").all().map(p=>[p.id,p.name]));
 const labels=new Map(db.prepare('select * from native_label_review').all().map(r=>[r.hash,r]));
+const decisions=new Map(db.prepare('SELECT hash,decision FROM native_review_decisions').all().map(r=>[r.hash,r.decision]));
 const byRva=new Map(natives.map(n=>[n.rva,{...n,meta:JSON.parse(n.metadata),refs:new Map(),near:new Map(),examples:[],calls:0,returns:new Set()}]));
 let prev=null,total=0;
 function adjacent(a,b){if(a!==b&&b.confidence!=='unnamed')a.near.set(b.name,1+(a.near.get(b.name)||0))}
@@ -23,7 +24,7 @@ for(let f of byRva.values()){
  const refs=[...f.refs.entries()].map(([p,[count,r,s]])=>[p,programs.get(p)||'',count,r,s]).sort((a,b)=>b[2]-a[2]);
  const fields=[f.name,f.meta.namespace||'',f.hash,f.rva,f.confidence,f.meta.args,(f.meta.params||[]).join(' '),[...f.returns].sort().join('/'),f.calls,refs.length];
  csv.push([...fields,near.map(([name,count])=>name+' ('+count+')').join(' / ')].map(s=>'"'+String(s).replaceAll('"','""')+'"').join(','));
- data.push([...fields,near,refs,labels.get(f.hash)||null]);
+ data.push([...fields,near,refs,labels.get(f.hash)||null,decisions.get(f.hash)||'']);
 }
 assert.equal(data.length,6829);assert.equal(data.filter(r=>r[8]>0).length,6800);assert.equal(data.reduce((n,r)=>n+r[9],0),146093);
 fs.writeFileSync(__dirname+'/Native-reference.csv',csv.join('\r\n')+'\r\n');
