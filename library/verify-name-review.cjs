@@ -8,12 +8,34 @@ function joaat(s){
  h=Math.imul(h,9);h^=h>>>11;
  return (Math.imul(h,32769)>>>0).toString(16).padStart(8,'0');
 }
+// Low word of MurmurHash3 x64_128, zero seed, matching the script archive.
+function name64(name){
+ const u=x=>BigInt.asUintN(64,x),rot=(x,n)=>u((x<<n)|(x>>(64n-n)));
+ const mix=x=>{
+  x=u((x^(x>>33n))*0xff51afd7ed558ccdn);
+  x=u((x^(x>>33n))*0xc4ceb9fe1a85ec53n);
+  return x^(x>>33n);
+ };
+ const data=Buffer.from(name.toLowerCase()),c=0x87c37b91114253d5n,d=0x4cf5ad432745937fn;
+ let a=0n,b=0n;
+ for(let i=0;i<data.length;i+=16){
+  const chunk=Buffer.alloc(16);
+  data.copy(chunk,0,i,i+16);
+  a^=u(rot(u(chunk.readBigUInt64LE(0)*c),31n)*d);
+  if(i+16<=data.length)a=u((rot(a,27n)+b)*5n+0x52dce729n);
+  b^=u(rot(u(chunk.readBigUInt64LE(8)*d),33n)*c);
+  if(i+16<=data.length)b=u((rot(b,31n)+a)*5n+0x38495ab5n);
+ }
+ a^=BigInt(data.length);b^=BigInt(data.length);
+ a=u(a+b);b=u(a+b);
+ return u(mix(a)+mix(b)).toString(16).padStart(16,'0');
+}
 function verify(db,resources){
  const q=s=>db.prepare(s).all(),report=JSON.parse(read('Name-review.json'));
  const files=new Map(resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscript'").all().map(r=>[r.joaat,r.hash]));
  const named=new Map(q("SELECT p.id,p.name,p.name64 FROM program_names p JOIN verified_names v ON v.kind='script' AND v.id=p.id AND v.hash=p.name64 AND v.name=p.name JOIN programs s ON s.id=p.id").map(r=>[r.id,r]));
- assert.equal(named.size,682);
- for(const r of named.values()){assert.equal(joaat(r.name),r.id);assert.equal(files.get(r.id),r.name64)}
+ assert.equal(named.size,705);
+ for(const r of named.values()){assert.equal(joaat(r.name),r.id);assert.equal(name64(r.name),r.name64,r.name);assert.equal(files.get(r.id),r.name64)}
  const rows=read('Script-name-matches.csv').trim().split(/\r?\n/).slice(1);
  assert.equal(rows.length,80);assert.equal(new Set(rows.map(s=>s.split(',')[0])).size,80);
  for(const line of rows){const [id,name,key]=line.split(',');assert.equal(named.get(id).name,name);assert.equal(files.get(id),key)}
@@ -21,7 +43,10 @@ function verify(db,resources){
  assert.equal(extra.length,67);assert.equal(new Set([...rows,...extra].map(s=>s.split(',')[0])).size,147);
  const latest=read('Script-name-text.csv').trim().split(/\r?\n/).slice(1);
  assert.equal(latest.length,73);assert.equal(new Set([...rows,...extra,...latest].map(s=>s.split(',')[0])).size,220);
- assert.equal(report.scripts,220);
+ const families=read('Script-name-families.csv').trim().split(/\r?\n/).slice(1);
+ assert.equal(families.length,23);assert.equal(new Set([...rows,...extra,...latest,...families].map(s=>s.split(',')[0])).size,243);
+ assert.equal(report.scripts,243);
+ latest.push(...families);
  for(const line of [...extra,...latest]){const [id,name,key,hint]=line.split(',');assert.equal(named.get(id).name,name);assert.equal(files.get(id),key);assert.equal(hint.split(' + ').join(''),name)}
  const programs=new Map(read('Programs.csv').trim().split(/\r?\n/).slice(1).map(l=>l.split(',').slice(0,2)));
  assert.equal(programs.size,746);for(const [id,name] of programs)assert.equal(name,named.get(id)?.name||'');
@@ -42,6 +67,10 @@ function verify(db,resources){
  const evidence=file=>read(file).trim().split(/\r?\n/).slice(1).map(l=>l.split(','));
  const aliases=new Map(evidence('Native-alias-notes.csv')),checks=evidence('Native-conflict-checks.csv');
  assert.equal(aliases.size,24);assert.equal(checks.length,241);
+ const nearby=require('./native-neighbors.cjs').verify(db);
+ for(const [hash,note] of nearby){assert(!aliases.has(hash));aliases.set(hash,note)}
+ assert.equal(aliases.size,61);
+ assert.deepEqual(report.neighborPass,{newScripts:23,reviewed:217,provisional:37,held:180,sites:26731});
  const conflicts=new Map(checks.map(row=>[row[1],{row,previous:new Map(),first:null}]));
  assert.equal(conflicts.size,241);
  const ordered=db.prepare('SELECT site,rva,argc,results,routine FROM routine_calls WHERE program=? ORDER BY length(site),site');
@@ -117,7 +146,7 @@ function verify(db,resources){
   else assert.equal(r.source_confidence,'low');
   totals[r.status]++;sites+=r.sites;
  }
- assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2504);assert.equal(totals.review,217);
+ assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2541);assert.equal(totals.review,180);
  assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
  assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
  assert.equal(reviews.filter(r=>!r.sites).length,24);

@@ -13,12 +13,12 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
-| Script names | 682 | 746 | 64 unnamed |
+| Script names | 705 | 746 | 41 unnamed |
 | Layouts with candidate references | 2,269 | 2,275 | 6 without candidate references |
-| Native labels including provisional | 4,557 | 6,829 | 2,272 unresolved (217 review, 2,055 estimates) |
+| Native labels including provisional | 4,594 | 6,829 | 2,235 unresolved (180 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
 
-The native total includes 2,504 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
+The native total includes 2,541 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
 
 The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. No overall percentage or completion date has been established.
 
@@ -26,6 +26,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-14 22:15:53 | Verified 23 new script names and reviewed 217 native conflicts across 26,731 calls. 37 labels gained provisional support and 180 remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-14 21:40:33 | Matched 73 more scripts to both archive identifiers and reviewed 241 native conflicts. 24 labels gained provisional support and 217 remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-14 21:13:14 | Recovered 67 script names. Rechecked 378 native labels against both readers and supporting files. 137 are now provisional and 241 remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-14 20:50:48 | Recovered 80 dual-hash script names and added 2,343 provisional native labels. 378 review cases and 2,055 estimates remain unresolved. | 317,391 | 0 | 78 + no-match |
@@ -153,7 +154,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | presets | 3,879 |
 | procedure_frames | 572,590 |
 | procedures | 572,590 |
-| program_names | 682 |
+| program_names | 705 |
 | programs | 746 |
 | race_refs | 714 |
 | radio_constants | 17 |
@@ -197,7 +198,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | vehicle_names | 268 |
 | vehicle_roots | 331 |
 | vehicle_sets | 7,039 |
-| verified_names | 2,858 |
+| verified_names | 2,881 |
 | walk_weapon_documents | 154 |
 | walk_weapon_sources | 154 |
 | walking_style_links | 2,005 |
