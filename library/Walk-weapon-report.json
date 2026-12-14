@@ -1,0 +1,451 @@
+{
+  "build": "1.0.2.1",
+  "pe_timestamp": 1794606036,
+  "sources": 154,
+  "source_kinds": [
+    {
+      "kind": "locomotion",
+      "resources": 11
+    },
+    {
+      "kind": "weapon_family",
+      "resources": 141
+    },
+    {
+      "kind": "weapon_material",
+      "resources": 1
+    },
+    {
+      "kind": "weapon_models",
+      "resources": 1
+    }
+  ],
+  "counts": {
+    "walk_weapon_documents": 154,
+    "weapon_material_support": 689,
+    "walk_weapon_sources": 154,
+    "weapon_model_names": 863,
+    "weapon_definitions": 13372,
+    "weapon_slot_options": 1557,
+    "weapon_builds": 737,
+    "weapon_build_parts": 8472,
+    "weapon_file_parts": 1558,
+    "weapon_surfaces": 2634,
+    "weapon_finish_variants": 1301,
+    "loco_collections": 3541,
+    "loco_records": 16953,
+    "walking_styles": 280,
+    "loco_clip_refs": 2142,
+    "walking_style_links": 2005
+  },
+  "weapon_families": 59,
+  "raw_unique_presets": 825,
+  "presets_resolved": 737,
+  "presets_unresolved": [
+    {
+      "preset": "16e9b2a8",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "9213a203",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "b4c9dea1",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "8cbd9970",
+      "reason": "conflicting finish choices 0da06ab6"
+    },
+    {
+      "preset": "ad58b854",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "d3b62165",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "213d04f1",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "d30911f6",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "60b1defe",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "2e6b55b2",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "4f7b3770",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "712ac488",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "656e540b",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "3ebd451c",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "ef3ed6f0",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "f0504314",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "ddcb9bfa",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "02dafeaf",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "759d4314",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "bb3cab5d",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "523c8dc6",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "3c2d8700",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "94cb3e5b",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "01554165",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "b63dd83e",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "4527a22f",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "70c76554",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "3cef87ee",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "133a5789",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "24887a25",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "90dfafce",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "f9c11f71",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "7d0b36dd",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "a50cfd46",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "5cea4d5d",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "75828886",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "cfca330b",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "140f2085",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "4831bc23",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "92681488",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "b0311fd8",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "1d95e4b8",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "9867643b",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "8603b6c8",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "c6a7eba8",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "f91bf1a8",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "cc57d712",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "1229c973",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "82a771c8",
+      "reason": "part set not found"
+    },
+    {
+      "preset": "3f29e6d3",
+      "reason": "conflicting finish choices da748070"
+    },
+    {
+      "preset": "d63a3bbc",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "de99368b",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "fc7f22ad",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "6842f488",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "ed91b978",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "d59acb1c",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "e374e2b9",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "fe3a3574",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "820e9921",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "10139f89",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "f68fec52",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "53dc197f",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "82b1c22a",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "f7d8e3b6",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "2ed3826a",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "8e0bbd81",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "9be55934",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "aca8fabb",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "b26a063d",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "35c80cfb",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "4515ab96",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "6a2df5c6",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "77749053",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "3c3d19dd",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "66c220cf",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "45c85edc",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "870be162",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "6714f44d",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "cd0ae84a",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "7b88d3da",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "c445e55b",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "928701de",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "e7a0ac10",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "7d7878f5",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "a7bb4d7a",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "2d41f098",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "629eaa81",
+      "reason": "root component not resolved"
+    },
+    {
+      "preset": "f49ee9d4",
+      "reason": "root component not resolved"
+    }
+  ],
+  "weapon_models_listed": 95,
+  "verified_model_names": 863,
+  "styles_by_species": [
+    {
+      "species": "animal",
+      "records": 91,
+      "labels": 49
+    },
+    {
+      "species": "human",
+      "records": 189,
+      "labels": 10
+    }
+  ],
+  "style_link_status": [
+    {
+      "status": "exact tuple candidate",
+      "records": 1727
+    },
+    {
+      "status": "zero reference",
+      "records": 278
+    }
+  ],
+  "clip_reference_status": [
+    {
+      "status": "dictionary detail absent",
+      "records": 290
+    },
+    {
+      "status": "dictionary resolved",
+      "records": 1851
+    },
+    {
+      "status": "set ID unresolved",
+      "records": 1
+    }
+  ],
+  "undefined_finish_surfaces": [
+    {
+      "surface": "65b28071",
+      "records": 1
+    }
+  ],
+  "raw_catalog_sha256": "1a67d89bb81ad2483dac6afca120756cb54042e51156fc4b696371138e626726",
+  "named_model_cache_sha256": "e8ccd2c81466c1ad24564540caa27536f3bdc3a8a598e9ef611b3d4010d9146a",
+  "name_candidates_sha256": "58c5e20d26e26ab15d0b18d1cf6ad5b18cf363d910bdf4889ebdf83575b6ef4a",
+  "catalog_entries": 317391,
+  "limitations": [
+    "Walking archetypes include animal and human systems; opaque type-0x5a fields remain undecoded. These records do not prove selectable runtime walking styles.",
+    "Weapon slot choices preserve the declared option pool, not every simultaneous combination. Conditions and slot conflicts still apply.",
+    "Filename grouping candidates are separate from metadata-declared options. Presets are statically evaluated; no spawning, fitting, visual or performance test was performed."
+  ]
+}

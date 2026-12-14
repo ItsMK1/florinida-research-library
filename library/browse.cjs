@@ -45,6 +45,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 </style><main>
 <header>FLORINIDA FR &nbsp; / &nbsp; SERIES X &nbsp; 1.0.2.1</header>
 <h1>Event library</h1>
+<p><a href="Walking-styles.html">Walking styles and locomotion</a> &nbsp; <a href="Weapon-options.html">Weapon attachments and modifications</a> &nbsp; <a href="Walk-weapon-notes.md">Coverage and source checks</a></p>
 <p><a href="Ambient-modelsets.html">Ambient character and weapon sets</a> &nbsp; <a href="Ambient-modelsets-notes.md">Source checks and world-point joins</a></p>
 <p><a href="Scenario-links.html">Scenario definitions and animation chains</a> &nbsp; <a href="Scenario-links-notes.md">Local source checks</a> &nbsp; <a href="Scenario-story-clips.csv">256 additional story clips</a></p>
 <p><a href="Global-parts-notes.md">Global vehicle parts and performance evidence</a> &nbsp; <a href="Global-part-slots.csv">699 slot IDs</a> &nbsp; <a href="Global-vehicle-parts.csv">32,804 records</a></p>

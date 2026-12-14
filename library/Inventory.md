@@ -2,7 +2,7 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-13 21:09:31 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-14 09:01:31 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
@@ -27,6 +27,9 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | [Local scenario definitions](Scenario-links.html) | 2,309 | 50 info/conditional resources; all 1,424 menu IDs corroborated. Conditions and playback untested. |
 | [Additional story clips](Scenario-story-clips.csv) | 256 clips in 255 dictionaries | Dictionary identifiers, clip-name hashes, durations and missing-window checks passed. |
 | [Ambient character/weapon sets](Ambient-modelsets.html) | 5,674 sets, 10,291 members | Exact model-set associations with 351,325 world-point records. Character direct asset fields are zero; other references and runtime selection remain unresolved. |
+| [Walking styles](Walking-styles.html) | 280 human/animal archetypes | 3,541 collections; unnamed IDs, zero references and opaque fields retained. Runtime selection untested. |
+| [Weapon options and modifications](Weapon-options.html) | 1,557 declared choices, 737 unambiguous builds | All 141 identified base metadata files scanned. All 825 raw presets retained; 88 unresolved builds, including two conflicting finish cases, documented separately. |
+| [Weapon finish variants](Weapon-finish-variants.csv) | 1,301 | 2,634 surface records; one referenced surface unresolved. Rendered appearance untested. |
 | [Named placements](Named-placements.csv) | 37,790 | Names match both identifiers; script/layout links remain candidates. |
 
 The inventory describes the files available to these tools for this exact build. A hash is not a verified behavior. See Progress.md for the complete dataset list. No assets were bundled and no game session was started.

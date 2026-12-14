@@ -1,7 +1,7 @@
 {
-    "snapshot":  "2026-12-13",
-    "release":  "v2026.12.13.2",
-    "searchable_entries":  272627,
+    "snapshot":  "2026-12-14",
+    "release":  "v2026.12.14",
+    "searchable_entries":  317391,
     "files":  [
                   {
                       "path":  ".gitignore",
@@ -11,17 +11,17 @@
                   {
                       "path":  "attribution.json",
                       "bytes":  1583,
-                      "sha256":  "7741566d748c04c67642f25db9cadb3ea532af41cc0cd1ba321ce34710b93241"
+                      "sha256":  "6b6d175bb4108c11974f41ed1f2f668de72be0ae4a17ea0ce845c28b9b551c50"
                   },
                   {
                       "path":  "ATTRIBUTION.md",
-                      "bytes":  4473,
-                      "sha256":  "bd6f067f6860fc95952eeab54239617eb00db0b168ac516325d813ec2fa391df"
+                      "bytes":  4701,
+                      "sha256":  "5cea834b9a79f7450733f3400ec9118bb1f8958a772feca43a0ddfc329d23651"
                   },
                   {
                       "path":  "DATA-LICENSE.md",
-                      "bytes":  1384,
-                      "sha256":  "c4788cb3126978882be05e1ae55aaf8ad504518f0e0b91c9a7d4cfb3b9087628"
+                      "bytes":  1596,
+                      "sha256":  "52a54d511df61156f670752d14fe4c448ac315814e36f010886cebe75c94fb68"
                   },
                   {
                       "path":  "library/all-calls.cjs",
@@ -46,7 +46,7 @@
                   {
                       "path":  "library/Ambient-modelsets.html",
                       "bytes":  1136088,
-                      "sha256":  "b5d1591d5c311bda6fad48f32fb9ac47c495c8a4af3f5702599fb8adebbc5ab3"
+                      "sha256":  "5baa1ef20ecba2bbe4b822c52dfaaf7b9f4727b6fcdf108ab1bf546902690049"
                   },
                   {
                       "path":  "library/ambient-modelsets-cache.cjs",
@@ -115,13 +115,13 @@
                   },
                   {
                       "path":  "library/audit.cjs",
-                      "bytes":  9884,
-                      "sha256":  "2459a95d272310ff2922e3d64e55db67ccbb45471a00965b96d03a2a6034464d"
+                      "bytes":  10657,
+                      "sha256":  "f1be848459047af4d0f2f6243ccefed9c96fc6352f9da3443d98a137807895c2"
                   },
                   {
                       "path":  "library/browse.cjs",
-                      "bytes":  14611,
-                      "sha256":  "49b1aa97708bf6e797543097e69cbd4437df37f79a7d9238c0b395e01fb41d4b"
+                      "bytes":  14829,
+                      "sha256":  "26946ff6daf4079d552adcd9e776c06d94606f9328cbd3c473e8fe1460cec967"
                   },
                   {
                       "path":  "library/catalog.cjs",
@@ -146,7 +146,7 @@
                   {
                       "path":  "library/Clip-index.html",
                       "bytes":  4599,
-                      "sha256":  "5d1fd9cd28378002e8cd2c68efca0f67276aed9d835454d29276166672b41c34"
+                      "sha256":  "073cf2b32580327b062b455dbaa0a4c93a10462b43e7624f46629e13ac5247ff"
                   },
                   {
                       "path":  "library/Clip-review.json",
@@ -220,8 +220,8 @@
                   },
                   {
                       "path":  "library/events.sqlite",
-                      "bytes":  999858176,
-                      "sha256":  "ddc3f21ec945380183d8a43c5cd5511e8b4595d9596fe4e834c6ccd8f7eaa12f"
+                      "bytes":  1169190912,
+                      "sha256":  "a61f73da4dab1b38270cbec8ed282b73c9c8721db169f90eaf7e6fbcf58b7d63"
                   },
                   {
                       "path":  "library/evidence.cjs",
@@ -246,7 +246,7 @@
                   {
                       "path":  "library/Fleet-and-uniforms.html",
                       "bytes":  10794,
-                      "sha256":  "efce24d6fff3113de0a355d724638f295e948e720dde466b123b847dadc3fea7"
+                      "sha256":  "6237a5c61071a313201d12b8657d0daa2aecf48e0f0882035854505671bb6de0"
                   },
                   {
                       "path":  "library/fleet-audit.cjs",
@@ -276,7 +276,7 @@
                   {
                       "path":  "library/Functions.html",
                       "bytes":  5316,
-                      "sha256":  "78d295ff5c4016e5bd57da86c6455a640ace23e064725f78f5b13d476194e9fa"
+                      "sha256":  "403cf2854432b228295b5d7874c64b60c1fb35d637e874c61afbd471f599b358"
                   },
                   {
                       "path":  "library/Global-part-comparisons.csv",
@@ -345,8 +345,8 @@
                   },
                   {
                       "path":  "library/Inventory.md",
-                      "bytes":  3904,
-                      "sha256":  "ba63845cc4234c16df38170678f201257d020f71a12c6dce8a628fbe118b0ea5"
+                      "bytes":  4514,
+                      "sha256":  "a792db7cd867378f6f53752ff210126f61afd751b865f9345f0995319361de06"
                   },
                   {
                       "path":  "library/Kerosene-snapshot.json",
@@ -360,8 +360,8 @@
                   },
                   {
                       "path":  "library/Library.html",
-                      "bytes":  56797897,
-                      "sha256":  "e70accaa0d6e84917a9f32642fb0cc291b09a4eee1e312d02cd0c30f3c5bce4a"
+                      "bytes":  63198333,
+                      "sha256":  "6245eae9c8edad25e5099e39935fbe8ef8a6e6197b33ba5803ac5e38ff40a9fa"
                   },
                   {
                       "path":  "library/links.cjs",
@@ -372,6 +372,21 @@
                       "path":  "library/Livery-options.csv",
                       "bytes":  3699888,
                       "sha256":  "a9bdcf82b3d1e2099365685879a140d3fd07c988eb776e073daaa0ad5eb600ab"
+                  },
+                  {
+                      "path":  "library/Locomotion-clip-references.csv",
+                      "bytes":  344558,
+                      "sha256":  "1af094b64d4a6dffcbee2d81ad52ec8af18f1f751528bfadf479474086d35175"
+                  },
+                  {
+                      "path":  "library/Locomotion-collections.csv",
+                      "bytes":  280950,
+                      "sha256":  "71d32e90abc4435148d01f389ccb8e601c21a202c43d2e1a0ca676e6b46fe5fc"
+                  },
+                  {
+                      "path":  "library/Locomotion-records.csv",
+                      "bytes":  1865413,
+                      "sha256":  "9b8a8c2af27db4854fd0a63ec2b77e843d0ab8cfc76ce8921ff8eafac5efec6c"
                   },
                   {
                       "path":  "library/Menu-animations.csv",
@@ -391,7 +406,7 @@
                   {
                       "path":  "library/Menu-catalogs.html",
                       "bytes":  10901555,
-                      "sha256":  "8a485eaad0fbb0fec89b7a7a6e32014a93da562749cb2e6eb6db44498ce815a5"
+                      "sha256":  "bfb4aea24fabe9b2a10e5818e9999e5b1b73b3bfe57f2a2f41d439b2d1f48df5"
                   },
                   {
                       "path":  "library/menu-consistency.cjs",
@@ -476,7 +491,7 @@
                   {
                       "path":  "library/Overall.json",
                       "bytes":  213,
-                      "sha256":  "bb6b51f7924b2a7df0c949efb3178f967038642ce2430de75dbbb82be2f691a0"
+                      "sha256":  "5f19d992c844e82b7a23ab112a227907f1157e5174f269573c6eaf18184c95a2"
                   },
                   {
                       "path":  "library/Patrol-liveries.csv",
@@ -505,13 +520,13 @@
                   },
                   {
                       "path":  "library/Progress.json",
-                      "bytes":  147143,
-                      "sha256":  "0f4acd1d66560a69c1012b095ba43455d783a785b3392793bdf6c28dbc5462b8"
+                      "bytes":  155996,
+                      "sha256":  "6d41519c3931cb7e14952cf7ebe1d30d52728d558538a44f59a4fe4526541b94"
                   },
                   {
                       "path":  "library/Progress.md",
-                      "bytes":  12458,
-                      "sha256":  "b1df21dfd401e021103aad8ec9d226f53ad7378c1b7d3e2c851b8b80a8d3389c"
+                      "bytes":  13282,
+                      "sha256":  "82dc3d9e0538fb5f04c80dd4cf1a85b177f040a8fa84a41319437131e07d1909"
                   },
                   {
                       "path":  "library/progress-live.js",
@@ -520,8 +535,8 @@
                   },
                   {
                       "path":  "library/progress-panel.js",
-                      "bytes":  3081,
-                      "sha256":  "85d190ba5c650cfd06c1f92738fdce36e6a321a4fa369cb700086f48d20ab832"
+                      "bytes":  3087,
+                      "sha256":  "42ea2e132177dabefbc72f4dc0ffc670242de63fbae91d561252c21b8d5d4dd3"
                   },
                   {
                       "path":  "library/radio.cjs",
@@ -535,8 +550,8 @@
                   },
                   {
                       "path":  "library/README.md",
-                      "bytes":  17834,
-                      "sha256":  "6aac19f92734a945ebcfd947c6e53449568d800d5d1508da470f82fd326a7893"
+                      "bytes":  18792,
+                      "sha256":  "3becdaabb38b5840a484b1ebee330a3d25047f59f4f78788bcef59fc5e3142ff"
                   },
                   {
                       "path":  "library/recovery.cjs",
@@ -550,8 +565,8 @@
                   },
                   {
                       "path":  "library/Research-queue.md",
-                      "bytes":  3659,
-                      "sha256":  "7ec82466be443522e49b0e4e84431d04d86e6604748264f64af9af10436e82e1"
+                      "bytes":  4582,
+                      "sha256":  "9edc92a9da9c4618faf9dbbe8653675d8670b8bc56afea033be65053c3d9b65e"
                   },
                   {
                       "path":  "library/resources.cjs",
@@ -601,7 +616,7 @@
                   {
                       "path":  "library/Scenario-links.html",
                       "bytes":  764629,
-                      "sha256":  "ca473f3e448e479a015aec1764e9c899a43ee721e4e4503bdacc141b68e8e77e"
+                      "sha256":  "65bf98f6f5fd9e1cec2eb74f7137e9f95742b0379231aa8f947310532aba8ab2"
                   },
                   {
                       "path":  "library/Scenario-links-notes.md",
@@ -655,8 +670,8 @@
                   },
                   {
                       "path":  "library/Service-notes.md",
-                      "bytes":  2993,
-                      "sha256":  "69cd0da4ce76cb2db6538874a92e8837cefae010757439793410040f382fc7ae"
+                      "bytes":  3883,
+                      "sha256":  "3c78b4ba6d08b5c2a12280a68ccf0f26b73e24e6bc27a5992a41eb22b90e6d66"
                   },
                   {
                       "path":  "library/service-outfits.cjs",
@@ -755,8 +770,8 @@
                   },
                   {
                       "path":  "library/verify.cjs",
-                      "bytes":  14626,
-                      "sha256":  "2556d060ae156331e330b730507f339cba2b8491b3660172fb3ffc7cfa349a93"
+                      "bytes":  14712,
+                      "sha256":  "5ed0ccfa05cf15a66adad4cbb4aacb925d5d13c8bcf67a16a46731c3e63b5de8"
                   },
                   {
                       "path":  "library/verify-ambient-modelsets.cjs",
@@ -789,9 +804,14 @@
                       "sha256":  "392a6732c0495ee0b319b99bf60328fc72485c34dd091de2df7509e5f7033df4"
                   },
                   {
+                      "path":  "library/verify-walk-weapons.cjs",
+                      "bytes":  13816,
+                      "sha256":  "d86ec837ac8bee1f25eebecff31965f740a4af89a19154c4bba82664ec6deb4d"
+                  },
+                  {
                       "path":  "library/ViceHook.html",
                       "bytes":  3296881,
-                      "sha256":  "e83482a77ec427896074ca77162651a495469b67ee4361276e4ab8711d7a5aca"
+                      "sha256":  "3b60108711b6d4062fa0429be3424cf89cd2532f61386f750adc54778d585958"
                   },
                   {
                       "path":  "library/ViceHook-call-evidence.csv",
@@ -854,14 +874,129 @@
                       "sha256":  "3c3da366099092c6c9a5312b88af24d48acf8a0385ccede7f0f95c2f75dbb2c7"
                   },
                   {
+                      "path":  "library/Walking-style-links.csv",
+                      "bytes":  199405,
+                      "sha256":  "9eab96b29ebb063938dc9bedfe34db875cba87d28e60bfcda29e2b93fef89f8a"
+                  },
+                  {
+                      "path":  "library/Walking-style-names.json",
+                      "bytes":  10747,
+                      "sha256":  "58c5e20d26e26ab15d0b18d1cf6ad5b18cf363d910bdf4889ebdf83575b6ef4a"
+                  },
+                  {
+                      "path":  "library/Walking-styles.csv",
+                      "bytes":  26681,
+                      "sha256":  "c0dc3d339a03f86ef153560055d4c5f49f825c413cb07f6e38d14ceb09a95c59"
+                  },
+                  {
+                      "path":  "library/Walking-styles.html",
+                      "bytes":  3287110,
+                      "sha256":  "57eecc7a8649b58a41b8f8ff6721f61736c89642450ddaddf4c7b11dac0cb2da"
+                  },
+                  {
+                      "path":  "library/walk-weapon-cache.cjs",
+                      "bytes":  2916,
+                      "sha256":  "fd9d464bf53ffe976642c2ffa9e71ea71dcfcdba79dc7a31b06a62a5b7d95b57"
+                  },
+                  {
+                      "path":  "library/walk-weapon-data.cjs",
+                      "bytes":  4986,
+                      "sha256":  "92d7b6620760f4d9755ebb5297c4c58518c086a5a93cca6c7dc2404eead6c2a3"
+                  },
+                  {
+                      "path":  "library/walk-weapon-decoder.rs",
+                      "bytes":  2915,
+                      "sha256":  "407a1a2f6189c48ee4ec8f56b40b571e9d318b64f34ae801daa39f7e1452fbf6"
+                  },
+                  {
+                      "path":  "library/walk-weapon-import.cjs",
+                      "bytes":  17267,
+                      "sha256":  "1dd903c85f6e69f142d3608efdd2396ffd1fe8dcac9db3fb9c1392264a2cfdb1"
+                  },
+                  {
+                      "path":  "library/Walk-weapon-notes.md",
+                      "bytes":  9272,
+                      "sha256":  "760ae39ce4edf104ca00a86d2850e1dab767575332f20c6cfb119a3482560a42"
+                  },
+                  {
+                      "path":  "library/walk-weapon-pages.cjs",
+                      "bytes":  7249,
+                      "sha256":  "5997b34fd4e23b577f5250dc4cd85bcfbe1476e3fb5e61776457cbb0c37be82c"
+                  },
+                  {
+                      "path":  "library/Walk-weapon-report.json",
+                      "bytes":  10246,
+                      "sha256":  "2dc9f78af56bacf7e26f84f3849be5648bcf85c7d1538b73d99310b256c8a2b8"
+                  },
+                  {
+                      "path":  "library/Walk-weapon-sources.json",
+                      "bytes":  101030,
+                      "sha256":  "5585c2aa6c28cbd387cbb69289826d8c0fdb2c54b97ee2f83c2622f8a39bfddc"
+                  },
+                  {
+                      "path":  "library/Weapon-catalog.json",
+                      "bytes":  332206,
+                      "sha256":  "5e32d7334d597417c63249dcf14bb1b723edd5b21eb1b7149c6045a9213cf9c1"
+                  },
+                  {
+                      "path":  "library/Weapon-definitions.csv",
+                      "bytes":  10052037,
+                      "sha256":  "453a9f7d15735179c28cc3e13a10366ee2c8801b0ad6861102b1f1cb1b982eb4"
+                  },
+                  {
+                      "path":  "library/Weapon-file-parts.csv",
+                      "bytes":  206522,
+                      "sha256":  "285c9992116d70e8df7f1595be1eead6abbfae2078b4993b4daa2f17ac0723dd"
+                  },
+                  {
+                      "path":  "library/Weapon-finish-variants.csv",
+                      "bytes":  211039,
+                      "sha256":  "4c03e57d9875314d5fe1646bba04a75e125a9997c40892adcfe7d74102a6ca30"
+                  },
+                  {
+                      "path":  "library/Weapon-material-support.csv",
+                      "bytes":  1706218,
+                      "sha256":  "b9a692c60b48175876feb2f60a1874cdc6e1f2d7418b043578919f83dbed8bed"
+                  },
+                  {
+                      "path":  "library/Weapon-options.html",
+                      "bytes":  2112359,
+                      "sha256":  "7e55e9948dcc3325a8320d83e13cdcad6f26f493e7ef72b243c4510313eff888"
+                  },
+                  {
+                      "path":  "library/Weapon-preset-parts.csv",
+                      "bytes":  673771,
+                      "sha256":  "b3c25d69c22cf5877ee7f305821651400d0314eb965004adc7ebb8ae29b6c1f0"
+                  },
+                  {
+                      "path":  "library/Weapon-presets.csv",
+                      "bytes":  44259,
+                      "sha256":  "9427b3e346d32e35690fa068c55a2fb71612c0fb87eb1b67fec3098fec3ea2a6"
+                  },
+                  {
+                      "path":  "library/Weapon-slot-options.csv",
+                      "bytes":  125641,
+                      "sha256":  "8bff601dd0680f13cfbada20c6afe01cf54d7ae39874c2262b3b06c733016b4c"
+                  },
+                  {
+                      "path":  "library/Weapon-surfaces.csv",
+                      "bytes":  10413816,
+                      "sha256":  "5a374c1563af2396fb47f5db16b31f172ca67dbd28e7ac0e8448c326b5a7ff38"
+                  },
+                  {
+                      "path":  "library/Weapon-unresolved-presets.csv",
+                      "bytes":  3718,
+                      "sha256":  "6dd9457d4d1be77439ccdccd0d8ed5274415f8f465062ad768ea1db1758861c6"
+                  },
+                  {
                       "path":  "library/world.cjs",
                       "bytes":  4867,
                       "sha256":  "b4289ceaa8cb85bddbe9d593c212124d0a7386688b7ecb709007b818903448db"
                   },
                   {
                       "path":  "LICENSE",
-                      "bytes":  545,
-                      "sha256":  "257f7d11fd7d396e76a10a4ce94060f97bfc7e10e9734a631c74a34f3670648b"
+                      "bytes":  638,
+                      "sha256":  "2eb825d24376c1216f5635505a0150797a301bdb38cb01cd0efc564fd72c8e8e"
                   },
                   {
                       "path":  "LICENSES/GPL-3.0.txt",
@@ -905,13 +1040,13 @@
                   },
                   {
                       "path":  "README.md",
-                      "bytes":  4277,
-                      "sha256":  "390e5b18755c7a59726a7ac9ed58cf7da026e9b6446d8943a23803885c94b195"
+                      "bytes":  4397,
+                      "sha256":  "4a754ae567fa501d42f91681b1039e1b7acfc28059e9f0e9c91679bac5751802"
                   },
                   {
                       "path":  "tools/verify-release.cjs",
-                      "bytes":  5757,
-                      "sha256":  "fdc697bbedd9ae02992b76f3dce950f64f03b5016753a5e8b4d5cc15f91077bf"
+                      "bytes":  7698,
+                      "sha256":  "eccf2c4936a6cfcb10bfa6c5b9d2211474ca1c40fc1e615a4b40497518960ea9"
                   }
               ],
     "scope":  "Full offline research pack. SQLite databases are release assets, excluded from Git history."

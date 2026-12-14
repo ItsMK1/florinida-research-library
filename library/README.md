@@ -1,5 +1,11 @@
 # Florinida FR research library
 
+## Walking styles and weapon modifications
+
+[Walking styles](Walking-styles.html) indexes 189 human and 91 animal locomotion archetypes, with collection links and motion records. [Weapon options](Weapon-options.html) covers all 141 files in the identified base weapon metadata archive, plus model and surface catalogs: 59 weapon families, 1,557 declared slot choices, 737 unambiguous preset builds and 1,301 finish variants. All 825 raw preset definitions remain indexed, with 88 unresolved cases documented separately.
+
+[Evidence and scope](Walk-weapon-notes.md) explains the complete 154-resource scan, raw metadata checks, undecoded walking fields, conflicting finishes and untested runtime compatibility. Search `node --no-warnings find.cjs walkingstyle jason`, `node --no-warnings find.cjs weaponoption suppressor` or `node --no-warnings find.cjs weaponpreset 145dbbfd`. Source option pools do not imply every combination can be fitted simultaneously.
+
 ## Ambient character and weapon sets
 
 [Ambient model sets](Ambient-modelsets.html) indexes 5,392 character sets and 282 weapon sets, containing 10,291 member records. [World usage](Ambient-set-world-usage.csv) groups exact model-set ID matches across 351,325 existing world points. [Evidence notes](Ambient-modelsets-notes.md) describe the source fields, preserved zero character asset fields and unresolved reference semantics. Exact matches do not prove runtime spawn selection or probabilities.

@@ -1,13 +1,13 @@
 # Attribution and entry-count methodology
 
-Snapshot: December 13, 2026. Denominator: **272,627 searchable catalog entries** in events.sqlite.
+Snapshot: December 14, 2026. Denominator: **317,391 searchable catalog entries** in events.sqlite.
 
 | Direct source category | Entries | Share |
 |---|---:|---:|
-| ViceHook/ViceMenu reference records | 31,004 | 11.4% |
-| ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 2.5% |
-| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **13.9%** |
-| Kerosene catalogs and reference records | 19,742 | **7.2%** |
+| ViceHook/ViceMenu reference records | 31,004 | 9.8% |
+| ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 2.2% |
+| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **11.9%** |
+| Kerosene catalogs and reference records | 19,742 | **6.2%** |
 
 The combined Vice row is a subtotal, not additional records. Values are rounded independently. This measures this snapshot's search entry composition. It is not a percentage of authorship, original discoveries, source-code lines, bytes, input files or development effort.
 
@@ -21,7 +21,7 @@ Model names and menu membership records can reference the same model but are sep
 - **modpapi and ScriptHook VI NativeDB contributors:** [ScriptHook VI](https://github.com/modpapi/scripthook-vi), NativeDB supplied through ViceHook, **CC BY 4.0**. Attribution is not assigned solely to ViceHook. Original data notices and licence text are included.
 - **ACDevkit and the Kerosene contributors:** [Kerosene](https://github.com/ACDevkit/Kerosene), v0.11.0-alpha, commit e185d444912bb926d7f6a9d07d6467403c50535e. Scenario labels/groups, spawners, wardrobe, body metadata, controls, locations, weather, presets and research context. Its README credits and third-party notice are included in LICENSES.
 - **KLVS and Z-ROX:** acknowledged research and body-shape source lineage described in Kerosene's notices. Preserve this visible credit in documentation and credits interfaces. GPL-derived mappings retain GPL-3.0-or-later coverage.
-- **holdmysocks / SixNG and contributors; TheoBIET / OpenVI:** [SixNG](https://github.com/holdmysocks/SixNG), notably 0.38.1, for local decoding, model/animation inspection, motion-format documentation and the body-control naming lineage. GPL-3.0 licence text is included.
+- **holdmysocks / SixNG and contributors; TheoBIET / OpenVI:** [SixNG](https://github.com/holdmysocks/SixNG), notably 0.38.1, for local decoding, model/animation inspection, motion-format documentation and the body-control naming lineage. The raw walking/weapon reader is pinned to commit fc396114928b9ba925a7e0dae4bd19fa7f37f580. The adapted library/walk-weapon-data.cjs resolver retains GPL-3.0-only; its credit and change notes are in library/Walk-weapon-notes.md. GPL-3.0 licence text is included.
 - **DurtyFree and contributors:** [GTA VI data dumps](https://github.com/DurtyFree/gta-vi-data-dumps), credited by Kerosene for ped body metadata.
 - **GTADB.ORG and contributors:** copyright 2025–2026, [GTA VI Landmarks Data](https://map.gtadb.org), **CC BY 4.0**. Kerosene reformatted positions and added groups/regions; this library further converts them to searchable database/CSV records. Positions remain community estimates.
 - **ViceViewerVI / OpenVI-CE name-list contributors:** model-name lineage credited by Kerosene and retained here.

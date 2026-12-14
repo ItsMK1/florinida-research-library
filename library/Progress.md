@@ -24,6 +24,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-14 09:01:31 | Completed walking-style and weapon-option batch, including all decoded supporting metadata | 317,391 | +689 | 74 + no-match |
+| 2026-12-14 01:01:41 | Added walking styles, complete identified weapon metadata, attachment options and independently checked preset builds | 316,702 | +44,075 | 74 + no-match |
 | 2026-12-13 21:09:31 | Added 5,674 ambient model sets, 10,291 members and exact world-point associations | 272,627 | +15,965 | 74 + no-match |
 | 2026-12-13 20:57:00 | Added scenario definitions, reference chains and verified story clips | 256,662 | 0 | 74 + no-match |
 | 2026-12-13 20:53:58 | Added 2,309 scenario definitions, 2,935 reference chains and 256 verified story clips from 255 dictionaries | 256,662 | +11,250 | 74 + no-match |
@@ -125,6 +127,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | layouts | 2,275 |
 | level_links | 1,364 |
 | liveries | 14 |
+| loco_clip_refs | 2,142 |
+| loco_collections | 3,541 |
+| loco_records | 16,953 |
 | menu_entries | 35,173 |
 | menu_identity_matches | 822 |
 | menu_sources | 192 |
@@ -186,3 +191,16 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | vehicle_roots | 331 |
 | vehicle_sets | 7,039 |
 | verified_names | 2,638 |
+| walk_weapon_documents | 154 |
+| walk_weapon_sources | 154 |
+| walking_style_links | 2,005 |
+| walking_styles | 280 |
+| weapon_build_parts | 8,472 |
+| weapon_builds | 737 |
+| weapon_definitions | 13,372 |
+| weapon_file_parts | 1,558 |
+| weapon_finish_variants | 1,301 |
+| weapon_material_support | 689 |
+| weapon_model_names | 863 |
+| weapon_slot_options | 1,557 |
+| weapon_surfaces | 2,634 |

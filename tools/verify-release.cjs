@@ -22,6 +22,16 @@ if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='scenar
 }
 for(const name of fs.readdirSync(lib).filter(n=>n.endsWith('.html'))){const html=fs.readFileSync(path.join(lib,name),'utf8');for(const m of html.matchAll(/href="([^"]+)"/g)){const link=m[1];if(/^(https?:|#|mailto:)/.test(link))continue;assert(fs.existsSync(path.resolve(lib,link.split('#')[0])),name+': '+link)}for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(m[1]);assert(html.includes('KLVS and Z-ROX'),name+' visible credits')}
 const html=fs.readFileSync(path.join(lib,'Library.html'),'utf8'),ui={},element=()=>({children:[],value:'',replaceChildren(){this.children=[]},append(...x){this.children.push(...x)}});
+if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='weapon_builds'")){
+ const catalog=JSON.parse(fs.readFileSync(path.join(lib,'Weapon-catalog.json'),'utf8'));let builds=0,choices=0;
+ for(const [weapon,f]of Object.entries(catalog.families)){for(const [slot,models]of f.slots)for(const model of models){assert.equal(count('SELECT count(*) FROM weapon_slot_options WHERE weapon=? AND slot=? AND model=?',weapon,slot,model),1);choices++}for(const b of f.builds){assert.deepEqual(JSON.parse(db.prepare('SELECT metadata FROM weapon_builds WHERE weapon=? AND preset=?').get(weapon,b.preset).metadata),b);assert.deepEqual(db.prepare('SELECT slot,model,finish FROM weapon_build_parts WHERE weapon=? AND preset=? ORDER BY ordinal').all(weapon,b.preset).map(p=>[p.slot,p.model,p.finish]),b.parts);builds++}}
+ assert.equal(builds,count('SELECT count(*) FROM weapon_builds'));assert.equal(choices,count('SELECT count(*) FROM weapon_slot_options'));
+ assert.equal(count('SELECT count(*) FROM weapon_build_parts p LEFT JOIN weapon_builds b ON b.weapon=p.weapon AND b.preset=p.preset WHERE b.preset IS NULL'),0);
+ assert.equal(count("SELECT count(*) FROM walking_style_links l LEFT JOIN loco_records r ON r.rowid=cast(l.target_record AS INTEGER)+1 WHERE l.status='exact tuple candidate' AND (r.rowid IS NULL OR l.collection<>r.collection OR l.record_id<>r.id)"),0);
+ for(const name of ['Walking-styles.html','Weapon-options.html','Walk-weapon-notes.md','walk-weapon-decoder.rs'])assert(fs.existsSync(path.join(lib,name)));
+ assert(fs.readFileSync(path.join(lib,'walk-weapon-data.cjs'),'utf8').includes('GPL-3.0-only'));
+ for(const r of db.prepare('SELECT * FROM walk_weapon_documents').all()){const b=require('node:zlib').inflateRawSync(r.data);assert.equal(require('node:crypto').createHash('sha256').update(b).digest('hex'),r.sha256);const j=JSON.parse(b);assert.equal(j.source,r.source);assert.equal(j.root._struct,r.root_type)}
+}
 if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='ambient_model_sets'")){
  assert.equal(count('SELECT count(*) FROM ambient_model_members m LEFT JOIN ambient_model_sets s ON s.source=m.source AND s.ordinal=m.set_ordinal WHERE s.id IS NULL OR s.id<>m.set_id OR s.kind<>m.kind'),0);
  assert.equal(count('SELECT count(*) FROM ambient_model_sets s WHERE s.members<>(SELECT count(*) FROM ambient_model_members m WHERE m.source=s.source AND m.set_ordinal=s.ordinal)'),0);

@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**272,627 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**317,391 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Download and use
 
@@ -12,6 +12,7 @@ The repository also includes the browser pages, CSV exports, research notes and 
 
 - [Menu animation and spawner research](library/Menu-notes.md)
 - [Scenario definitions and story animation references](library/Scenario-links-notes.md)
+- [Walking styles and weapon attachments/modifications](library/Walk-weapon-notes.md)
 - [Ambient character and weapon sets](library/Ambient-modelsets-notes.md)
 - [Global vehicle part findings](library/Global-parts-notes.md)
 - [ViceHook reference and checks](library/ViceHook-notes.md)
@@ -28,9 +29,9 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**13.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 272,627 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**11.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 317,391 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
-**A further 7.2% (19,742 entries) comes from Kerosene's menu catalogs and references.** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
+**A further 6.2% (19,742 entries) comes from Kerosene's menu catalogs and references.** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 
 These percentages count search entries, not code, authorship, bytes or research effort. A model record and its menu membership count as separate entries. Independently checked local metadata is not counted as a direct import, and the remaining percentage is not claimed as wholly original. See [ATTRIBUTION.md](ATTRIBUTION.md) and the reproducible counts in [attribution.json](attribution.json).
 
@@ -48,4 +49,4 @@ The research importers and full internal audit additionally require the original
 
 ## Licences
 
-This is a mixed-source collection. Original project code/documentation and GPL-derived portions are provided under **GPL-3.0-or-later**; retained upstream MIT material and **CC BY 4.0** datasets keep their own terms. See [LICENSE](LICENSE), [DATA-LICENSE.md](DATA-LICENSE.md) and [NOTICE.md](NOTICE.md). In particular, credit **KLVS and Z-ROX**, SixNG by holdmysocks, and the additional contributors listed in those notices. GTA VI and related trademarks belong to their owners; this is an independent research reference.
+This is a mixed-source collection. Original project code/documentation is provided under **GPL-3.0-or-later**; the SixNG-adapted weapon resolver retains **GPL-3.0-only**; retained upstream MIT material and **CC BY 4.0** datasets keep their own terms. See [LICENSE](LICENSE), [DATA-LICENSE.md](DATA-LICENSE.md) and [NOTICE.md](NOTICE.md). In particular, credit **KLVS and Z-ROX**, SixNG by holdmysocks, and the additional contributors listed in those notices. GTA VI and related trademarks belong to their owners; this is an independent research reference.
