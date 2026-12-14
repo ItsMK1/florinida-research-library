@@ -176,6 +176,9 @@ if(fs.existsSync('Named-placements.json')){
 require('./script-types.cjs').verify(db);
 require('./native-types.cjs').verify(db);
 require('./verify-kerosene.cjs')(db,els);
+const archiveDB=new DatabaseSync('Resources.sqlite',{readOnly:true});
+require('./archive-names.cjs').verify(db,archiveDB);archiveDB.close();
+els.kind.value='archivename';els.query.value='71b02bcb59ceff0a';els.search.oninput();assert(JSON.stringify(els.results.children).includes('pickup_body_sml'));
 require('./progress.cjs')(db,html,tests.length,process.argv.slice(2).join(' '));
 db.close();
 

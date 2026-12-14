@@ -29,7 +29,7 @@ const rows=entries.map(({kind,ref,title})=>{
  if(kind==='preset'&&presets.has(ref))title=presets.get(ref)+' / '+title;
  return [kind,ref,title,related||[]];
 });
-const options=[...new Set(entries.map(e=>e.kind))].sort().map(k=>'<option value="'+k+'">'+(k==='kerosene'?'Kerosene · additions':k[0].toUpperCase()+k.slice(1))+'</option>').join('');
+const options=[...new Set(entries.map(e=>e.kind))].sort().map(k=>'<option value="'+k+'">'+(k==='archivename'?'Archive names':k==='kerosene'?'Kerosene · additions':k[0].toUpperCase()+k.slice(1))+'</option>').join('');
 const sourceTables=Object.fromEntries(db.prepare("SELECT topic,schema_json FROM kerosene_sources").all().map(({topic,schema_json})=>{
  const {title,columns}=JSON.parse(schema_json);
  return [topic,[title,columns.map(c=>c.label),[]]];
@@ -57,6 +57,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 <p><a href="Ambient-modelsets.html">Ambient character and weapon sets</a> &nbsp; <a href="Ambient-modelsets-notes.md">Source checks and world-point joins</a></p>
 <p><a href="Scenario-links.html">Scenario definitions and animation chains</a> &nbsp; <a href="Scenario-links-notes.md">Local source checks</a> &nbsp; <a href="Scenario-story-clips.csv">256 additional story clips</a></p>
 <p><a href="Global-parts-notes.md">Global vehicle parts and performance evidence</a> &nbsp; <a href="Global-part-slots.csv">699 slot IDs</a> &nbsp; <a href="Global-vehicle-parts.csv">32,804 records</a></p>
+<p><a href="Archive-names.md">Archive name coverage</a> &nbsp; <a href="Archive-name-matches.csv">72,566 file matches</a> &nbsp; <a href="Script-review-overlap.csv">114 disputed native calls in unnamed scripts</a></p>
 <p><a href="Kerosene-research.html">Kerosene Research comparison</a> &nbsp; <a href="Kerosene-research-source.json">Source hashes</a> &nbsp; 22,023 new records in search. Choose the full snapshot to include shared entries and alternate areas. &nbsp; <a href="Script-name-kerosene.csv">Two verified script names</a></p>
 <p><a href="Menu-catalogs.html">Animations, spawners and menu catalogs</a> &nbsp; <a href="Menu-notes.md">What was missing and what was checked</a></p>
 <p><a href="ViceHook.html">ViceHook research, SDK and catalogs</a> &nbsp; <a href="ViceHook-notes.md">Imported findings and local cross-checks</a></p>
@@ -138,7 +139,7 @@ presets.unshift(['Named cash props','cash_bundle','namedplacement'],['Firefighte
 presets.unshift(['Scenario animations','Dance','menuanimation'],['Animal spawners','alligator','menuspawner'],['Menu wardrobe','T-Shirts','menuwardrobe']);
 presets.unshift(['Performance evidence','','performancecheck'],['Global engine parts','Engine','globalpart'],['Model part links','Lowline','partmodel']);
 presets.unshift(['Local scenario definitions','','scenariodef'],['Fishing animation links','fishing','animroute'],['Story character clips','tyrone','storyclip']);
-presets.unshift(['Kerosene additions','','kerosene'],['Kerosene full snapshot','','kerosene-source']);
+presets.unshift(['Archive names','','archivename'],['Kerosene additions','','kerosene'],['Kerosene full snapshot','','kerosene-source']);
 function choose(q,k){el('query').value=q;el('kind').value=k;start=0;show()}
 for(const [label,q,k] of presets){const b=document.createElement('button');b.textContent=label;b.onclick=()=>choose(q,k);el('topics').append(b)}
 el('search').oninput=()=>{start=0;show()};el('search').onsubmit=e=>e.preventDefault();el('search').onreset=()=>{start=0;setTimeout(show,0)};

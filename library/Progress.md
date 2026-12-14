@@ -12,6 +12,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
+| Archive file names including candidates | 716,501 | 1,255,039 | 538,538 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 736 | 746 | 10 unnamed |
 | Layouts with candidate references | 2,269 | 2,275 | 6 without candidate references |
@@ -26,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 02:18:28 | Matched 72,566 file entries to 58,146 name keys. 44,495 entries agree on both hashes. Traced 114 disputed native calls from eight unnamed scripts. | 397,560 | +58,146 | 81 + no-match |
 | 2026-12-15 01:53:10 | Added 22,023 Kerosene Research records and checked all 80,961 source rows across 17 tables. Shared entries stay separate from additions. | 339,414 | +22,023 | 81 + no-match |
 | 2026-12-15 01:43:55 | Verified two more script names from Kerosene Research against both archive hashes. 736 of 746 scripts are named. 110 native labels remain under review. | 317,391 | 0 | 81 + no-match |
 | 2026-12-15 01:22:39 | Indexed 167026 types and 5617 imported ranges across 746 programs. Verified 1473 distinct type names and one provisional flag label. 110 reviews remain open. | 317,391 | 0 | 81 + no-match |
@@ -108,6 +110,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | ambient_set_usage | 42,696 |
 | animation_refs | 418 |
 | archive_entries | 325,492 |
+| archive_name_matches | 72,566 |
 | archives | 22 |
 | audio_calls | 2,607 |
 | audio_events | 46,130 |

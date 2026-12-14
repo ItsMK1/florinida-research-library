@@ -48,7 +48,7 @@ write('Programs.csv',['id,name,routines,direct_native_sites,distinct_natives,lay
 write('Layouts.csv',scenarios.join('\r\n')+'\r\n');
 const progress=['# Florinida FR · Series X 1.0.2.1 research inventory','',preview||pending.length?'Interim audit. Scanning is incomplete. See Progress.md for the current batch.':'Offline inventory and consistency checks complete. Runtime behavior still needs testing.','',last.when+' · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)','',
 '| Coverage | Indexed | Unresolved or qualified |','| --- | ---: | --- |',
-'| Files in 22 archives | 1,255,039 | 643,935 entries named by the offline vocabulary. Search Resources.sqlite for the rest by ID. |',
+'| Files in 22 archives | 1,255,039 | 643,935 original names and '+num(n('archive_name_matches'))+' [additional matches](Archive-names.md). '+num(611104-n('archive_name_matches'))+' unnamed. |',
 '| [Programs](Programs.csv) | 746 | '+(746-n('program_names'))+' unnamed. All decoded to end. |',
 '| Procedures | 572,590 | '+n('procedure_frames where inputs is null')+' without a readable frame declaration. |',
 '| [Native functions](Native-reference.csv) | 6,829 | '+num(n("natives where confidence='unnamed'"))+' unnamed in NativeDB. Original confidence retained. 29 lack a direct call. |',
