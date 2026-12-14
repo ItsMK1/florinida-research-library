@@ -37,6 +37,10 @@ branchNotes.set(disputed,branchNotes.get(disputed)+'. '+evidence.detail);
 for(const hash of branchNotes.keys())assert(operands.held.has(hash));
 const requests=require('./native-requests.cjs').verify(db);
 for(const [hash,note] of requests){assert(!aliases.has(hash));aliases.set(hash,note)}
+const typeCheck=require('./native-types.cjs').verify(db);
+assert(!aliases.has(typeCheck.hash));aliases.set(typeCheck.hash,typeCheck.note);
+const goalID='a2bd4f18e965537b';
+branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
 const fresh=new Map(lines('Native-reader-counts.csv').slice(1).map(l=>l.split(',')).map(([rva,n,p])=>[rva,[+n,+p]]));
 assert.equal(fresh.size,6829);
 const contexts=lines('Native-context-sites.csv').slice(1).map(l=>l.split(','));
@@ -120,7 +124,7 @@ for(const {hash,rva,metadata} of base){
 }
 assert.equal(records.length,4776);
 assert.equal(decisions.length,378);
-assert.equal(decisions.filter(d=>d.status==='provisional').length,267);
+assert.equal(decisions.filter(d=>d.status==='provisional').length,268);
 const columns=Object.keys(records[0]);
 const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462,baselineNativeLabels:2053,followup:{newScripts:67,reviewed:378,provisional:137,held:241,readerSites:1310990,programs:746},
  textPass:{newScripts:73,reviewed:241,provisional:24,held:217,sites:31725,textTables:2347,textKeys:579458},
@@ -132,6 +136,7 @@ const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462
  branchPass:{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225},
  requestPass:{reviewed:3,sites:1456,provisional:3,controlKeys:9,keyMatches:51},
  inputPass:{sites:11225,linked:607,queryLinks:47,sharedConstants:420,firstSites:1333},
+ typePass:{reviewed:2,provisional:1,held:1,flagSites:129,activationPattern:2886,deactivationPattern:2884},
  nativeRows:records.length,localSites:records.reduce((a,r)=>a+r.sites,0),
  siteDifferences:records.filter(r=>r.sites!==r.source_sites).length,withoutSites:records.filter(r=>!r.sites).length,
  statuses:Object.fromEntries(['provisional','review','estimate'].map(k=>[k,records.filter(r=>r.status===k).length]))};

@@ -173,6 +173,8 @@ if(fs.existsSync('Named-placements.json')){
  assert.equal(count("catalog where kind='namedplacement'"),named.layoutModelPairs);
  assert.equal(count('named_placements n left join layouts l on l.id=n.layout where l.id is null'),0);
 }
+require('./script-types.cjs').verify(db);
+require('./native-types.cjs').verify(db);
 require('./progress.cjs')(db,html,tests.length,process.argv.slice(2).join(' '));
 db.close();
 

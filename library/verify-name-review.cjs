@@ -101,6 +101,11 @@ const requests=require('./native-requests.cjs').verify(db);
 for(const [hash,note] of requests){assert(!aliases.has(hash));aliases.set(hash,note)}
  require('./native-requests.cjs').checkKeys(joaat);
  assert.deepEqual(report.requestPass,{reviewed:3,sites:1456,provisional:3,controlKeys:9,keyMatches:51});assert.equal(aliases.size,130);
+const typeCheck=require('./native-types.cjs').verify(db);
+assert(!aliases.has(typeCheck.hash));aliases.set(typeCheck.hash,typeCheck.note);
+const goalID='a2bd4f18e965537b';
+branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
+ assert.deepEqual(report.typePass,{reviewed:2,provisional:1,held:1,flagSites:129,activationPattern:2886,deactivationPattern:2884});assert.equal(aliases.size,131);
  assert.deepEqual(report.branchPass,{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225});
  for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,branchNotes.get(h)||note);
  assert.deepEqual(report.routinePass,{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766});
@@ -180,7 +185,7 @@ for(const [hash,note] of requests){assert(!aliases.has(hash));aliases.set(hash,n
   else assert.equal(r.source_confidence,'low');
   totals[r.status]++;sites+=r.sites;
  }
- assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2610);assert.equal(totals.review,111);
+ assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2611);assert.equal(totals.review,110);
  assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
  assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
  assert.equal(reviews.filter(r=>!r.sites).length,24);

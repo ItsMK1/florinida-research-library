@@ -1,0 +1,39 @@
+# Script types and module imports
+
+Series X 1.0.2.1 · [Search types](Script-types.html) · [Library](Library.html) · [Type records](Script-types.csv) · [Module ranges](Script-imports.csv) · [Native sites](Native-type-sites.csv)
+
+## Resolve a type number
+
+Open the [type browser](Script-types.html), choose **cashiercooperates** as the calling script and enter **0x7882**. Its third imported module is **native**. This module occupies indices 30,226 through 34,253 in this caller. The encoded number is 30,850, so the local type index in native is 624. The record carries JOAAT `5c0f9f1a` and 64-bit identifier `2644334787948aa2`. A matching spelling remains unknown.
+
+Use a decimal index or prefix hexadecimal numbers with `0x`. Without a calling script the lookup searches local indices across all programs. Search for `RobberyCabinetInfo` to see a local match, or `RobberyTillInfo` for an OpenRage match. Searching for `02227788` returns two records with different 64-bit identifiers. Four JOAAT values have this issue. Preserve both hashes.
+
+## Coverage and verification
+
+| Measure | Count | Scope |
+| --- | ---: | --- |
+| Programs checked | 746 | Includes all 12 programs whose archive names remain unknown. One program declares no local types. |
+| Type records | 167,026 | 165,681 distinct 64-bit identifiers. Repeated declarations stay separate. |
+| Records with verified spellings | 1,799 | 1,712 OpenRage matches and 87 additional local matches. These represent 1,473 distinct spellings. |
+| Records still unnamed | 165,227 | A valid index and identifier pair do not establish a spelling. |
+| Imported module ranges | 5,617 | 19 different target programs. Each range length matches the target's declared type count. |
+| External script calls | 338,047 | All 4,576 caller and target pairs occur in the declared imports. An import alone does not imply a direct call. |
+
+The 12 scripts awaiting names contain 1,431 local records and 96 imports. Their seven identified records carry the common compiler name `<PrivateImplementationDetails>`. These type matches supply no new script title.
+
+The [reader](scan-script-types.cjs) checks the SHA-256 of each unpacked program against [the earlier body inventory](Native-program-checks.csv). It uses the header counts and module identities documented by SixNG 0.38.1 in `crates/sixng-core/src/scriptcode.rs`. Our local comparison identified a table at header field 0x30 with a 136-byte stride. Each record contains a 64-bit value at +16, a 32-bit value at +24 and a zero-based ordinal at +28. All 167,026 ordinals agree with position. In the 24-byte module entries the values at +16 and +20 form contiguous half-open ranges after the caller's local entries. Every target's program ID and separate header hash match. Module zero denotes the caller itself and is omitted from the import table.
+
+The [OpenRage](https://github.com/openragee/openrage) 0.2.0 Windows x64 file `gta6_script_names/names-types.tsv` supplied 1,386 distinct spellings. Copyright 2026 OpenRage contributors, MIT. Its pinned SHA-256 is `d046bc1278a2b0c9b22fe1587be030662902e7b11391022d4128c3e833373412`. The local search combined type fragments and common words from script vocabulary with naming patterns in the source. It found 29 additional spellings, then another 58 by testing generic type templates with matching arguments. [Local matches](Script-type-matches.json) retain the exact spellings. The [verifier](script-types.cjs) recalculates lowercase JOAAT and the low 64 bits of zero-seed MurmurHash3 x64 **with original case**. The script archive naming check uses lowercase for both. These numbers describe this build only.
+
+## Native comparisons
+
+- At all 129 sites for `abadde9e489fcd2a`, the nearest earlier allocation in the routine resolves to **native index 624** across 45 encoded numbers in 50 scripts. The intervening instructions write byte fields, with 36 distinct offsets. At 128 sites no other native intervenes. At 27 sites across 19 scripts the same routine includes a separate proposed robbery operation. Alongside the upstream analysis, this favors setting robbery flags over generic map data flags. The name remains provisional. Listing order cannot prove the argument was the same object or establish the effect of each field.
+- In 321 scripts, a thread lookup precedes a virtual call on **shared index 17426**, then the literal `6bf475d4` and two inline value constructions. The [site reader](scan-native-types.cjs) found slot 8 before 2,886 proposed goal activations and slot 9 before 2,884 proposed deactivations. Both patterns appear in 961 routines. Each matched activation discards the result. Repetition of one pattern can inflate a raw site count. The source signature warning on `a2bd4f18e965537b` remains open.
+
+The [site verifier](native-types.cjs) checks the archived observations against the database. The table includes every flag call and only matching goal patterns. It omits other calls. These comparisons are static. No runtime behavior was tested.
+
+## Reproduction
+
+The full offline pack includes the SQLite tables `script_types` and `script_imports`. Run `node --no-warnings library/script-types.cjs` or `node --no-warnings tools/verify-release.cjs` from the extracted root. The checks compare database records with the CSV and offline browser data, recompute hashes, walk import ranges and simulate searches, pagination and boundary cases. The dedicated browser keeps these rows separate from the main catalog's entry count.
+
+Rebuilding requires the private local program bodies, listings and the pinned naming source. From the working library run `node scan-script-types.cjs` then `node scan-native-types.cjs` before the [name review rebuild](Name-review.md). The release excludes program bodies, instruction listings and private search vocabulary.

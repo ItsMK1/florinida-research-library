@@ -82,13 +82,21 @@
     "sharedConstants": 420,
     "firstSites": 1333
   },
+  "typePass": {
+    "reviewed": 2,
+    "provisional": 1,
+    "held": 1,
+    "flagSites": 129,
+    "activationPattern": 2886,
+    "deactivationPattern": 2884
+  },
   "nativeRows": 4776,
   "localSites": 400605,
   "siteDifferences": 199,
   "withoutSites": 24,
   "statuses": {
-    "provisional": 2610,
-    "review": 111,
+    "provisional": 2611,
+    "review": 110,
     "estimate": 2055
   }
 }

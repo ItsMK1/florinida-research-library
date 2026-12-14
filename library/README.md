@@ -1,5 +1,9 @@
 # Florinida FR research library
 
+## Script types
+
+[Resolve type numbers](Script-types.html) against local and imported program ranges. Search for a spelling or either identifier. The [method and checks](Script-types.md) describe the 167,026 records and 5,617 imports. The main library count excludes this separate index.
+
 ## Walking styles and weapon modifications
 
 [Walking styles](Walking-styles.html) indexes 189 human and 91 animal locomotion archetypes, with collection links and motion records. [Weapon options](Weapon-options.html) covers all 141 files in the identified base weapon metadata archive, plus model and surface catalogs: 59 weapon families, 1,557 declared slot choices, 737 unambiguous preset builds and 1,301 finish variants. All 825 raw preset definitions remain indexed, with 88 unresolved cases documented separately.

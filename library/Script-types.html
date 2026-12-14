@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Script types · Florinida FR</title>
+<style>
+*{box-sizing:border-box}body{background:#101e27;color:#edf5fa;margin:0;font:16px/1.55 system-ui}main{max-width:1150px;margin:0 auto;padding:32px 4vw 50px}
+header,nav,section,.examples{display:flex;gap:12px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;color:#91e6cb;font-size:.83rem;letter-spacing:.09em;font-weight:650}
+h1{font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.04em;margin:26px 0 0}p{color:#adc5d0;margin:6px 0 20px}a{color:#8be7c8;text-underline-offset:3px}
+section{background:#172d3a;border:1px solid #375360;border-radius:12px;padding:18px;align-items:end}
+label{flex:1;min-width:min(210px,100%);font-size:.85rem;color:#c1dbe6;font-weight:600}label:first-child{flex:1.55}
+input,button,select{border:1px solid #476b78;border-radius:6px;color:#edf5fa;font:inherit;font-weight:400;padding:10px;background:#10242e}
+input,select{display:block;width:100%;margin-top:6px;font-size:1rem}button{cursor:pointer;color:#a2ead2}button:disabled{opacity:.46;cursor:default}button:hover:enabled{background:#24414f}
+:focus-visible{outline:2px solid #81edce;outline-offset:3px}.examples{margin:12px 0 24px;color:#a6c0cc;font-size:.87rem}.examples button{padding:4px 9px}
+nav{justify-content:space-between;margin-top:14px}nav span{display:flex;gap:8px}nav button{padding:5px 12px}
+article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.4fr) minmax(175px,1fr);gap:22px;border-top:1px solid #304b59;padding:16px 3px;overflow-wrap:anywhere}
+small{display:block;color:#acc7d4;font-size:.84rem;margin-top:4px}strong{color:#9beacb}code{font: .96rem/1.5 Consolas,monospace;color:#dfebf2}#results{margin:14px 0}
+@media(max-width:720px){article{grid-template-columns:1fr;gap:8px}main{padding:20px 5vw}section{align-items:stretch;flex-direction:column}label{width:100%}}
+</style>
+<main>
+<header><a href="Library.html">← FLORINIDA FR</a><span>SERIES X &nbsp; / &nbsp; 1.0.2.1</span></header>
+<h1>Script types</h1>
+<p>167,026 records in 746 programs · 1,473 distinct names verified by two hashes · 5,617 imports</p>
+<section aria-label="Search and resolve types">
+<label>Name, hash or owning program<input type="search" id="query" placeholder="RobberyCabinetInfo or 9b9cf860" autocomplete="off"></label>
+<label>Calling script<input id="caller" list="programs" placeholder="All programs" autocomplete="off"><datalist id="programs"></datalist></label>
+<label>Type number<input id="number" placeholder="Decimal or 0x…" autocomplete="off"></label>
+<label>Show<select id="source"><option value="named">Named types</option><option value="all">All types</option><option value="local">Local matches</option><option value="OpenRage">OpenRage matches</option><option value="unknown">Unnamed types</option></select></label>
+</section>
+<div class="examples">Try <button id="fresh">87 local matches</button><button id="example">Resolve 0x7882 in cashiercooperates</button><button id="collision">Shared 32-bit hash</button><button id="reset">Reset</button></div>
+<p>Choose a calling script to include imported types and see its numbering. Without a script, type numbers refer to the owning program. Entering a number or hash shows unnamed matches too.</p>
+<nav><b id="status" aria-live="polite"></b><span><button id="prev">Previous</button><button id="next">Next</button></span></nav>
+<div id="results"></div>
+<nav><a href="Script-types.csv">Type records</a><a href="Script-imports.csv">Module ranges</a><a href="Script-types.md">Method and limits</a><a href="Functions.html">Native functions</a></nav>
+<p>Type names from OpenRage 0.2.0 and local searches. The numbers describe compiled references. Runtime behavior remains untested.</p>
+</main>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>11.9% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>6.2% Kerosene</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Script-type-data.js"></script>
+<script>
+const get=id=>document.getElementById(id);
+const element=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+const modules=new Map(scriptModules.map(m=>[m[0],m]));
+const lookup=new Map();
+for(const [id,name] of [...scriptModules].sort((a,b)=>(a[1]||a[0]).localeCompare(b[1]||b[0]))){
+ const opt=element('option',id);opt.value=name||id;get('programs').append(opt);
+ lookup.set(id,id);if(name)lookup.set(name.toLowerCase(),id);
+}
+const count=40;
+let matches=[],offset=0;
+function render(message){
+ const list=get('results');list.replaceChildren();
+ const end=Math.min(matches.length,offset+count);
+ get('prev').disabled=offset===0;get('next').disabled=end===matches.length;
+ get('status').textContent=message||(matches.length?(offset+1)+'–'+end+' of '+matches.length.toLocaleString('en-US')+(matches.length===1?' record':' records'):'No matching types');
+ for(const [id,index,value,imported] of matches.slice(offset,end)){
+  const [,program,types]=modules.get(id),[key,j,name,origin]=types[index];
+  const row=element('article',''),title=element('div',''),owner=element('div',''),hash=element('div','');
+  title.append(element('strong',name||'Unnamed type'),element('small',origin?(origin==='local'?'Local search':'OpenRage')+' · both hashes verified':'No verified spelling'));
+  owner.append(element('b',program||id),element('small',id+' · local index '+index),element('code',(imported?'Imported':'Local')+' 0x'+value.toString(16)+' · '+value));
+  hash.append(element('code',key),element('small','JOAAT '+j));
+  row.append(title,owner,hash);list.append(row);
+ }
+}
+function search(){
+ const term=get('query').value.trim().toLowerCase().replace(/^0x(?=[a-f0-9]+$)/,''),caller=get('caller').value.trim().toLowerCase(),number=get('number').value.trim().toLowerCase(),source=get('source').value;
+ matches=[];offset=0;
+ const id=lookup.get(caller);
+ if(caller&&!id)return render('Choose an exact script name or eight-digit program ID.');
+ if(number&&!/^(0x[a-f0-9]+|[0-9]+)$/.test(number))return render('Use a decimal number or hexadecimal with 0x.');
+ const ranges=id?[[id,0],...modules.get(id)[3]]:scriptModules.map(row=>[row[0],0]);
+ for(const [owner,base] of ranges){
+  const [,program,types]=modules.get(owner),start=number?Number(number)-base:0;
+  if(start<0||start>=types.length)continue;
+  const ownerMatch=owner.includes(term)||program.toLowerCase().includes(term);
+  for(let i=start;i<(number?start+1:types.length);i++){
+   const [key,j,name,origin]=types[i],hashMatch=term&&(key.includes(term)||j.includes(term));
+   if(source==='named'&&!name&&!number&&!hashMatch)continue;
+   if(source==='unknown'&&name)continue;
+   if((source==='OpenRage'||source==='local')&&source!==origin)continue;
+   if(!ownerMatch&&!hashMatch&&!name.toLowerCase().includes(term))continue;
+   matches.push([owner,i,i+base,owner!==id&&Boolean(id)]);
+  }
+ }
+ render();
+}
+function preset(query='',caller='',number='',source='named'){
+ get('query').value=query;get('caller').value=caller;get('number').value=number;get('source').value=source;search();
+}
+for(const key of ['query','caller','number','source'])get(key).oninput=search;
+get('prev').onclick=()=>{offset=Math.max(0,offset-count);render()};
+get('next').onclick=()=>{if(offset+count<matches.length)offset+=count;render()};
+get('reset').onclick=()=>preset();
+get('fresh').onclick=()=>preset('','','','local');
+get('collision').onclick=()=>preset('02227788','','','all');
+get('example').onclick=()=>preset('','cashiercooperates','0x7882','all');
+preset();
+</script>
+</html>

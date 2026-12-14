@@ -54,6 +54,7 @@
   "openrage": {
     "version": "0.2.0",
     "native_annotations": 4776,
+    "script_type_names": 1386,
     "additional_catalog_entries": 0
   }
 }

@@ -43,13 +43,17 @@ The shared values are research leads. A script title still requires both archive
 
 ## Native labels
 
-The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,610 provisional additions, or 4,663 of 6,829. The other 2,166 remain unresolved.
+The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,611 provisional additions, or 4,664 of 6,829. The other 2,165 remain unresolved.
 
 | Status | IDs | Meaning |
 | --- | ---: | --- |
-| Provisional | 2,610 | The original 2,343 provisional suggestions plus 267 from successive reviews. All have matching call and caller totals from both current readers. |
-| Review | 111 | 72 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
+| Provisional | 2,611 | The original 2,343 provisional suggestions plus 268 from successive reviews. All have matching call and caller totals from both current readers. |
+| Review | 110 | 71 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
 | Estimate | 2,055 | The merged file itself leaves the name blank or as a hash placeholder and offers a low-confidence guess. |
+
+### Comparing type numbers across programs
+
+The [script type browser](Script-types.html) resolves per-program type numbers through 5,617 module ranges. At all 129 calls to `abadde9e489fcd2a` the nearest allocation resolves to type 624 of the native module. Byte writes and separate robbery operations in the same routines support the provisional robbery flags label. The [type comparison](Script-types.md) explains the limits and the matching virtual slots at 5,770 goal-context sites. That signature review remains open. There are now 110 reviews covering 8,729 sites.
 
 ### What feeds the disputed check
 
@@ -66,7 +70,7 @@ The 47 matches span 12 programs. In 24 of them the earlier branch scan also foun
 
 ## Character requests, control keys and ped tags
 
-[Three decisions](Native-request-notes.csv) bring the open list to 111 IDs spanning 8,858 call sites. The [site table](Native-request-sites.csv) includes all 1,456 calls for these three IDs, even when the scanner found no matching operation. Search the hash in [Library](Library.html) to see the alternate label.
+[Three decisions](Native-request-notes.csv) brought the open list to 111 IDs spanning 8,858 call sites. The [site table](Native-request-sites.csv) includes all 1,456 calls for these three IDs, even when the scanner found no matching operation. Search the hash in [Library](Library.html) to see the alternate label.
 
 | Native hash | Evidence from scripts | What remains uncertain |
 | --- | --- | --- |
@@ -80,7 +84,7 @@ A separate spelling search tried insertions, deletions, substitutions and neighb
 
 ## Branch and result checks for the two busiest open cases
 
-The follow-up covers [1,923 interaction queries](Native-branch-sites.csv) and [3,973 goal context results](Native-goal-results.csv). Both [decisions](Native-branch-notes.csv) remain open. The two cases are already part of the 111 outstanding reviews.
+The follow-up covers [1,923 interaction queries](Native-branch-sites.csv) and [3,973 goal context results](Native-goal-results.csv). Both [decisions](Native-branch-notes.csv) remain open. The two cases are already part of the 110 outstanding reviews.
 
 ### What does `bf3072e0cffae89e` check?
 
@@ -205,4 +209,4 @@ All 4,776 hashes, RVAs and input slot counts match the baseline. The saved SixNG
 
 [OpenRage](https://github.com/openragee/openrage) 0.2.0 Windows x64, copyright 2026 OpenRage contributors, MIT. The comparison selects names, estimates, confidence and structural fields from `gta6_script_names/natives-gta6-merged.json`, `handlers.tsv` and `natives-gta6-labels.tsv`. [Input hashes and counts](Name-review.json) pin these files. The original ScriptHook VI NativeDB distributed through ViceHook retains its CC BY 4.0 credit. The release includes the OpenRage MIT notice. The comparisons add local statistics and flags. No upstream signature text or executable is included in the comparison.
 
-With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node scan-native-branches.cjs`, `node scan-native-requests.cjs`, `node scan-native-inputs.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.
+With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node scan-native-branches.cjs`, `node scan-native-requests.cjs`, `node scan-native-inputs.cjs`, `node scan-script-types.cjs`, `node scan-native-types.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.
