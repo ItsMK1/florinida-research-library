@@ -4,7 +4,7 @@ Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](
 
 ## Script identities
 
-The [two new matches](Script-name-references.csv) bring the library to 734 named scripts out of 746, leaving 12 unresolved. Search for `keysgohomeandsleep` or `compoundbikerdrugfacility` in the library or use **Called by script** in Functions.
+The [two most recent matches](Script-name-references.csv) bring the library to 734 named scripts out of 746, leaving 12 unresolved. Search for `keysgohomeandsleep` or `compoundbikerdrugfacility` in the library or use **Called by script** in Functions.
 
 The search used tokens from the local archive name scan, dictionary and clip names, OpenRage text hints and previously matched program names. We combined adjacent tokens, common mission prefixes and suffixes, and word pairs and triples. For triples we compared the running hash of the first two words with the target hash after undoing the final mixing and last word. This generated many 32-bit collisions. In the first pass only 73 of 233,948 distinct candidates with a matching JOAAT also matched the 64-bit file identifier. A follow-up using recovered names, including intro and aftermath variants, supplied another seven.
 
@@ -24,19 +24,38 @@ The [script comparison](Script-call-checks.csv) lists the three previously named
 
 Each script match CSV records the discovery hint. The plus signs show a search split and need not correspond to word boundaries. Each accepted lowercase name must reproduce both the program JOAAT and the name64 value of the same zscript record in Resources.sqlite. ViceRPF 0.3.3 computes both values, and the release verifier independently computes both values in JavaScript. An identifier match establishes the script name. The name alone does not establish mission behavior.
 
+## Leads for the 12 remaining scripts
+
+All 12 have [searchable clues](Script-clues.csv) with [116 constant occurrences](Script-clue-sites.csv). Search the script category for `ie_atss`, `ie_tcanm`, `ie_trapf` or `discoscs3`. Each clue word hashes to a constant at the listed site. Common terms such as `main` carry little identifying information. The research leads also draw on local text and layouts. They describe possible topics, and none of these candidates supplied a new dual-hash script name.
+
 ## Native labels
 
-The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,598 provisional additions, or 4,651 of 6,829. The other 2,178 remain unresolved.
+The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,607 provisional additions, or 4,660 of 6,829. The other 2,169 remain unresolved.
 
 | Status | IDs | Meaning |
 | --- | ---: | --- |
-| Provisional | 2,598 | The original 2,343 provisional suggestions plus 255 from successive reviews. All have matching call and caller totals from both current readers. |
-| Review | 123 | 84 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
+| Provisional | 2,607 | The original 2,343 provisional suggestions plus 264 from successive reviews. All have matching call and caller totals from both current readers. |
+| Review | 114 | 75 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
 | Estimate | 2,055 | The merged file itself leaves the name blank or as a hash placeholder and offers a low-confidence guess. |
+
+## Operand review for 123 cases
+
+The [operand comparison](Native-operand-checks.csv) covers 15,709 sites for 109 IDs and 14 IDs without local calls. The four most frequent IDs account for 11,155 sites. [Nine provisional decisions and two holds](Native-operand-notes.csv) leave 114 open cases covering 10,314 sites. The other 112 IDs retain their prior status. We checked the following four first.
+
+| ID | Calls | Finding |
+| --- | ---: | --- |
+| `a2bd4f18e965537b` | 3,973 | **Open.** At 3,491 sites a nearby literal also occurs before proposed deactivation in the same script. The result is discarded at 3,721 sites. The source signature warning remains. |
+| `395269f19e3f424e` | 3,174 | **Provisional.** All sites load three 32-bit fields at offsets 0, 4 and 8. At 3,118 the three loads use the same preceding instruction. A door lookup appears nearby before 2,156. Both names describe a flag request. We kept the primary spelling for search. |
+| `8077c1877e7f2923` | 2,085 | **Provisional.** At 86 sites a literal recurs before nearby registration of an entity trigger. At 237 sites a proposed clear call in the same program has a matching literal. The operation may also serve as a tag. |
+| `bf3072e0cffae89e` | 1,923 | **Open.** At 1,914 sites a zero or nonzero branch immediately follows. At 175 sites a repeated load follows the branch and feeds an interaction operation. These include the 154 earlier conditional removals. Player control remains a disputed label. |
+
+[Site observations](Native-operand-sites.csv) identify the target script, routine and offset for each matched pattern. Tags can overlap. For each site we examined up to 22 decoded listing lines per side within the routine, capped at 2,200 characters. The next native is the first in this window, including repeated calls to the target. The literal check accepts a preceding 32-bit constant followed only by local loads, local stores, one-slot construction or a store at offset zero. The same-program comparisons count target sites with at least one match, regardless of the number of matching peers. The interaction check considers removal, completion, halting, granting and the disabled check.
+
+Matching operands can be coincidental. A repeated load does not establish object identity across a branch, and supporting labels can themselves be provisional. The [local scanner](scan-operands.cjs) needs private listings. The [portable verifier](native-operands.cjs) checks export digests, database references, counts and the observations cited by each decision. Neither check establishes behavior in game.
 
 ## Nearby calls for 142 cases
 
-The [window comparison](Native-window-checks.csv) covers 16,096 sites for 128 IDs plus 14 IDs without local calls. [Decision notes](Native-window-notes.csv) give 19 primary labels provisional support. The 123 open cases still account for 15,709 sites. A frequent call can be hard to name. For example, nearby door operations support the door context for `395269f19e3f424e` but leave the distinction between the two proposed flag requests unresolved.
+The [window comparison](Native-window-checks.csv) covers 16,096 sites for 128 IDs plus 14 IDs without local calls. [Decision notes](Native-window-notes.csv) give 19 primary labels provisional support. The 123 cases left at that stage accounted for 15,709 sites. A frequent call can be hard to name. For example, nearby door operations support the door context for `395269f19e3f424e` but leave the distinction between the two proposed flag requests unresolved.
 
 For each target site we looked up to 128 bytes in each direction in the same program and routine. We counted each different native ID at most once per direction per target site. The highest count wins each ranking with ties broken by RVA. A selected peer is the operation used to evaluate the two proposals. It can differ from the most frequent peer. The [109 site pairs](Native-window-sites.csv) identify the nearest occurrence of each selected peer in each direction. A target can have a match on both sides. Addresses are hexadecimal. Earlier and later refer to positions in the listing. A branch can skip the nearby call.
 
@@ -112,7 +131,7 @@ These references use the pinned Kerosene snapshot. Kerosene contributors’ test
 
 Search **Names and IDs** in [Functions](Functions.html) for `SET_HELI_WAYPOINT_SPEED_MULTIPLIER` or a status. The main library shows the primary proposal on the existing native entry. Functions and the CSV also show alternate suggestions. Use the original ID for joins. No extra catalog rows were counted for aliases.
 
-The two OpenRage sources can differ. For instance, the merged estimate for `024b350665f335d4` and the standalone estimate disagree. Both remain visible. For a named row the alternate comes from the merged estimate field. For an estimate row it comes from the standalone TSV. Alternate spellings are retained. The name comparison ignores namespace, case and leading underscores. The namespace is a separate classification. Among the provisional names, 301 have a different namespace from a populated NativeDB namespace. For example, NativeDB groups `004eea922f2370bd` under TASK and OpenRage under VEHICLE. Functions displays both. Source confidence text belongs to OpenRage. Even a source label containing “verified” does not mean that this project tested it in game.
+The two OpenRage sources can differ. For instance, the merged estimate for `024b350665f335d4` and the standalone estimate disagree. Both remain visible. For a named row the alternate comes from the merged estimate field. For an estimate row it comes from the standalone TSV. Alternate spellings are retained. The name comparison ignores namespace, case and leading underscores. The namespace is a separate classification. Among the provisional names, 303 have a different namespace from a populated NativeDB namespace. For example, NativeDB groups `004eea922f2370bd` under TASK and OpenRage under VEHICLE. Functions displays both. Source confidence text belongs to OpenRage. Even a source label containing “verified” does not mean that this project tested it in game.
 
 All 4,776 hashes, RVAs and input slot counts match the baseline. The saved SixNG instruction listings for 746 programs contain 1,310,990 native instructions. Of these, 400,605 target the comparison set. We checked each native instruction's encoded RVA, argument and result bytes against its program, routine and site in the local database. Observed output counts agree with OpenRage wherever a local call exists. 24 IDs have no local call. For 199 IDs the local listings contain more calls than the upstream totals, a difference of 711 sites. Both current decoders agree on the larger totals. The exact reason the bundled table differs remains unknown. Flags can overlap. Slot counts cannot confirm argument meanings, return types or runtime effects.
 
@@ -120,4 +139,4 @@ All 4,776 hashes, RVAs and input slot counts match the baseline. The saved SixNG
 
 [OpenRage](https://github.com/openragee/openrage) 0.2.0 Windows x64, copyright 2026 OpenRage contributors, MIT. The comparison selects names, estimates, confidence and structural fields from `gta6_script_names/natives-gta6-merged.json`, `handlers.tsv` and `natives-gta6-labels.tsv`. [Input hashes and counts](Name-review.json) pin these files. The original ScriptHook VI NativeDB distributed through ViceHook retains its CC BY 4.0 credit. The release includes the OpenRage MIT notice. The comparisons add local statistics and flags. No upstream signature text or executable is included in the comparison.
 
-With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.
+With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.

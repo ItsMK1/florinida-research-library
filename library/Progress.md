@@ -15,10 +15,10 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 734 | 746 | 12 unnamed |
 | Layouts with candidate references | 2,269 | 2,275 | 6 without candidate references |
-| Native labels including provisional | 4,651 | 6,829 | 2,178 unresolved (123 review, 2,055 estimates) |
+| Native labels including provisional | 4,660 | 6,829 | 2,169 unresolved (114 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
 
-The native total includes 2,598 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
+The native total includes 2,607 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
 
 The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. No overall percentage or completion date has been established.
 
@@ -26,6 +26,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 00:42:29 | Checked 116 constant occurrences in 12 unnamed scripts and 15,709 calls across 123 native reviews. Nine labels gained provisional support and 114 remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-15 00:10:11 | Verified 2 more script names and checked 142 native conflicts across 16,096 calls. 19 labels gained provisional support and 123 remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-14 23:32:31 | Verified 6 more script names and checked 161 native conflicts across 16,664 calls. 19 labels gained provisional support and 142 remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-14 22:38:02 | Verified 21 more script names and checked 180 native conflicts across 19,766 calls. 19 labels gained provisional support and 161 remain open. | 317,391 | 0 | 81 + no-match |

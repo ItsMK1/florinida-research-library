@@ -2,7 +2,7 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-15 00:10:11 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-15 00:42:29 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
@@ -10,7 +10,7 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | [Programs](Programs.csv) | 746 | 12 unnamed. All decoded to end. |
 | Procedures | 572,590 | 965 without a readable frame declaration. |
 | [Native functions](Native-reference.csv) | 6,829 | 4,776 unnamed in NativeDB. Original confidence retained. 29 lack a direct call. |
-| [Native label comparison](Name-review.md) | 2,598 provisional additions | 123 review cases and 2,055 estimates remain unresolved. |
+| [Native label comparison](Name-review.md) | 2,607 provisional additions | 114 review cases and 2,055 estimates remain unresolved. |
 | Native call sites | 1,310,990 | Recorded slot counts and references. Static order does not prove execution. |
 | [Layouts](Layouts.csv) | 2,275 | 6 without a direct script ID reference. |
 | Scenes | 516,183 | 48,082 two-person entries. The role of each person needs context. |

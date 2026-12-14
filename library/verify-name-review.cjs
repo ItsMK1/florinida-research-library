@@ -85,6 +85,11 @@ function verify(db,resources){
  assert.equal(aliases.size,99);assert.deepEqual(report.parentPass,{newScripts:6,reviewed:161,provisional:19,held:142,sites:16664});
  for(const [hash,note] of require('./native-windows.cjs').verify(db)){assert(!aliases.has(hash));aliases.set(hash,note)}
  assert.equal(aliases.size,118);assert.deepEqual(report.windowPass,{newScripts:2,reviewed:142,provisional:19,held:123,sites:16096});
+ const operands=require('./native-operands.cjs').verify(db);
+ for(const [hash,note] of operands.accepted){assert(!aliases.has(hash));aliases.set(hash,note)}
+ assert.equal(aliases.size,127);assert.deepEqual(report.operandPass,{newScripts:0,reviewed:123,provisional:9,held:114,sites:15709,scriptClues:116});
+ require('./native-operands.cjs').checkClues(db,joaat);
+ for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,note);
  assert.deepEqual(report.routinePass,{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766});
  assert.deepEqual(report.neighborPass,{newScripts:23,reviewed:217,provisional:37,held:180,sites:26731});
  const conflicts=new Map(checks.map(row=>[row[1],{row,previous:new Map(),first:null}]));
@@ -162,7 +167,7 @@ function verify(db,resources){
   else assert.equal(r.source_confidence,'low');
   totals[r.status]++;sites+=r.sites;
  }
- assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2598);assert.equal(totals.review,123);
+ assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2607);assert.equal(totals.review,114);
  assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
  assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
  assert.equal(reviews.filter(r=>!r.sites).length,24);

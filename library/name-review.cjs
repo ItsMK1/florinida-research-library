@@ -28,6 +28,8 @@ for(const [hash,note] of nearby){assert(!aliases.has(hash));aliases.set(hash,not
 for(const [hash,note] of require('./native-routines.cjs').verify(db)){assert(!aliases.has(hash));aliases.set(hash,note)}
 for(const [hash,note] of require('./native-parents.cjs').verify(db)){assert(!aliases.has(hash));aliases.set(hash,note)}
 for(const [hash,note] of require('./native-windows.cjs').verify(db)){assert(!aliases.has(hash));aliases.set(hash,note)}
+const operands=require('./native-operands.cjs').verify(db);
+for(const [hash,note] of operands.accepted){assert(!aliases.has(hash));aliases.set(hash,note)}
 const fresh=new Map(lines('Native-reader-counts.csv').slice(1).map(l=>l.split(',')).map(([rva,n,p])=>[rva,[+n,+p]]));
 assert.equal(fresh.size,6829);
 const contexts=lines('Native-context-sites.csv').slice(1).map(l=>l.split(','));
@@ -98,6 +100,7 @@ for(const {hash,rva,metadata} of base){
     decision+=' despite '+check[10]+' calls near a text table ID';
    }
   }
+  if(operands.held.has(hash)){assert.equal(status,'review');decision=operands.held.get(hash)}
   const sample=example.get(rva);
   decisions.push({hash,rva,label,alternate:different?alt:'',original_flags:flags.join(' / '),status,decision,
    sites:s?.sites||0,source_sites:v.calls,callers:s?.scripts||0,source_callers:+h[7],
@@ -110,7 +113,7 @@ for(const {hash,rva,metadata} of base){
 }
 assert.equal(records.length,4776);
 assert.equal(decisions.length,378);
-assert.equal(decisions.filter(d=>d.status==='provisional').length,255);
+assert.equal(decisions.filter(d=>d.status==='provisional').length,264);
 const columns=Object.keys(records[0]);
 const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462,baselineNativeLabels:2053,followup:{newScripts:67,reviewed:378,provisional:137,held:241,readerSites:1310990,programs:746},
  textPass:{newScripts:73,reviewed:241,provisional:24,held:217,sites:31725,textTables:2347,textKeys:579458},
@@ -118,6 +121,7 @@ const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462
  routinePass:{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766},
  parentPass:{newScripts:6,reviewed:161,provisional:19,held:142,sites:16664},
  windowPass:{newScripts:2,reviewed:142,provisional:19,held:123,sites:16096},
+ operandPass:{newScripts:0,reviewed:123,provisional:9,held:114,sites:15709,scriptClues:116},
  nativeRows:records.length,localSites:records.reduce((a,r)=>a+r.sites,0),
  siteDifferences:records.filter(r=>r.sites!==r.source_sites).length,withoutSites:records.filter(r=>!r.sites).length,
  statuses:Object.fromEntries(['provisional','review','estimate'].map(k=>[k,records.filter(r=>r.status===k).length]))};
@@ -136,6 +140,12 @@ try{
   add.run(...Object.values(r));
   const summary='_0x'+r.hash.toUpperCase()+' unnamed '+r.rva+' / OpenRage '+r.status+' '+r.label+' ('+r.source_confidence+')'+(r.flags?' / '+r.flags:'')+(why.has(r.hash)?' / '+why.get(r.hash):'');
   assert.equal(catalog.run(summary,rowids.get(r.hash)).changes,1);
+ }
+ const clueRows=lines('Script-clues.csv').slice(1).map(line=>line.split(','));
+ const updateClue=db.prepare("UPDATE catalog SET title=? WHERE kind='script' AND ref=?");
+ for(const [id,terms,note] of clueRows){
+  const old=db.prepare("SELECT title FROM catalog WHERE kind='script' AND ref=?").get(id).title.split(' / Research clues: ')[0];
+  assert.equal(updateClue.run(old+' / Research clues: '+terms+' / '+note,id).changes,1);
  }
  const existing=new Map(all('SELECT * FROM program_names').map(r=>[r.id,r]));
  for(const [id,name,key] of scripts){

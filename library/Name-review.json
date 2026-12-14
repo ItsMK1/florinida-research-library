@@ -53,13 +53,21 @@
     "held": 123,
     "sites": 16096
   },
+  "operandPass": {
+    "newScripts": 0,
+    "reviewed": 123,
+    "provisional": 9,
+    "held": 114,
+    "sites": 15709,
+    "scriptClues": 116
+  },
   "nativeRows": 4776,
   "localSites": 400605,
   "siteDifferences": 199,
   "withoutSites": 24,
   "statuses": {
-    "provisional": 2598,
-    "review": 123,
+    "provisional": 2607,
+    "review": 114,
     "estimate": 2055
   }
 }
