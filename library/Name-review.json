@@ -68,13 +68,20 @@
     "nonzeroMatches": 1088,
     "fieldMatches": 225
   },
+  "requestPass": {
+    "reviewed": 3,
+    "sites": 1456,
+    "provisional": 3,
+    "controlKeys": 9,
+    "keyMatches": 51
+  },
   "nativeRows": 4776,
   "localSites": 400605,
   "siteDifferences": 199,
   "withoutSites": 24,
   "statuses": {
-    "provisional": 2607,
-    "review": 114,
+    "provisional": 2610,
+    "review": 111,
     "estimate": 2055
   }
 }

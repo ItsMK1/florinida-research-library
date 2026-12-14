@@ -1,0 +1,4 @@
+hash,decision
+ccfb5b184d9361ea,Character request cleanup favored. At 306 sites the slot and reason recur at a proposed SET_PLAYER_CONTROL call in the same program. At 137 other sites the script zeroes the field it just read. Exact state and slot meanings unverified
+fcf521abe199e7ef,Control request favored. Nine candidate control keys match 51 sites including disablephone and disablejump. At 456 stores the offset also appears at a proposed deactivation. The gameplay preset wording remains possible. Receiver identity unverified
+71f7d7bc499601a7,Ped tag favored. Two literal tags also reach a ped check or setter through a named entity lookup. The source record type matches the hash of ped. A broader scope operation remains possible

@@ -91,6 +91,10 @@ function verify(db,resources){
  require('./native-operands.cjs').checkClues(db,joaat);
  const branchNotes=require('./native-branches.cjs').verify(db);
  for(const hash of branchNotes.keys())assert(operands.held.has(hash));
+const requests=require('./native-requests.cjs').verify(db);
+for(const [hash,note] of requests){assert(!aliases.has(hash));aliases.set(hash,note)}
+ require('./native-requests.cjs').checkKeys(joaat);
+ assert.deepEqual(report.requestPass,{reviewed:3,sites:1456,provisional:3,controlKeys:9,keyMatches:51});assert.equal(aliases.size,130);
  assert.deepEqual(report.branchPass,{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225});
  for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,branchNotes.get(h)||note);
  assert.deepEqual(report.routinePass,{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766});
@@ -170,7 +174,7 @@ function verify(db,resources){
   else assert.equal(r.source_confidence,'low');
   totals[r.status]++;sites+=r.sites;
  }
- assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2607);assert.equal(totals.review,114);
+ assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2610);assert.equal(totals.review,111);
  assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
  assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
  assert.equal(reviews.filter(r=>!r.sites).length,24);

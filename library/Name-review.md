@@ -30,17 +30,31 @@ All 12 have [searchable clues](Script-clues.csv) with [116 constant occurrences]
 
 ## Native labels
 
-The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,607 provisional additions, or 4,660 of 6,829. The other 2,169 remain unresolved.
+The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,610 provisional additions, or 4,663 of 6,829. The other 2,166 remain unresolved.
 
 | Status | IDs | Meaning |
 | --- | ---: | --- |
-| Provisional | 2,607 | The original 2,343 provisional suggestions plus 264 from successive reviews. All have matching call and caller totals from both current readers. |
-| Review | 114 | 75 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
+| Provisional | 2,610 | The original 2,343 provisional suggestions plus 267 from successive reviews. All have matching call and caller totals from both current readers. |
+| Review | 111 | 72 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
 | Estimate | 2,055 | The merged file itself leaves the name blank or as a hash placeholder and offers a low-confidence guess. |
+
+## Character requests, control keys and ped tags
+
+[Three decisions](Native-request-notes.csv) bring the open list to 111 IDs spanning 8,858 call sites. The [site table](Native-request-sites.csv) includes all 1,456 calls for these three IDs, even when the scanner found no matching operation. Search the hash in [Library](Library.html) to see the alternate label.
+
+| Native hash | Evidence from scripts | What remains uncertain |
+| --- | --- | --- |
+| `ccfb5b184d9361ea` | Of 689 calls, 425 use an inline slot and reason key. At 306 of them across 49 programs, both values recur at a proposed SET_PLAYER_CONTROL call. In 61 cases that call is in the same routine. Another 137 sites read a field, call this native and zero the same field on argument zero. | The cleanup pattern favors clearing a character request. It cannot establish what each slot controls. |
+| `fcf521abe199e7ef` | Of 529 calls, 434 have a literal key, value 2 and a two-byte initialized block. [Nine candidate keys](Native-control-keys.csv) match 51 sites, including 29 for disablephone. All 456 direct instance field stores have a matching field offset read at a proposed deactivation in the same program, 248 in the same routine. | A control request may use a gameplay preset. Identical offsets can belong to different objects. Both readers count 529 calls, while the upstream table counts 526. |
+| `71f7d7bc499601a7` | Of 238 calls, 31 have two literals and a seven-byte initialized block. The first literal also feeds a named entity lookup in two programs. One result feeds IS_PED_FALLING and the other SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE. The record type in the OpenRage analysis matches JOAAT of ped. | Ped-specific use has support. These examples alone cannot exclude a generic scope operation. |
+
+The [scanner](scan-native-requests.cjs) picks the first matching peer in the same routine when possible, otherwise the first in the same program. A peer can appear before or after the site. The field column stores a hexadecimal offset. The slot column holds a slot number, the value 2 or a scope literal according to the pattern. Blank entries mean a match was unavailable. The [portable checks](native-requests.cjs) verify the site export digest, script and routine membership, counts and candidate hashes. A 32-bit hash match alone does not recover a unique spelling. No runtime test was performed.
+
+A separate spelling search tried insertions, deletions, substitutions and neighboring letter swaps on candidate script names. It recovered a deliberately altered known name as a control. No additional name passed both archive identifiers.
 
 ## Branch and result checks for the two busiest open cases
 
-The follow-up covers [1,923 interaction queries](Native-branch-sites.csv) and [3,973 goal context results](Native-goal-results.csv). Both [decisions](Native-branch-notes.csv) remain open. The two cases are already part of the 114 outstanding reviews.
+The follow-up covers [1,923 interaction queries](Native-branch-sites.csv) and [3,973 goal context results](Native-goal-results.csv). Both [decisions](Native-branch-notes.csv) remain open. The two cases are already part of the 111 outstanding reviews.
 
 ### What does `bf3072e0cffae89e` check?
 
@@ -66,7 +80,7 @@ The [local scanner](scan-native-branches.cjs) needs private SixNG listings. The 
 
 ## Operand review for 123 cases
 
-The [operand comparison](Native-operand-checks.csv) covers 15,709 sites for 109 IDs and 14 IDs without local calls. The four most frequent IDs account for 11,155 sites. [Nine provisional decisions and two holds](Native-operand-notes.csv) leave 114 open cases covering 10,314 sites. The other 112 IDs retain their prior status. We checked the following four first.
+The [operand comparison](Native-operand-checks.csv) covers 15,709 sites for 109 IDs and 14 IDs without local calls. The four most frequent IDs account for 11,155 sites. [Nine provisional decisions and two holds](Native-operand-notes.csv) left 114 open cases covering 10,314 sites. The other 112 IDs retain their prior status. We checked the following four first.
 
 | ID | Calls | Finding |
 | --- | ---: | --- |
@@ -165,4 +179,4 @@ All 4,776 hashes, RVAs and input slot counts match the baseline. The saved SixNG
 
 [OpenRage](https://github.com/openragee/openrage) 0.2.0 Windows x64, copyright 2026 OpenRage contributors, MIT. The comparison selects names, estimates, confidence and structural fields from `gta6_script_names/natives-gta6-merged.json`, `handlers.tsv` and `natives-gta6-labels.tsv`. [Input hashes and counts](Name-review.json) pin these files. The original ScriptHook VI NativeDB distributed through ViceHook retains its CC BY 4.0 credit. The release includes the OpenRage MIT notice. The comparisons add local statistics and flags. No upstream signature text or executable is included in the comparison.
 
-With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node scan-native-branches.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.
+With the private source caches and 746 extracted zscript bodies under `../Lab/bench/label-audit` available, run `node check-native-sites.cjs`, `node review-context.cjs`, `node conflict-evidence.cjs` (requires the private English tables under `../Lab/bench/text-identity` and the existing review database), `node native-neighbors.cjs`, `node native-routines.cjs`, `node check-pattern-sites.cjs`, `node native-parents.cjs`, `node native-windows.cjs`, `node scan-operands.cjs`, `node scan-native-branches.cjs`, `node scan-native-requests.cjs`, `node name-review.cjs`, `node script-layout-checks.cjs`, `node script-call-checks.cjs`, `node function-index.cjs`, `node browse.cjs` and `node verify-name-review.cjs`. Then run the normal library verification and audit. The full offline release supports `node tools/verify-release.cjs` without the private listings. This checks exported rows, joins, offline searches and the two databases. It recalculates both script hashes from the exported names. Repeating the raw instruction comparison requires the local tools and files.
