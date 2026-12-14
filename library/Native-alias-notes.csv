@@ -1,0 +1,25 @@
+hash,reason
+0621945afe1ce937,Source registration predicate. All 248 calls follow a u32 constant and lead to a conditional branch
+0f7c0675598327ec,Map state linkage lookup. All six return a single slot followed by stloc.peek
+313a665390f9becd,Door ratio change registration. 28 of 29 follow newobj.eng and 18 have the proposed door lookup as preceding native
+382f441f14bac41f,Mode deactivation. Both stats operations share the same distribution of 13 preceding u32 constants across 14 calls
+4df095208267edc3,All elevator floors. Nine of 15 calls have the proposed elevator control operation as preceding native
+6031e80e0cb40fcc,Go to entity spelling variant. PLAYER_PED_ID precedes 11 of 14 as the prior native
+6377bda09140ef83,Prompt label favored over preset. 2808 of 3600 sites have a nearby text key and 2568 of those directly follow a u32 pointer store
+6e0b2c1768b0da7b,Vehicle part group lookup. All 19 follow address loads. Completeness of the returned set is untested
+6f9534d741e19a55,Scenario exit toward a coordinate. 166 of 183 directly follow ldloc.v4
+73406ed11f4030b6,Fishing line tension. All five follow floating point division
+7b50c4b17652077a,Scenario point prop lookup. Both sites follow a u64 pointer store and return two slots
+9742203b2ff3d67c,Disable an elevator floor. 19 of 32 have another call to the same ID as preceding native
+9cc6dda5c7e2c82e,Use start callback removal. All 24 follow newobj.eng
+a0384cdfee91c91e,Mode activation. Both stats operations share the same distribution of 13 preceding u32 constants across 14 calls
+aef262dad70a4ba1,Start a non-looped effect. 17 of 58 have DOES_PARTICLE_FX_LOOPED_EXIST as preceding native
+b35c06b9018a1f95,Clear secondary item interaction. All 27 discard two result slots
+c05ac6e32bfbac7f,Credits playback. Only finalecredits and introprologue call this ID
+c5dcdcd7fa57f0de,GUID hash lookup. Three of five follow a 16-byte field load and all return one slot
+d43c85b2c1b32ea3,Navmesh swap loaded query. The sole call follows a vector literal and leads to a conditional branch
+d502d51366aa74f3,Coordinate area lookup. GET_ENTITY_COORDS is the preceding native at all three sites
+da932caee92f54fb,Prompt text. 109 of 209 directly follow the proposed localized text constructor
+ddbb343e2839e45e,Blip text. 211 of 461 have nearby text keys and 209 have DOES_BLIP_EXIST as preceding native
+e309b60c1d5c5efe,Map entity movie update. Ten of 22 have the proposed PLAY_BINK_MOVIE as preceding native
+fde11307f8943145,Spawn group forward direction. The sole call follows a three-element vector load and leads to stloc.v4

@@ -18,8 +18,11 @@ const archives=resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscri
 resources.close();
 const files=new Map(archives.map(r=>[r.joaat,r.hash]));
 assert.equal(files.size,746);
-const scripts=['Script-name-matches.csv','Script-name-followup.csv'].flatMap(f=>lines(f).slice(1).map(l=>l.split(',')));
-assert.equal(new Set(scripts.map(r=>r[0])).size,147);
+const scripts=['Script-name-matches.csv','Script-name-followup.csv','Script-name-text.csv'].flatMap(f=>lines(f).slice(1).map(l=>l.split(',')));
+assert.equal(new Set(scripts.map(r=>r[0])).size,220);
+const aliases=new Map(lines('Native-alias-notes.csv').slice(1).map(l=>l.split(',')));
+const checks=new Map(lines('Native-conflict-checks.csv').slice(1).map(l=>l.split(',')).map(([hash,...r])=>[hash,r]));
+assert.equal(aliases.size,24);assert.equal(checks.size,241);
 const fresh=new Map(lines('Native-reader-counts.csv').slice(1).map(l=>l.split(',')).map(([rva,n,p])=>[rva,[+n,+p]]));
 assert.equal(fresh.size,6829);
 const contexts=lines('Native-context-sites.csv').slice(1).map(l=>l.split(','));
@@ -80,6 +83,16 @@ for(const {hash,rva,metadata} of base){
   }else if(!reasons.length&&s?.sites){
    status='provisional';decision='Both current readers agree on all sites and callers. Bundled totals retained';
   }
+  if(status==='review'){
+   const check=checks.get(hash);
+   assert.deepEqual(check.slice(0,3),[rva,String(s?.sites||0),String(s?.scripts||0)]);
+   if(aliases.has(hash)){
+    assert.deepEqual(reasons,['alternate label differs']);assert(s?.sites&&v.confidence!=='low');
+    status='provisional';decision=aliases.get(hash);
+   }else if(hash==='0aefbbf666eba88c'){
+    decision+=' despite '+check[10]+' calls near a text table ID';
+   }
+  }
   const sample=example.get(rva);
   decisions.push({hash,rva,label,alternate:different?alt:'',original_flags:flags.join(' / '),status,decision,
    sites:s?.sites||0,source_sites:v.calls,callers:s?.scripts||0,source_callers:+h[7],
@@ -92,9 +105,10 @@ for(const {hash,rva,metadata} of base){
 }
 assert.equal(records.length,4776);
 assert.equal(decisions.length,378);
-assert.equal(decisions.filter(d=>d.status==='provisional').length,137);
+assert.equal(decisions.filter(d=>d.status==='provisional').length,161);
 const columns=Object.keys(records[0]);
 const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462,baselineNativeLabels:2053,followup:{newScripts:67,reviewed:378,provisional:137,held:241,readerSites:1310990,programs:746},
+ textPass:{newScripts:73,reviewed:241,provisional:24,held:217,sites:31725,textTables:2347,textKeys:579458},
  nativeRows:records.length,localSites:records.reduce((a,r)=>a+r.sites,0),
  siteDifferences:records.filter(r=>r.sites!==r.source_sites).length,withoutSites:records.filter(r=>!r.sites).length,
  statuses:Object.fromEntries(['provisional','review','estimate'].map(k=>[k,records.filter(r=>r.status===k).length]))};
@@ -125,7 +139,7 @@ try{
  }
  db.exec("UPDATE coverage SET records=(SELECT count(*) FROM program_names),source='OpenRage and local vocabulary / ViceRPF dual hash' WHERE dataset='program_names'; UPDATE coverage SET records=(SELECT count(*) FROM verified_names) WHERE dataset='verified_names'; DELETE FROM coverage WHERE dataset='native_label_review'");
  db.prepare('INSERT INTO coverage VALUES(?,?,?)').run('native_label_review',records.length,'OpenRage 0.2.0 compared to local script calls. Provisional labels, review cases and estimates.');
- assert.equal(all('SELECT * FROM program_names').length,609);
+ assert.equal(all('SELECT * FROM program_names').length,682);
  db.exec('COMMIT');
 }catch(e){db.exec('ROLLBACK');throw e}
 db.close();

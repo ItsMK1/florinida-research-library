@@ -5,7 +5,7 @@
     "natives-gta6-labels.tsv": "8b2c32616b75d7238568440ec729a98252ad2498e8bf5b05be96fb172180365d",
     "handlers.tsv": "32db4c4e7f801fb5a896c4b8bc511646dc48bdb75b4b41f72715e3f9786d9f6c"
   },
-  "scripts": 147,
+  "scripts": 220,
   "baselineNames": 462,
   "baselineNativeLabels": 2053,
   "followup": {
@@ -16,13 +16,22 @@
     "readerSites": 1310990,
     "programs": 746
   },
+  "textPass": {
+    "newScripts": 73,
+    "reviewed": 241,
+    "provisional": 24,
+    "held": 217,
+    "sites": 31725,
+    "textTables": 2347,
+    "textKeys": 579458
+  },
   "nativeRows": 4776,
   "localSites": 400605,
   "siteDifferences": 199,
   "withoutSites": 24,
   "statuses": {
-    "provisional": 2480,
-    "review": 241,
+    "provisional": 2504,
+    "review": 217,
     "estimate": 2055
   }
 }
