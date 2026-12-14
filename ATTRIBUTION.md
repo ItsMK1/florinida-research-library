@@ -1,17 +1,19 @@
 # Attribution and entry-count methodology
 
-Snapshot: December 15, 2026. Denominator: **317,391 searchable catalog entries** in events.sqlite.
+Snapshot: December 15, 2026. Denominator: **339,414 searchable catalog entries** in events.sqlite.
 
 | Direct source category | Entries | Share |
 |---|---:|---:|
-| ViceHook/ViceMenu reference records | 31,004 | 9.8% |
-| ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 2.2% |
-| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **11.9%** |
-| Kerosene catalogs and reference records | 19,742 | **6.2%** |
+| ViceHook/ViceMenu reference records | 31,004 | 9.1% |
+| ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 2.0% |
+| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **11.1%** |
+| Kerosene menu catalogs (0.11.0-alpha) | 19,742 | 5.8% |
+| Kerosene Research additions (0.12.0-alpha) | 22,023 | 6.5% |
+| Kerosene combined subtotal | 41,765 | **12.3%** |
 
-The combined Vice row is a subtotal, not additional records. Values are rounded independently. This measures this snapshot's search entry composition. It is not a percentage of authorship, original discoveries, source-code lines, bytes, input files or development effort.
+The ViceHook and Kerosene subtotals each sum the preceding two rows. Values are rounded independently. This measures this snapshot's search entry composition. It is not a percentage of authorship, original discoveries, source-code lines, bytes, input files or development effort.
 
-The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upstreammodel, upstreampart, upstreamplace, upstreammission and upstreamweapon, plus the ViceMenu rows in menu_entries. The NativeDB subtotal counts catalog kind native. Kerosene counts its rows in menu_entries. Each menu row generates one catalog entry. The JSON breakdown is in attribution.json. The portable verification script recomputes the counts from the database.
+The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upstreammodel, upstreampart, upstreamplace, upstreammission and upstreamweapon, plus the ViceMenu rows in menu_entries. The NativeDB subtotal counts catalog kind native. Kerosene counts its own menu_entries rows plus catalog rows with kind kerosene. The full snapshot is available separately in kerosene_research and contributes no further entries to the denominator. The two verified names update existing script records. The JSON breakdown is in attribution.json. The portable verification script recomputes the counts from the database.
 
 Model names and menu membership records can reference the same model but are separate search entries. Locally checked calls, independently recomputed names and locally decoded game metadata are not counted as direct imports. They can still depend on upstream tools or terminology, so the remainder must not be described as entirely original work.
 
@@ -19,6 +21,7 @@ Model names and menu membership records can reference the same model but are sep
 
 - **Ethan Aldrich / 0x000NULL and ViceHook contributors:** [ViceHook](https://github.com/0x000NULL/vicehook), pinned commit 39a09cc695c916ca10831816a7c93716db08ffd2; earlier native table v0.3.2. Original research, SDK references, ViceMenu model memberships, appearance options and generated catalogs. MIT notices are preserved.
 - **modpapi and ScriptHook VI NativeDB contributors:** [ScriptHook VI](https://github.com/modpapi/scripthook-vi), NativeDB supplied through ViceHook, **CC BY 4.0**. Attribution is not assigned solely to ViceHook. Original data notices and licence text are included.
+- **ACDevkit and the Kerosene contributors** supplied the [public research database](https://kerosene.gg/research/database/) dated December 14, 2026, corresponding to [v0.12.0-alpha](https://github.com/ACDevkit/Kerosene/tree/b7ab6d319d63040d505060cc14e0655363188218). The library retains all original fields and table credits, indexes the 22,023 additional records, and links two [verified script names](library/Script-name-kerosene.csv). See the [source manifest](library/Kerosene-research-source.json), [credits](LICENSES/Kerosene-0.12-README.md) and [third-party notices](LICENSES/Kerosene-0.12-THIRD-PARTY.txt). The MIT license matches the earlier version.
 - **ACDevkit and the Kerosene contributors:** [Kerosene](https://github.com/ACDevkit/Kerosene), v0.11.0-alpha, commit e185d444912bb926d7f6a9d07d6467403c50535e. Scenario labels/groups, spawners, wardrobe, body metadata, controls, locations, weather, presets and research context. Its README credits and third-party notice are included in LICENSES.
 - **KLVS and Z-ROX:** acknowledged research and body-shape source lineage described in Kerosene's notices. Preserve this visible credit in documentation and credits interfaces. GPL-derived mappings retain GPL-3.0-or-later coverage.
 - **holdmysocks / SixNG and contributors; TheoBIET / OpenVI:** [SixNG](https://github.com/holdmysocks/SixNG), notably 0.38.1, for local decoding, model/animation inspection, motion-format documentation and the body-control naming lineage. The raw walking/weapon reader is pinned to commit fc396114928b9ba925a7e0dae4bd19fa7f37f580. The adapted library/walk-weapon-data.cjs resolver retains GPL-3.0-only; its credit and change notes are in library/Walk-weapon-notes.md. GPL-3.0 licence text is included.

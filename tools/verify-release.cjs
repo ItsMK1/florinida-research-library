@@ -9,7 +9,11 @@ for(const r of db.prepare('SELECT * FROM coverage').all()){assert(/^[a-z_]+(?: W
 assert.equal(count('SELECT count(*) FROM catalog'),credit.denominator);
 const kinds=['upstream','upstreamapi','upstreammodel','upstreampart','upstreamplace','upstreammission','upstreamweapon'];
 const vice=kinds.reduce((sum,k)=>sum+count('SELECT count(*) FROM catalog WHERE kind=?',k),0)+count("SELECT count(*) FROM menu_entries WHERE menu='ViceMenu'");
-const native=count("SELECT count(*) FROM catalog WHERE kind='native'"),ker=count("SELECT count(*) FROM menu_entries WHERE menu='Kerosene'");
+const native=count("SELECT count(*) FROM catalog WHERE kind='native'"),kerMenu=count("SELECT count(*) FROM menu_entries WHERE menu='Kerosene'"),kerAdded=count("SELECT count(*) FROM catalog WHERE kind='kerosene'"),ker=kerMenu+kerAdded;
+assert.equal(kerMenu,credit.kerosene.menu_entries);assert.equal(kerAdded,credit.kerosene.research_entries);
+assert.equal(count('SELECT count(*) FROM kerosene_research'),credit.kerosene.research.source_rows);
+assert.equal(count("SELECT count(*) FROM kerosene_research WHERE relation='verified name'"),credit.kerosene.research.verified_script_names);
+for(const file of ['Kerosene-0.12-README.md','Kerosene-0.12-THIRD-PARTY.txt'])assert(fs.existsSync(path.join(root,'LICENSES',file)));
 assert.equal(vice,credit.vicehook.original_reference_entries);assert.equal(native,credit.vicehook.nativedb_via_vicehook_entries);assert.equal(vice+native,credit.vicehook.combined_entries);assert.equal(ker,credit.kerosene.entries);
 assert.equal(+(100*(vice+native)/credit.denominator).toFixed(1),credit.vicehook.percentage);assert.equal(+(100*ker/credit.denominator).toFixed(1),credit.kerosene.percentage);
 assert.equal(count('SELECT count(*) FROM performance_part_evidence p LEFT JOIN global_vehicle_parts g ON g.ordinal=p.global_ordinal WHERE g.ordinal IS NULL OR p.part<>g.part OR p.slot<>g.slot'),0);
@@ -21,7 +25,7 @@ require('../library/script-types.cjs').verify(db);
 assert.equal(count("SELECT count(*) FROM native_label_review WHERE status='provisional'"),2611);
 assert.equal(count("SELECT count(*) FROM native_label_review WHERE status='review'"),110);
 assert.equal(count("SELECT count(*) FROM natives WHERE confidence='unnamed'"),4776);
-assert.equal(count("SELECT count(*) FROM programs p LEFT JOIN program_names n USING(id) WHERE n.id IS NULL"),12);
+assert.equal(count("SELECT count(*) FROM programs p LEFT JOIN program_names n USING(id) WHERE n.id IS NULL"),10);
 assert.equal(count("SELECT count(*) FROM native_label_review r JOIN natives n USING(hash) WHERE r.status='provisional' AND json_extract(n.metadata,'$.namespace')<>'_UNNAMED' AND json_extract(n.metadata,'$.namespace')<>substr(r.label,1,instr(r.label,':')-1)"),303);
 assert(fs.existsSync(path.join(root,'LICENSES/OpenRage-MIT.txt')));
 if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='scenario_definitions'")){
@@ -29,7 +33,7 @@ if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='scenar
  assert.equal(count("SELECT count(*) FROM scenario_clip_candidates c LEFT JOIN clip_inventory p ON p.source=c.dict_source AND p.id=c.clip_id AND p.variant=c.clip_variant LEFT JOIN scenario_story_clips s ON s.source=c.dict_source AND s.id=c.clip_id AND s.variant=c.clip_variant WHERE (c.inventory_table='clip_inventory' AND (p.id IS NULL OR p.seconds<>c.seconds)) OR (c.inventory_table='scenario_story_clips' AND (s.id IS NULL OR s.verified<>1 OR s.seconds<>c.seconds))"),0);
  assert.equal(count('SELECT count(*) FROM scenario_story_clips WHERE verified<>1 OR seconds<0 OR missing_windows<>0'),0);
 }
-for(const name of fs.readdirSync(lib).filter(n=>n.endsWith('.html'))){const html=fs.readFileSync(path.join(lib,name),'utf8');for(const m of html.matchAll(/href="([^"]+)"/g)){const link=m[1];if(/^(https?:|#|mailto:)/.test(link))continue;assert(fs.existsSync(path.resolve(lib,link.split('#')[0])),name+': '+link)}for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(m[1]);assert(html.includes('KLVS and Z-ROX'),name+' visible credits')}
+for(const name of fs.readdirSync(lib).filter(n=>n.endsWith('.html'))){const html=fs.readFileSync(path.join(lib,name),'utf8');for(const m of html.matchAll(/href="([^"]+)"/g)){const link=m[1];if(/^(https?:|#|mailto:)/.test(link))continue;assert(fs.existsSync(path.resolve(lib,link.split('#')[0])),name+': '+link)}for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(m[1]);assert(html.includes(credit.kerosene.percentage+'% <a href="https://kerosene.gg/research/database/">Kerosene</a>'),name+' research credit');assert(html.includes('KLVS and Z-ROX'),name+' visible credits')}
 const html=fs.readFileSync(path.join(lib,'Library.html'),'utf8'),ui={},element=()=>({children:[],value:'',replaceChildren(){this.children=[]},append(...x){this.children.push(...x)}});
 if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='weapon_builds'")){
  const catalog=JSON.parse(fs.readFileSync(path.join(lib,'Weapon-catalog.json'),'utf8'));let builds=0,choices=0;
@@ -47,9 +51,9 @@ if(count("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='ambien
  assert.equal(count('SELECT sum(points) FROM ambient_set_usage'),count('SELECT count(*) FROM ambient_points p JOIN ambient_model_sets s ON s.id=p.model_set'));
  assert.equal(count('SELECT count(*) FROM ambient_model_members m LEFT JOIN verified_names v ON v.hash=m.asset_u64_le WHERE m.asset_name IS NOT NULL AND (v.name IS NULL OR v.name<>m.asset_name)'),0);
 }
-new Function('document',html.split('<script>')[1].split('</script>')[0])({createElement:element,getElementById:id=>ui[id]??=element()});
-for(const s of ['734 / 746','12 unnamed','4,664 / 6,829','2,165 unresolved','99.99%','6 excluded after validation','Primary scan audit passed'])assert(html.includes(s),s);
-assert(ui.status.textContent.endsWith('of '+credit.denominator));for(const [kind,q,expected] of [['script','multilevelmarketingwarehouse','9e0594ca'],['native','6377bda09140ef83','Prompt label favored'],['native','0aefbbf666eba88c','Keep open'],['script','banklombankoceanbeachnorth','0165a6d2'],['native','abadde9e489fcd2a','Robbery flags favored'],['native','a2bd4f18e965537b','slot 9 before 2884'],['native','bf3072e0cffae89e','Keep open'],['native','bf3072e0cffae89e','At 47 sites in 12 programs'],['script','d8c2c581','6d980871'],['script','5da34baa','57612abc'],['script','f018c8ea','e15a8196'],['native','27af2b2cb362ac7b','Fuel label supported'],['script','clubgetevidence','8035bc3a'],['native','SET_HELI_WAYPOINT_SPEED_MULTIPLIER','004eea922f2370bd'],['menuanimation','9bd450a8','Fishing'],['globalpart','13910c13','Engine'],['native','TASK_HANDS_UP','TASK_HANDS_UP']]){ui.kind.value=kind;ui.query.value=q;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(expected),kind)}
+new Function('window','document',html.split('<script>')[1].split('</script>')[0])({scrollTo(){}},{createElement:element,getElementById:id=>ui[id]??=element()});
+for(const s of ['736 / 746','10 unnamed','4,664 / 6,829','2,165 unresolved','99.99%','6 excluded after validation','Primary scan audit passed'])assert(html.includes(s),s);
+assert(ui.status.textContent.endsWith('of '+credit.denominator));for(const [kind,q,expected] of [['script','atvspeedersstunt4x4','303574b3'],['script','iecarcrashtrappedinfire','ab797626'],['script','multilevelmarketingwarehouse','9e0594ca'],['native','6377bda09140ef83','Prompt label favored'],['native','0aefbbf666eba88c','Keep open'],['script','banklombankoceanbeachnorth','0165a6d2'],['native','abadde9e489fcd2a','Robbery flags favored'],['native','a2bd4f18e965537b','slot 9 before 2884'],['native','bf3072e0cffae89e','Keep open'],['native','bf3072e0cffae89e','At 47 sites in 12 programs'],['script','d8c2c581','6d980871'],['script','5da34baa','57612abc'],['script','f018c8ea','e15a8196'],['native','27af2b2cb362ac7b','Fuel label supported'],['script','clubgetevidence','8035bc3a'],['native','SET_HELI_WAYPOINT_SPEED_MULTIPLIER','004eea922f2370bd'],['menuanimation','9bd450a8','Fishing'],['globalpart','13910c13','Engine'],['native','TASK_HANDS_UP','TASK_HANDS_UP']]){ui.kind.value=kind;ui.query.value=q;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(expected),kind)}
 for(const [file,kind] of [['Script-name-families.csv','script'],['Native-neighbor-notes.csv','native'],['Script-name-prefixes.csv','script'],['Native-routine-notes.csv','native'],['Script-name-layouts.csv','script'],['Native-parent-notes.csv','native'],['Script-name-references.csv','script'],['Native-window-notes.csv','native'],['Script-clues.csv','script'],['Native-branch-notes.csv','native'],['Native-request-notes.csv','native']]){
  for(const line of fs.readFileSync(path.join(lib,file),'utf8').trim().split(/\r?\n/).slice(1)){
   const fields=line.split(','),id=fields[0],text=kind==='script'?fields[1]:fields.at(-1);
@@ -63,4 +67,5 @@ for(const line of fs.readFileSync(path.join(lib,'Native-operand-notes.csv'),'utf
  ui.kind.value='native';ui.query.value=id;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(text),id);
 }
 ui.kind.value='';ui.query.value='__no_public_library_result__';ui.search.oninput();assert.equal(ui.results.children.length,0);
+require('../library/verify-kerosene.cjs')(db,ui);
 db.close();console.log('Portable release passed: SQLite checks, dataset counts, source percentages, critical joins, HTML scripts/links, visible credits and offline search.');

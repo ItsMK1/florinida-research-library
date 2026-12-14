@@ -18,8 +18,9 @@ const archives=resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscri
 resources.close();
 const files=new Map(archives.map(r=>[r.joaat,r.hash]));
 assert.equal(files.size,746);
-const scripts=['Script-name-matches.csv','Script-name-followup.csv','Script-name-text.csv','Script-name-families.csv','Script-name-prefixes.csv','Script-name-layouts.csv','Script-name-references.csv'].flatMap(f=>lines(f).slice(1).map(l=>l.split(',')));
-assert.equal(new Set(scripts.map(r=>r[0])).size,272);
+const scripts=['Script-name-matches.csv','Script-name-followup.csv','Script-name-text.csv','Script-name-families.csv','Script-name-prefixes.csv','Script-name-layouts.csv','Script-name-references.csv','Script-name-kerosene.csv'].flatMap(f=>lines(f).slice(1).map(l=>l.split(',')));
+assert.equal(new Set(scripts.map(r=>r[0])).size,274);
+const researchIds=new Set(lines('Script-name-kerosene.csv').slice(1).map(line=>line.split(',')[0]));
 const aliases=new Map(lines('Native-alias-notes.csv').slice(1).map(l=>l.split(',')));
 const checks=new Map(lines('Native-conflict-checks.csv').slice(1).map(l=>l.split(',')).map(([hash,...r])=>[hash,r]));
 assert.equal(aliases.size,24);assert.equal(checks.size,241);
@@ -165,15 +166,15 @@ try{
  const existing=new Map(all('SELECT * FROM program_names').map(r=>[r.id,r]));
  for(const [id,name,key] of scripts){
   if(existing.has(id)){assert.equal(existing.get(id).name,name);assert.equal(existing.get(id).name64,key);continue}
-  db.prepare("INSERT INTO program_names VALUES(?,?,?,'Local vocabulary / ViceRPF dual hash')").run(id,name,key);
+  db.prepare("INSERT INTO program_names VALUES(?,?,?,?)").run(id,name,key,researchIds.has(id)?'Kerosene Research 2026-12-14 / ViceRPF dual hash':'Local vocabulary / ViceRPF dual hash');
   db.prepare("INSERT INTO verified_names VALUES('script',?,?,?)").run(id,key,name);
   db.prepare("UPDATE catalog SET title=?||' / '||title WHERE ref=? AND kind IN ('script','event')").run(name,id);
   db.prepare("UPDATE catalog SET title=?||substr(title,8) WHERE (ref=? OR ref GLOB ?) AND kind IN ('routine','lead') AND title LIKE 'Unnamed / %'").run(name,id,id+'@*');
   db.prepare("UPDATE catalog SET title=?||substr(title,8) WHERE kind='placement' AND title LIKE ?").run(name,'Unnamed · '+id+' · %');
  }
- db.exec("UPDATE coverage SET records=(SELECT count(*) FROM program_names),source='OpenRage and local vocabulary / ViceRPF dual hash' WHERE dataset='program_names'; UPDATE coverage SET records=(SELECT count(*) FROM verified_names) WHERE dataset='verified_names'; DELETE FROM coverage WHERE dataset='native_label_review'");
+ db.exec("UPDATE coverage SET records=(SELECT count(*) FROM program_names),source='OpenRage, Kerosene Research and local vocabulary / ViceRPF dual hash' WHERE dataset='program_names'; UPDATE coverage SET records=(SELECT count(*) FROM verified_names) WHERE dataset='verified_names'; DELETE FROM coverage WHERE dataset='native_label_review'");
  db.prepare('INSERT INTO coverage VALUES(?,?,?)').run('native_label_review',records.length,'OpenRage 0.2.0 compared to local script calls. Provisional labels, review cases and estimates.');
- assert.equal(all('SELECT * FROM program_names').length,734);
+ assert.equal(all('SELECT * FROM program_names').length,736);
  db.exec('COMMIT');
 }catch(e){db.exec('ROLLBACK');throw e}
 db.close();

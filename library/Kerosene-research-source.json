@@ -1,0 +1,111 @@
+{
+  "source": "Kerosene Research 0.12.0-alpha / 2026-12-14 / https://kerosene.gg/research/database/",
+  "manifestHash": "c683b8fbb659dec4b9bac9273fbe734d6208a2a36596cc1a67e4cc18a07fdcd9",
+  "rows": 80961,
+  "distinct": 80957,
+  "additions": 22023,
+  "tables": {
+    "peds": {
+      "url": "https://kerosene.gg/research-db/peds.json?v=2026-12-14",
+      "sha256": "084cefcc42ce5d79c014f507cb909534de53e6766be3f1392855070bad21f655",
+      "rows": 2540,
+      "added": 5
+    },
+    "vehicles": {
+      "url": "https://kerosene.gg/research-db/vehicles.json?v=2026-12-14",
+      "sha256": "5e856fc941dac11aaf5e58b214e2282a12e5637d6e04800fd3d40e0ab418c9dd",
+      "rows": 361,
+      "added": 9
+    },
+    "vehicle-parts": {
+      "url": "https://kerosene.gg/research-db/vehicle-parts.json?v=2026-12-14",
+      "sha256": "bc9e174d6dca9c32957570ec38745358c3eb7b655e50aa5afb3961fb4617ee12",
+      "rows": 39170,
+      "added": 11286
+    },
+    "vehicle-mod-slots": {
+      "url": "https://kerosene.gg/research-db/vehicle-mod-slots.json?v=2026-12-14",
+      "sha256": "86472c60dae913d6bf0b13f49bbb81947ab1118a8f25dc2534953cc028e8e7f0",
+      "rows": 196,
+      "added": 6
+    },
+    "vehicle-kits": {
+      "url": "https://kerosene.gg/research-db/vehicle-kits.json?v=2026-12-14",
+      "sha256": "64bb805b524864af51cd9d7ec86bfd0fc5e70f132713622165a4f3ca23a829df",
+      "rows": 365,
+      "added": 365
+    },
+    "vehicle-presets": {
+      "url": "https://kerosene.gg/research-db/vehicle-presets.json?v=2026-12-14",
+      "sha256": "714ebaa6ed14877b40d75b6b3b2570f8df8a8643bf643b87b1170e183b497272",
+      "rows": 3345,
+      "added": 0
+    },
+    "weapons": {
+      "url": "https://kerosene.gg/research-db/weapons.json?v=2026-12-14",
+      "sha256": "a2abb286532c6c835902563f14b6c85f9fa5aef3d1e89c19bd843c8ee2d6aa94",
+      "rows": 289,
+      "added": 0
+    },
+    "objects": {
+      "url": "https://kerosene.gg/research-db/objects.json?v=2026-12-14",
+      "sha256": "72cbea7e2325f5e93a9b31fc95384d048c0d538b52aec79ff040713032bb9887",
+      "rows": 4760,
+      "added": 55
+    },
+    "natives": {
+      "url": "https://kerosene.gg/research-db/natives.json?v=2026-12-14",
+      "sha256": "fd867abe3f48eacd5ae7f570ef2fe197963063cdc8c33279ddee17b3101d2771",
+      "rows": 6829,
+      "added": 0
+    },
+    "animations": {
+      "url": "https://kerosene.gg/research-db/animations.json?v=2026-12-14",
+      "sha256": "cba3f067a3c412790c6db504eaf7b95638ed67d2e00dad3d1bdcb5038a9d7408",
+      "rows": 1424,
+      "added": 0
+    },
+    "wardrobe": {
+      "url": "https://kerosene.gg/research-db/wardrobe.json?v=2026-12-14",
+      "sha256": "663e8aebdd178587b181293370498bd8f3734e833016d905641404f21894bfa8",
+      "rows": 6311,
+      "added": 0
+    },
+    "wardrobe-extras": {
+      "url": "https://kerosene.gg/research-db/wardrobe-extras.json?v=2026-12-14",
+      "sha256": "655e7edb61455aa28a5b62edc086f9c07154628848fb79d177d59dcf53501aa1",
+      "rows": 11379,
+      "added": 10001
+    },
+    "locations": {
+      "url": "https://kerosene.gg/research-db/locations.json?v=2026-12-14",
+      "sha256": "2594af5b31d5d7fb20876aa80a4c2f3a743fc9df6c9aee1e6aa0340c7243b208",
+      "rows": 1414,
+      "added": 0
+    },
+    "weather": {
+      "url": "https://kerosene.gg/research-db/weather.json?v=2026-12-14",
+      "sha256": "f5f3024677937d9ed5389102254fd5d983a39bce7f23973b370ed30ebc632195",
+      "rows": 166,
+      "added": 0
+    },
+    "blip-styles": {
+      "url": "https://kerosene.gg/research-db/blip-styles.json?v=2026-12-14",
+      "sha256": "350bd99e22769e987a56855c9013b555f68d657d595f1ba1b342fa665816a124",
+      "rows": 106,
+      "added": 106
+    },
+    "combat-attributes": {
+      "url": "https://kerosene.gg/research-db/combat-attributes.json?v=2026-12-14",
+      "sha256": "a8821fee1f99627a80480e83254c8a68a74cea4a295487b991443c8f98cb4501",
+      "rows": 190,
+      "added": 190
+    },
+    "scripts": {
+      "url": "https://kerosene.gg/research-db/scripts.json?v=2026-12-14",
+      "sha256": "d7a5edc30428132ba2d611c841c5fe55835b32b9c38a7d1eb7bfdf30f26f68c9",
+      "rows": 2116,
+      "added": 0
+    }
+  }
+}

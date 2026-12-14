@@ -2,7 +2,15 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**317,391 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**339,414 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+
+## Kerosene Research
+
+Thank you to **ACDevkit and the Kerosene contributors** for [Kerosene Research](https://kerosene.gg/research/database/). The December 14 snapshot supplied **22,023 new search entries** and two script names verified against both local archive identifiers. The 19,742 earlier Kerosene menu entries remain available.
+
+Use **Kerosene additions** for new records or **Kerosene full snapshot** to search all 80,961 original rows across 17 tables. Shared records and four alternate location listings stay out of the additions count. The [comparison](library/Kerosene-research.html), [counts by category](library/Kerosene-comparison.csv) and [source hashes](library/Kerosene-research-source.json) document the import.
+
+The [companion JSON package](https://github.com/ItsMK1/florinida-research-library/releases/download/v2026.12.15.6/Florinida-for-Kerosene-2026-12-14.zip) contains 32,481 candidates absent from the comparable Kerosene tables. It includes supporting evidence for review. Some entries fall outside Kerosene's published filters.
 
 ## Download and use
 
@@ -10,7 +18,7 @@ Download the **full offline pack** from [Releases](https://github.com/ItsMK1/flo
 
 The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
 
-- [Script names and native label checks](library/Name-review.md) · 734 named scripts and 4,664 native labels including provisional names. 12 scripts and 2,165 native IDs remain unresolved.
+- [Script names and native label checks](library/Name-review.md) · 736 named scripts and 4,664 native labels including provisional names. 10 scripts and 2,165 native IDs remain unresolved.
 - [Script type browser](library/Script-types.html) · 167,026 type records with [5,617 imported module ranges](library/Script-types.md) and 1,473 distinct verified type names.
 - [Menu animation and spawner research](library/Menu-notes.md)
 - [Scenario definitions and story animation references](library/Scenario-links-notes.md)
@@ -31,9 +39,9 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**11.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 317,391 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**11.1% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 339,414 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
-**A further 6.2% (19,742 entries) comes from Kerosene's menu catalogs and references.** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
+**[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (12.3%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 
 These percentages count search entries, not code, authorship, bytes or research effort. A model record and its menu membership count as separate entries. Independently checked local metadata is not counted as a direct import, and the remaining percentage is not claimed as wholly original. See [ATTRIBUTION.md](ATTRIBUTION.md) and the reproducible counts in [attribution.json](attribution.json).
 

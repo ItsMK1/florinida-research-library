@@ -2,12 +2,12 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-15 01:22:39 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-15 01:53:10 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
 | Files in 22 archives | 1,255,039 | 643,935 entries named by the offline vocabulary. Search Resources.sqlite for the rest by ID. |
-| [Programs](Programs.csv) | 746 | 12 unnamed. All decoded to end. |
+| [Programs](Programs.csv) | 746 | 10 unnamed. All decoded to end. |
 | Procedures | 572,590 | 965 without a readable frame declaration. |
 | [Native functions](Native-reference.csv) | 6,829 | 4,776 unnamed in NativeDB. Original confidence retained. 29 lack a direct call. |
 | [Native label comparison](Name-review.md) | 2,611 provisional additions | 110 review cases and 2,055 estimates remain unresolved. |

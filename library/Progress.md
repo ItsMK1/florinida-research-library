@@ -13,7 +13,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
-| Script names | 734 | 746 | 12 unnamed |
+| Script names | 736 | 746 | 10 unnamed |
 | Layouts with candidate references | 2,269 | 2,275 | 6 without candidate references |
 | Native labels including provisional | 4,664 | 6,829 | 2,165 unresolved (110 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
@@ -26,6 +26,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 01:53:10 | Added 22,023 Kerosene Research records and checked all 80,961 source rows across 17 tables. Shared entries stay separate from additions. | 339,414 | +22,023 | 81 + no-match |
+| 2026-12-15 01:43:55 | Verified two more script names from Kerosene Research against both archive hashes. 736 of 746 scripts are named. 110 native labels remain under review. | 317,391 | 0 | 81 + no-match |
 | 2026-12-15 01:22:39 | Indexed 167026 types and 5617 imported ranges across 746 programs. Verified 1473 distinct type names and one provisional flag label. 110 reviews remain open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-15 01:10:16 | Traced 607 native input links in 11225 calls and indexed 420 shared constants for the 12 remaining script IDs. The interaction check stays open. | 317,391 | 0 | 81 + no-match |
 | 2026-12-15 01:03:08 | Compared 1456 calls and 9 control key candidates. Three native labels gained provisional support. 111 reviews and 12 script names remain open. | 317,391 | 0 | 81 + no-match |
@@ -136,6 +138,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | global_part_slots | 699 |
 | global_vehicle_parts | 32,804 |
 | handling | 1,097 |
+| kerosene_research | 80,961 |
+| kerosene_sources | 17 |
 | layout_refs | 4,359 |
 | layout_sites | 219,189 |
 | layouts | 2,275 |
@@ -162,7 +166,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | presets | 3,879 |
 | procedure_frames | 572,590 |
 | procedures | 572,590 |
-| program_names | 734 |
+| program_names | 736 |
 | programs | 746 |
 | race_refs | 714 |
 | radio_constants | 17 |
@@ -208,7 +212,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | vehicle_names | 268 |
 | vehicle_roots | 331 |
 | vehicle_sets | 7,039 |
-| verified_names | 2,910 |
+| verified_names | 2,912 |
 | walk_weapon_documents | 154 |
 | walk_weapon_sources | 154 |
 | walking_style_links | 2,005 |

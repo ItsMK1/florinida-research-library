@@ -18,7 +18,7 @@ const html=fs.readFileSync('Library.html','utf8');
 for(const m of html.matchAll(/href="([^"]+)"/g))assert(fs.existsSync(m[1]),m[1]);
 const els={};function element(){return {children:[],value:'',replaceChildren(){this.children=[]},append(x){this.children.push(x)}}}
 const document={createElement:element,getElementById:k=>els[k]??=element()};
-new Function('document',html.split('<script>')[1].split('</script>')[0])(document);
+new Function('document','window',html.split('<script>')[1].split('</script>')[0])(document,{scrollTo(){}});
 assert(els.status.textContent.endsWith('of '+count('catalog')));
 assert.equal(count('presets'),3879);
 assert.equal(count('placed_presets'),11477);
@@ -175,6 +175,7 @@ if(fs.existsSync('Named-placements.json')){
 }
 require('./script-types.cjs').verify(db);
 require('./native-types.cjs').verify(db);
+require('./verify-kerosene.cjs')(db,els);
 require('./progress.cjs')(db,html,tests.length,process.argv.slice(2).join(' '));
 db.close();
 

@@ -34,7 +34,7 @@ function verify(db,resources){
  const q=s=>db.prepare(s).all(),report=JSON.parse(read('Name-review.json'));
  const files=new Map(resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscript'").all().map(r=>[r.joaat,r.hash]));
  const named=new Map(q("SELECT p.id,p.name,p.name64 FROM program_names p JOIN verified_names v ON v.kind='script' AND v.id=p.id AND v.hash=p.name64 AND v.name=p.name JOIN programs s ON s.id=p.id").map(r=>[r.id,r]));
- assert.equal(named.size,734);
+ assert.equal(named.size,736);
  for(const r of named.values()){assert.equal(joaat(r.name),r.id);assert.equal(name64(r.name),r.name64,r.name);assert.equal(files.get(r.id),r.name64)}
  const rows=read('Script-name-matches.csv').trim().split(/\r?\n/).slice(1);
  assert.equal(rows.length,80);assert.equal(new Set(rows.map(s=>s.split(',')[0])).size,80);
@@ -50,9 +50,12 @@ function verify(db,resources){
  assert.equal(layouts.length,6);latest.push(...layouts);
  const references=read('Script-name-references.csv').trim().split(/\r?\n/).slice(1);
  assert.equal(references.length,2);latest.push(...references);
+ const research=read('Script-name-kerosene.csv').trim().split(/\r?\n/).slice(1);
+ assert.equal(research.length,2);latest.push(...research);
+ for(const line of research)assert.equal(db.prepare('SELECT source FROM program_names WHERE id=?').get(line.split(',')[0]).source,'Kerosene Research 2026-12-14 / ViceRPF dual hash');
  require('./script-call-checks.cjs').verify(db);
- assert.equal(prefixes.length,21);assert.equal(new Set([...rows,...extra,...latest,...families,...prefixes].map(s=>s.split(',')[0])).size,272);
- assert.equal(report.scripts,272);
+ assert.equal(prefixes.length,21);assert.equal(new Set([...rows,...extra,...latest,...families,...prefixes].map(s=>s.split(',')[0])).size,274);
+ assert.equal(report.scripts,274);
  require('./script-layout-checks.cjs').verify(db);
  latest.push(...prefixes);
  latest.push(...families);

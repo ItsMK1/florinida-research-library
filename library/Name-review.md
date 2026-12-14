@@ -4,7 +4,9 @@ Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](
 
 ## Script identities
 
-The [two most recent matches](Script-name-references.csv) bring the library to 734 named scripts out of 746, leaving 12 unresolved. Search for `keysgohomeandsleep` or `compoundbikerdrugfacility` in the library or use **Called by script** in Functions.
+[Kerosene Research](https://kerosene.gg/research/database/) by ACDevkit and contributors supplied [two script names](Script-name-kerosene.csv), `atvspeedersstunt4x4` and `iecarcrashtrappedinfire`. Both matched the local JOAAT and 64-bit archive keys. This brings the library to 736 named programs out of 746, leaving 10 unresolved.
+
+The [preceding two matches](Script-name-references.csv) brought the library to 734. Search for `keysgohomeandsleep` or `compoundbikerdrugfacility` in the library or use **Called by script** in Functions.
 
 The search used tokens from the local archive name scan, dictionary and clip names, OpenRage text hints and previously matched program names. We combined adjacent tokens, common mission prefixes and suffixes, and word pairs and triples. For triples we compared the running hash of the first two words with the target hash after undoing the final mixing and last word. This generated many 32-bit collisions. In the first pass only 73 of 233,948 distinct candidates with a matching JOAAT also matched the 64-bit file identifier. A follow-up using recovered names, including intro and aftermath variants, supplied another seven.
 
@@ -24,13 +26,13 @@ The [script comparison](Script-call-checks.csv) lists the three previously named
 
 Each script match CSV records the discovery hint. The plus signs show a search split and need not correspond to word boundaries. Each accepted lowercase name must reproduce both the program JOAAT and the name64 value of the same zscript record in Resources.sqlite. ViceRPF 0.3.3 computes both values, and the release verifier independently computes both values in JavaScript. An identifier match establishes the script name. The name alone does not establish mission behavior.
 
-## Leads for the 12 remaining scripts
+## Original leads for 12 scripts before the Kerosene comparison
 
 All 12 have [searchable clues](Script-clues.csv) with [116 constant occurrences](Script-clue-sites.csv). Search the script category for `ie_atss`, `ie_tcanm`, `ie_trapf` or `discoscs3`. Each clue word hashes to a constant at the listed site. Common terms such as `main` carry little identifying information. The research leads also draw on local text and layouts. They describe possible topics, and none of these candidates supplied a new dual-hash script name.
 
 ### Shared constants for the unnamed scripts
 
-Search the script category by an eight-digit hexadecimal value, such as `d8c2c581`. The [first occurrence table](Script-shared-constants.csv) lists 1,333 program and literal pairs. It covers 420 distinct values from the 12 unnamed scripts and 268 named programs. Across all 746 listings we took only explicit `const.u32` instructions with values from `00010000` through `fffeffff`, shared by two to six programs. Each row gives the first occurrence in listing order within that program. High and low values outside that range include many small integers and masks. A matching constant can represent an unrelated value.
+Search the script category by an eight-digit hexadecimal value, such as `d8c2c581`. The [first occurrence table](Script-shared-constants.csv) lists 1,333 program and literal pairs. It covers 420 distinct values from the 12 scripts then unnamed and 268 named programs. Across all 746 listings we took only explicit `const.u32` instructions with values from `00010000` through `fffeffff`, shared by two to six programs. Each row gives the first occurrence in listing order within that program. High and low values outside that range include many small integers and masks. A matching constant can represent an unrelated value.
 
 | Search | Unnamed script | Where to compare |
 | --- | --- | --- |

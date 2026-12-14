@@ -29,7 +29,14 @@ const rows=entries.map(({kind,ref,title})=>{
  if(kind==='preset'&&presets.has(ref))title=presets.get(ref)+' / '+title;
  return [kind,ref,title,related||[]];
 });
-const options=[...new Set(entries.map(e=>e.kind))].sort().map(k=>'<option value="'+k+'">'+k[0].toUpperCase()+k.slice(1)+'</option>').join('');
+const options=[...new Set(entries.map(e=>e.kind))].sort().map(k=>'<option value="'+k+'">'+(k==='kerosene'?'Kerosene · additions':k[0].toUpperCase()+k.slice(1))+'</option>').join('');
+const sourceTables=Object.fromEntries(db.prepare("SELECT topic,schema_json FROM kerosene_sources").all().map(({topic,schema_json})=>{
+ const {title,columns}=JSON.parse(schema_json);
+ return [topic,[title,columns.map(c=>c.label),[]]];
+}));
+for(const {topic,identity,relation,data} of db.prepare("SELECT topic,identity,relation,data FROM kerosene_research ORDER BY topic,row_no").iterate()){
+ sourceTables[topic][2].push([identity,relation,JSON.parse(data)]);
+}
 db.close();
 const html=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Florinida FR · Event library</title><style>
@@ -50,6 +57,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 <p><a href="Ambient-modelsets.html">Ambient character and weapon sets</a> &nbsp; <a href="Ambient-modelsets-notes.md">Source checks and world-point joins</a></p>
 <p><a href="Scenario-links.html">Scenario definitions and animation chains</a> &nbsp; <a href="Scenario-links-notes.md">Local source checks</a> &nbsp; <a href="Scenario-story-clips.csv">256 additional story clips</a></p>
 <p><a href="Global-parts-notes.md">Global vehicle parts and performance evidence</a> &nbsp; <a href="Global-part-slots.csv">699 slot IDs</a> &nbsp; <a href="Global-vehicle-parts.csv">32,804 records</a></p>
+<p><a href="Kerosene-research.html">Kerosene Research comparison</a> &nbsp; <a href="Kerosene-research-source.json">Source hashes</a> &nbsp; 22,023 new records in search. Choose the full snapshot to include shared entries and alternate areas. &nbsp; <a href="Script-name-kerosene.csv">Two verified script names</a></p>
 <p><a href="Menu-catalogs.html">Animations, spawners and menu catalogs</a> &nbsp; <a href="Menu-notes.md">What was missing and what was checked</a></p>
 <p><a href="ViceHook.html">ViceHook research, SDK and catalogs</a> &nbsp; <a href="ViceHook-notes.md">Imported findings and local cross-checks</a></p>
 <p><a href="Named-placements.csv">Named props and characters in layouts</a> &nbsp; Names checked against both identifiers; script/layout associations remain candidates.</p>
@@ -73,24 +81,35 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 <p><a href="Driving-controls.csv">Cruise, chase and follow controls</a> &nbsp; Direct arguments from 76 programs.</p>
 <p><a href="Escape-routes.csv">Escape calls via shared routines</a> &nbsp; 208 forwarded and 156 conditional references.</p>
 <p><a href="Inventory.md">Build inventory and gaps</a> &nbsp; <a href="Programs.csv">746 programs</a> &nbsp; <a href="Layouts.csv">2,275 layouts</a></p>
-<p><a href="Name-review.md">Script and native name checks</a> &nbsp; <a href="Script-name-matches.csv">First 80 names</a> &nbsp; <a href="Script-name-followup.csv">67 more script names</a> &nbsp; <a href="Script-name-text.csv">73 script names</a> &nbsp; <a href="Script-name-families.csv">23 script names</a> &nbsp; <a href="Script-name-prefixes.csv">21 script names</a> &nbsp; <a href="Script-name-layouts.csv">6 script names</a> &nbsp; <a href="Script-name-references.csv">2 script names</a> &nbsp; <a href="Script-clues.csv">12 unnamed script leads</a> &nbsp; <a href="Script-clue-sites.csv">116 constant matches</a> &nbsp; <a href="Script-shared-constants.csv">420 shared script constants</a> &nbsp; <a href="Native-input-sites.csv">11,225 input checks</a> &nbsp; <a href="Native-request-notes.csv">Three request and tag decisions</a> &nbsp; <a href="Native-request-sites.csv">1,456 sites</a> &nbsp; <a href="Native-control-keys.csv">Nine candidate control keys</a> &nbsp; <a href="Native-branch-notes.csv">Two high-use cases</a> &nbsp; <a href="Native-branch-sites.csv">1,923 branch checks</a> &nbsp; <a href="Native-goal-results.csv">3,973 result checks</a> &nbsp; <a href="Native-operand-checks.csv">123 operand checks</a> &nbsp; <a href="Native-operand-notes.csv">9 provisional and 2 open decisions</a> &nbsp; <a href="Native-operand-sites.csv">Supporting instruction sites</a> &nbsp; <a href="Script-call-checks.csv">14 script comparisons</a> &nbsp; <a href="Native-window-checks.csv">142 native comparisons</a> &nbsp; <a href="Native-window-notes.csv">19 label decisions</a> &nbsp; <a href="Native-window-sites.csv">109 supporting call pairs</a> &nbsp; <a href="Native-parent-checks.csv">161 caller comparisons</a> &nbsp; <a href="Native-parent-notes.csv">19 label decisions</a> &nbsp; <a href="Native-pattern-sites.csv">Supporting call sites</a> &nbsp; <a href="Native-routine-checks.csv">180 routine comparisons</a> &nbsp; <a href="Native-routine-notes.csv">19 label decisions</a> &nbsp; <a href="Native-neighbors.csv">217 call comparisons</a> &nbsp; <a href="Native-neighbor-notes.csv">37 label decisions</a> &nbsp; <a href="Native-conflict-checks.csv">241 native checks</a> &nbsp; <a href="Native-decisions.csv">Native review decisions</a> &nbsp; <a href="Native-label-review.csv">Native label comparison</a></p>
+<p><a href="Name-review.md">Script and native name checks</a> &nbsp; <a href="Script-name-matches.csv">First 80 names</a> &nbsp; <a href="Script-name-followup.csv">67 more script names</a> &nbsp; <a href="Script-name-text.csv">73 script names</a> &nbsp; <a href="Script-name-families.csv">23 script names</a> &nbsp; <a href="Script-name-prefixes.csv">21 script names</a> &nbsp; <a href="Script-name-layouts.csv">6 script names</a> &nbsp; <a href="Script-name-references.csv">2 script names</a> &nbsp; <a href="Script-clues.csv">12 original script leads</a> &nbsp; <a href="Script-clue-sites.csv">116 constant matches</a> &nbsp; <a href="Script-shared-constants.csv">420 shared script constants</a> &nbsp; <a href="Native-input-sites.csv">11,225 input checks</a> &nbsp; <a href="Native-request-notes.csv">Three request and tag decisions</a> &nbsp; <a href="Native-request-sites.csv">1,456 sites</a> &nbsp; <a href="Native-control-keys.csv">Nine candidate control keys</a> &nbsp; <a href="Native-branch-notes.csv">Two high-use cases</a> &nbsp; <a href="Native-branch-sites.csv">1,923 branch checks</a> &nbsp; <a href="Native-goal-results.csv">3,973 result checks</a> &nbsp; <a href="Native-operand-checks.csv">123 operand checks</a> &nbsp; <a href="Native-operand-notes.csv">9 provisional and 2 open decisions</a> &nbsp; <a href="Native-operand-sites.csv">Supporting instruction sites</a> &nbsp; <a href="Script-call-checks.csv">14 script comparisons</a> &nbsp; <a href="Native-window-checks.csv">142 native comparisons</a> &nbsp; <a href="Native-window-notes.csv">19 label decisions</a> &nbsp; <a href="Native-window-sites.csv">109 supporting call pairs</a> &nbsp; <a href="Native-parent-checks.csv">161 caller comparisons</a> &nbsp; <a href="Native-parent-notes.csv">19 label decisions</a> &nbsp; <a href="Native-pattern-sites.csv">Supporting call sites</a> &nbsp; <a href="Native-routine-checks.csv">180 routine comparisons</a> &nbsp; <a href="Native-routine-notes.csv">19 label decisions</a> &nbsp; <a href="Native-neighbors.csv">217 call comparisons</a> &nbsp; <a href="Native-neighbor-notes.csv">37 label decisions</a> &nbsp; <a href="Native-conflict-checks.csv">241 native checks</a> &nbsp; <a href="Native-decisions.csv">Native review decisions</a> &nbsp; <a href="Native-label-review.csv">Native label comparison</a></p>
 <p><a href="Functions.html">Look up a game function</a> &nbsp; All 6,829 entries, topics, callers and nearby commands. &nbsp; <a href="Native-reference.csv">CSV</a></p>
 <p><a href="Scenario-cross-check.csv">Scenario cross-check</a> &nbsp; Script constants cross-referenced against unique layout keys.</p>
 <p><a href="Shared-routines.csv">Shared routines</a> &nbsp; 7,608 destinations in 15 modules. Search by native name or destination.</p>
 <nav id="topics" aria-label="Quick searches"></nav>
 <form id="search"><input id="query" type="search" placeholder="Try banana, surrender, TASK_ARREST_PED, or 3dbf3026" aria-label="Search library">
-<select id="kind" aria-label="Category"><option value="">Everything</option>${options}</select>
+<select id="kind" aria-label="Category"><option value="">Everything</option>${options}<option value="kerosene-source">Kerosene · full snapshot</option></select>
 <button type="reset">Clear</button></form>
 <p id="status" role="status"></p><div id="results"></div><button id="prev">Previous</button> <button id="next">Next</button>
 <p>All 22 archive listings are covered. Detailed results here are selected from the database. All 516,183 scene records, 572,590 procedures and 1,310,990 native calls are in events.sqlite. Original native IDs and labels come from ViceHook 0.3.2 and ScriptHook VI NativeDB. OpenRage suggestions are separate and untested.</p>
 </main><script>
 const rows=${JSON.stringify(rows).replace(/</g,'\\u003c')}, el=id=>document.getElementById(id);
 const searchable=rows.map(([k,r,t,u])=>(r+' '+t+' '+u.join(' ')).toLowerCase());
+let sourceRows;
+function research(){
+ if(!sourceRows){
+  sourceRows=[];
+  const data=${JSON.stringify(sourceTables).replace(/</g,'\\u003c')};
+  for(const [topic,[title,labels,items]] of Object.entries(data)){
+   for(const [ref,state,values] of items)sourceRows.push([title,ref,topic+' / '+state+' / '+values.flatMap((v,i)=>v==null?[]:[labels[i]+' = '+v]).join(' / '),[]]);
+  }
+ }
+ return sourceRows;
+}
 let start=0;
 function show(){
  const q=el('query').value.trim().toLowerCase().replace(/^0x/,''),kind=el('kind').value;
  const terms=q.split(/\\s+/).map(s=>s.replace(/^0x/,''));
- const found=!kind&&!q?rows:rows.filter(([k],i)=>(!kind||k===kind)&&terms.every(s=>searchable[i].includes(s)));
+ const found=kind==='kerosene-source'?research().filter(([k,r,t])=>{if(!q)return true;const text=(k+' '+r+' '+t).toLowerCase();return terms.every(s=>text.includes(s))}):!kind&&!q?rows:rows.filter(([k],i)=>(!kind||k===kind)&&terms.every(s=>searchable[i].includes(s)));
  el('status').textContent=found.length? (start+1)+'–'+Math.min(start+40,found.length)+' of '+found.length:'No match in this snapshot.';
  el('results').replaceChildren();
  function add(p,tag,text){const x=document.createElement(tag);x.textContent=text;p.append(x);return x}
@@ -119,6 +138,7 @@ presets.unshift(['Named cash props','cash_bundle','namedplacement'],['Firefighte
 presets.unshift(['Scenario animations','Dance','menuanimation'],['Animal spawners','alligator','menuspawner'],['Menu wardrobe','T-Shirts','menuwardrobe']);
 presets.unshift(['Performance evidence','','performancecheck'],['Global engine parts','Engine','globalpart'],['Model part links','Lowline','partmodel']);
 presets.unshift(['Local scenario definitions','','scenariodef'],['Fishing animation links','fishing','animroute'],['Story character clips','tyrone','storyclip']);
+presets.unshift(['Kerosene additions','','kerosene'],['Kerosene full snapshot','','kerosene-source']);
 function choose(q,k){el('query').value=q;el('kind').value=k;start=0;show()}
 for(const [label,q,k] of presets){const b=document.createElement('button');b.textContent=label;b.onclick=()=>choose(q,k);el('topics').append(b)}
 el('search').oninput=()=>{start=0;show()};el('search').onsubmit=e=>e.preventDefault();el('search').onreset=()=>{start=0;setTimeout(show,0)};
