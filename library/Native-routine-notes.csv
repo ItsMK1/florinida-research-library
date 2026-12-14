@@ -1,0 +1,20 @@
+hash,peer_rva,shared_routines,decision
+b6d3463d3684a7c8,3e83400,138,Both proposals describe scripted wanted suppression. A wanted-level reset shares 138 routines. The instruction before 1107 of 1130 sites loads zero or one
+7191c011fd1040fd,3c19f20,55,Gamemode content load or activation. The active-state query shares 55 routines. The opposite operation shares 159 of 161 caller scripts. Streaming details untested
+b0584804833510a0,3c19f20,34,Gamemode content unload or deactivation. The active-state query shares 34 routines. The opposite operation shares 159 of 160 caller scripts. Memory release untested
+9bd7612f1564857b,3e89fc0,60,Inventory collection cleanup favored. All 60 routines query collection state and 46 also apply an item collection
+0ad17d3feacc4526,3e88160,18,Incident position favored. The incident lookup shares 18 routines and the search radius query shares 11. Exact location semantics unknown
+2b04d92d74eb602d,4a89c00,7,Roof operation favored over an interaction lock. Convertible checks and roof-state queries each share seven routines. Direction follows the source and remains untested
+7b979fb614c5499e,4a89c00,4,Roof operation favored over an interaction restriction. Convertible checks and roof-state queries each share four routines. Direction follows the source and remains untested
+e90ef8b5663d5759,4468680,15,Tag scope cleanup. Loaded callback removal shares 15 routines and spawned callback removal shares 13. Cleanup extent unknown
+272f4b91cab1b055,4468310,14,Scope callback registration. All 14 routines request a scope and all calls follow newobj.eng. Exact callback timing unknown
+bc06f313686f26b2,4a91450,12,Sports flag query favored over traffic reaction. The matching setter shares 12 of 13 routines. All 14 sites belong to the activities script
+2e1c42ee7bb4bca2,4509170,4,Joint ratio lookup favored over component health. Joint snapping shares four routines. Latch and unlatch calls each share three
+6878af0098d7dbae,4bdafb0,7,Persistent character schedule selection. All seven routines with SET_PERSCHAR_SCHEDULE also call this ID
+7020758a01022391,3cd9380,2,Camera shake amplitude. Both routines stop gameplay camera shaking and one also starts it. The exact camera target remains uncertain
+4a445400b6b64704,4a87240,2,Trailer parent lookup. The paired trailer vehicle getter shares two routines and an attachment check shares one
+76f4e17736addd93,4c137f0,1,Integer object parameter setter. The sole routine also calls the proposed integer effect getter with the same pair of nearby constants
+dc6c6d4cfdf3da2c,4469a40,1,Script handler thread search. The only caller also checks thread activity and invokes a thread method. Event scope unverified
+e4f7ce1717b715b2,446a160,14,Fixture robbery data favored over generic map state. The matching setter shares 14 routines and named robbery site lookup shares seven
+95d8cc32bfafce0b,4c17000,10,Float object parameter setter. The proposed Boolean setter shares ten routines. Both operations consistently follow the same nearby key
+f526872b6ea7d86b,3c0efc0,8,Compound flag query. The state flag query and setter each share eight routines. The enterprises script accounts for 41 sites. Applicability beyond compounds unverified

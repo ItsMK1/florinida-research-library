@@ -6,7 +6,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 010a7b89,moteldancerphonecall,147,424,74,1,pack/story000/story000_script.rpf@18000@1eb1000
 0165a6d2,banklombankoceanbeachnorth,68,202,51,1,pack/story000/story000_script.rpf@18000@66b000
 0199cf00,compoundsan4sanimportgarage,166,745,140,4,pack/story000/story000_script.rpf@18000@e00000
-0206057f,,2157,2493,477,0,pack/story000/story000_script.rpf@18000@322000
+0206057f,americas.worldevents.openworld,2157,2493,477,0,pack/story000/story000_script.rpf@18000@322000
 022daa7f,clubregularconversation,154,826,147,1,pack/story000/story000_script.rpf@18000@b98000
 0253ca49,mlmdelivery2intro,28,173,60,1,pack/story000/story000_script.rpf@18000@1d93000
 02724635,dirtdiggerdatatheft,116,1154,157,1,pack/story000/story000_script.rpf@18000@faa000
@@ -17,7 +17,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 03dba55b,hotelwidowelevator,206,436,125,2,pack/story000/story000_script.rpf@18000@19ff000
 03fd29b7,ecogroupmonkeylabprotest,81,518,111,1,pack/story000/story000_script.rpf@18000@11a9000
 0417c7f5,roguedeputystreetperformer,1432,1684,195,22,pack/story000/story000_script.rpf@18000@2508000
-0427ff14,,509,377,167,0,pack/story000/story000_script.rpf@18000@310000
+0427ff14,americas.worldevents.discoverables,509,377,167,0,pack/story000/story000_script.rpf@18000@310000
 047430ea,gym,15,4,2,0,pack/story000/story000_script.rpf@18000@1799000
 050b4a2f,beachbumpreacherrant,622,1098,163,6,pack/story000/story000_script.rpf@18000@6c0000
 054f6c98,motelambulance,552,3016,328,1,pack/story000/story000_script.rpf@18000@1e83000
@@ -74,14 +74,14 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 1a704378,hopoutambush,693,1283,202,23,pack/story000/story000_script.rpf@18000@19a0000
 1ad09e00,coastguardstealhelis,1931,6326,736,2,pack/story000/story000_script.rpf@18000@cd2000
 1b0c3611,showroomferrycarstealintro,13,16,12,1,pack/story000/story000_script.rpf@18000@2ad2000
-1b8bd131,,6889,1369,366,0,pack/story000/story000_script.rpf@18000@3042000
+1b8bd131,worldevents.arcadegames.story000,6889,1369,366,0,pack/story000/story000_script.rpf@18000@3042000
 1b980624,beachlifeguardlivestreaming,888,985,190,9,pack/story000/story000_script.rpf@18000@6f0000
 1bd90394,flashrobbery,243,1313,195,4,pack/story000/story000_script.rpf@18000@12fe000
 1c4c4e4d,highcashier,304,708,131,4,pack/story000/story000_script.rpf@18000@1961000
 1cce7d2b,circlesofhelldrugtrip,322,1260,218,1,pack/story000/story000_script.rpf@18000@a8a000
 1ce36626,treasurehunterrival,38,56,29,1,pack/story000/story000_script.rpf@18000@2ebe000
 1dfa8e0e,frontfinalchapterbar,267,1052,188,4,pack/story000/story000_script.rpf@18000@1385000
-1e17f5a3,,763,1675,216,6,pack/story000/story000_script.rpf@18000@ea4000
+1e17f5a3,copstun_psychedelics,763,1675,216,6,pack/story000/story000_script.rpf@18000@ea4000
 1e1804f6,billionairewheelchairescape,557,5595,477,1,pack/story000/story000_script.rpf@18000@8a0000
 1e8470fe,stuntpromoterlaunchparty,347,4534,380,1,pack/story000/story000_script.rpf@18000@2ccd000
 1eade3c7,quickquestionflirtlucia,742,786,165,1,pack/story000/story000_script.rpf@18000@2373000
@@ -111,7 +111,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 28173bc2,compoundcriminalvehiclechopshop,87,256,86,1,pack/story000/story000_script.rpf@18000@d3f000
 28497506,,698,1616,203,12,pack/story000/story000_script.rpf@18000@f71000
 28645789,vanloadrobberymotherdaughter,266,1546,202,3,pack/story000/story000_script.rpf@18000@2f64000
-28810676,,748,2640,406,1,pack/story000/story000_script.rpf@18000@2fc000
+28810676,americas.worldevents.ambient,748,2640,406,1,pack/story000/story000_script.rpf@18000@2fc000
 29dc72c9,hotelplayboylonely,633,841,147,2,pack/story000/story000_script.rpf@18000@19db000
 2aa27345,addictrecoverycenter,109,276,54,1,pack/story000/story000_script.rpf@18000@49000
 2ac6bea2,motelwakeup,87,329,94,1,pack/story000/story000_script.rpf@18000@1f99000
@@ -143,7 +143,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 31db86d3,airportheistbondbus,567,3730,421,1,pack/story000/story000_script.rpf@18000@cf000
 31e7ec5f,minigolf,86,212,61,2,pack/story000/story000_script.rpf@18000@1cdb000
 32bc00f2,dirtracerfinale,584,5260,474,1,pack/story000/story000_script.rpf@18000@fcc000
-3382cc09,,682,1290,228,5,pack/story000/story000_script.rpf@18000@e40000
+3382cc09,conveniencestorerobbery_aggressive,682,1290,228,5,pack/story000/story000_script.rpf@18000@e40000
 339e3dc1,clubvideoaftermath,95,243,79,1,pack/story000/story000_script.rpf@18000@c4d000
 33cd097c,vehicletip,3437,7470,600,21,pack/story000/story000_script.rpf@18000@2faa000
 3401d520,moteldrivetotown,715,7191,585,2,pack/story000/story000_script.rpf@18000@1eb7000
@@ -155,10 +155,10 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 3549b50e,hammerladyhammerthreat,311,1402,162,1,pack/story000/story000_script.rpf@18000@17a7000
 35814913,swampwitchpreacher,758,1180,141,3,pack/story000/story000_script.rpf@18000@2d62000
 359b4f78,robbergetawaydriver,932,7849,698,0,pack/story000/story000_script.rpf@18000@243e000
-3601dd81,,88,232,105,0,pack/story000/story000_script.rpf@18000@357000
+3601dd81,americas.worldevents.switchscenes,88,232,105,0,pack/story000/story000_script.rpf@18000@357000
 368ee7b8,coastguardsnifferdogintro,29,146,42,1,pack/story000/story000_script.rpf@18000@cd0000
 3696363d,,107,511,118,1,pack/story000/story000_script.rpf@18000@2fe5000
-36e7f7bd,,2005,3276,584,2,pack/story000/story000_script.rpf@18000@3081000
+36e7f7bd,worldevents.enterprises.story000,2005,3276,584,2,pack/story000/story000_script.rpf@18000@3081000
 378ac7bf,ecogroupaquariumprotestintro,31,219,71,1,pack/story000/story000_script.rpf@18000@1168000
 3820e152,cubanjewelrytipbase,107,108,36,5,pack/story000/story000_script.rpf@18000@f3b000
 3919d0e6,vanloadrobberyfinalchapter,275,1164,196,5,pack/story000/story000_script.rpf@18000@2f5b000
@@ -196,7 +196,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 4162581a,bankdruthers,29,55,31,1,pack/story000/story000_script.rpf@18000@4ef000
 41671dd4,trunkopenpython,583,293,84,1,pack/story000/story000_script.rpf@18000@2ed3000
 417e172d,gettattoo,12,0,0,0,pack/story000/story000_script.rpf@18000@1786000
-41882cb2,,278,1117,160,8,pack/story000/story000_script.rpf@18000@19ae000
+41882cb2,hopoutattack_kingfishers,278,1117,160,8,pack/story000/story000_script.rpf@18000@19ae000
 41a9f97b,airportheistdatahack,826,3386,392,1,pack/story000/story000_script.rpf@18000@f5000
 43cbea22,compoundfinalchaptermethfacility,671,813,168,1,pack/story000/story000_script.rpf@18000@d51000
 43d21990,stuntpromotervehiclestunt01,81,455,93,1,pack/story000/story000_script.rpf@18000@2d21000
@@ -288,7 +288,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 64101d5d,vehiclehitsquad,233,1626,194,12,pack/story000/story000_script.rpf@18000@2f6f000
 645a1b58,weedcannon,105,343,94,1,pack/story000/story000_script.rpf@18000@3018000
 64bfbb28,switchopportunitytattoo,89,183,48,1,pack/story000/story000_script.rpf@18000@2da0000
-65ae2ca7,,16,10,6,1,pack/story000/story000_script.rpf@18000@f49000
+65ae2ca7,cubanpaydayloanrobberysouthside,16,10,6,1,pack/story000/story000_script.rpf@18000@f49000
 65b14367,baysideresidentsinteractions,791,1884,168,3,pack/story000/story000_script.rpf@18000@6ae000
 65f482f2,ecogroupfinaleintro,35,280,70,1,pack/story000/story000_script.rpf@18000@1183000
 666760c3,tipfriendlostpackage,31,135,56,1,pack/story000/story000_script.rpf@18000@2e4d000
@@ -301,7 +301,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 68f2e830,missingtouriststrophyroom,706,1826,237,1,pack/story000/story000_script.rpf@18000@1d1a000
 695a2b04,clubvideointro,39,324,89,1,pack/story000/story000_script.rpf@18000@c50000
 69633ed5,bighousestorageunit,71,205,90,1,pack/story000/story000_script.rpf@18000@70e000
-6981a5d5,,644,1118,148,6,pack/story000/story000_script.rpf@18000@19b7000
+6981a5d5,hopoutattack_san4san,644,1118,148,6,pack/story000/story000_script.rpf@18000@19b7000
 6a131547,robbergetawaydriverprep,151,1638,249,2,pack/story000/story000_script.rpf@18000@246b000
 6a20753b,armoredcarrobbery,826,2691,335,7,pack/story000/story000_script.rpf@18000@488000
 6a2a281e,transgressorcomplete,88,217,78,1,pack/story000/story000_script.rpf@18000@2e8a000
@@ -321,7 +321,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 6d980871,,59,74,41,1,pack/story000/story000_script.rpf@18000@2307000
 6f3c5fc1,mistermangroveeffigysearch,785,308,105,9,pack/story000/story000_script.rpf@18000@1d48000
 6f90ae82,emergentgunowner,124,458,101,1,pack/story000/story000_script.rpf@18000@11db000
-702b4d88,,543,355,109,0,pack/story000/story000_script.rpf@18000@319000
+702b4d88,americas.worldevents.noninteractiveevents,543,355,109,0,pack/story000/story000_script.rpf@18000@319000
 704bf457,moteldrugsdrop,139,531,94,1,pack/story000/story000_script.rpf@18000@1ee1000
 709d0cd9,ufoabductionretrievealien,1143,2688,310,1,pack/story000/story000_script.rpf@18000@2f06000
 70e97b95,compoundlapolillanegrasafehouse,137,596,121,1,pack/story000/story000_script.rpf@18000@dcc000
@@ -343,7 +343,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 74f036a2,bankfleecapeacockbay,30,62,32,1,pack/story000/story000_script.rpf@18000@4fb000
 7567d7fc,oldfolkshomemysterybeachlady,115,452,119,1,pack/story000/story000_script.rpf@18000@2206000
 767db466,busybodyneighbournemesis,192,967,178,1,pack/story000/story000_script.rpf@18000@9ab000
-774bf99e,,737,1385,261,10,pack/story000/story000_script.rpf@18000@2d54000
+774bf99e,swampskunkroadcrossings,737,1385,261,10,pack/story000/story000_script.rpf@18000@2d54000
 778239e8,safehousemovefurnitureintro,27,231,99,1,pack/story000/story000_script.rpf@18000@253f000
 778a1d70,skymessagebanner,105,350,69,1,pack/story000/story000_script.rpf@18000@2af5000
 77edab43,gunnut,236,1441,224,4,pack/story000/story000_script.rpf@18000@1789000
@@ -414,7 +414,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 8d822471,huntingaccident,1459,2206,256,11,pack/story000/story000_script.rpf@18000@1a25000
 8dbc06b2,clubscuffleaftermath,89,226,63,1,pack/story000/story000_script.rpf@18000@bc5000
 8dde888a,clubgetevidenceintro,25,72,28,1,pack/story000/story000_script.rpf@18000@afb000
-8dfa0ed6,,16,12,7,1,pack/story000/story000_script.rpf@18000@f48000
+8dfa0ed6,cubanpaydayloanrobberyrockridge,16,12,7,1,pack/story000/story000_script.rpf@18000@f48000
 8e304ce4,compoundm7junkyard,207,991,192,2,pack/story000/story000_script.rpf@18000@dd2000
 8e8549d8,clubregularargument,168,786,125,1,pack/story000/story000_script.rpf@18000@b91000
 8f03f4f9,billionairepenthouse,603,6209,534,0,pack/story000/story000_script.rpf@18000@7e6000
@@ -468,14 +468,14 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 9ca8f4b6,pianist,219,919,128,1,pack/story000/story000_script.rpf@18000@227f000
 9d7c5bdf,mkultradrugtrip,324,1403,230,0,pack/story000/story000_script.rpf@18000@1d86000
 9d86d5eb,mechaniccontact,399,1330,182,8,pack/story000/story000_script.rpf@18000@1cac000
-9d877d9e,,890,3178,283,9,pack/story000/story000_script.rpf@18000@e4d000
+9d877d9e,conveniencestorerobbery_banana,890,3178,283,9,pack/story000/story000_script.rpf@18000@e4d000
 9de1e5f8,blockingvehiclegang,197,953,155,2,pack/story000/story000_script.rpf@18000@8c1000
 9e0594ca,multilevelmarketingwarehouse,296,2902,351,1,pack/story000/story000_script.rpf@18000@1fee000
 9e3660fc,finalecredits,55,123,49,1,pack/story000/story000_script.rpf@18000@12fc000
 9e9018e1,billionairepregnant,437,3921,331,1,pack/story000/story000_script.rpf@18000@866000
 9e9e6f79,hollowearthersinkhole,743,1136,146,1,pack/story000/story000_script.rpf@18000@1991000
 9eb1db98,survivalcompoundretestdefenses,1306,2268,270,2,pack/story000/story000_script.rpf@18000@2d2a000
-9edaab12,,8385,17170,1199,3,pack/story000/story000_script.rpf@18000@225000
+9edaab12,americas.worldevents.activities,8385,17170,1199,3,pack/story000/story000_script.rpf@18000@225000
 9f9e2624,emergencylandingkoltcrashsite,209,1798,211,1,pack/story000/story000_script.rpf@18000@11c3000
 a06a51d6,airportheistcateringtruck,197,1073,223,1,pack/story000/story000_script.rpf@18000@e9000
 a16abc5e,billionairepickupintro,65,530,125,1,pack/story000/story000_script.rpf@18000@833000
@@ -539,7 +539,7 @@ b4d0c0e0,duisobrietytestrichgirl,1015,2130,209,14,pack/story000/story000_script.
 b56b941d,tipstealdrugsmotel,35,324,95,1,pack/story000/story000_script.rpf@18000@2e57000
 b5ddd565,introprologue,773,4659,504,1,pack/story000/story000_script.rpf@18000@1b3e000
 b6093ff6,nieemergent,46,250,80,0,pack/story000/story000_script.rpf@18000@21e3000
-b63fe7d7,,938,1894,485,0,pack/story000/story000_script.rpf@18000@343000
+b63fe7d7,americas.worldevents.storymission,938,1894,485,0,pack/story000/story000_script.rpf@18000@343000
 b657c843,hotelplayboyintro,665,1143,151,6,pack/story000/story000_script.rpf@18000@19cf000
 b6cb0ceb,headerdata,38541,1014,47,0,pack/story000/story000_script.rpf@18000@185a000
 b6e4c285,clubproducerworking,115,541,95,1,pack/story000/story000_script.rpf@18000@b72000
@@ -548,7 +548,7 @@ b87825f4,robberboatchase,1088,5083,566,1,pack/story000/story000_script.rpf@18000
 b8987e7b,motelmontageintro,28,43,26,1,pack/story000/story000_script.rpf@18000@1f3a000
 b90ab549,smugglerrecoverplaneintro,22,90,51,1,pack/story000/story000_script.rpf@18000@2b8f000
 b90c3361,brokendowncarwanted,1605,1886,338,11,pack/story000/story000_script.rpf@18000@94b000
-b95f45c9,,17,14,11,0,pack/story000/story000_script.rpf@18000@318000
+b95f45c9,americas.worldevents.explorablecontent,17,14,11,0,pack/story000/story000_script.rpf@18000@318000
 ba6a14dc,partnerjewelry,119,437,100,1,pack/story000/story000_script.rpf@18000@2258000
 ba8933e4,bodybuilderleaderdeadlift,320,997,98,1,pack/story000/story000_script.rpf@18000@8f4000
 ba93c454,highwayheistaccident,727,2222,259,5,pack/story000/story000_script.rpf@18000@197d000
@@ -620,7 +620,7 @@ d59b6512,stuntpromoterpitchintro,31,155,77,1,pack/story000/story000_script.rpf@1
 d5eff4b9,stuntpromoterdirectedstunt08,85,816,165,2,pack/story000/story000_script.rpf@18000@2cc7000
 d6626766,billboardspuzzle,100,280,83,1,pack/story000/story000_script.rpf@18000@737000
 d72b258a,overpassidiots,728,1390,198,12,pack/story000/story000_script.rpf@18000@2218000
-d7327fbb,,266,2183,245,2,pack/story000/story000_script.rpf@18000@e62000
+d7327fbb,conveniencestorerobbery_strungout,266,2183,245,2,pack/story000/story000_script.rpf@18000@e62000
 d75ebaa9,boatdisaster,814,782,167,6,pack/story000/story000_script.rpf@18000@8ca000
 d7638991,hangoutpartnertattoo,191,1091,152,11,pack/story000/story000_script.rpf@18000@1811000
 d7fa93b8,skymessageraid,2998,3688,374,1,pack/story000/story000_script.rpf@18000@2b15000
@@ -676,10 +676,10 @@ e29ed539,bridgejumpers,1115,4041,339,11,pack/story000/story000_script.rpf@18000@
 e379e0d9,stuntpromotertrials,268,1375,230,1,pack/story000/story000_script.rpf@18000@2d15000
 e37e6c8f,farmmonstermanmonstertransform,1378,3122,372,1,pack/story000/story000_script.rpf@18000@12b8000
 e4122b41,swatraid,1135,2210,258,1,pack/story000/story000_script.rpf@18000@2d70000
-e42c3b22,,2035,2366,247,2,pack/story000/story000_script.rpf@18000@1941000
+e42c3b22,heistcrackerborescopepractice,2035,2366,247,2,pack/story000/story000_script.rpf@18000@1941000
 e435bf6c,scriptbase,13147,1545,74,0,pack/story000/story000_script.rpf@18000@256b000
 e4553628,huntercontact,195,564,134,1,pack/story000/story000_script.rpf@18000@1a1c000
-e47a9882,,3656,3919,546,0,pack/story000/story000_script.rpf@18000@30a7000
+e47a9882,worldevents.shops,3656,3919,546,0,pack/story000/story000_script.rpf@18000@30a7000
 e50f05da,stalledwatercraft,482,5187,396,6,pack/story000/story000_script.rpf@18000@2bae000
 e5b35080,airportheistbondbusintro,31,269,80,1,pack/story000/story000_script.rpf@18000@e6000
 e5b42696,couchloader,383,3389,345,18,pack/story000/story000_script.rpf@18000@eb3000
