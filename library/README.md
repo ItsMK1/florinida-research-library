@@ -89,6 +89,7 @@ Series X 1.0.2.1, executable timestamp 1794606036, SHA-256 e95020b2fa4a721db3df5
 
 - 746 compiled program records. One in script.rpf and 745 in pack/story000/story000_script.rpf. These are metadata and references. They do not include executable script bodies.
 - 2,275 layouts in the story script archive. The layout table includes all indexed stages, waypoints and trigger placements. Only a subset of programs match a layout ID directly.
+- [Waypoint recordings](Waypoints.html) plots 3,855 recordings and links 6,213 script calls. See [evidence and field checks](Waypoints.md).
 - [Kerosene Research](https://kerosene.gg/research/database/) by ACDevkit and contributors supplied 22,023 new searchable records and two [verified script names](Script-name-kerosene.csv). Choose **Kerosene full snapshot** in [Library](Library.html) to search all 80,961 source rows. See [comparison details](Kerosene-research.html).
 - 736 program names match both 32-bit and 64-bit identifiers. Other names need evidence. A descriptive event lead can exist without a verified program name.
 - 516,183 scene entries across anim.rpf and story000.rpf include 48,082 tagged with exactly two peds. The scene_paths view maps 42,784 indexed files to ViceRPF paths using the archive offset plus the 16-byte scene header. Repeated scene keys are possible. Use the source file alongside the key.

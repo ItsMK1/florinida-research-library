@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Waypoint recordings | Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 4vw 60px;max-width:1400px;background:#0e1c26;color:#e4edf1;font:16px/1.45 system-ui}a,strong,summary{color:#7fe5ce}small,nav,aside,p{color:#afc6d2}h1{letter-spacing:-.03em;font-size:clamp(28px,4vw,44px);margin:20px 0 0}h2{margin:0;overflow-wrap:anywhere}nav,form,.pages,.line{display:flex;align-items:center;flex-wrap:wrap;gap:12px}form{margin:18px 0}select,input,button{font:inherit;background:#172c39;color:inherit;border:1px solid #456074;border-radius:6px;padding:9px;max-width:100%}button{cursor:pointer}input{flex:1;min-width:175px}button:hover,button:focus-visible,input:focus-visible,select:focus-visible{border-color:#8cead0;outline:1px solid #8cead0}button:disabled{opacity:.4}.pages{justify-content:space-between;margin-bottom:12px}.wrap{display:grid;grid-template-columns:minmax(255px,30%) minmax(0,1fr);gap:20px}.panel{background:#162b38;padding:20px;border-radius:12px;align-self:start}.route{width:100%;text-align:left;overflow-wrap:anywhere;margin-bottom:5px;background:transparent;border:1px solid #274555}.route small{display:block}.route[aria-pressed=true]{background:#1f424c;border-color:#77e8c9}svg{display:block;width:100%;max-height:450px;border-radius:8px;background:#0d1f2c;margin:18px 0 6px}code{color:#ffd599}article{border-top:1px solid #335363;padding:8px 0;overflow-wrap:anywhere;font-size:14px}#meta{overflow-wrap:anywhere}label{display:flex;align-items:center;gap:8px}summary{cursor:pointer}.line{justify-content:space-between}#marker{font-variant-numeric:tabular-nums}#scrub{width:100%;padding:0;accent-color:#efe6ff}#choices{max-height:790px;overflow:auto}#count{font-size:14px}#blank{padding:1rem} @media(max-width:800px){.wrap{display:flex;flex-direction:column}.panel{width:100%}#choices{max-height:175px}}
+</style>
+<nav><a href="Library.html">Florinida library</a> / Series X 1.0.2.1 / <a href="Waypoints.md">Methods</a> <a href="Waypoint-routes.csv">Routes CSV</a> <a href="Waypoint-nodes.csv">Nodes CSV</a> <a href="Waypoint-calls.csv">Call sites</a> <a href="Waypoint-choices.csv">Branch choices</a></nav>
+<h1>Waypoint recordings</h1>
+<p>3,855 routes · 270,335 primary nodes · 6,213 linked calls. Select a recording to inspect its shape and related scripts. The plot shows local coordinates with positive Y up.</p>
+<form onsubmit="return false"><input id="query" type="search" placeholder="Route ID, script, hash or name" aria-label="Search routes"><select id="filter" aria-label="Route selection"><option value="">All routes</option><option value="linked">Linked calls</option><option value="vehicle_candidate">Vehicle task candidates</option><option value="branch_candidate">Branch choices</option><option value="named">Named recordings</option><option value="none">No matching references</option></select><button type="button" id="sample">Unnamed script 3696363d</button><button type="button" id="clear">Clear</button></form>
+<div class="wrap"><div><div class="pages"><button id="prev" aria-label="Previous page">←</button><span id="count" aria-live="polite"></span><button id="next" aria-label="Next page">→</button></div><div id="choices"></div></div>
+<main class="panel" id="main"><h2 id="title"></h2><div id="meta"></div>
+<svg viewBox="0 0 720 380" role="img" aria-label="Route plotted in the XY plane"><defs><pattern width="36" height="36" patternUnits="userSpaceOnUse" id="grid"><path d="M0 36V0H36" stroke="#244354" fill="none"/></pattern></defs><rect width="720" height="380" fill="url(#grid)"/><polyline id="track" stroke="#7ee7cf" stroke-width="3" stroke-linejoin="round" fill="none"/><circle id="start" r="7" fill="#7ee7cf"/><rect id="end" width="11" height="11" fill="#ffd599"/><circle id="point" r="10" stroke="#f6edff" stroke-width="3" fill="none"/></svg>
+<div class="line"><small>● Start &nbsp; <code>■ End</code> &nbsp; ○ Selected node</small><small>Fixed aspect ratio · game units</small></div>
+<input id="scrub" type="range" min="0" value="0" aria-label="Select route node"><div id="marker"></div>
+<h3>Script evidence</h3><div id="refs"></div>
+</main><aside id="blank" hidden>No matching routes. Clear the search or try another filter.</aside></div>
+<p>Vehicle task names remain provisional research leads. Branch choices are alternatives in code. A reference alone does not show whether the route plays in game.</p>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>9.4% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>10.4% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Waypoint-data.js"></script><script>
+const el=id=>document.getElementById(id),q=el('query'),filter=el('filter'),fmt=n=>Number(n).toLocaleString('en-US'),list=el('choices'),scrub=el('scrub');
+const searchable=routes.map(([r,p,v])=>[r[0],r[1],r[2],r[3],...p,...v.flat()].join(' ').toLowerCase());
+let page=0,found=[],active,points=[],coords=[];
+const set=(id,k,v)=>el(id).setAttribute(k,v);
+function move(id,v,off=0){set(id,off?'x':'cx',v[0]-off);set(id,off?'y':'cy',v[1]-off)}
+function inspect(){const i=Number(scrub.value);move('point',coords[i]);el('marker').textContent='Node '+(i+1)+' of '+points.length+' · XYZ '+points[i].map(n=>n.toFixed(3)).join(', ')}
+scrub.oninput=inspect;
+const labels={request:'Request',loaded:'Loaded check',remove:'Remove',vehicle_candidate:'Vehicle task candidate',branch_candidate:'Possible branch choice'};
+function select(v){
+ active=v;const [r,p,refs,xyz]=v;
+ for(const b of list.children)b.setAttribute('aria-pressed',String(b.dataset.id===r[0]));
+ el('title').textContent=r[2]||'Route '+r[0];
+ el('meta').textContent=r[0]+' / '+r[1]+' / '+r[3]+' · '+fmt(r[5])+' nodes · '+fmt(r[7])+' units'+(+r[6]?' · '+r[6]+' secondary records':'');
+ const x=xyz.map(a=>a[0]),y=xyz.map(a=>a[1]),x0=Math.min(...x),dx=Math.max(...x)-x0,y0=Math.min(...y),dy=Math.max(...y)-y0;
+ const scale=Math.min(666/Math.max(dx,0.001),326/Math.max(dy,0.001));
+ points=xyz;coords=xyz.map(([x,y])=>[360+(x-x0-dx/2)*scale,190-(y-y0-dy/2)*scale]);
+ set('track','points',coords.map(c=>c.join(',')).join(' '));move('start',coords[0]);move('end',coords.at(-1),5.5);
+ scrub.max=points.length-1;scrub.value=0;scrub.disabled=points.length===1;inspect();
+ const dest=el('refs');dest.replaceChildren();
+ if(!refs.length)dest.textContent='No link found by the tested patterns.';
+ for(const [id,routine,site,role,method,vehicle] of refs){
+ const a=document.createElement('article');
+ a.textContent=labels[role]+' · '+p.find(s=>s.startsWith(id))+' · routine '+routine+' · '+(role==='branch_candidate'?'literal ':'site ')+site+' · '+method+(vehicle?' · vehicle lookup '+vehicle:'');
+ dest.append(a)}
+}
+function show(){
+ list.replaceChildren();el('prev').disabled=page===0;el('next').disabled=page+15>=found.length;
+ el('count').textContent=found.length?fmt(page+1)+'–'+fmt(Math.min(found.length,page+15))+' of '+fmt(found.length):'No results';
+ el('main').hidden=!found.length;el('blank').hidden=!!found.length;
+ for(const v of found.slice(page,page+15)){
+ const r=v[0],b=document.createElement('button');b.className='route';b.dataset.id=r[0];b.textContent=r[2]||r[0];
+ const s=document.createElement('small');s.textContent=(r[2]?r[0]+' · ':'')+r[5]+' nodes · '+fmt(Math.round(+r[7]))+' units';b.append(s);b.onclick=()=>select(v);list.append(b)}
+ if(found.length)select(found[page]);
+}
+function search(){const terms=q.value.toLowerCase().trim().split(/\s+/).map(x=>x.replace(/^0x/,'')),mode=filter.value;
+ found=routes.filter(([r,p,v],i)=>terms.every(t=>searchable[i].includes(t))&&(!mode||(mode==='named'?!!r[2]:mode==='linked'?v.some(x=>x[3]!=='branch_candidate'):mode==='none'?!v.length:v.some(x=>x[3]===mode))));page=0;show()}
+q.oninput=filter.onchange=search;el('prev').onclick=()=>{page-=15;show()};el('next').onclick=()=>{page+=15;show()};
+el('sample').onclick=()=>{q.value='3696363d';filter.value='';search()};el('clear').onclick=()=>{q.value='';filter.value='';search()};search();
+</script></html>

@@ -69,6 +69,19 @@ function discover(db,res){
   const stem=name.replace(/_(?:hi|low|mid|lod|slod|slod_children\d+|lod_children\d+)$/,'');
   if(name!==stem)test(stem,'Archive stem');
  }
+const groups=new Map();
+for(const {name} of res.prepare("select name from files where name is not null and kind in ('zmap','zbdr','zdr','zft','zbn','zdd','ztyp')").iterate()){
+ const m=name.match(/^(.*?)([0-9]{1,4})([a-z]?)$/);if(!m)continue;
+ const key=m[1]+'#'+m[3];if(!groups.has(key))groups.set(key,new Set());groups.get(key).add(m[2]);
+}
+
+for(const [key,g] of groups){
+ const [pre,post]=key.split('#');const nums=[...g].map(Number),max=Math.max(...nums);
+ const w=[...g].some(n=>n.length>1&&n[0]==='0')?Math.min(...[...g].map(x=>x.length)):1;
+ for(let i=0;i<Math.min(128,Math.max(8,max+4));i++){
+ const n=String(i).padStart(w,'0');if(g.has(n))continue;test(pre+n+post,'Archive number');
+ }
+}
  const entries=[];
  for(const r of res.prepare("select archive,ordinal,kind,hash,joaat from files where name is null order by archive,ordinal").iterate()){
   const match=hits.get(r.hash);if(!match)continue;
@@ -98,7 +111,7 @@ const review= `WITH ranked AS (SELECT hash,rva,sites,row_number() OVER(ORDER BY 
 function build(){
  const db=new DatabaseSync(file('events.sqlite')),res=new DatabaseSync(file('Resources.sqlite'),{readOnly:true});
  const entries=discover(db,res),index=titles(entries),calls=db.prepare(review).all().map(Object.values);
- assert.equal(entries.length,72566);assert.equal(index.length,58146);assert.equal(calls.length,114);
+ assert.equal(entries.length,72579);assert.equal(index.length,58157);assert.equal(calls.length,114);
  assert.equal(entries.filter(x=>x[4]!==null).length,44495);
  db.exec('BEGIN IMMEDIATE');
  try{
@@ -120,11 +133,11 @@ function build(){
 }
 exports.verify=function(db,res){
  const expected=discover(db,res);
- assert.equal(expected.length,72566);
+ assert.equal(expected.length,72579);
  const rows=db.prepare('select * from archive_name_matches order by archive,ordinal').all().map(Object.values);
  assert.deepEqual(rows,expected);
  const ids=new Map(db.prepare("select ref,title from catalog where kind='archivename'").all().map(r=>[r.ref,r.title]));
- assert.equal(ids.size,58146);
+ assert.equal(ids.size,58157);
  for(const [hash,title] of titles(expected)){assert.equal(ids.get(hash),title);ids.delete(hash)}
  assert.equal(ids.size,0);
  const read=n=>fs.readFileSync(file(n),'utf8').replaceAll('\r','');

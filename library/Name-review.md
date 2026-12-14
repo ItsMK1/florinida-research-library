@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Waypoint evidence
+
+[Route metadata and call checks](Waypoints.md) support a vehicle waypoint task for native 24e30812cedc0559. The source signature warning remains open. The analysis also connects unnamed programs 3696363d and 28497506 with recorded routes at different evidence levels.
+
 ## Script identities
 
 [Kerosene Research](https://kerosene.gg/research/database/) by ACDevkit and contributors supplied [two script names](Script-name-kerosene.csv), `atvspeedersstunt4x4` and `iecarcrashtrappedinfire`. Both matched the local JOAAT and 64-bit archive keys. This brings the library to 736 named programs out of 746, leaving 10 unresolved.

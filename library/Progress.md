@@ -12,7 +12,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
-| Archive file names including candidates | 716,501 | 1,255,039 | 538,538 unnamed |
+| Archive file names including candidates | 716,514 | 1,255,039 | 538,525 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 736 | 746 | 10 unnamed |
 | Layouts with candidate references | 2,269 | 2,275 | 6 without candidate references |
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 02:42:41 | Indexed 3,855 waypoint recordings and linked 6,213 calls. Found 11 route choices in an unnamed program and 13 more file matches. | 401,426 | +3,866 | 81 + no-match |
 | 2026-12-15 02:18:28 | Matched 72,566 file entries to 58,146 name keys. 44,495 entries agree on both hashes. Traced 114 disputed native calls from eight unnamed scripts. | 397,560 | +58,146 | 81 + no-match |
 | 2026-12-15 01:53:10 | Added 22,023 Kerosene Research records and checked all 80,961 source rows across 17 tables. Shared entries stay separate from additions. | 339,414 | +22,023 | 81 + no-match |
 | 2026-12-15 01:43:55 | Verified two more script names from Kerosene Research against both archive hashes. 736 of 746 scripts are named. 110 native labels remain under review. | 317,391 | 0 | 81 + no-match |
@@ -110,7 +111,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | ambient_set_usage | 42,696 |
 | animation_refs | 418 |
 | archive_entries | 325,492 |
-| archive_name_matches | 72,566 |
+| archive_name_matches | 72,579 |
 | archives | 22 |
 | audio_calls | 2,607 |
 | audio_events | 46,130 |
@@ -220,6 +221,10 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | walk_weapon_sources | 154 |
 | walking_style_links | 2,005 |
 | walking_styles | 280 |
+| waypoint_calls | 6,878 |
+| waypoint_choices | 11 |
+| waypoint_nodes | 270,437 |
+| waypoint_routes | 3,855 |
 | weapon_build_parts | 8,472 |
 | weapon_builds | 737 |
 | weapon_definitions | 13,372 |

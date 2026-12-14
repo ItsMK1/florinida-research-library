@@ -113,6 +113,12 @@ for(const {hash,rva,metadata} of base){
    }
   }
   if(operands.held.has(hash)){assert.equal(status,'review');decision=branchNotes.get(hash)||operands.held.get(hash)}
+  if(hash==='24e30812cedc0559'){
+   assert.equal(status,'review');assert.equal(s.sites,573);
+   const matched=db.prepare("SELECT count(*) n FROM waypoint_calls WHERE rva=? AND route_id IS NOT NULL").get(rva);
+   assert.equal(matched.n,358);
+   decision='Keep open: vehicle waypoint role supported by 358 route literals and 161 adjacent vehicle lookups. Source signature warning remains';
+  }
   const sample=example.get(rva);
   decisions.push({hash,rva,label,alternate:different?alt:'',original_flags:flags.join(' / '),status,decision,
    sites:s?.sites||0,source_sites:v.calls,callers:s?.scripts||0,source_callers:+h[7],

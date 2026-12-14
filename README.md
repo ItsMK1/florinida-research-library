@@ -2,11 +2,15 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**397,560 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**401,426 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+
+## Waypoint recordings
+
+Open the [route browser](library/Waypoints.html) to explore **3,855 recordings** and 270,335 primary nodes. Search for **3696363d** to see the recording linked to an unnamed program. The [evidence report](library/Waypoints.md) distinguishes 6,213 matched calls from indirect choices and unresolved sites.
 
 ## Archive names and unresolved scripts
 
-[Archive name search](library/Archive-names.md) links **58,146 distinct names** to 72,566 previously unnamed file entries. Of those entries, 44,495 matched both stored identifiers and 28,071 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 114 calls from unnamed programs to disputed natives. All 110 label reviews remain open.
+[Archive name search](library/Archive-names.md) links **58,157 distinct names** to 72,579 previously unnamed file entries. Of those entries, 44,495 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 114 calls from unnamed programs to disputed natives. All 110 label reviews remain open.
 
 ## Kerosene Research
 
@@ -43,9 +47,9 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**9.5% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 397,560 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**9.4% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 401,426 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
-**[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (10.5%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
+**[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (10.4%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 
 These percentages count search entries, not code, authorship, bytes or research effort. A model record and its menu membership count as separate entries. Independently checked local metadata is not counted as a direct import, and the remaining percentage is not claimed as wholly original. See [ATTRIBUTION.md](ATTRIBUTION.md) and the reproducible counts in [attribution.json](attribution.json).
 
