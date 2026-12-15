@@ -27,6 +27,8 @@ The first and fourth rows share action IDs. Adding the distinct counts double-co
 
 ## Disputed native bf3072e0cffae89e
 
+The [interaction check browser](Interaction-checks.html) compares both branch paths at all 1,923 calls. It also indexes 425 calls to seven more functions, including 419 direct matches to the action and modifier tables. See [the comparison guide](Interaction-checks.md) for details.
+
 The source proposes `PLAYER::IS_PLAYER_CONTROL_ON`. The evidence favors a check on an interaction option, but the exact condition remains unknown. Lookup and addition results pass directly or through a saved local to the disputed check at 47 sites. Among them, 17 sites use seven literal inputs linked to metadata. These 47 are the same sites in the [earlier input analysis](Native-input-sites.csv), counted once. The other 30 transfers lack an immediate literal.
 
 The [guard table](Interaction-guards.csv) contains 295 checks followed by proposed option removal and 352 followed by proposed group removal. In each, the zero branch lands immediately after removal and the nonzero path repeats the exact load before the removal call. The scanner excludes extra explicit branch targets inside this sequence. Filter for a nonempty `prior_guard` to find the 64 adjacent pairs in ten scripts. Fifty-eight check the option first and six check the group first.

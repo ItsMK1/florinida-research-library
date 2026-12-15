@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 05:59:46 | Replayed 1,923 disputed interaction checks. Found 187 additional nonzero matches and one shared zero continuation. Matched 419 more calls to action or modifier IDs. Ten s | 450,613 | +2,348 | 81 + no-match |
 | 2026-12-15 05:46:42 | Indexed 15,487 stage records and 7,085 points. Traced 3,119 literal occurrences, including 30 in unnamed scripts. Added evidence for 43 unmatched lookup groups. Ten scrip | 448,265 | +5,254 | 81 + no-match |
 | 2026-12-15 05:32:09 | Indexed 3,689 persistent characters and 6,861 placement records. Linked 41,026 script calls to compatible profiles and kept 160 name candidates provisional. Ten script na | 443,011 | +3,689 | 81 + no-match |
 | 2026-12-15 05:14:27 | Indexed 226,552 lookup calls and 27,131 program, function and key groups. Compared 2,710 groups across multiple layouts and kept differences visible. Ten scripts and 103  | 439,322 | +27,131 | 81 + no-match |
@@ -156,6 +157,10 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | global_part_slots | 699 |
 | global_vehicle_parts | 32,804 |
 | handling | 1,097 |
+| interaction_arguments | 425 |
+| interaction_pairs | 29 |
+| interaction_paths | 1,378 |
+| interaction_tests | 1,923 |
 | kerosene_research | 80,961 |
 | kerosene_sources | 17 |
 | layout_ambiguous | 2,883 |

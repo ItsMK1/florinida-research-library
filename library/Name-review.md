@@ -106,6 +106,8 @@ The follow-up covers [1,923 interaction queries](Native-branch-sites.csv) and [3
 
 ### What does `bf3072e0cffae89e` check?
 
+The [expanded comparison](Interaction-checks.md) reproduced the original branch records below. It found 187 additional matches on the nonzero path by including two-input operations and additional load patterns. One new zero-path match is a shared continuation. The [browser](Interaction-checks.html) keeps the earlier and additional observations separate.
+
 Interaction handle validation is a stronger lead than the proposed player control check. A matching input reaches one of five interaction operations on the nonzero path at 1,088 sites in 104 programs. This includes all 175 matches from the earlier immediate-load check. We found zero such matches on the zero path with the same rules.
 
 | Next operation, using provisional peer labels | Nonzero path | Zero path |
