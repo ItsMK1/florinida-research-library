@@ -1,12 +1,12 @@
 {
   "snapshot": "2026-12-15",
   "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
-  "denominator": 402793,
+  "denominator": 404706,
   "vicehook": {
     "original_reference_entries": 31004,
     "nativedb_via_vicehook_entries": 6829,
     "combined_entries": 37833,
-    "percentage": 9.4,
+    "percentage": 9.3,
     "commit": "39a09cc695c916ca10831816a7c93716db08ffd2",
     "breakdown": [
       {
@@ -55,7 +55,7 @@
       "shared": 58934,
       "verified_script_names": 2
     },
-    "percentage": 10.4,
+    "percentage": 10.3,
     "commit": "e185d444912bb926d7f6a9d07d6467403c50535e"
   },
   "limitations": [

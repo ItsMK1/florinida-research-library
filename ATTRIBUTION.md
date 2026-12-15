@@ -1,15 +1,15 @@
 # Attribution and entry-count methodology
 
-Snapshot: December 15, 2026. Denominator: **402,793 searchable catalog entries** in events.sqlite.
+Snapshot: December 15, 2026. Denominator: **404,706 searchable catalog entries** in events.sqlite.
 
 | Direct source category | Entries | Share |
 |---|---:|---:|
 | ViceHook/ViceMenu reference records | 31,004 | 7.7% |
 | ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 1.7% |
-| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **9.4%** |
+| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **9.3%** |
 | Kerosene menu catalogs (0.11.0-alpha) | 19,742 | 4.9% |
-| Kerosene Research additions (0.12.0-alpha) | 22,023 | 5.5% |
-| Kerosene combined subtotal | 41,765 | **10.4%** |
+| Kerosene Research additions (0.12.0-alpha) | 22,023 | 5.4% |
+| Kerosene combined subtotal | 41,765 | **10.3%** |
 
 The ViceHook and Kerosene subtotals each sum the preceding two rows. Values are rounded independently. This measures this snapshot's search entry composition. It is not a percentage of authorship, original discoveries, source-code lines, bytes, input files or development effort.
 
