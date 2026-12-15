@@ -4,6 +4,8 @@ Series X 1.0.2.1 · [Browse the evidence](Interaction-checks.html) · [Library](
 
 **The name of native bf3072e0cffae89e remains disputed.** OpenRage proposes PLAYER::IS_PLAYER_CONTROL_ON. Repeated reads, callback bindings and modifier keys support an interaction-related input. They do not establish the exact condition, the identity of a runtime object, or the original spelling.
 
+[Interaction fields](Interaction-fields.html) compares 721 first-argument field reads with 301 writes. A direct call connects two routines in [unnamed program eb70469c](Interaction-fields.html#eb70469c.0388a5).
+
 [Interaction arrays](Interaction-arrays.html) compares indexed reads before 842 checks with 751 stores of interaction results. Each read links back to its branch evidence here.
 
 ## Follow a call in the browser

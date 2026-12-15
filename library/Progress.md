@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 09:13:17 | Compared 721 field reads with 301 writes. Found 267 possible matches, including 30 in unnamed script eb70469c. Ten scripts and 102 native reviews remain open. | 485,370 | +721 | 81 + no-match |
 | 2026-12-15 09:03:22 | Found 258 additional route ID matches across 415 constants and 117 enum positions. Both kinds occur in the same program for 90 recordings. Two IDs also match vehicle models. Ten script names and 102 native reviews remain open. | 484,649 | +258 | 81 + no-match |
 | 2026-12-15 08:51:43 | Compared 7,710 route endpoints with 28,124 vehicle positions. All eleven recorded switch choices in 28497506 align with their numbered layouts. Case zero lacks a recording. Ten scripts and 102 native reviews remain open. | 484,391 | +3,855 | 81 + no-match |
 | 2026-12-15 08:44:41 | Recovered 233 waypoint names using both stored hashes, bringing the named route total to 447 of 3855. No duplicate route entries. Ten script names and 102 native labels remain open. | 480,536 | 0 | 81 + no-match |
@@ -231,6 +232,10 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | option_array_links | 356 |
 | option_array_reads | 842 |
 | option_array_writes | 751 |
+| option_field_calls | 8 |
+| option_field_links | 430 |
+| option_field_reads | 721 |
+| option_field_writes | 301 |
 | performance_part_evidence | 115 |
 | persistent_candidates | 261 |
 | persistent_characters | 3,689 |

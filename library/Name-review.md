@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## First-argument fields at bf3072e0cffae89e
+
+[Interaction fields](Interaction-fields.md) adds 721 checks outside the array sample. Of these, 267 share an offset with writes in the same program. All 30 checks in the field sample for eb70469c have a candidate action. The first argument is passed directly between the two routines for one of those checks. The exact predicate and script name remain unknown.
+
 ## Bison and fe34bda9fcf6b6b6
 
 [Two routines in fc5335b8](Route-matches.html#fefd644f) contain the Bison ID and calls to 4a85500. The recording shares its two identifiers with a vehicle model. Occurrence in a routine establishes neither argument flow nor a native label.

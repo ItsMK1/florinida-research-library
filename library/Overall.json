@@ -1,7 +1,7 @@
 {
   "scope": "Primary animation dictionary inventory",
   "libraryCompletionKnown": false,
-  "verified": "2026-12-15 09:03:22",
+  "verified": "2026-12-15 09:13:17",
   "checked": 52928,
   "withDetails": 52922,
   "flagged": 6,
@@ -10,5 +10,5 @@
   "percent": 100,
   "complete": true,
   "clips": 294829,
-  "searches": 484649
+  "searches": 485370
 }
