@@ -54,7 +54,11 @@ These patterns link 1,652 distinct routes across 185 programs. Another 11 appear
 
 For **24e30812cedc0559**, the scanner requires a one-cell recording construction followed by exactly 19 trailing argument cells within a straight-line sequence, ending in the observed negative-one float constant. Of 358 matched calls, 345 use a route also seen by a named waypoint operation in the same program. At 161 sites VI_GET_SCRIPT_VEHICLE_BY_NAME immediately precedes the recording literal. This supports a vehicle waypoint task. OpenRage's proposed spelling and signature remain under review because the source signature warning remains unresolved. The 215 calls without a direct match are examined separately below.
 
-## Tracing recording inputs
+## Additional paths and equality comparisons
+
+The [route choices browser](Route-choices.html) adds 56 previously unmatched inputs and alternatives at five more sites to the earlier scan documented below. A separate branch comparison found references to 48 more recordings. The combined searches identify 1,890 distinct recordings with some script evidence, leaving 1,965 without a match. The [comparison guide](Route-choices.md) separates branch-only references and traced calls.
+
+## Tracing recording inputs in the earlier scan
 
 Choose **Waypoint inputs** in [Library](Library.html) or open the [input index](Waypoint-inputs.csv) and [literal paths](Waypoint-paths.csv). Both tables join to [call sites](Waypoint-calls.csv) on program and site. The original literal counts above stay intact.
 

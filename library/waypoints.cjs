@@ -92,13 +92,16 @@ function insert(db){
 function testBrowser(){
  const state={},element=()=>({children:[],dataset:{},value:'',append(...xs){this.children.push(...xs)},replaceChildren(){this.children=[]},setAttribute(k,v){this[k]=String(v)}});
  const document={getElementById:id=>state[id]??=element(),createElement:element};
- const run=new Function('document',read('Waypoint-data.js')+'\n'+read('Waypoints.html').split('<script>')[1].split('</script>')[0]);run(document);
+ const window={},location={hash:''};
+ const run=new Function('document','window','location',read('Waypoint-data.js')+'\n'+read('Route-index.js')+'\n'+read('Waypoints.html').split('<script>')[1].split('</script>')[0]);run(document,window,location);
  assert.equal(state.count.textContent,'1–15 of 3,855');state.next.onclick();assert.equal(state.count.textContent,'16–30 of 3,855');state.prev.onclick();
  state.sample.onclick();assert.equal(state.title.textContent,'Route 51d8e65c');assert.equal(state.refs.children.length,5);assert.equal(state.track.points.split(' ').length,25);
  state.scrub.value='24';state.scrub.oninput();assert(state.marker.textContent.includes('1849.806'));
- state.clear.onclick();for(const [choice,n] of [['named','214'],['linked','1,652'],['vehicle_candidate','254'],['branch_candidate','11']]){state.filter.value=choice;state.filter.onchange();assert(state.count.textContent.endsWith('of '+n),choice)}
+ state.clear.onclick();for(const [choice,n] of [['named','214'],['linked','1,652'],['choices','1,065'],['none','1,965'],['vehicle_candidate','254'],['branch_candidate','11']]){state.filter.value=choice;state.filter.onchange();assert(state.count.textContent.endsWith('of '+n),choice)}
  state.clear.onclick();state.query.value='0x69e06f3d';state.query.oninput();assert(state.refs.children.some(e=>e.textContent.includes('28497506')));
  state.query.value='no_such_route_zzz';state.query.oninput();assert.equal(state.main.hidden,true);
+ location.hash='#5c318812';window.onhashchange();assert.equal(state.track.points.split(' ').length,313);assert.equal(state.choicesLink.href,'Route-choices.html#5c318812');assert(!state.choicesLink.hidden);
+ location.hash='#0bbe8f9e';window.onhashchange();assert.equal(state.track.points.split(' ').length,8);assert(!state.choicesLink.hidden);
  console.log('Route search, filters, call links, pages and node selector passed');
 }
 const digests={

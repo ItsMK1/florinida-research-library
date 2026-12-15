@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Route choices · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}.refs{display:flex;gap:7px 12px;flex-wrap:wrap;max-height:220px;overflow:auto}.refs a{font-family:ui-monospace,Consolas,monospace}#info details{margin-top:10px}#info a{overflow-wrap:anywhere}#info small{display:block;margin:5px 0}td:nth-child(2){min-width:140px}</style></head><body><main>
+<nav><a href="Library.html">← Library</a><a href="Waypoints.html">Route plots</a><a href="Route-choices.md">Evidence guide</a><a href="Waypoint-selectors.csv">Comparisons CSV</a><a href="Waypoint-extensions.csv">Additional paths CSV</a><span class="over">Series X · 1.0.2.1</span></nav>
+<h1>Route choices</h1>
+<p>Explore 2,430 equality comparisons and 672 waypoint inputs. Compare a script key with its linked layouts, then open a recording to inspect its shape.</p>
+<div class="tools"><input id="q" type="search" autocomplete="off" placeholder="Program, entity, model, route or site" aria-label="Find route evidence">
+<select id="filter" aria-label="Evidence filter"><option value="">All evidence</option><option value="comparison">Equality comparisons</option><option value="novel">Additional recording references</option><option value="linked">Comparisons with call paths</option><option value="layout">Comparisons with layout keys</option><option value="unknown">No matching layout key</option><option value="inputs">Waypoint inputs</option><option value="clears">Local initialization</option><option value="first">First path found</option><option value="more">Additional alternatives</option><option value="missing">No traced literal</option></select>
+<button id="clear">Clear</button></div>
+<div class="tabs"><button id="dealer">Dealership example</button><button id="multi">46 possible routes</button><button id="fresh">48 additional recordings</button><button id="unresolved">86 vehicle inputs</button><button id="field">Unnamed script choices</button></div>
+<div class="paging"><span id="total" role="status"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><section id="records" aria-label="Results"></section><section id="info" aria-label="Selected record"></section></div></main>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.3% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.2% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Route-evidence.js"></script>
+<script>
+const {data,routes,byRoute}=routeEvidence,$=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US');
+function add(p,t,text,cls=''){const e=document.createElement(t);e.textContent=text;e.className=cls;p.append(e);return e}
+function table(p,names){
+ const box=add(p,'div','','wrap'),t=add(box,'table',''),head=add(add(t,'thead',''),'tr','');
+ for(const name of names)add(head,'th',name);return add(t,'tbody','');
+}
+function route(p,id){
+ const [name,nodes,distance]=routes[id];const a=add(p,'a',id+(name?' · '+name:''));a.href='Waypoints.html#'+id;
+ add(p,'small',fmt(nodes)+' nodes · '+fmt(Math.round(distance))+' units');
+}
+function related(p,list,title){
+ if(!list.length)return;
+ add(p,'h3',title+' · '+fmt(list.length));const area=add(p,'div','','refs');
+ for(const ref of list)add(area,'a',ref.split('.')[1]).href='#'+ref;
+}
+const all=Object.entries(data).map(([ref,d])=>{
+ const [name,r,a,b,c]=d,comparison=d.length===5;
+ const ids=comparison?[r[6]]:[...new Set([...b,...c].map(x=>x[0]).concat(d[7]))];
+ const flags={comparison,novel:comparison&&c,linked:comparison&&b.length,layout:comparison&&a.length,unknown:comparison&&!a.length,inputs:!comparison,clears:!comparison&&a.length,first:!comparison&&b.length&&!c.length,more:!comparison&&b.length&&c.length,missing:!comparison&&!b.length&&!c.length};
+ const text=[ref,...d.flat(3),...ids.map(k=>routes[k][0])].join(' ').toLowerCase();
+ return {ref,d,name,r,flags,text,ids};
+}).sort((a,b)=>Number(!!b.flags.first)-Number(!!a.flags.first)||b.ids.length-a.ids.length||a.ref.localeCompare(b.ref));
+let found=[],offset=0,buttons=[];
+function detail(x){
+ for(const [ref,b] of buttons)b.setAttribute('aria-pressed',String(x.ref===ref));
+ const d=$('info');d.replaceChildren();d.scrollTop=0;
+ const [name,r,a,b,c,joins,same,field]=x.d,[p,fn,site]=r;
+ add(d,'strong',x.flags.comparison?'EQUALITY COMPARISON':'WAYPOINT INPUT');add(d,'h2',name);
+ add(d,'code',p+' · routine '+fn+' · site '+site);add(d,'a','Link to this record').href='#'+x.ref;
+ if(x.flags.comparison){
+  const [,,,at,key,target,id,use,flow]=r;
+  add(d,'h3','When the key equals '+key);add(d,'code','Key at '+at+' → branch '+site+' → literal '+target);
+  route(d,id);add(d,'p','The next instruction is a '+({construct:'recording construction',return:'return',local:'local store',jump:'jump',conversion:'conversion call'})[use]+'.');
+  if(c)add(d,'strong','Additional recording reference · outside the earlier route index');
+  if(flow!=='listed')add(d,'strong',flow==='partial'?'Partial switch listing':'Additional branch target');
+  add(d,'h3','Matching layout records · '+a.length);
+  if(!a.length)add(d,'p','No linked layout has this key in the fields tested.');
+  for(const [l,n,role,model,alias] of a){
+   const box=add(d,'section','','arm');add(box,'code',l+(n?' · '+n:''));add(box,'p',role+(model?' · '+model:'')+(alias?' · '+alias:''));
+   if(role.startsWith('field '))add(box,'a','Inspect stage record').href='Stage-records.html#'+l+'.'+role.slice(6)+'.'+key;
+   if(role==='persistent')add(box,'a','Inspect character record').href='Persistent-characters.html#'+model;
+  }
+  related(d,b,'Calls reached from this literal');
+  add(d,'p',b.length?'The trace links the same literal address to each call. Actual input depends on the execution path.':'No traced call path from this literal. A comparison alone cannot establish route use.');
+ }else{
+  const [,,,role,rva,flow,source,at,slot]=r;
+  add(d,'h3',role==='vehicle_candidate'?'Vehicle task candidate':role==='loaded'?'Loaded check':role==='request'?'Request':'Remove');
+  add(d,'code','RVA '+rva+' · '+source+(slot?' '+slot:'')+' at '+at);
+  if(role==='vehicle_candidate')add(d,'small','Native 24e30812cedc0559 · signature under review');
+  if(flow==='limited')add(d,'strong','Partial branch listing');
+  if(a.length){
+   add(d,'h3','Local initialization');add(d,'p','A four-byte clear ends one path. A zero value remains possible.');
+   for(const [fn,load,slot,address,clear] of a)add(d,'code',fn+' · slot '+slot+' · '+address+' → '+clear+' · read '+load);
+  }
+  if(!b.length&&!c.length)add(d,'p','No literal recovered by the local and helper scans.');
+  for(const [list,title] of [[b,'Additional paths'],[c,'Earlier paths']]){
+   if(!list.length)continue;
+   const ids=[...new Set(list.map(x=>x[0]))];add(d,'h3',title+' · '+fmt(list.length)+' paths · '+fmt(ids.length)+' routes');
+   if(b===list&&same.length)add(d,'p',same.length+' also appear in named waypoint operations in this script.');
+   const t=table(d,['Route','Literal routine / site','Trace']);
+   for(const [id,fn,at,via] of list){
+    const tr=add(t,'tr','');route(add(tr,'td',''),id);add(tr,'td',fn+' / '+at);add(tr,'td',via.replaceAll('>',' → '));
+   }
+  }
+  if(field.length){
+   add(d,'h3','Separate field choices · '+field.length);add(d,'p','These candidates come from a separate field comparison.');
+   for(const id of field)route(d,id);
+  }
+  related(d,joins,'Comparison sites');
+ }
+}
+function render(){
+ $('records').replaceChildren();$('info').replaceChildren();$('records').scrollTop=0;buttons=[];
+ $('total').textContent=found.length?fmt(offset+1)+'–'+fmt(Math.min(offset+10,found.length))+' of '+fmt(found.length):'No results';
+ $('prev').disabled=!offset;$('next').disabled=offset+10>=found.length;
+ for(const x of found.slice(offset,offset+10)){
+  const b=add($('records'),'button',x.name);
+  add(b,'small',x.r[0]+' · '+x.r[2]+' · '+(x.flags.comparison?'Key '+x.r[4]:x.ids.length+' routes'));
+  b.onclick=()=>detail(x);buttons.push([x.ref,b]);
+ }
+ if(found.length)detail(found[offset]);
+}
+function search(){
+ const words=$('q').value.trim().toLowerCase().split(/\s+/).map(w=>w.replace(/^0x/,'')),f=$('filter').value;
+ found=all.filter(x=>(!f||x.flags[f])&&words.every(w=>x.text.includes(w)));offset=0;render();
+}
+function choose(q='',f=''){$('q').value=q;$('filter').value=f;search()}
+$('q').oninput=search;$('filter').onchange=search;$('clear').onclick=()=>choose();
+$('dealer').onclick=()=>loadRef('2e193303.0129ec');$('multi').onclick=()=>loadRef('2e193303.01fd40');
+$('fresh').onclick=()=>choose('','novel');$('unresolved').onclick=()=>choose('vehicle_candidate','missing');$('field').onclick=()=>loadRef('28497506.005daa');
+$('next').onclick=()=>{if(offset+10<found.length){offset+=10;render()}};$('prev').onclick=()=>{if(offset){offset-=10;render()}};
+function loadRef(ref){
+ $('filter').value='';$('q').value=ref;offset=0;
+ if(Object.hasOwn(data,ref))found=all.filter(x=>x.ref===ref);
+ else if(Object.hasOwn(byRoute,ref)){const refs=new Set(byRoute[ref]);found=all.filter(x=>refs.has(x.ref))}
+ else {choose();return}
+ render();
+}
+function load(){loadRef(location.hash.slice(1))}
+window.onhashchange=load;load();
+</script></body></html>

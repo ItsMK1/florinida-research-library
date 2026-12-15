@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 06:13:22 | Checked 2,430 route comparisons and found candidate paths for 56 more calls. Added branch references to 48 recordings outside the earlier index. Ten script names and 103  | 453,107 | +2,494 | 81 + no-match |
 | 2026-12-15 05:59:46 | Replayed 1,923 disputed interaction checks. Found 187 additional nonzero matches and one shared zero continuation. Matched 419 more calls to action or modifier IDs. Ten s | 450,613 | +2,348 | 81 + no-match |
 | 2026-12-15 05:46:42 | Indexed 15,487 stage records and 7,085 points. Traced 3,119 literal occurrences, including 30 in unnamed scripts. Added evidence for 43 unmatched lookup groups. Ten scrip | 448,265 | +5,254 | 81 + no-match |
 | 2026-12-15 05:32:09 | Indexed 3,689 persistent characters and 6,861 placement records. Linked 41,026 script calls to compatible profiles and kept 160 name candidates provisional. Ten script na | 443,011 | +3,689 | 81 + no-match |
@@ -261,10 +262,14 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | walking_styles | 280 |
 | waypoint_calls | 6,878 |
 | waypoint_choices | 11 |
+| waypoint_extensions | 1,477 |
+| waypoint_initializers | 139 |
 | waypoint_inputs | 672 |
 | waypoint_nodes | 270,437 |
 | waypoint_paths | 996 |
 | waypoint_routes | 3,855 |
+| waypoint_selector_layouts | 2,466 |
+| waypoint_selectors | 2,430 |
 | weapon_build_parts | 8,472 |
 | weapon_builds | 737 |
 | weapon_definitions | 13,372 |

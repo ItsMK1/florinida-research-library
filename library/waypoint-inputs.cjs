@@ -4,7 +4,7 @@ const local=f=>path.join(__dirname,f);
 const get=(db,s)=>db.prepare(s).all();
 const h=s=>Number.parseInt(s,16);
 function parse(fn){
- const a=[...fn.matchAll(/^ +([0-9a-f]+) +([0-9a-f]{3}) ([^\r\n]*)/gm)].map(m=>[m[1],m[3].slice(32).trim()]);
+ const a=[...fn.matchAll(/^ +([0-9a-f]+) +([0-9a-f]{3}) ([^\r\n]*)/gm)].map(m=>[m[1],m[3].slice(32).trim(),m[2],m[3].slice(0,32).trim()]);
  const ix=new Map(a.map(([s],i)=>[h(s),i])),pred=a.map(()=>[]);
  let partial=false;
  a.forEach(([,t],i)=>{
@@ -70,7 +70,8 @@ function variable(t,lane){
  const m=t.match(/^ld(loc|arg)\.(?:(?:vec|n|s) )?(\d+)(?: count=\d+)?$/);
  return m?[m[1],Number(m[2])+lane]:[];
 }
-function lookup(f,pos,slot){
+function lookup(f,pos,slot,initialized){
+ const clears=[];
  // Walk only explicit predecessors. Disallow an exposed address or any overlapping bulk write.
  const {a,pred}=f,seen=new Set(),work=[pos],stores=new Set();
  while(work.length){
@@ -80,7 +81,14 @@ function lookup(f,pos,slot){
   if(!pred[i].length)return [];
   for(const k of pred[i]){
    const t=a[k][1];
-   if(t==='ldloca.s '+slot)return [];
+   if(t==='ldloca.s '+slot){
+    // A confined four-byte initialization terminates this path. It cannot supply a route literal.
+    if(initialized&&i===k+1&&pred[i].length===1&&pred[i][0]===k&&a[i][1]==='initblk size=0x4'&&
+     a[k][2]==='016'&&a[k][3]===slot.toString(16).padStart(2,'0')&&a[i][2]==='179'&&a[i][3]==='0400'&&h(a[i][0])===h(a[k][0])+3){
+     clears.push([a[k][0],a[i][0]]);continue;
+    }
+    return [];
+   }
    if(t.startsWith('stloc.')){
     const m=t.match(/^stloc\.(?:(s|peek|n|v4|peek\.v4) )?(\d+)(?: count=(\d+))?$/);
     if(!m)return [];
@@ -90,9 +98,10 @@ function lookup(f,pos,slot){
    work.push(k);
   }
  }
+ if(stores.size&&initialized)for(const row of clears)initialized(...row);
  return [...stores].sort((a,b)=>a-b);
 }
-function scan(db){
+function scan(db,initializations=null){
  const ids=new Set(get(db,'SELECT route_id FROM waypoint_routes').map(x=>x.route_id)),calls=get(db,'SELECT * FROM waypoint_calls ORDER BY program,site');
  const rows=[],links=[];
  for(const [p,group] of Object.entries(Object.groupBy(calls,x=>x.program))){
@@ -125,7 +134,8 @@ function scan(db){
     }
     if(ids.has(literal)){found.push([literal,k,s,steps.join('>')||'inline']);return}
     if(v==='loc'){
-     for(const q of lookup(g,j,slot))for(const z of g.pred[q]){
+     const record=initializations?(at,init)=>initializations.push([p,r.site,k,s,String(slot),at,init]):null;
+     for(const q of lookup(g,j,slot,record))for(const z of g.pred[q]){
       let l=z;while(l>0&&g.a[l][1].startsWith('jmp')&&g.pred[l].length===1)l=g.pred[l][0];
       trace(g,k,l,0,[...steps,'store-'+g.a[q][0]],depth+1);
      }
@@ -247,4 +257,4 @@ if(require.main===module){
   verify(db);db.exec('COMMIT');
  }catch(e){db.exec('ROLLBACK');throw e}finally{db.close()}
 }
-module.exports={verify};
+module.exports={verify,scan,lookup};
