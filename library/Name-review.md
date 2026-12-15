@@ -4,6 +4,8 @@ Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](
 
 ## Scenario constants in b1501266 and eb70469c
 
+[Two calls in b1501266](Scenario-calls.html#b1501266.001222) share the same scenario key and coordinates. In [eb70469c](Scenario-calls.html#eb70469c.01d27f) all six switch cases and the default branch rejoin before the scenario call. These observations leave the names open.
+
 The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matching a standing cellphone scenario. In eb70469c, two other sites match a [standing scenario](Scenario-layouts.html#17dde815.7) and a kneeling scenario. The constants cannot establish a particular layout, action or script name.
 
 ## First-argument fields at bf3072e0cffae89e

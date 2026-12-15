@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 09:49:24 | Checked 2,307 scenario calls, traced 1,622 candidate IDs and replayed 25 switches. Two IDs lack definitions. Ten scripts and 102 native reviews remain open. | 494,135 | +2,307 | 81 + no-match |
 | 2026-12-15 09:35:14 | Compared 7,051 group references with 7,255 member entries. The two directions agree on 7,012 occurrences. Discrepancies remain in 97 layouts. | 491,828 | +3,218 | 81 + no-match |
 | 2026-12-15 09:27:43 | Decoded 10,837 points across 3,240 scenario layouts. Three scenario IDs lack a definition. Four literal matches occur in two unnamed scripts. | 488,610 | +3,240 | 81 + no-match |
 | 2026-12-15 09:13:17 | Compared 721 field reads with 301 writes. Found 267 possible matches, including 30 in unnamed script eb70469c. Ten scripts and 102 native reviews remain open. | 485,370 | +721 | 81 + no-match |
@@ -266,6 +267,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | routine_edges | 235,244 |
 | routine_totals | 746 |
 | scanner_topics | 26 |
+| scenario_call_matches | 2,307 |
+| scenario_call_sites | 2,307 |
+| scenario_call_switches | 175 |
 | scenario_clip_candidates | 2,884 |
 | scenario_conditionals | 2,611 |
 | scenario_definitions | 2,309 |

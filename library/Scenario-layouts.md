@@ -18,6 +18,8 @@ The adjacent field at byte 12 is checked separately against the character sets i
 
 ## Scripts and labels
 
+[Scenario calls](Scenario-calls.md) traces candidates at six handlers and includes four call sites in the unnamed scripts below.
+
 The 746 program listings have 40 scalar constants matching layout IDs and 2,086 matching scenario IDs. The matching layout IDs span 21 layouts. At 0011fc and 001266, unnamed script b1501266 contains a98783f1, a standing cellphone scenario. At 01d211 and 035cd7, eb70469c contains [240964f6](Scenario-layouts.html#17dde815.7) and 0e726ecf. These are scenario matches. They do not establish which layout, if any, the program uses. Labels come from the existing Kerosene comparison where available.
 
 ## Reproduction and limits
