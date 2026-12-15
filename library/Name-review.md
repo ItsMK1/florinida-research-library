@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Story recording in e15a8196
+
+The [recording dictionary](Story-motion.html#e428b918) includes the same table name used at [call 000342](Text-calls.html#e15a8196.000342). Its only clip shares a model name with [a placement](Asset-list.html#10328931058ed165) in the corresponding layout. [Both comparisons](Story-motion.md) support a connection to the encounter. The program name remains open.
+
 ## Text calls in unnamed scripts
 
 [Text calls](Text-calls.md) traces 43 inputs in seven unnamed scripts. One [proposed table request](Text-calls.html#e15a8196.000342) in e15a8196 identifies a table with just one row. The same program uses that row key before a proposed prompt call.

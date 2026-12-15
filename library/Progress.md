@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 11:17:06 | Indexed all 9,189 story dictionaries with 181,472 clips. Flagged 36,629 with missing windows. Ten scripts and 102 native reviews remain open. | 547,153 | +8,934 | 81 + no-match |
 | 2026-12-15 11:03:45 | Matched 5,328 candidate names to 5,641 files. Added names for 117 assets and eight language tables. Ten scripts and 102 native reviews remain open. | 538,219 | +5,328 | 81 + no-match |
 | 2026-12-15 10:50:25 | Matched 324 table names across 4,212 files and linked 407 script keys. 896 table names remain unknown. Ten scripts and 102 native reviews remain open. | 532,891 | 0 | 81 + no-match |
 | 2026-12-15 10:42:02 | Compared 30,511 tables across 13 locales. Found 3,078 differences involving 1,068 keys. Ten scripts and 102 native reviews remain open. | 532,891 | +2,347 | 81 + no-match |
@@ -337,6 +338,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | stage_literals | 4,580 |
 | stage_points | 7,085 |
 | stage_records | 15,487 |
+| story_motion_clips | 181,472 |
+| story_motion_files | 9,189 |
 | task_checks | 5,879 |
 | task_guards | 964 |
 | text_call_inputs | 6,580 |

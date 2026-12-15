@@ -47,10 +47,12 @@ for(let row of lrows){
 write('Programs.csv',['id,name,routines,direct_native_sites,distinct_natives,layout_ids,source',...scriptRows.map(r=>Object.values(r).join(','))].join('\r\n')+'\r\n');
 write('Layouts.csv',scenarios.join('\r\n')+'\r\n');
 // Reconcile supplemental file names by archive and ordinal before reporting coverage.
-const supplements=db.prepare("select archive,ordinal,file_hash from language_name_matches union all select archive,ordinal,file_hash from waypoint_names join waypoint_routes using(route_id,file_hash) union all select archive,ordinal,hash from file_name_evidence").all();
+const supplements=db.prepare("select archive,ordinal,file_hash from language_name_matches union all select archive,ordinal,file_hash from waypoint_names join waypoint_routes using(route_id,file_hash) union all select archive,ordinal,hash from file_name_evidence union all select 'pack/story000/story000.rpf',ordinal,file_hash from story_motion_files where original_name='' and file_hash not in (select hash from file_name_evidence)").all();
 const seen=new Set(db.prepare("select archive,ordinal from archive_name_matches").all().map(x=>x.archive+':'+x.ordinal));
 const candidates=new Map(supplements.map(x=>[x.archive+':'+x.ordinal,x.file_hash]));
-assert.equal(candidates.size,n('waypoint_names')+n('language_name_matches')+n('file_name_evidence'));
+const storyNames=scalar("select count(*) from story_motion_files where original_name='' and file_hash not in (select hash from file_name_evidence)");
+assert.equal(storyNames,7437);
+assert.equal(candidates.size,n('waypoint_names')+n('language_name_matches')+n('file_name_evidence')+storyNames);
 const stillUnknown=new Set();
 let unnamedEntries=0;
 for(const x of fileDB.prepare("select archive,ordinal,hash from files where name is null").iterate()){
@@ -63,11 +65,12 @@ assert.equal(seen.size+candidates.size,0);
 assert.equal(unnamedEntries,611104-n('archive_name_matches')-supplements.length);
 const progress=['# Florinida FR · Series X 1.0.2.1 research inventory','',preview||pending.length?'Interim audit. Scanning is incomplete. See Progress.md for the current batch.':'Offline inventory and consistency checks complete. Runtime behavior still needs testing.','',last.when+' · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)','',
 '| Coverage | Indexed | Unresolved or qualified |','| --- | ---: | --- |',
-'| Files in 22 archives | 1,255,039 | 643,935 original names and '+num(n('archive_name_matches'))+' [archive matches](Archive-names.md) plus '+num(n('language_name_matches'))+' [language file matches](Language-tables.md) from '+num(n('language_names'))+' candidate names, '+num(n('waypoint_names'))+' [route names](Waypoint-names.csv) and '+num(n('file_name_evidence'))+' [additional file matches](File-names.md). '+num(unnamedEntries)+' unnamed entries across '+num(stillUnknown.size)+' distinct hashes. |',
+'| Files in 22 archives | 1,255,039 | 643,935 original names and '+num(n('archive_name_matches'))+' [archive matches](Archive-names.md) plus '+num(n('language_name_matches'))+' [language file matches](Language-tables.md) from '+num(n('language_names'))+' candidate names, '+num(n('waypoint_names'))+' [route names](Waypoint-names.csv), '+num(n('file_name_evidence'))+' [additional file matches](File-names.md) and '+num(storyNames)+' [story dictionary names](Story-motion.md). '+num(unnamedEntries)+' unnamed entries across '+num(stillUnknown.size)+' distinct hashes. |',
 '| [Enumerations](Enumerations.html) | '+num(n('enum_members'))+' member rows | 1,884 IDs across 1,913 definitions. 11 IDs have conflicting member values. [Scope and exclusions](Enumerations.md). |',
 '| [Player actions](Interactions.md) | '+num(n('interaction_keys'))+' records | 17,812 of 18,366 calls have literal matches. 554 remain unlinked. 19 verb prompts match, three candidates are unverified and nine verbs are unnamed. |',
 '| [Goal context inputs](Contexts.html) | '+num(n('context_sites'))+' calls | 8,285 have a literal input. 1,824 remain unresolved. All 16 hash candidates are unverified. [Methods](Contexts.md). |',
 '| [Waypoint recordings](Waypoints.html) | '+num(n('waypoint_routes'))+' routes | 270,335 primary nodes, 102 secondary records and 6,213 linked calls. [Methods](Waypoints.md). |',
+'| [Story animation dictionaries](Story-motion.html) | '+num(n('story_motion_files'))+' dictionaries | '+num(n('story_motion_clips'))+' clips, including the 256 earlier scenario clips. '+num(n("story_motion_clips where checked='false'"))+' have missing windows. [Evidence](Story-motion.md). |',
 '| [Programs](Programs.csv) | 746 | '+(746-n('program_names'))+' unnamed. All decoded to end. |',
 '| Procedures | 572,590 | '+n('procedure_frames where inputs is null')+' without a readable frame declaration. |',
 '| [Native functions](Native-reference.csv) | 6,829 | '+num(n("natives where confidence='unnamed'"))+' unnamed in NativeDB. Original confidence retained. 29 lack a direct call. |',
