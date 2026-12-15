@@ -172,7 +172,7 @@ function validate(db,sites){
 function browser(js){
  const elements={},element=()=>({value:'',children:[],append(...x){this.children.push(...x)},replaceChildren(){this.children=[]},setAttribute(k,v){this[k]=v}});
  const document={createElement:element,getElementById:k=>elements[k]??=element()},location={hash:'#28497506.4467b80.3cc9ea0d'},window={};
- new Function('window','location','document',js+'\n'+read('Script-lookups.html').split('<script>')[1].split('</script>')[0])(window,location,document);
+ new Function('window','location','document',js+'\n'+read('Lookup-comparisons.js')+'\n'+read('Script-lookups.html').split('<script>')[1].split('</script>')[0])(window,location,document);
  const details=()=>JSON.stringify(elements.detail.children);
  assert(details().includes('Pegassi Tempesta')&&details().includes('12 linked layouts'));
  elements.example.onclick();assert.equal(elements.count.textContent,'4 groups · 483 call sites');
@@ -182,6 +182,9 @@ function browser(js){
  elements.role.value='4467b80';elements.role.onchange();assert.equal(elements.count.textContent,'31 groups · 1,518 call sites');
  elements.unknown.onclick();assert.equal(elements.count.textContent,'88 groups · 1,107 call sites');
  elements.base.onclick();assert.equal(elements.count.textContent,'2 groups · 200 call sites');
+ elements.comparisons.onclick();assert.equal(elements.count.textContent,'43 groups · 66 call sites');
+ location.hash='#4688e4a2.44676d0.313462c7';window.onhashchange();assert(details().includes('Stage-records.html#0ee85592.544.313462c7'));
+ location.hash='#0b496285.4467430.072b3ff4';window.onhashchange();assert(details().includes('Persistent-characters.html#072b3ff4')&&details().includes('cdedbb76'));
  elements.characters.onclick();assert.equal(elements.count.textContent,'3 groups · 28 call sites');assert(details().includes('Persistent-characters.html#'));
  location.hash='#eb70469c.44674f0.4bdc9720';window.onhashchange();assert(details().includes('player_jason')&&details().includes('Persistent-characters.html#072b3ff4'));
  elements.differences.onclick();assert.equal(elements.count.textContent,'51 groups · 67 call sites');

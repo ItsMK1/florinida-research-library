@@ -143,6 +143,7 @@ function build(){
  console.log(db.prepare("select source,count(*) n,count(stored_joaat) dual,count(distinct hash) ids from archive_name_matches group by source order by n desc").all().map(Object.values));
  db.close();res.close();
 }
+exports.name64=name64;
 exports.verify=function(db,res){
  const expected=discover(db,res);
  assert.equal(expected.length,72761);

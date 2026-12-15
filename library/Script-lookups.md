@@ -25,8 +25,10 @@ The nine VI_GET_SCRIPT functions ending in BY_NAME have **226,552 calls** in 703
 | Several persistent character IDs | 3 | 28 |
 | Role differs from the usual combination | 51 | 67 |
 | Key found only outside caller layouts | 533 | 534 |
-| No match in the scanned layout fields | 215 | 465 |
+| No match in the original lookup fields | 215 | 465 |
 | **Total with a literal** | **27,131** | **213,795** |
+
+Choose **Additional comparisons** for 43 groups from the last row with separate supporting evidence. In 19 groups (30 calls), the entity key appears in one of the [additional stage fields](Stage-records.md). Another 24 groups (36 calls) use a character profile ID as the literal. Neither comparison proves the expected role. This leaves 172 groups (399 calls) without either lead. The original lookup tables retain the baseline classification. See [comparison rows](Lookup-comparisons.csv) for the additional evidence.
 
 The first six rows represent 26,332 candidate groups and 212,729 sites. The [earlier layout index](Story-layouts.md) required a globally unique layout and role. Of the candidate groups here, 3,715 covering 100,696 calls lack that earlier program and key combination. The earlier index and its ambiguity records remain unchanged.
 

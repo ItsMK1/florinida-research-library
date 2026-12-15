@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stage records · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}</style></head><body><main>
+<nav><a href="Library.html">← Library</a><a href="Script-lookups.html">Script lookups</a><a href="Stage-records.md">Evidence guide</a><a href="Stage-records.csv">Records CSV</a><a href="Stage-points.csv">Points CSV</a><a href="Stage-literals.csv">Literals CSV</a><span class="over">Series X · 1.0.2.1</span></nav>
+<h1>Stage records</h1>
+<p>Browse 15,487 records in 775 story layouts. Each result groups one layout, field and entity key. A script can reference several layouts that use the same key.</p>
+<div class="tools"><input id="q" type="search" aria-label="Search records" placeholder="Layout, script, entity, prop, stage, native or site" autocomplete="off">
+<select id="slot" aria-label="Field offset"><option value="">All fields</option></select>
+<select id="filter" aria-label="Evidence"><option value="">All evidence</option><option value="named">Named props</option><option value="missing">Asset without a name</option><option value="literal">Literal matches</option><option value="direct">One-input native follows</option><option value="anonymous">Unnamed script layouts</option><option value="unknown">Unnamed script literals</option><option value="points">Point lists</option></select><button id="clear">Clear</button></div>
+<div class="tabs"><button id="groceries">Grocery delivery</button><button id="calls">Placed entity calls</button><button id="unnamed">Unnamed script matches</button><button id="route">77 points</button><a href="Stage-assets.csv">Asset names CSV</a><a href="Lookup-comparisons.csv">Lookup comparisons CSV</a></div>
+<div class="paging"><span id="total" role="status"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><section id="records" aria-label="Results"></section><section id="info" aria-label="Record details"></section></div></main>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.4% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.3% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Stage-data.js"></script>
+<script>
+const $=id=>document.getElementById(id),{data,slots,functions}=stageData,fmt=n=>n.toLocaleString('en-US');
+function add(p,tag,text,cls=''){const e=document.createElement(tag);e.textContent=text;e.className=cls;p.append(e);return e}
+function table(p,names){
+ const box=add(p,'div','','wrap'),t=add(box,'table',''),head=add(add(t,'thead',''),'tr','');
+ for(const name of names)add(head,'th',name);return add(t,'tbody','');
+}
+for(const [slot,[tag]] of Object.entries(slots))add($('slot'),'option',slot+' · '+tag).value=slot;
+const vector=a=>a.map(v=>Number(v).toFixed(3)).join(' / ');
+const all=Object.entries(data).map(([ref,[layout,asset,name,programs,raw,sites]])=>{
+ const [id,slot,key]=ref.split('.'),count=raw.reduce((n,r)=>n+r[13].length,0);
+ const anon=programs.filter(p=>p[1]==='Unnamed script').map(p=>p[0]);
+ const text=[ref,layout,asset,name,...slots[slot],...programs.flat(),...raw.flatMap(r=>[r[1],r[9],r[10]]),...sites.flat(),...sites.map(x=>functions[x[8]]?.[0])].join(' ').toLowerCase();
+ const filters={named:name,missing:asset&&!name,literal:sites.length,direct:sites.some(r=>r[9]==='1'&&r[3]==='02e'),anonymous:anon.length,unknown:sites.some(r=>anon.includes(r[0])),points:count};
+ return {ref,id,slot,key,layout,asset,name,programs,raw,sites,count,text,filters};
+}).sort((a,b)=>b.sites.length-a.sites.length||b.raw.length-a.raw.length||a.ref.localeCompare(b.ref));
+let matches=[],offset=0,buttons=[];
+function show(x){
+ for(const [ref,b] of buttons)b.setAttribute('aria-pressed',String(x.ref===ref));
+ const d=$('info');d.replaceChildren();d.scrollTop=0;
+ add(d,'strong','FIELD '+x.slot+' · '+slots[x.slot][0]);add(d,'h2',x.name||x.layout||x.key);
+ add(d,'code','Layout '+x.id+(x.layout?' · '+x.layout:'')+' / entity '+x.key);
+ if(x.asset)add(d,'code','Asset '+x.asset+(x.name?'':' · no candidate name'));
+ add(d,'a','Link to this group').href='#'+x.ref;
+ if(x.programs.length)add(d,'p','Linked programs · '+x.programs.map(([p,n])=>n+' ('+p+')').join(', '));
+ if(x.sites.length){
+  add(d,'h3',fmt(x.sites.length)+' matching script literal'+(x.sites.length===1?'':'s'));
+  const t=table(d,['Program / routine','Literal → next','Next instruction','Evidence']);
+  for(const [p,fn,site,op,lane,next,code,mn,rva,args,ret,flow] of x.sites){
+   const tr=add(t,'tr',''),from=add(tr,'td',p);add(from,'code',fn);
+   const at=add(tr,'td',site+(op==='032'?' ['+lane+']':''));add(at,'code','→ '+next);
+   const target=add(tr,'td',mn+(rva?' '+rva:''));if(rva)add(target,'code',functions[rva][0]);
+   const valid=args==='1'&&op==='02e';
+   const cell=add(tr,'td',valid?'One input':'Adjacent only',valid?'accent':'');
+   if(flow==='partial')add(cell,'code','Partial switch');if(flow==='join')add(cell,'code','Branch join');
+   if(['44676d0','4466560'].includes(rva))add(cell,'a','Lookup').href='Script-lookups.html#'+[p,rva,x.key].join('.');
+  }
+  add(d,'p','A matching literal can have multiple layouts. A partial switch listing can hide alternative inputs. The links show static evidence only.');
+ }
+ add(d,'h3',fmt(x.raw.length)+' stage record'+(x.raw.length===1?'':'s')+(x.count?' · '+fmt(x.count)+' points':''));
+ const t=table(d,['Stage','Stage / item','Position','Additional fields']);
+ for(const [i,s,j,a,b,c,rx,ry,rz,k,k2,v,flags,points] of x.raw){
+  const tr=add(t,'tr','');add(tr,'td',s);add(tr,'td',i+' / '+j);add(tr,'td',a?vector([a,b,c]):'—');
+  const more=add(tr,'td','');if(rx)add(more,'code','R '+vector([rx,ry,rz]));
+  for(const h of [k,k2])if(h)add(more,'code',h);if(v)add(more,'code','BB6AF9A2 '+v);if(flags)add(more,'code','Flags '+flags);
+  if(points.length)add(more,'code',points.length+' points');
+ }
+ if(x.count){
+  add(d,'h3','Point lists');const pt=table(d,['Stage / item','Index','Position','Rotation']);
+  for(const row of x.raw)for(const [i,p] of row[13].entries()){
+   const tr=add(pt,'tr','');add(tr,'td',row[0]+' / '+row[2]);add(tr,'td',String(i));add(tr,'td',vector(p.slice(0,3)));add(tr,'td',vector(p.slice(3,6)));
+  }
+ }
+}
+function render(){
+ $('records').replaceChildren();$('info').replaceChildren();$('records').scrollTop=0;buttons=[];
+ $('total').textContent=matches.length?fmt(offset+1)+'–'+fmt(Math.min(offset+10,matches.length))+' of '+fmt(matches.length):'No results';
+ $('prev').disabled=!offset;$('next').disabled=offset+10>=matches.length;
+ for(const x of matches.slice(offset,offset+10)){
+  const b=add($('records'),'button',x.name||x.layout||x.id);
+  add(b,'small',x.slot+' · '+x.key+' · '+x.raw.length+' records · '+x.sites.length+' matches');
+  buttons.push([x.ref,b]);b.onclick=()=>show(x);
+ }
+ if(matches.length)show(matches[offset]);
+}
+function search(){
+ const words=$('q').value.toLowerCase().trim().split(/\s+/).map(w=>w.replace(/^0x/,'')),slot=$('slot').value,f=$('filter').value;
+ matches=all.filter(x=>(!slot||slot===x.slot)&&(!f||x.filters[f])&&words.every(w=>x.text.includes(w)));offset=0;render();
+}
+function choose(s='',f=''){$('q').value=s;$('slot').value='';$('filter').value=f;search()}
+$('q').oninput=search;$('slot').onchange=search;$('filter').onchange=search;
+$('clear').onclick=()=>choose();$('groceries').onclick=()=>choose('4928d7aa.544.96d0ef1f');$('calls').onclick=()=>choose('4467610','direct');$('unnamed').onclick=()=>choose('','unknown');$('route').onclick=()=>choose('5cbda7ae.592.05f5275a');
+$('next').onclick=()=>{if(offset+10<matches.length){offset+=10;render()}};$('prev').onclick=()=>{if(offset){offset-=10;render()}};
+function hashSearch(){const ref=location.hash.slice(1);choose(Object.hasOwn(data,ref)?ref:'')}
+window.onhashchange=hashSearch;hashSearch();
+</script></body></html>
