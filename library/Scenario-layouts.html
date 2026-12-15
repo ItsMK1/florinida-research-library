@@ -28,7 +28,7 @@ const hay=new Map(all.map(r=>[r[0],[r,siteRows('layout',r[0]),...new Set(r[3].ma
 let start=0,rows=[],active;
 function show([id,name,secondary,pts,tags]){
  info.scrollTop=0;
- add(info,'h2',name);add(info,'code',pts.length+' points · Secondary key '+secondary);
+ add(info,'h2',name);add(info,'a','Compare group and vehicle keys').href='Scenario-groups.html#'+id;add(info,'code',pts.length+(pts.length===1?' point':' points')+' · Secondary key '+secondary);
  const plot=add(info,'div');plot.className='plot';plot.setAttribute('aria-label','Local X and Y coordinates');
  const xs=pts.map(p=>p[5]),ys=pts.map(p=>p[6]),cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2;
  const span=Math.max(Math.max(...xs)-Math.min(...xs),2*(Math.max(...ys)-Math.min(...ys)),0.001);
@@ -76,7 +76,7 @@ function paint(){
  $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+rows.length:'No matching layouts';
  $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
  for(const row of rows.slice(start,start+10)){
-  const btn=add($('records'),'button',row[1]);add(btn,'small',row[3].length+' points · '+[...new Set(row[3].map(x=>x[1]||'unknown'))].slice(0,4).join(', '));
+  const btn=add($('records'),'button',row[1]);add(btn,'small',row[3].length+(row[3].length===1?' point · ':' points · ')+[...new Set(row[3].map(x=>x[1]||'unknown'))].slice(0,4).join(', '));
   btn.setAttribute('aria-pressed',String(active===row[0]));btn.onclick=()=>{active=row[0];paint();};
   if(row[0]===active)show(row);
  }
