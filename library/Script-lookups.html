@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Script lookups · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e8f0f6;background:#0e1b24;font:15px/1.5 system-ui,sans-serif}main{max-width:1340px;padding:30px 4vw;margin:auto}
+a,button,.tone{color:#8ae4c6}a{text-underline-offset:3px}nav,.bar,.actions,.stats{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+nav{font-size:.92rem}nav span{margin-left:auto}h1{font-size:clamp(1.9rem,4vw,2.65rem);line-height:1.2;margin:28px 0 6px;letter-spacing:-.03em}
+p,small,nav span,.muted{color:#afc5d4}p{margin:7px 0 14px}code,.mono{font:14px/1.5 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+label{display:grid;gap:5px;font-weight:600;font-size:.88rem}input,button,select{font:inherit;font-size:15px;color:inherit;background:#192e3b;border:1px solid #476373;border-radius:7px;padding:9px 12px;min-width:0}button{cursor:pointer;color:#8ae4c6}button:hover:not(:disabled){border-color:#8ae4c6}button:disabled{opacity:.36;cursor:default}input:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffe499;outline-offset:3px}
+.bar{align-items:end;margin:23px 0 15px}.bar label:first-child{flex:1 1 300px}.actions{gap:9px}.actions button{font-size:14px;border-radius:18px;background:transparent;padding:5px 12px}
+.stats{justify-content:space-between;margin:22px 0 10px}.stats button{font-size:13px;padding:6px 12px}.stats div{display:flex;gap:12px;align-items:center}
+.grid{display:grid;grid-template-columns:minmax(245px,.87fr) minmax(400px,1.65fr);gap:18px;align-items:start}
+#list,#detail{background:#142733;border:1px solid #294654;border-radius:12px;overflow:hidden;min-width:0}
+#list button{width:100%;display:block;border:0;border-bottom:1px solid #294654;border-radius:0;text-align:left;padding:13px 16px;background:transparent;color:inherit;overflow-wrap:anywhere}
+#list button[aria-pressed=true]{background:#20463f;box-shadow:inset 4px 0 #8ae4c6}#list button:focus-visible{outline-offset:-3px}#list button:hover{background:#234052}#list span,#list small{display:block}#list strong{float:right;padding-left:8px;font-size:14px;color:#8ae4c6}#list small{margin-top:4px}
+#detail{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 26px);overflow:auto}h2{font-size:1.4rem;margin:6px 0;overflow-wrap:anywhere}h3{font-size:1rem;margin:22px 0 10px}
+.tag{color:#ffda97;letter-spacing:.04em;font-weight:600;font-size:13px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}td,th{vertical-align:top;border-bottom:1px solid #31505e;padding:9px 12px 9px 0}td{overflow-wrap:anywhere;min-width:86px}th{color:#afc5d4;font-weight:600}td small,td code{display:block}td code{font-size:13px;color:#9fd5fc}summary{cursor:pointer;color:#8ae4c6;margin:15px 0}#detail:empty,#list:empty{display:none}
+@media(max-width:800px){.grid{display:flex;flex-direction:column}.grid>*{width:100%}#list{max-height:280px;overflow:auto}#detail{max-height:none;position:static}.bar label{width:100%}nav span{margin-left:0}#detail{padding:14px}}
+</style></head><body><main>
+<nav><a href="Library.html">← Library</a><a href="Script-lookups.md">How to read the evidence</a><a href="Lookup-keys.csv">Keys CSV</a><a href="Lookup-matches.csv">Layouts CSV</a><a href="Lookup-sites.csv">Sites CSV</a><span>Series X · 1.0.2.1</span></nav>
+<h1>Script lookups</h1>
+<p>Find which layouts use a script key and how the model varies by location. Each result groups one program, lookup function and key.</p>
+<div class="bar">
+<label>Search<input type="search" id="q" placeholder="Program, key, model, layout or call site" autocomplete="off"></label>
+<label>Function<select id="role"><option value="">All functions</option></select></label>
+<label>Evidence<select id="status"><option value="">All evidence</option></select></label>
+<button id="clear">Clear</button></div>
+<div class="actions"><button id="example">12 locations</button><button id="variants">Model variants</button><button id="base">Same base vehicle</button><button id="unknown">Unnamed scripts</button><button id="differences">Role differences</button></div>
+<div class="stats"><span id="count" role="status"></span><div><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div></div>
+<div class="grid"><section id="list" aria-label="Lookup groups"></section><section id="detail" aria-label="Selected lookup" aria-live="polite"></section></div>
+<p>These are static candidates. A linked layout can contain several stages. One input can lead to different objects at runtime.</p>
+</main>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.6% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.5% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Lookup-data.js"></script>
+<script>
+const $=id=>document.getElementById(id),{labels,roles,short,lookup}=lookupData,fmt=n=>n.toLocaleString('en-US');
+function add(p,t,s,cls=''){const e=document.createElement(t);e.textContent=s;e.className=cls;p.append(e);return e}
+const options=(id,dict)=>{for(const [value,t] of Object.entries(dict))add($(id),'option',t.replaceAll('_',' ')).value=value};
+options('role',roles);options('status',Object.fromEntries(Object.entries(short).filter(([s])=>!['mixed_roles','asset_variants'].includes(s))));
+const groups=Object.entries(lookup).map(([ref,[n,joins,status,world,hits,sites,prior]])=>{
+ const [p,r,key]=ref.split('.'),role=roles[r],name=labels[p],layouts=new Set(hits.map(x=>x[0])).size;
+ const same=role==='VEHICLE'&&status==='model_variants'&&hits.every(y=>y[7])&&new Set(hits.map(y=>y[7])).size===1;
+ const text=[ref,name,role,short[status],same?'same base vehicle':'',...hits.map(x=>x.join(' ')),...sites.map(x=>x[0]+' '+x[1])].join(' ').toLowerCase();
+ return {ref,p,r,key,role,name,n,joins,status,world,hits,sites,prior,layouts,same,text};
+}).sort((a,b)=>b.n-a.n||a.ref.localeCompare(b.ref));
+let offset=0,results=[],active='',buttons=[];
+function table(parent,headers){
+ const box=add(parent,'div','','scroll'),table=add(box,'table',''),tr=add(add(table,'thead',''),'tr','');
+ for(const h of headers)add(tr,'th',h);return add(table,'tbody','');
+}
+function pick(x){
+ active=x.ref;for(const [ref,btn] of buttons)btn.setAttribute('aria-pressed',String(ref===active));
+ const d=$('detail');d.replaceChildren();d.scrollTop=0;
+ add(d,'div',short[x.status].toUpperCase()+'   ·   '+fmt(x.n)+' SITES','tag');
+ add(d,'h2',x.name+'  /  '+x.key);add(d,'div',x.p+'  ·  VI_GET_SCRIPT_'+x.role+'_BY_NAME  ·  '+x.r,'mono tone');
+ const open=add(d,'a','Link to this lookup');open.href='#'+x.ref;
+ if(x.status==='outside')add(d,'p','This key occurs only outside the layouts referenced by this program. The rows below are comparison records.');
+ else if(x.status==='unmatched')add(d,'p','No match in the indexed fields of the 2,309 layouts. Other fields may still contain the key.');
+ else if(x.status==='role_difference')add(d,'p','The matched record type differs from the usual type for this function. The key alone cannot confirm the target.');
+ else add(d,'p',x.layouts+' linked layout'+(x.layouts===1?'':'s')+' · '+x.world+' in the full archive. '+(x.same?'All matched presets resolve to the same base vehicle.':x.status==='model_variants'?'The stored model key changes across layouts.':''));
+ if(x.joins)add(d,'p',x.joins+' site(s) have an incoming branch that may supply a different input.');
+ if(x.hits.length){
+  add(d,'h3',x.status==='outside'?'Other layouts':'Layout records');
+  const body=table(d,['Layout','Role and model','Identity','Records']);
+  for(const [id,proof,kind,n,stages,model,asset,vehicle,label,name,suffix] of x.hits){
+   const tr=add(body,'tr',''),l=add(tr,'td',name||(suffix?'Possible '+suffix:''));add(l,'code',id);add(l,'small',proof.replaceAll('_',' '));
+   const r=add(tr,'td',kind);if(model)add(r,'code',(vehicle?'preset ':'')+model);
+   const desc=add(tr,'td',label||'—');if(vehicle)add(desc,'code','vehicle '+vehicle);if(asset)add(desc,'code','asset '+asset);
+   const last=add(tr,'td',n);if(stages){const exp=add(last,'details','');add(exp,'summary',stages.split(' ').length+' stages');add(exp,'code',stages)}
+  }
+ }
+ const exp=add(d,'details','');add(exp,'summary','Call sites ('+fmt(x.n)+')');const body=table(exp,['Routine','Site','Branch listing']);
+ for(const [fn,s,flow] of x.sites){const tr=add(body,'tr','');for(const value of [fn,s,flow])add(tr,'td',value,'mono')}
+}
+function render(){
+ const total=results.length;$('count').textContent=total?fmt(total)+(total===1?' group · ':' groups · ')+fmt(results.reduce((s,x)=>s+x.n,0))+(total===1&&results[0].n===1?' call site':' call sites'):'No matches. Try a shorter key or clear the filters.';
+ $('page').textContent=total?(offset/12+1)+' / '+Math.ceil(total/12):'0 / 0';$('prev').disabled=offset===0;$('next').disabled=offset+12>=total;
+ $('list').replaceChildren();$('list').scrollTop=0;buttons=[];$('detail').replaceChildren();
+ for(const x of results.slice(offset,offset+12)){
+  const b=add($('list'),'button','');add(b,'strong',fmt(x.n));add(b,'span',x.name);add(b,'span',x.key+' · '+x.role,'mono tone');
+  add(b,'small',short[x.status]+' · '+x.p);b.onclick=()=>pick(x);buttons.push([x.ref,b]);
+ }
+ if(total)pick(results[offset]);
+}
+function search(){
+ const words=$('q').value.trim().toLowerCase().split(/\s+/).map(x=>x.replace(/^0x/,''));
+ results=groups.filter(x=>(!$('role').value||$('role').value===x.r)&&(!$('status').value||$('status').value===x.status)&&words.every(w=>x.text.includes(w)));
+ offset=0;render();
+}
+function choose(q='',status=''){ $('q').value=q;$('status').value=status;$('role').value='';search() }
+$('q').oninput=search;$('role').onchange=search;$('status').onchange=search;
+$('prev').onclick=()=>{if(offset){offset-=12;render()}};$('next').onclick=()=>{if(offset+12<results.length){offset+=12;render()}};
+$('clear').onclick=()=>choose();$('example').onclick=()=>choose('28497506','shared_model');$('unknown').onclick=()=>choose('Unnamed script');$('base').onclick=()=>choose('same base vehicle');$('variants').onclick=()=>choose('','model_variants');$('differences').onclick=()=>choose('','role_difference');
+function loadHash(){const ref=location.hash.slice(1);choose(Object.hasOwn(lookup,ref)?ref:'')}
+window.onhashchange=loadHash;loadHash();
+</script></body></html>

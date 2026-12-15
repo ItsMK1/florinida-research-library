@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 05:14:27 | Indexed 226,552 lookup calls and 27,131 program, function and key groups. Compared 2,710 groups across multiple layouts and kept differences visible. Ten scripts and 103  | 439,322 | +27,131 | 81 + no-match |
 | 2026-12-15 04:59:24 | Four provisional labels supported by 401 local calls and 560 comparisons. Checked 23 event removal pairs and the entity used across twelve layouts in 28497506. Ten script | 412,191 | +401 | 81 + no-match |
 | 2026-12-15 04:40:25 | Traced 996 recording paths and checked 672 waypoint inputs. Found candidates for 196 previously unmatched calls, including 74 vehicle tasks, and alternatives at seven ear | 411,790 | +672 | 81 + no-match |
 | 2026-12-15 04:26:52 | Matched 182 additional story layout names on all three identifiers. Indexed 2,464 archive key literals and 2,597 script and layout pairs. Ten scripts and 107 native label | 411,118 | +2,779 | 81 + no-match |
@@ -169,6 +170,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | loco_clip_refs | 2,142 |
 | loco_collections | 3,541 |
 | loco_records | 16,953 |
+| lookup_keys | 27,131 |
+| lookup_matches | 43,419 |
+| lookup_sites | 226,552 |
 | menu_entries | 35,173 |
 | menu_identity_matches | 822 |
 | menu_sources | 192 |

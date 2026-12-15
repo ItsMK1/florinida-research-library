@@ -1,6 +1,6 @@
 # Story layouts · Series X 1.0.2.1
 
-[Main search](Library.html) · [Layout inventory](Layouts.csv) · [Source records](Story-files.csv) · [Named placements](Named-placements.csv)
+[Main search](Library.html) · [Layout inventory](Layouts.csv) · [Source records](Story-files.csv) · [Named placements](Named-placements.csv) · [Script lookup browser](Script-lookups.html)
 
 Choose **Recovered layouts** to see the 34 new entries. Search for `clubheli` to find layout `21734ac6`, with 126 character, 129 vehicle and 48 object placements. The main catalog shows candidate script and preset links. Layouts record possible placements. They do not establish which entities appear in a particular playthrough.
 

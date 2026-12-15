@@ -177,7 +177,7 @@ require('./script-types.cjs').verify(db);
 require('./native-types.cjs').verify(db);
 require('./verify-kerosene.cjs')(db,els);
 const archiveDB=new DatabaseSync('Resources.sqlite',{readOnly:true});
-require('./archive-names.cjs').verify(db,archiveDB);require('./waypoints.cjs').verify(db,archiveDB,true);require('./enumerations.cjs').verify(db,archiveDB,true);require('./story-layouts.cjs').verify(db,archiveDB,true);require('./layout-pairs.cjs').verify(db,archiveDB,true);require('./waypoint-inputs.cjs').verify(db,true);require('./native-call-patterns.cjs').verify(db,true);archiveDB.close();
+require('./archive-names.cjs').verify(db,archiveDB);require('./waypoints.cjs').verify(db,archiveDB,true);require('./enumerations.cjs').verify(db,archiveDB,true);require('./story-layouts.cjs').verify(db,archiveDB,true);require('./layout-pairs.cjs').verify(db,archiveDB,true);require('./waypoint-inputs.cjs').verify(db,true);require('./native-call-patterns.cjs').verify(db,true);require('./script-lookups.cjs').verify(db,true);archiveDB.close();
 els.kind.value='layout';els.query.value='recovered layout clubheli';els.search.oninput();assert(JSON.stringify(els.results.children).includes('21734ac6'));
 els.kind.value='enumeration';els.query.value='54095694';els.search.oninput();assert(JSON.stringify(els.results.children).includes('ce566a0f.1b533565'));
 require('./contexts.cjs').verify(db,true);
@@ -187,6 +187,7 @@ els.kind.value='callback';els.query.value='e15a8196';els.search.oninput();assert
 els.kind.value='interaction';els.query.value='prompt match talk';els.search.oninput();assert(JSON.stringify(els.results.children).includes('e546133a'));
 els.kind.value='contextkey';els.query.value='PhoneUnavailable';els.search.oninput();assert(JSON.stringify(els.results.children).includes('d96f2b85'));
 els.kind.value='waypoint';els.query.value='3696363d';els.search.oninput();assert(JSON.stringify(els.results.children).includes('51d8e65c'));
+els.kind.value='lookup';els.query.value='28497506 3cc9ea0d';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Pegassi Tempesta'));assert(JSON.stringify(els.results.children).includes('Script-lookups.html#28497506.4467b80.3cc9ea0d'));
 els.kind.value='callpattern';els.query.value='32782ce0';els.search.oninput();assert(JSON.stringify(els.results.children).includes('7c95dc8f'));
 els.kind.value='waypointinput';els.query.value='02c89d';els.search.oninput();assert(JSON.stringify(els.results.children).includes('06688319'));
 els.query.value='005daa';els.search.oninput();assert(JSON.stringify(els.results.children).includes('separate field choices'));
