@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## English text keys in unnamed scripts
+
+[Text keys](Text-keys.md) compares 652 occurrences in the ten unnamed scripts with local table indexes. The [Ocean Beach key](Text-keys.html#2b180578) occurs in four scripts. A [different key in murderisland](Text-keys.html#f9cbfff2) precedes a disputed call. Both questions remain open.
+
 ## Scenario constants in b1501266 and eb70469c
 
 [Two calls in b1501266](Scenario-calls.html#b1501266.001222) share the same scenario key and coordinates. In [eb70469c](Scenario-calls.html#eb70469c.01d27f) all six switch cases and the default branch rejoin before the scenario call. These observations leave the names open.
