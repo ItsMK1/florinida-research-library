@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 14:21:59 | Compared 180,346 lines with 228,313 speech streams. 159,353 have a unique candidate and 20,993 remain unresolved. Six script names and 102 native reviews remain open. | 563,717 | +684 | 81 + no-match |
 | 2026-12-15 14:03:30 | Recovered 44,059 archive entries across 44,054 distinct hashes. All 60,213 scripted speech files have matching names. Six script names and 102 native reviews remain open. | 563,033 | +615 | 81 + no-match |
 | 2026-12-15 12:57:57 | Checked 180,346 conversation line references in 13 locales. Preserved 36 locale differences, 347 missing rows and two missing tables. Six script names and 102 native reviews remain open. | 562,418 | +738 | 81 + no-match |
 | 2026-12-15 12:47:49 | Reconciled 68,695 conversation keys across 741 lists and four indexes. Linked 684 direct keys and 106 text calls. Six script names and 102 native reviews remain open. | 561,680 | +684 | 81 + no-match |
@@ -350,6 +351,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | sound_constants | 561 |
 | sound_edges | 251,929 |
 | sound_objects | 241,999 |
+| speech_intervals | 180,346 |
+| speech_streams | 228,313 |
 | speed_calls | 846 |
 | speed_sources | 658 |
 | stage_assets | 969 |

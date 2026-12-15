@@ -2,6 +2,8 @@
 
 ## Animation coverage
 
+[Speech streams](Speech-streams.html) compares 180,346 line references with 228,313 streams. [Evidence and unresolved matches](Speech-streams.md).
+
 [Audio file names](Audio-names.html) covers 60,739 archive entries, including 44,059 newly matched files. [Verification and limits](Audio-names.md).
 
 [Browse 180,346 conversation line references](Conversation-lines.html) with checks across 13 locales. [Method and limits](Conversation-lines.md).

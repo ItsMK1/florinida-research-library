@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**563,033 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**563,717 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Six script names still open
 
@@ -41,6 +41,10 @@ Open [Script lookups](library/Script-lookups.html) in the offline pack to search
 The [233 recovered recording names](library/Waypoint-names.csv) match both stored hashes, bringing the named total to 447. See [a traffic route with a vehicle task candidate](library/Waypoints.html#5c318812).
 
 Open the [route browser](library/Waypoints.html) to explore **3,855 recordings** and 270,335 primary nodes. Search for **3696363d** to see the recording linked to an unnamed program. The [evidence report](library/Waypoints.md) distinguishes 6,213 matched calls from indirect choices and unresolved sites.
+
+## Speech streams
+
+[Search 228,313 streams](library/Speech-streams.html) and compare their lengths with 180,346 line references. Of 159,353 references with a unique candidate, 102,997 have intervals within 1 ms of the stream length, 3,709 differ by at least 1 ms and 52,647 have no recorded interval. [Inspect a timing difference](library/Speech-streams.html#line-3c739a14.0.0) or [compare 53 candidates](library/Speech-streams.html#line-086fba73.0.2). The [method](library/Speech-streams.md) explains the 20,993 unresolved references and limits of the comparison.
 
 ## Audio file names
 
@@ -233,7 +237,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**6.7% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 563,033 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**6.7% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 563,717 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (7.4%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

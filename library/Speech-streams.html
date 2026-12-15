@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speech streams · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}td code{overflow-wrap:anywhere}#info td{min-width:62px}#info .wide{min-width:148px}#info td:last-child{min-width:105px}#info details{margin:16px 0}.wrap{margin-top:8px}#info h3{margin:14px 0 5px}#info p{margin:8px 0 16px}#info small{display:block;margin-bottom:8px}#info .ok{color:#8ee5c9}#info .warn{color:#ffc491}#info table{font-size:13px}</style></head><body><main>
+<nav><a href="Library.html">Library</a><a href="Audio-names.html">Audio file names</a><a href="Conversation-lines.html">Line references</a><a href="Speech-streams.md">Method</a><a href="Speech-streams.csv">Streams CSV</a><a href="Speech-intervals.csv">Intervals CSV</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
+<h1>Speech streams</h1>
+<p>180,346 line references · 159,353 with one candidate · 20,993 unresolved. Compare recorded intervals with sample counts from 228,313 streams. Playback remains unverified.</p>
+<div class="tools"><input id="q" type="search" aria-label="Search speech" placeholder="Line code, label, conversation key or stream ID">
+<select id="filter" aria-label="Evidence"><option value="">All lines</option><option value="key">Key and stream ID</option><option value="stream">Stream ID only</option><option value="within">Within 1 ms</option><option value="different">Difference of 1 ms or more</option><option value="zero">No interval among matches</option><option value="unresolved">All unresolved</option><option value="multiple">Multiple candidates</option><option value="collision">Shared code hash</option><option value="missing">No match</option><option value="files">All streams by file</option></select><button id="clear">Reset</button></div>
+<div class="tabs"><small>Examples</small><button id="first">Unnamed script</button><button id="second">Timing difference</button><button id="third">53 candidates</button><button id="fourth">Shared hash</button><button id="fifth">Missing stream</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-label="Stream evidence" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>6.7% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>7.4% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Speech-streams-data.js"></script><script>
+const {lines,streams,files,direct,collisions}=window.speechData;
+const $=s=>document.getElementById(s),info=$('info'),q=$('q'),filter=$('filter');
+const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
+const say=(t,v)=>add(info,t,v),link=(label,href)=>add(say('div'),'a',label).href=href;
+const tags={key:'Conversation key and stream ID agree',stream:'Stream ID only',missing:'No matching stream',multiple:'Multiple candidates',collision:'Shared code hash',within:'Within 1 ms',different:'Difference of 1 ms or more',zero:'No recorded interval',unresolved:'Unresolved'};
+const number=x=>x.toLocaleString('en-US'),duration=s=>1000*s[3]/s[4];
+let rows=[],start=0,active,byFile=false;
+function describe(i){
+ const s=streams[i],f=files[s[0]];
+ say('h3','Stream '+s[2]+' · index '+s[1]);
+ say('code',number(s[3])+' samples at '+number(s[4])+' Hz · '+duration(s).toFixed(3)+' ms');
+ say('p',f[0]+' · archive entry '+f[1]);
+ say('code',f[2]+' · '+f[3]);say('code','File '+f[4]+' · metadata at byte '+s[5]+' · '+s[6]+' bytes');
+ if(f[5])link(f[5],'Audio-names.html#'+f[4]);
+ link('Stream row '+(i+1),'#stream-'+(i+1));
+}
+function show(i){
+ info.replaceChildren();info.scrollTop=0;
+ if(byFile){say('strong','AUDIO METADATA');describe(i);link('Search lines with this ID','#id-'+streams[i][2]);return}
+ const [key,v,l,code,id,a,b,hits,same,kind,j,time,label]=lines[i];
+ say('small',key+' · variant '+v+' · line '+l);say('h2',code);say('code',label);
+ say('strong',tags[kind]);say('p','Stream ID '+id+' · '+hits+' matching streams · '+same+' with the same key');
+ if(kind==='collision')say('p','Codes sharing this ID · '+collisions[id].join(' / '));
+ say('h3',tags[time]);say('code',b?a+'–'+b+' ms · '+(b-a)+' ms':'Both interval fields are zero');
+ if(j){
+  if(b)say('p','Interval minus stream length · '+(b-a-duration(streams[j-1])).toFixed(3)+' ms');
+  describe(j-1);
+ }else say('p','No unique stream selected. Timing is withheld.');
+ if(hits>1||(!j&&hits))link('Inspect all streams with this ID','#files-'+id);
+ say('h3','Conversation evidence');
+ link('Line references for '+key,'Conversation-lines.html#key-'+key);
+ if(direct[key])link('Script inputs · '+direct[key],'Conversations.html#'+key);
+ link('Link to this line','#line-'+[key,v,l].join('.'));
+}
+function paint(){
+ $('records').replaceChildren();info.replaceChildren();
+ $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+number(rows.length):'No matching records';
+ $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
+ for(const i of rows.slice(start,start+10)){
+  const s=byFile?streams[i]:lines[i],btn=add($('records'),'button',byFile?s[2]:s[3]);
+  add(btn,'small',byFile?(files[s[0]][5]||files[s[0]][4])+' · #'+s[1]:s[0]+' · '+s[1]+'.'+s[2]+' · '+tags[s[11]]);
+  btn.setAttribute('aria-pressed',String(active===i));btn.onclick=()=>{active=i;paint()};
+  if(active===i)show(i);
+ }
+}
+function search(mode='',value=''){
+ const words=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean),f=filter.value;
+ byFile=f==='files';rows=[];q.placeholder=byFile?'File name, bank, file hash or stream ID':'Line code, label, conversation key or stream ID';
+ const list=byFile?streams:lines;
+ for(let i=0;i<list.length;i++){
+  const r=list[i];
+  if(f&&!byFile&&f!==r[9]&&f!==r[11])continue;
+  if(mode==='stream'){if(i+1!==+value)continue}
+  else if(mode==='line'){if(r[0]+'.'+r[1]+'.'+r[2]!==value)continue}
+  else if(mode==='key'){if(r[0]!==value)continue}
+  else if(mode==='files'||mode==='id'){if(r[byFile?2:4]!==value)continue}
+  else if(words.length){
+   const txt=(byFile?r[2]+' '+files[r[0]].join(' '):r[0]+' '+r[3]+' '+r[4]+' '+r[12]+' '+(direct[r[0]]||'')).toLowerCase();
+   if(!words.every(w=>txt.includes(w)))continue;
+  }
+  rows.push(i);
+ }
+ start=0;active=rows[0];paint();
+}
+function jump(ref){
+ const [mode,value]=ref.split('-');filter.value=['stream','files'].includes(mode)?'files':'';
+ q.value=value||'';search(mode,value);
+}
+for(const [name,r]of Object.entries({first:'key-4972406c',second:'line-3c739a14.0.0',third:'line-086fba73.0.2',fourth:'line-9a80806c.0.109',fifth:'key-5d251c4e'}))$(name).onclick=()=>jump(r);
+q.oninput=()=>search();filter.onchange=()=>{if(byFile!==(filter.value==='files'))q.value='';search()};$('clear').onclick=()=>jump('');
+$('prev').onclick=()=>{start-=10;active=rows[start];paint()};$('next').onclick=()=>{start+=10;active=rows[start];paint()};
+window.onhashchange=()=>jump(location.hash.slice(1));jump(location.hash.slice(1));
+</script></main></body></html>
