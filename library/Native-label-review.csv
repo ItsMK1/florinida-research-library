@@ -436,7 +436,7 @@ hash,rva,label,status,source_confidence,alternate,alternate_confidence,flags,arg
 "1747ecb9021335f9","4468ab0","TASK::_TASK_RESET_PED_SCENARIO_STATE","estimate","low","","","","2","1","5","5","5","5"
 "175210aed6d16017","4a94a90","VEHICLE::SET_VEHICLE_TOW_TRUCK_ARM_POSITION","provisional","exe-behaviour+list","","","","3","0","2","2","2","2"
 "1782b2a3176db5f1","4a8f920","PED::_SET_GAME_OBJECT_FOR_PED","estimate","low","PED::_SET_FORCED_FACING_OBJECT","low","alternate label differs","4","0","37","37","1","1"
-"1787362c8e3dd9d5","44c6e00","TASK::_TASK_INVESTIGATION_ADVANCED","review","exe-ghidra-medium","TASK::_TASK_ITEM_INTERACTION_WITH_ENTITY","low","alternate label differs","3","0","60","60","28","28"
+"1787362c8e3dd9d5","44c6e00","TASK::_TASK_INVESTIGATION_ADVANCED","provisional","exe-ghidra-medium","TASK::_TASK_ITEM_INTERACTION_WITH_ENTITY","low","alternate label differs","3","0","60","60","28","28"
 "1790ccb4df2ec0cf","3c05280","MISC::_ALLOCATE_COMPOUND_TO_OWNER","estimate","low","MISC::_ADJUST_COMPOUND_SNAPSHOT_FLAGS","low","alternate label differs","3","0","3","3","1","1"
 "17b3e5ebdb922fb6","44be350","SCRIPT::_GENERATE_SCRIPT_EVENT","estimate","low","EVENT::_FIRE_GAME_EVENT_WITH_PARAMS","low","alternate label differs","13","0","9","9","4","4"
 "17bbfe4acbf7d4fb","4a7f470","VEHICLE::CAN_ANCHOR_BOAT_HERE","provisional","model-verified-medium","","","","2","1","1","1","1","1"

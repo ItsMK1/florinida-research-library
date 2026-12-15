@@ -160,4 +160,9 @@ exports.verify=function(db,res){
  assert.equal(read('Script-review-overlap.csv')===csv(callHead,sites).replaceAll('\r',''),true);
  console.log('Verified archive name candidates, search entries, and disputed native sites in unnamed scripts.',rows.length,sites.length);
 };
-if(require.main===module)build();
+if(require.main===module){
+ if(process.argv.includes('--review-only')){
+  const db=new DatabaseSync(file('events.sqlite'),{readOnly:true});
+  try{save('Script-review-overlap.csv',csv(callHead,db.prepare(review).all().map(Object.values)))}finally{db.close()}
+ }else build();
+}

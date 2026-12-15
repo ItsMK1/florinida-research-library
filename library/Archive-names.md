@@ -20,7 +20,7 @@ Candidates include local animation dictionary names, verified program and model 
 
 ## Script and native overlap
 
-Ten programs remain unnamed. The [call-site export](Script-review-overlap.csv) joins their local calls with the 103 native labels still under review. Four unnamed programs use six of those natives across 42 sites. Rank uses total local calls across all programs, breaking ties by hash.
+Ten programs remain unnamed. The [call-site export](Script-review-overlap.csv) joins their local calls with the 102 native labels still under review. Four unnamed programs use six of those natives across 42 sites. Rank uses total local calls across all programs, breaking ties by hash.
 
 | Native ID | Sites across the build | Sites in unnamed programs |
 |---|---:|---:|

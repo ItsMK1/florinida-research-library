@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-15",
   "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
-  "denominator": 454107,
+  "denominator": 454382,
   "vicehook": {
     "original_reference_entries": 31004,
     "nativedb_via_vicehook_entries": 6829,

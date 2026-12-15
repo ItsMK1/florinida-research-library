@@ -98,6 +98,14 @@
     "textMatches": 165,
     "registrationMatches": 83
   },
+  "investigationPass": {
+    "reviewed": 1,
+    "provisional": 1,
+    "sites": 60,
+    "contexts": 50,
+    "emotions": 165,
+    "contextPaths": 28
+  },
   "patternPass": {
     "reviewed": 4,
     "provisional": 4,
@@ -110,8 +118,8 @@
   "siteDifferences": 199,
   "withoutSites": 24,
   "statuses": {
-    "provisional": 2618,
-    "review": 103,
+    "provisional": 2619,
+    "review": 102,
     "estimate": 2055
   }
 }

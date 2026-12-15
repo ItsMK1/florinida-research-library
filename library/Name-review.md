@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Investigation context and emotion fields
+
+[Investigation presets](Investigation.md) connects `1787362c8e3dd9d5` to context keys at +0x48 in 28 calls across 18 scripts. The investigation proposal is provisional. The source alternate and original placeholder remain available.
+
 ## Reused vehicle task name
 
 [Vehicle tasks](Vehicle-tasks.md) compares all 72 calls to `6c140cf048131153` with 719 calls to the guide and secondary IDs. A copied input reaches both competing IDs in two places. A repeated guide call shows why repetition alone cannot identify their effects. Keep the label under review.
@@ -69,17 +73,17 @@ The shared values are research leads. A script title still requires both archive
 
 ## Native labels
 
-The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,618 provisional additions, or 4,671 of 6,829. The other 2,158 remain unresolved.
+The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,619 provisional additions, or 4,672 of 6,829. The other 2,157 remain unresolved.
 
 | Status | IDs | Meaning |
 | --- | ---: | --- |
-| Provisional | 2,618 | The original 2,343 provisional suggestions plus 275 from successive reviews. All have matching call and caller totals from both current readers. |
-| Review | 103 | 71 alternate labels, 10 reused names, 7 signature warnings, 14 without a local call and one interaction-label conflict. |
+| Provisional | 2,619 | The original 2,343 provisional suggestions plus 276 from successive reviews. All have matching call and caller totals from both current readers. |
+| Review | 102 | 70 alternate labels, 10 reused names, 7 signature warnings, 14 without a local call and one interaction-label conflict. |
 | Estimate | 2,055 | The merged file itself leaves the name blank or as a hash placeholder and offers a low-confidence guess. |
 
 ### Comparing type numbers across programs
 
-The [script type browser](Script-types.html) resolves per-program type numbers through 5,617 module ranges. At all 129 calls to `abadde9e489fcd2a` the nearest allocation resolves to type 624 of the native module. Byte writes and separate robbery operations in the same routines support the provisional robbery flags label. The [type comparison](Script-types.md) explains the limits and the matching virtual slots at 5,770 goal-context sites. The [new checks](Native-signatures.md) support the provisional activation label. The [event, vehicle and task checks](Native-call-patterns.md) support four more provisional labels at 401 sites. There are now 103 reviews covering 3,961 sites.
+The [script type browser](Script-types.html) resolves per-program type numbers through 5,617 module ranges. At all 129 calls to `abadde9e489fcd2a` the nearest allocation resolves to type 624 of the native module. Byte writes and separate robbery operations in the same routines support the provisional robbery flags label. The [type comparison](Script-types.md) explains the limits and the matching virtual slots at 5,770 goal-context sites. The [new checks](Native-signatures.md) support the provisional activation label. The [event, vehicle and task checks](Native-call-patterns.md) support four more provisional labels at 401 sites. After the preset comparison, 102 reviews cover 3,901 sites.
 
 ### What feeds the disputed check
 

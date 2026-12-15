@@ -16,10 +16,10 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 736 | 746 | 10 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
-| Native labels including provisional | 4,671 | 6,829 | 2,158 unresolved (103 review, 2,055 estimates) |
+| Native labels including provisional | 4,672 | 6,829 | 2,157 unresolved (102 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
 
-The native total includes 2,618 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
+The native total includes 2,619 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
 
 The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. No overall percentage or completion date has been established.
 
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 06:48:51 | Matched 215 investigation and emotion presets against 60 calls. Moved one label to provisional using 28 clear context paths. Ten script names and 102 disputed native labe | 454,382 | +275 | 81 + no-match |
 | 2026-12-15 06:34:44 | Compared 791 vehicle task calls in 140 scripts. Traced 48 paired inputs and 272 literal lookup links. Two IDs still share a proposed name. Ten script names and 103 disput | 454,107 | +791 | 81 + no-match |
 | 2026-12-15 06:27:00 | Traced 209 vehicle input calls in 67 scripts. Compared 16 possible spellings and 126 metadata matches. The 81 flag calls leave the direction uncertain. Ten script names a | 453,316 | +209 | 81 + no-match |
 | 2026-12-15 06:13:22 | Checked 2,430 route comparisons and found candidate paths for 56 more calls. Added branch references to 48 recordings outside the earlier index. Ten script names and 103  | 453,107 | +2,494 | 81 + no-match |
@@ -164,6 +165,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | interaction_pairs | 29 |
 | interaction_paths | 1,378 |
 | interaction_tests | 1,923 |
+| investigation_calls | 60 |
+| investigation_presets | 215 |
+| investigation_writes | 142 |
 | kerosene_research | 80,961 |
 | kerosene_sources | 17 |
 | layout_ambiguous | 2,883 |

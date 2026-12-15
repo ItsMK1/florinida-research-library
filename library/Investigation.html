@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investigation presets · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
+<nav><a href="Library.html">← Library</a><a href="Investigation.md">Evidence guide</a><a href="Investigation-calls.csv">Call sites</a><a href="Investigation-writes.csv">Field writes</a><a href="Investigation-presets.csv">Preset keys</a><small class="over">SERIES X · 1.0.2.1</small></nav>
+<h1>Investigation presets</h1>
+<p>60 calls · 50 investigation contexts · 165 emotional presets. A direct path links 28 calls across 18 scripts to context keys at +0x48. The native label is provisional.</p>
+<div class="tools"><input type="search" aria-label="Search evidence" id="query" placeholder="Try shared, a program ID or a preset key"><select id="filter" aria-label="Show records"><option value="">All records</option><option value="call">All calls</option><option value="strong">Context on a clear path</option><option value="mood">Emotion on a clear path</option><option value="copy">Ten-slot copies</option><option value="overwritten">Overwritten values</option><option value="reused">Reused blocks</option><option value="none">Calls without a matched key</option><option value="context">Context keys</option><option value="emotion">Emotion keys</option><option value="linked">Keys found in scripts</option><option value="unlinked">Keys without a match</option></select><button id="clear">Clear</button></div>
+<div class="tabs"><button id="both">Both fields</button><button id="branch">Branch alternatives</button><button id="old">Overwritten context</button><button id="root">Root key</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.3% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.2% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Investigation-data.js"></script><script>
+const {items,writes,sources}=window.investigationData,$=id=>document.getElementById(id),q=$('query'),f=$('filter'),info=$('info'),records=$('records');
+const add=(root,tag,text)=>{const e=document.createElement(tag);e.textContent=text;root.append(e);return e};
+let page=0,chosen=location.hash.slice(1);
+function show(n){
+ const x=items[n],r=x.fields,line=(tag,t)=>add(info,tag,t);
+ info.replaceChildren();info.scrollTop=0;
+ line('small',x.kind.toUpperCase()+' · '+x.ref);
+ line('h2',x.title);
+ if(x.kind==='call'){
+  const [p,fn,s,,,,input,src,dst,cp,init,start,flow]=r;
+  line('strong','PROVISIONAL');line('code','TASK::_TASK_INVESTIGATION_ADVANCED');
+  line('small','Alternate proposal');line('code','TASK::_TASK_ITEM_INTERACTION_WITH_ENTITY');
+  line('p','Native 1787362c8e3dd9d5 · RVA 44c6e00 · 3 in / 0 out');
+  line('h3','Routine '+fn+' · '+flow);
+  line('code',input==='field'?'Address of field +0x0':cp?'Local '+src+' → '+dst+' · copy at '+cp:'Local '+src+' passed by address');
+  line('code','Span '+start+' – '+s+(init?' · block initialization '+init:''));
+  if(flow!=='listed')line('p',({branch:'The span includes a branch. Multiple paths may reach this call.',join:'Another path enters the span.',partial:'The routine has an incomplete switch list.',reused:'An earlier call already received the same local block.'})[flow]);
+  const fields=writes.filter(y=>y[0]===p&&y[2]===s);
+  line('h3','Assignments · '+fields.length);
+  if(!x.hits.length)line('p','No preset key matched in the traced assignments.');
+  for(const y of fields){
+   const [, , ,v,store,via,offset,key,status]=y,hit=items.find(t=>t.ref===key);
+   line('code','+0x'+offset+' · '+key+' · '+status);
+   if(hit){line('a','Open '+hit.kind+' preset '+key).href='Investigation.html#'+key;line('br','')}
+   line('small','Value '+v+' · '+(via==='helper'?'constructor call ':'store ')+store);
+  }
+  line('p','Listed means a visible straight path. Only listed preset assignments count toward the label decision.');
+ }else{
+  const [kind,key,id,bytes,digest,at,block,type,off,target,def]=r;
+  line('p',sources[id].path);line('code','Key at byte '+at+(def?' · also stored at the root':''));
+  line('code','Data block '+block+' / '+type+' + '+off+' · byte '+target);
+  line('small',bytes+' bytes · SHA-256');line('code',digest);
+  line('h3',x.caption);
+  if(!x.hits.length)line('p','No literal match among the 60 calls examined. Other uses remain possible.');
+  for(const [p,fn,s,v,store,via,field,k,status]of x.hits){
+   const t=items.find(y=>y.ref===p+'.'+s);
+   line('a',t.title+' · '+s+' · '+status).href='Investigation.html#'+t.ref;
+   line('code','+0x'+field+' · value '+v+' · '+via+' '+store);
+  }
+ }
+}
+function draw(){
+ const words=q.value.trim().toLowerCase().split(/\s+/),by=f.value;
+ const list=items.map((x,i)=>i).filter(i=>{
+  const x=items[i],call=x.kind==='call',has=v=>call&&x.hits.some(y=>y[6]===v&&y[8]==='listed');
+  return words.every(w=>x.text.toLowerCase().includes(w))&&(!by||by===x.kind||({strong:has('48'),mood:has('4c'),copy:call&&x.fields[6]==='copy',overwritten:call&&x.hits.some(y=>y[8]==='overwritten'),reused:call&&x.fields[12]==='reused',none:call&&!x.hits.length,linked:!call&&x.hits.length,unlinked:!call&&!x.hits.length})[by]);
+ });
+ const found=list.findIndex(i=>items[i].ref===chosen);
+ if(found>=0)page=Math.floor(found/10);
+ const part=list.slice(page*10,page*10+10);records.replaceChildren();info.replaceChildren();
+ $('total').textContent=list.length?(page*10+1)+' – '+(page*10+part.length)+' of '+list.length:'No matching records';
+ $('prev').disabled=!page;$('next').disabled=(page+1)*10>=list.length;
+ if(!part.length)return;
+ const current=found>=0?list[found]:part[0];
+ for(const i of part){
+  const x=items[i],btn=add(records,'button',x.title);
+  btn.setAttribute('aria-pressed',String(i===current));add(btn,'small',x.kind+' · '+x.caption);if(x.kind==='call')add(btn,'small',x.ref);
+  btn.onclick=()=>{chosen=x.ref;location.hash=chosen;draw()};
+ }
+ show(current);
+}
+function reset(){page=0;chosen='';draw()}
+q.oninput=f.onchange=reset;
+for(const [id,v] of Object.entries({clear:'',both:'08d17348.39df4c',branch:'2fc90815.01c39d',old:'28173bc2.000336',root:'f89ffa6f root'}))$(id).onclick=()=>{q.value=v;f.value='';reset()};
+$('prev').onclick=()=>{page--;chosen='';draw()};$('next').onclick=()=>{page++;chosen='';draw()};
+window.onhashchange=()=>{if(chosen===location.hash.slice(1))return;chosen=location.hash.slice(1);if(!items.some(x=>x.ref===chosen))return;f.value=q.value='';draw()};
+draw();
+</script></main></body></html>

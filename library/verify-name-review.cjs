@@ -112,9 +112,11 @@ branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
  assert.deepEqual(report.branchPass,{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225});
  const signatureNotes=require('./native-signatures.cjs').verify(db,resources);
  assert.deepEqual(report.signaturePass,{reviewed:3,provisional:3,sites:4367,staticReads:8,textMatches:165,registrationMatches:83});
+ const presetNotes=require('./investigation.cjs').verify(db);
+ assert.deepEqual(report.investigationPass,{reviewed:1,provisional:1,sites:60,contexts:50,emotions:165,contextPaths:28});
  const patterns=require('./native-call-patterns.cjs').verify(db);
  assert.deepEqual(report.patternPass,{reviewed:4,provisional:4,sites:401,comparisons:560,removalPairs:23});
- for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,patterns.get(h)||signatureNotes.get(h)||branchNotes.get(h)||note);
+ for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,presetNotes.get(h)||patterns.get(h)||signatureNotes.get(h)||branchNotes.get(h)||note);
  for(const [h,note] of signatureNotes){
   assert(!aliases.has(h));assert.equal(decisions.get(h).decision,note);
   const r=reviews.find(row=>row.hash===h);
@@ -129,6 +131,13 @@ branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
   assert.equal(r.status,'provisional');assert.equal(r.callers,r.source_callers);
   assert.equal(r.flags,(extra?'site count differs / ':'')+'source signature warning');
   assert.equal(r.sites-r.source_sites,extra);assert(r.source_confidence.includes('signature-differs'));
+  signatureNotes.set(h,note);
+ }
+ for(const [h,note] of presetNotes){
+  assert(!aliases.has(h)&&!signatureNotes.has(h));assert.equal(decisions.get(h).decision,note);
+  const r=reviews.find(x=>x.hash===h);
+  assert.deepEqual([r.status,r.flags,r.label,r.alternate],['provisional','alternate label differs','TASK::_TASK_INVESTIGATION_ADVANCED','TASK::_TASK_ITEM_INTERACTION_WITH_ENTITY']);
+  assert.deepEqual([r.args,r.results,r.sites,r.source_sites,r.callers,r.source_callers],[3,0,60,60,28,28]);
   signatureNotes.set(h,note);
  }
  assert.deepEqual(report.routinePass,{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766});
@@ -209,7 +218,7 @@ branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
   else assert.equal(r.source_confidence,'low');
   totals[r.status]++;sites+=r.sites;
  }
- assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2618);assert.equal(totals.review,103);
+ assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2619);assert.equal(totals.review,102);
  assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
  assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
  assert.equal(reviews.filter(r=>!r.sites).length,24);
