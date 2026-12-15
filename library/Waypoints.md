@@ -17,7 +17,17 @@ Program **28497506** demonstrates a different case. Routine 5add contains eleven
 | data.rpf | 1,247 |
 | pack/story000/story000.rpf | 2,608 |
 | With an existing archive name | 214 |
-| Unnamed | 3,641 |
+| [Recovered spellings](Waypoint-names.csv) | 233 |
+| Total with names | 447 |
+| Unnamed | 3,408 |
+
+## Recovered spellings
+
+The route browser combines 214 original names and 233 recovered ones. Use **Recovered names** to see only the new matches. The route and resource tables retain the original file records. A separate waypoint_names table supplies the additions. In the [traffic example](Waypoints.html#5c318812), mny_car_traffic_a_03 reproduces route ID 5c318812 and file hash 7a0f7f7de0afb7d4. Its 313 primary nodes are unchanged.
+
+Candidate spellings combine mission and script abbreviations, local vehicle and character names, route terms, separators and numbered variants. The search compared both the lowercase JOAAT and 64-bit file name hash. A second implementation recomputed both for every addition and all 214 known names. This supports the lowercase spelling. Original capitalization is unknown.
+
+The 233 additions include 18 recordings from data.rpf and 215 from the story archive. Of these, 185 have 655 matching script calls in the direct call table. They comprise 228 requests, 222 loaded checks, 182 removals and 23 calls to 4a95de0. The remaining 48 lack direct call matches. Matching a file name cannot prove the in-game role of a route or resolve the disputed task label.
 
 Both archives contain the nested key def54bf3d89232a1. All 3,855 ZMT files there have distinct 32-bit and 64-bit file keys within this collection. The [parser](waypoints.cjs) verifies the root and node arrays and compares every count. The route table records source ordinal and SHA-256 of the converted XML. It preserves the original file keys. A call-site match uses the 32-bit identifier and can only be attributed within the tested archive scope.
 

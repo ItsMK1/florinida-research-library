@@ -52,20 +52,66 @@ const options=()=>readRows('Waypoint-choices.csv',choiceHead);
 const calls=()=>readRows('Waypoint-calls.csv',callHead);
 const routeRows=()=>readRows('Waypoint-routes.csv',routeHead);
 const nodeRows=()=>readRows('Waypoint-nodes.csv',pointHead);
+const {name64}=require('./asset-list.cjs');
+function verifiedNames(routes){
+ const byId=new Map(routes.map(r=>[r[0],r]));
+ const names=new Map();
+ function check(id,hash,name){
+  assert.equal(sensitive(name.toLowerCase()),id,name);
+  assert.equal(name64(name.toLowerCase()),hash,name);
+ }
+ const known=routes.filter(r=>r[2]);
+ assert.equal(known.length,214);
+ for(const [id,h,n] of known)check(id,h,n);
+ assert.equal(sha(read('Waypoint-names.csv').replaceAll('\r','')),'ef6b50de05fe19c1acbe8fb797c00f1ee47d0c681f376619a3db3ceb6fae22ce');
+ for(const [id,h,n] of readRows('Waypoint-names.csv','route_id,file_hash,name')){
+  const r=byId.get(id);
+  assert(r&&!r[2]&&r[1]===h&&!names.has(id)&&/^[a-z0-9_]+$/.test(n));
+  check(id,h,n);names.set(id,n);
+ }
+ assert.equal(names.size,233);
+ return names;
+}
+function addNames(db,out){
+ db.exec('CREATE TABLE IF NOT EXISTS waypoint_names(route_id TEXT PRIMARY KEY,file_hash TEXT UNIQUE NOT NULL,name TEXT UNIQUE NOT NULL) WITHOUT ROWID; DELETE FROM waypoint_names');
+ const add=db.prepare('INSERT INTO waypoint_names VALUES(?,?,?)');
+ for(const row of out.extra)add.run(...row);
+ db.prepare('DELETE FROM coverage WHERE dataset=?').run('waypoint_names');
+ db.prepare('INSERT INTO coverage VALUES(?,?,?)').run('waypoint_names',out.extra.length,'Recovered route names matching the 32-bit route ID and 64-bit file hash. See Waypoints.md.');
+}
+function refreshNames(db){
+ const out=renderData(db,routeRows(),nodeRows(),calls());
+ const update=db.prepare("UPDATE catalog SET title=? WHERE kind='waypoint' AND rowid=?");
+ db.exec('BEGIN IMMEDIATE');
+ try{
+  addNames(db,out);
+  const current=new Map(db.prepare("SELECT rowid,ref,title FROM catalog WHERE kind='waypoint'").all().map(x=>[x.ref,x]));
+  for(const [id,title] of out.titles){
+   const row=current.get(id);assert(row);
+   if(row.title!==title)assert.equal(update.run(title,row.rowid).changes,1);
+  }
+  db.exec('COMMIT');
+ }catch(e){db.exec('ROLLBACK');throw e}
+ save('Waypoint-data.js',out.js);
+}
 const title=(r,p)=>[r[2]||'Unnamed route',r[1],r[3],r[5]+' nodes',r[7]+' units',p].filter(Boolean).join(' / ');
 function renderData(db,routes,points,links){
  const program=names(db),byId=Object.groupBy(links,r=>r[5]),geom=Object.groupBy(points.filter(x=>x[1]==='f0609b59'),x=>x[0]);
+ const extra=[],recovered=verifiedNames(routes);
  const titles=[],data=[],choices=new Map(options().map(x=>[x[1],x]));
  for(const r of routes){
   const refs=[...(byId[r[0]]||[])],choice=choices.get(r[0]);
   if(choice)refs.push([choice[0],choice[2],choice[3],'','branch_candidate',r[0],choice[3],'choice','']);
   const ids=[...new Set(refs.map(x=>x[0]))].sort();
   const progs=ids.map(id=>id+(program.has(id)?' '+program.get(id):''));
-  titles.push([r[0],title(r,progs.join(' '))]);
+  const display=r.slice(0,14),name=recovered.get(r[0]);
+  if(name){display[2]=name;extra.push([r[0],r[1],name])}
+  display.push(name?'recovered':r[2]?'archive':'unresolved');
+  titles.push([r[0],title(display,progs.join(' '))+(name?' / recovered route name':'')]);
   const xyz=geom[r[0]].map(x=>x.slice(3,6).map(Number));
-  data.push([r.slice(0,14),progs,refs.map(x=>[x[0],x[1],x[2],x[4],x[7],x[8]]),xyz]);
+  data.push([display,progs,refs.map(x=>[x[0],x[1],x[2],x[4],x[7],x[8]]),xyz]);
  }
- return {titles,js:'const routes='+JSON.stringify(data).replaceAll('<','\\u003c')+';\n'};
+ return {titles,extra,js:'const routes='+JSON.stringify(data).replaceAll('<','\\u003c')+';\n'};
 }
 const tableNames=['waypoint_routes','waypoint_nodes','waypoint_calls','waypoint_choices'];
 function insert(db){
@@ -82,6 +128,7 @@ function insert(db){
   db.prepare("DELETE FROM coverage WHERE dataset=?").run(t);
   db.prepare("INSERT INTO coverage VALUES(?,?,?)").run(t,list[i].length,'Series X 1.0.2.1 / route metadata and call site observations / Waypoints.md');
  }
+ addNames(db,out);
  db.exec("CREATE INDEX IF NOT EXISTS waypoint_call_route ON waypoint_calls(route_id); DELETE FROM catalog WHERE kind='waypoint'");
  const add=db.prepare("INSERT INTO catalog VALUES('waypoint',?,?)");for(const row of out.titles)add.run(...row);
  db.exec('COMMIT');
@@ -97,8 +144,9 @@ function testBrowser(){
  assert.equal(state.count.textContent,'1–15 of 3,855');state.next.onclick();assert.equal(state.count.textContent,'16–30 of 3,855');state.prev.onclick();
  state.sample.onclick();assert.equal(state.title.textContent,'Route 51d8e65c');assert.equal(state.refs.children.length,5);assert.equal(state.track.points.split(' ').length,25);
  state.scrub.value='24';state.scrub.oninput();assert(state.marker.textContent.includes('1849.806'));
- state.clear.onclick();for(const [choice,n] of [['named','214'],['linked','1,652'],['choices','1,065'],['none','1,965'],['vehicle_candidate','254'],['branch_candidate','11']]){state.filter.value=choice;state.filter.onchange();assert(state.count.textContent.endsWith('of '+n),choice)}
+ state.clear.onclick();for(const [choice,n] of [['named','447'],['archive','214'],['recovered','233'],['unresolved','3,408'],['linked','1,652'],['choices','1,065'],['none','1,965'],['vehicle_candidate','254'],['branch_candidate','11']]){state.filter.value=choice;state.filter.onchange();assert(state.count.textContent.endsWith('of '+n),choice)}
  state.clear.onclick();state.query.value='0x69e06f3d';state.query.oninput();assert(state.refs.children.some(e=>e.textContent.includes('28497506')));
+ state.query.value='mny_car_traffic_a_03';state.query.oninput();assert.equal(state.title.textContent,'mny_car_traffic_a_03');assert(state.meta.textContent.includes('5c318812')&&state.origin.textContent.includes('both hashes'));
  state.query.value='no_such_route_zzz';state.query.oninput();assert.equal(state.main.hidden,true);
  location.hash='#5c318812';window.onhashchange();assert.equal(state.track.points.split(' ').length,313);assert.equal(state.choicesLink.href,'Route-choices.html#5c318812');assert(!state.choicesLink.hidden);
  location.hash='#0bbe8f9e';window.onhashchange();assert.equal(state.track.points.split(' ').length,8);assert(!state.choicesLink.hidden);
@@ -155,6 +203,9 @@ exports.verify=(db,res,local=false)=>{
  const known=new Set(c.filter(x=>x[5]&&x[4]!=='vehicle_candidate').map(x=>x[0]+x[5])),v=c.filter(x=>x[4]==='vehicle_candidate'&&x[5]);
  assert.deepEqual([r.length,n.length,c.length,c.filter(x=>x[5]).length,v.length,v.filter(x=>x[8]).length,v.filter(x=>known.has(x[0]+x[5])).length,o.length],[3855,270437,6878,6213,358,161,345,11]);
  const out=renderData(db,r,n,c);assert.equal(read('Waypoint-data.js').trim()===out.js.trim(),true);
+ assert.deepEqual(db.prepare('select * from waypoint_names order by route_id').all().map(Object.values),out.extra);
+ const added=new Set(out.extra.map(v=>v[0])),linked=c.filter(v=>added.has(v[5]));
+ assert.deepEqual([linked.length,new Set(linked.map(v=>v[5])).size,linked.filter(v=>v[3]==='4a95de0').length],[655,185,23]);
  const cat=new Map(db.prepare("select ref,title from catalog where kind='waypoint'").all().map(x=>[x.ref,x.title]));
  assert.equal(cat.size,r.length);for(const [key,title] of out.titles)assert.equal(cat.get(key),title);
  testBrowser();
@@ -162,5 +213,7 @@ exports.verify=(db,res,local=false)=>{
 };
 if(require.main===module){
  const db=new DatabaseSync(file('events.sqlite')),res=new DatabaseSync(file('Resources.sqlite'),{readOnly:true});
- const [a,b]=scan(res);save('Waypoint-routes.csv',a);save('Waypoint-nodes.csv',b);insert(db);res.close();db.close();
+ if(process.argv.includes('--refresh-names')){refreshNames(db);exports.verify(db,res)}
+ else {const [a,b]=scan(res);save('Waypoint-routes.csv',a);save('Waypoint-nodes.csv',b);insert(db)}
+ res.close();db.close();
 }

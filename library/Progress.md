@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 08:44:41 | Recovered 233 waypoint names using both stored hashes, bringing the named route total to 447 of 3855. No duplicate route entries. Ten script names and 102 native labels r | 480,536 | 0 | 81 + no-match |
 | 2026-12-15 08:31:47 | Compared 842 array reads with 751 interaction writes. Matched 346 checks by program, field and index while retaining ambiguous actions. Ten script names and 102 native re | 480,536 | +842 | 81 + no-match |
 | 2026-12-15 08:24:45 | Checked 25,475 conversation calls and 184 stop pairs. Found 167 additional keys and traced nine keys in two unnamed scripts. Ten script names and 102 native reviews remai | 479,694 | +334 | 81 + no-match |
 | 2026-12-15 08:14:43 | Compared 589 audio keys at 1159 calls, including 14 guarded pairs. Kept both uses of the shared audio label visible. Ten script names and 102 native reviews remain open. | 479,360 | +589 | 81 + no-match |
@@ -318,6 +319,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | waypoint_extensions | 1,477 |
 | waypoint_initializers | 139 |
 | waypoint_inputs | 672 |
+| waypoint_names | 233 |
 | waypoint_nodes | 270,437 |
 | waypoint_paths | 996 |
 | waypoint_routes | 3,855 |

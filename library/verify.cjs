@@ -186,6 +186,7 @@ require('./interaction-callbacks.cjs').verify(db,true);
 els.kind.value='callback';els.query.value='e15a8196';els.search.oninput();assert(JSON.stringify(els.results.children).includes('argument equality 003be9'));
 els.kind.value='interaction';els.query.value='prompt match talk';els.search.oninput();assert(JSON.stringify(els.results.children).includes('e546133a'));
 els.kind.value='contextkey';els.query.value='PhoneUnavailable';els.search.oninput();assert(JSON.stringify(els.results.children).includes('d96f2b85'));
+els.kind.value='waypoint';els.query.value='mny_car_traffic_a_03';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Waypoints.html#5c318812'));
 els.kind.value='waypoint';els.query.value='3696363d';els.search.oninput();assert(JSON.stringify(els.results.children).includes('51d8e65c'));
 els.kind.value='optionarray';els.query.value='ambiguous a16abc5e 00918a';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Interaction-arrays.html#a16abc5e.00918a'));
 els.kind.value='conversation';els.query.value='unnamed f826e688';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Conversations.html#4972406c'));

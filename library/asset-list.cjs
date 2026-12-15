@@ -156,4 +156,4 @@ if(require.main===module){
   verify(db,resources);db.exec('COMMIT');
  }catch(e){db.exec('ROLLBACK');throw e}finally{db.close();resources.close()}
 }
-module.exports={verify};
+module.exports={verify,name64};
