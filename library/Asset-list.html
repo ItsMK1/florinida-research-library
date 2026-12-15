@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asset identifiers · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
+<nav><a href="Library.html">Library</a><a href="Script-enums.html#48391b87.2225">Type 2225</a><a href="Asset-list.md">Method</a><a href="Asset-list-names.csv">Names</a><a href="Asset-list-files.csv">Files</a><a href="Asset-list-placements.csv">Placements</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
+<h1>Asset identifiers</h1>
+<p>36,510 values in native type 2225 · 31,900 with matching archive records · 16,742 with matching names. Search by name, hash, archive, layout or position.</p>
+<div class="tools"><input id="q" type="search" aria-label="Search asset identifiers" placeholder="Try a6e33afd43bec537, b1501266 or prop_am_notes">
+<select id="filter" aria-label="Filter assets"><option value="">All values</option><option value="named">Name matches</option><option value="unresolved">No matching name</option><option value="archive">Archive records</option><option value="no-file">No archive record</option><option value="placed">Story placements</option><option value="unnamed-script">Layouts with unnamed scripts</option><option value="model-key">Name matches placement model</option><option value="both-hashes">Name matches both source hashes</option><option value="multiple">Multiple name sources</option></select><button id="clear">Reset</button></div>
+<div class="tabs"><small>Examples</small><button id="puzzle">Puzzle notes</button><button id="radio">Walkie-talkie</button><button id="unfiled">Placements only</button><button id="zero">First value</button></div>
+<details><summary class="accent">One placed asset is absent from this list</summary><p id="exception"></p></details>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-label="Asset evidence" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>7.9% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.7% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Asset-list-data.js"></script><script>
+const $=s=>document.getElementById(s),{items:all,layouts,unnamed,missing}=window.assetIndex,info=$('info'),idx=new Map(all.map(x=>[x[0],x])),q=$('q'),filter=$('filter');
+const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
+const hay=new Map(all.map(r=>[r[0],[r[0],'position '+r[1],...r[2].flat(),...r[3].flat(),...r[4].flatMap(p=>p.concat(layouts[p[0]]||'',unnamed[p[0]]||[]))].join(' ').toLowerCase()]));
+$('exception').textContent=missing.map(([asset,id,kind,key,model,n])=>asset+' appears in '+n+' vehicle placement rows in '+layouts[id]+' ('+id+'). Entity '+key+' · model '+model+'. No position was assigned.').join(' ');
+let start=0,rows=[],active;
+function table(title,head,lines){
+ add(info,'h3',title);
+ const wrap=add(info,'div');wrap.className='wrap';
+ const t=add(wrap,'table'),h=add(add(t,'thead'),'tr');for(const label of head)add(h,'th',label);
+ const body=add(t,'tbody');
+ for(const line of lines){const tr=add(body,'tr');for(const cell of line)add(tr,'td',cell)}
+}
+function show(r){
+ info.replaceChildren();info.scrollTop=0;
+ const [asset,i,n,f,p,tags,count]=r;
+ add(info,'strong','NATIVE TYPE 2225  /  POSITION '+i);
+ add(info,'h2',n[0]?.[0]||'Name unresolved');
+ add(info,'code',asset);
+ add(info,'p',f.length+' archive records · '+count+' placement rows · '+new Set(p.map(x=>x[0])).size+' layouts');
+ if(n.length){
+  add(info,'p','Every name below reproduces the 64-bit identifier. A dash means that this source supplied no second hash for comparison.');
+  table('Name evidence',['Source','Name','Computed JOAAT','Source JOAAT'],n.map(([s,h,source,stored])=>[source,s,h,stored||'—']));
+ }
+ if(p.length){
+  const ids=[...new Set(p.flatMap(x=>unnamed[x[0]]||[]))];if(ids.length)add(info,'strong','Linked unnamed programs · '+ids.join(', '));
+  table('Story placements',['Layout','Kind','Entity','Model','Rows'],p.map(([id,kind,key,model,rows])=>[[id,layouts[id],...(unnamed[id]||[])].filter(Boolean).join(' · '),kind,key,model+(n.some(x=>x[1]===model)?' ✓':''),rows]));
+  if(tags.includes('model-key'))add(info,'small','✓ The placement model matches the JOAAT of the displayed name.');
+ }
+ if(f.length)table('Archive inventory',['Archive','File ordinal','Format'],f);
+ else add(info,'p','No file in the indexed archives has this stored hash.');
+ add(info,'p','An identifier match does not confirm the type name or whether a model can be loaded at runtime.');
+}
+function paint(){
+ $('records').replaceChildren();info.replaceChildren();
+ $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+rows.length:'No matching values';
+ $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
+ for(const row of rows.slice(start,start+10)){
+  const btn=add($('records'),'button',row[2][0]?.[0]||row[0]);add(btn,'small','Position '+row[1]+' · '+row[3].length+' files · '+row[6]+' placements');
+  btn.setAttribute('aria-pressed',String(active===row[0]));btn.onclick=()=>{active=row[0];paint();};
+  if(row[0]===active)show(row);
+ }
+}
+function search(){
+ const words=q.value.toLowerCase().split(/\s+/);rows=all.filter(r=>(!filter.value||r[5].includes(filter.value))&&words.every(w=>hay.get(r[0]).includes(w)));
+ start=0;active=rows[0]?.[0];paint();
+}
+function jump(ref){q.value='';filter.value='';if(ref.length===8){q.value=ref;search();return}rows=all;const i=all.indexOf(idx.get(ref));start=i<0?0:10*Math.floor(i/10);active=i<0?rows[0][0]:ref;paint()}
+for(const [id,r]of Object.entries({puzzle:'a6e33afd43bec537',radio:'811a343152ca7caf',unfiled:'962a4ab7009f98a7',zero:'8000df75e55c8e96'}))$(id).onclick=()=>jump(r);
+q.oninput=filter.onchange=search;$('clear').onclick=()=>jump('');
+$('prev').onclick=()=>{start-=10;active=rows[start][0];paint()};$('next').onclick=()=>{start+=10;active=rows[start][0];paint()};
+window.onhashchange=()=>jump(location.hash.slice(1));jump(location.hash.slice(1)||'a6e33afd43bec537');
+</script></main></body></html>

@@ -4,6 +4,8 @@ Series X 1.0.2.1 · [Browser](Script-enums.html) · [Library](Library.html) · [
 
 Explore [matches to story layouts](Enum-layouts.html) including the keys that also occur in script lookup calls. See the [comparison method](Enum-layouts.md).
 
+[Asset identifiers](Asset-list.html) compares all 36,510 values from type 2225 to file hashes and placements. See the [evidence guide](Asset-list.md).
+
 ## Comparing lists
 
 The [three-position list](Script-enums.html#48391b87.638) and [four-position list](Script-enums.html#48391b87.1557) share the same three keys in the same order. Their assigned values differ.

@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 07:57:00 | Checked 36,510 asset IDs against placements and archives. Matched 16,742 names and retained one missing vehicle ID. Ten script names and 102 native label reviews remain o | 478,181 | +2,472 | 81 + no-match |
 | 2026-12-15 07:49:17 | Matched 40,281 enum positions with linked layouts. Eight unnamed programs account for 231 positions. Ten script names and 102 native label reviews remain open. | 475,709 | +5,825 | 81 + no-match |
 | 2026-12-15 07:40:36 | Indexed 605,352 values in 27,663 script enum candidates across 722 programs. Nine unnamed scripts contain 157 lists. Ten names and 102 native label reviews remain open. | 469,884 | +722 | 81 + no-match |
 | 2026-12-15 07:29:36 | Traced 1,068 slot paths to 450 disputed sites across 40 native IDs. 407 sites extend the earlier named interface matches. Ten names and 102 native label reviews remain op | 469,162 | +450 | 81 + no-match |
@@ -136,6 +137,10 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | archive_entries | 325,492 |
 | archive_name_matches | 72,761 |
 | archives | 22 |
+| asset_list_entries | 36,510 |
+| asset_list_files | 59,119 |
+| asset_list_names | 28,897 |
+| asset_list_placements | 16,308 |
 | audio_calls | 2,607 |
 | audio_events | 46,130 |
 | audio_files | 7,180 |
