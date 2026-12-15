@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Persistent characters · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+</style></head><body><main>
+<nav><a href="Library.html">← Library</a><a href="Script-lookups.html">Script lookups</a><a href="Persistent-characters.md">Evidence guide</a><a href="Persistent-characters.csv">Characters CSV</a><a href="Persistent-placements.csv">Positions CSV</a><span class="over">Series X · 1.0.2.1</span></nav>
+<h1>Persistent characters</h1><p>Explore 3,689 character records, their pedestrian sets and 6,861 placements. Candidate names come from hash comparisons. Positions are possible placements across stages.</p>
+<div class="tools"><input type="search" autocomplete="off" aria-label="Search characters" id="q" placeholder="Character, model set, member, program, layout or key">
+<select id="filter" aria-label="Filter by evidence"><option value="">All characters</option><option value="paired">Paired IDs</option><option value="named">Candidate name</option><option value="placed">With placements</option><option value="linked">With script lookups</option><option value="unplaced">Without placements</option><option value="missing">Unmatched model set</option><option value="zero">Zero model set</option></select>
+<button id="clear">Clear</button></div>
+<div class="tabs"><button id="players">Paired player IDs</button><button id="unnamed">Unnamed script link</button><button id="variant">Five possible characters</button><a href="Persistent-candidates.csv">Name sources</a><a href="Persistent-links.csv">Script links CSV</a></div>
+<div class="paging"><span id="total" role="status"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><section id="records" aria-label="Results"></section><section id="info" aria-label="Character details"></section></div></main>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.5% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.4% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Persistent-data.js"></script>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US'),tokens=q=>q.trim().toLowerCase().split(/\s+/).map(v=>v.replace(/^0x/,''));
+function add(parent,tag,text,cls=''){const e=document.createElement(tag);e.textContent=text;e.className=cls;parent.append(e);return e}
+function table(p,names){
+ const box=add(p,'div','','wrap'),t=add(box,'table',''),head=add(add(t,'thead',''),'tr','');
+ for(const name of names)add(head,'th',name);return add(t,'tbody','');
+}
+const all=Object.entries(persistent).map(([id,[name,set,alias,state,members,other,loc,refs,ordinal]])=>{
+ const links=Object.entries(refs),text=[id,name,set,alias,...members.flat(),...loc.flat(),...links.map(([ref,r])=>ref+' '+r[0]+' '+r[1])].join(' ').toLowerCase();
+ return {id,name,set,alias,state,members,other,loc,links,text,ordinal};
+}).sort((a,b)=>b.loc.length-a.loc.length||a.id.localeCompare(b.id));
+let start=0,found=[],buttons=[];
+function select(x){
+ for(const [id,b] of buttons)b.setAttribute('aria-pressed',String(id===x.id));
+ const d=$('info');d.replaceChildren();d.scrollTop=0;
+ add(d,'strong',x.name?'CANDIDATE NAME':'CHARACTER ID');add(d,'h2',x.name||x.id);
+ add(d,'code','ID '+x.id+' · record '+x.ordinal);add(d,'a','Link to this record').href='#'+x.id;
+ if(x.other){add(d,'span','  /  ');add(d,'a','Paired ID '+x.other).href='#'+x.other}
+ add(d,'h3','Pedestrian model set');add(d,'code',x.set+(x.alias?' · candidate '+x.alias:'')+' · '+x.state);
+ add(d,'p',x.members.length?'Member keys  '+x.members.map(m=>m[0]+(m[1]?' ('+m[1]+'?)':'')).join(' · '):'No linked member records.');
+ if(!x.loc.length&&!x.links.length){add(d,'p','No placement or script link in the indexed story layouts.');return}
+ const q=add(d,'input','');q.type='search';q.placeholder='Filter this record by layout, stage, program or entity';q.setAttribute('aria-label','Filter placements and links');const view=add(d,'section','');
+ function refresh(){
+  view.replaceChildren();const words=tokens(q.value),match=t=>words.every(w=>t.toLowerCase().includes(w));
+  const positions=x.loc.filter(p=>match(p.join(' '))),refs=x.links.filter(([k,r])=>match(k+' '+r.join(' ')));
+  add(view,'h3',fmt(refs.length)+' script lookup groups');
+  if(refs.length){
+   const body=table(view,['Program','Function','Key and sites']);
+   for(const [ref,[name,role,n,j]] of refs){
+    const [p,v,k]=ref.split('.'),row=add(body,'tr',''),a=add(row,'td',name);add(a,'code',p);add(row,'td',role,role==='VEHICLE'?'accent':'');
+    const c=add(row,'td','');add(c,'a',k+' · '+n+' sites').href='Script-lookups.html#'+ref;if(+j)add(c,'small',' · branch join');if(role==='VEHICLE')add(c,'small',' · role difference');
+   }
+  }
+  add(view,'h3',fmt(positions.length)+' placements · '+new Set(positions.map(p=>p[0])).size+' layouts');
+  if(positions.length){
+   const body=table(view,['Layout','Stage','Entity key','X / Y / Z']);
+   for(const [id,i,stage,j,key,pc,variant,a,b,c,rx,ry,rz,name] of positions){
+    const row=add(body,'tr',''),l=add(row,'td',name);add(l,'code',id);add(row,'td',stage);add(row,'td',key);add(row,'td',[a,b,c].map(v=>Number(v).toFixed(2)).join(' / '));
+   }
+  }
+ }
+ q.oninput=refresh;refresh();
+}
+function render(){
+ $('records').replaceChildren();$('info').replaceChildren();$('records').scrollTop=0;buttons=[];
+ $('total').textContent=found.length?fmt(start+1)+'–'+fmt(Math.min(start+10,found.length))+' of '+fmt(found.length):'No results';
+ $('prev').disabled=start===0;$('next').disabled=start+10>=found.length;
+ for(const x of found.slice(start,start+10)){
+  const b=add($('records'),'button',x.name?x.name+' ?':x.id);
+  add(b,'small',(x.name?x.id+' · ':'')+fmt(x.loc.length)+' placements · '+x.links.length+' groups');
+  buttons.push([x.id,b]);b.onclick=()=>select(x);
+ }
+ if(found.length)select(found[start]);
+}
+function find(){
+ const w=tokens($('q').value),f=$('filter').value;
+ found=all.filter(x=>w.every(v=>x.text.includes(v))&&(!f||({paired:x.other,named:x.name,placed:x.loc.length,linked:x.links.length,unplaced:!x.loc.length,missing:x.state==='unmatched set',zero:x.state==='zero reference'})[f]));
+ start=0;render();
+}
+function choose(q=''){$('q').value=q;$('filter').value='';find()}
+$('q').oninput=find;$('filter').onchange=find;$('clear').onclick=()=>choose();
+$('unnamed').onclick=()=>choose('eb70469c 4bdc9720');$('variant').onclick=()=>choose('2132217d');$('players').onclick=()=>{$('q').value='';$('filter').value='paired';find()};
+$('next').onclick=()=>{if(start+10<found.length){start+=10;render()}};$('prev').onclick=()=>{if(start){start-=10;render()}};
+function hashSearch(){const id=location.hash.slice(1);if(!Object.hasOwn(persistent,id)){choose();return}choose(id);const x=found.find(v=>v.id===id);if(x){found=[x];render()}}
+window.onhashchange=hashSearch;hashSearch();
+</script></body></html>

@@ -55,20 +55,22 @@ function collect(db){
   names.set(row.layout,row.layout_name);if(!byProgram.has(row.program))byProgram.set(row.program,new Map());
   byProgram.get(row.program).set(row.layout,row);
  }
+ const byPc=Object.groupBy(db.prepare("SELECT p.layout,p.stage,p.entity,p.character_id,c.ped_set,n.candidate FROM persistent_placements p JOIN persistent_characters c USING(character_id) LEFT JOIN persistent_candidates n ON n.hash=c.character_id ORDER BY p.rowid").all(),r=>r.layout);
  const named=new Map(db.prepare('SELECT DISTINCT kind,model,asset,name FROM named_placements').all().map(x=>[[x.kind,x.model,x.asset].join('.'),x.name]));
  const cars=new Map(db.prepare("SELECT p.id,p.model,v.make,v.label FROM presets p LEFT JOIN vehicle_names v USING(model)").all().map(x=>[x.id,x]));
  for(const {id,metadata} of db.prepare('SELECT id,metadata FROM layouts ORDER BY id').iterate()){
   const m=JSON.parse(metadata);assert.equal(m.name_hash,id);
-  const add=(role,key,stage,model,asset)=>{
+  const add=(role,key,stage,model,asset,character='',pedSet='',candidate='')=>{
    if(!all.has(key))all.set(key,new Map());
-   const lut=all.get(key),k=[id,role,model,asset].join('.');
+   const lut=all.get(key),k=[id,role,model,asset,character].join('.');
    if(!lut.has(k)){
     const car=role==='vehicles'?cars.get(model):null;
     const label=car?.label?[car.make,car.label].filter(Boolean).join(' '):named.get([role,model,asset].join('.'))||'';
-    lut.set(k,{id,role,model:model||'',asset:asset||'',vehicle:car?.model||'',label,n:0,stages:new Set()});
+    lut.set(k,{id,role,character,pedSet,candidate,model:model||'',asset:asset||'',vehicle:car?.model||'',label,n:0,stages:new Set()});
    }
    const r=lut.get(k);r.n++;if(stage)r.stages.add(stage);
   };
+  for(const x of byPc[id]||[])add('persistent',x.entity,x.stage,'','',x.character_id,x.ped_set,x.candidate||'');
   for(const key of m.stage_hashes)add('stage',key);
   for(const key of m.group_hashes)add('group',key);
   for(const role of ['peds','objects','vehicles','waypoints','volumes','spheres','secondary_entities']){
@@ -84,11 +86,12 @@ function resolve(db,sites){
  const old=new Set(db.prepare("SELECT DISTINCT program,key_id FROM layout_sites").all().map(x=>x.program+'.'+x.key_id));
  for(const [ref,a] of Object.entries(Object.groupBy(sites.filter(x=>x[5]),x=>x[0]+'.'+x[3]+'.'+x[5]))){
   const [program,rva,key]=ref.split('.'),[role,want]=families[rva],scope=byProgram.get(program);
-  const global=[...(all.get(key)?.values()||[])],hits=global.filter(x=>scope?.has(x.id)),expected=hits.filter(x=>x.role===want);
+  const global=[...(all.get(key)?.values()||[])],hits=global.filter(x=>scope?.has(x.id)),expected=hits.filter(x=>x.role===want||(x.role==='persistent'&&['PERSCHAR','ENTITY'].includes(role)));
+  const chars=new Set(expected.map(x=>x.character).filter(Boolean));
   const layouts=new Set(hits.map(x=>x.id)),world=new Set(global.map(x=>x.id));
   const models=new Set(expected.filter(x=>x.model).map(x=>x.model)),assets=new Set(expected.filter(x=>x.asset).map(x=>x.asset));
   const status=!hits.length?(global.length?'outside':'unmatched'):!expected.length?'role_difference':expected.length!==hits.length?'mixed_roles':
-   models.size>1?'model_variants':assets.size>1?'asset_variants':layouts.size===1?'one_layout':models.size?'shared_model':'shared_key';
+   chars.size>1?'character_variants':chars.size?'persistent':models.size>1?'model_variants':assets.size>1?'asset_variants':layouts.size===1?'one_layout':models.size?'shared_model':'shared_key';
   items.push({program,rva,key,ref,n:a.length,joined:a.filter(x=>x[7]==='join').length,site:a[0][2],status,role,want,layouts:layouts.size,world:world.size,models:models.size,assets:assets.size,prior:old.has(program+'.'+key),hits:(hits.length?hits:global).map(x=>({...x,stages:[...x.stages].sort(),...scope?.get(x.id),evidence:scope?.get(x.id)?.evidence||'outside',layout_name:names.get(x.id)||''}))});
  }
  return items;
@@ -97,9 +100,9 @@ function resolve(db,sites){
 const tables={
  lookup_sites:['Lookup-sites.csv','program routine site rva literal_site key_id index_input flow'],
  lookup_keys:['Lookup-keys.csv','program rva key_id lookup calls branch_joins first_site status linked_layouts global_layouts model_keys asset_ids prior_unique'],
- lookup_matches:['Lookup-matches.csv','program rva key_id layout evidence role records stages model_key asset_id vehicle_model label layout_name suffix']
+ lookup_matches:['Lookup-matches.csv','program rva key_id layout evidence role records stages model_key asset_id vehicle_model label layout_name suffix character_id ped_set character_candidate']
 };
-const short={one_layout:'one layout',shared_model:'shared model key',shared_key:'shared key',model_variants:'model variants',asset_variants:'asset variants',role_difference:'role difference',mixed_roles:'mixed roles',outside:'outside caller layouts',unmatched:'no key match'};
+const short={persistent:'persistent character',character_variants:'character variants',one_layout:'one layout',shared_model:'shared model key',shared_key:'shared key',model_variants:'model variants',asset_variants:'asset variants',role_difference:'role difference',mixed_roles:'mixed roles',outside:'outside caller layouts',unmatched:'no key match'};
 const unique=list=>[...new Set(list.filter(Boolean))].sort();
 function build(db,sites){
  const items=resolve(db,sites),keys=[],matches=[],titles=[],programs=new Map(db.prepare('SELECT id,name FROM program_names').all().map(x=>[x.id,x.name]));
@@ -109,7 +112,7 @@ function build(db,sites){
   keys.push([p,rva,key,role,n,joined,site,status,layouts,world,models,assets,prior?1:0].map(String));
   const lines=[];
   for(const h of hits){
-   const values=[h.id,h.evidence,h.role,String(h.n),h.stages.join(' '),h.model,h.asset,h.vehicle,h.label,h.layout_name,h.suffix||''];
+   const values=[h.id,h.evidence,h.role,String(h.n),h.stages.join(' '),h.model,h.asset,h.vehicle,h.label,h.layout_name,h.suffix||'',h.character,h.pedSet,h.candidate];
    matches.push([p,rva,key,...values]);lines.push(values);
   }
   const group=summary[status]??=[0,0];group[0]++;group[1]+=n;
@@ -118,7 +121,7 @@ function build(db,sites){
   const sameBase=role==='VEHICLE'&&models>1&&base.length===1&&hits.every(y=>y.vehicle);
   const name=programs.get(p)||'Unnamed script';
   const title=[name,role.toLowerCase().replaceAll('_',' '),n+' site'+(n===1?'':'s'),short[status],layouts>1?layouts+' layouts':'',
-   preview,sameBase?'same base vehicle':'',stored.length<=3&&layouts?stored.join(' '):'',joined?joined+' branch joins':''].filter(Boolean).join(' / ');
+   preview,...unique(hits.map(y=>y.character?y.character+(y.candidate?' candidate '+y.candidate:''):'')),sameBase?'same base vehicle':'',stored.length<=3&&layouts?stored.join(' '):'',joined?joined+' branch joins':''].filter(Boolean).join(' / ');
   titles.push([ref,title]);
   labels[p]=name;lookup[ref]=[n,joined,status,world,lines,[],prior];
  }
@@ -147,8 +150,8 @@ function validate(db,sites){
  assert.equal(sites.filter(x=>x[5]).length,213795);
  assert.equal(sites.filter(x=>x[5]&&x[7]==='join').length,174);
  const out=build(db,sites);
- assert.deepEqual(out.summary,{one_layout:[22626,112052],shared_key:[1951,5567],shared_model:[658,47503],unmatched:[1300,41580],outside:[447,448],role_difference:[48,64],model_variants:[101,6581]});
- assert.equal(out.titles.length,27131);assert.equal(out.data.lookup_matches.length,43419);
+ assert.deepEqual(out.summary,{one_layout:[22626,112052],shared_key:[1951,5567],shared_model:[658,47503],persistent:[993,40998],character_variants:[3,28],unmatched:[215,465],outside:[533,534],role_difference:[51,67],model_variants:[101,6581]});
+ assert.equal(out.titles.length,27131);assert.equal(out.data.lookup_matches.length,44600);
  assert.equal(out.titles.filter(x=>x[1].includes('same base vehicle')).length,2);
  const control=db.prepare("SELECT count(*) n FROM placed_presets WHERE layout=? AND entity=? AND preset=? AND model=?");
  // Match the decoded models against independent placement records, including repeated stages.
@@ -158,6 +161,9 @@ function validate(db,sites){
   if(vehicle)assert(cars.has([l,k,model,vehicle].join('.')));
   else if(label)assert(identities.has([l,k,model,asset,label].join('.')));
  }
+ const pcLinks=db.prepare("SELECT program,rva,entity,layout,character_id,ped_set,placement_count FROM persistent_links ORDER BY program,rva,entity,layout").all().map(Object.values);
+ const matches=out.data.lookup_matches.filter(x=>x[5]==='persistent'&&x[4]!=='outside').map(x=>[...x.slice(0,4),x[14],x[15],x[6]]);
+ assert.deepEqual(matches.sort(),pcLinks.sort());
  const example=out.data.lookup_matches.filter(r=>r[0]==='28497506'&&r[1]==='4467b80');
  assert.equal(example.length,24);
  for(const [,,key,id,,,,,preset,,model] of example)assert.equal(control.get(id,key,preset,model).n,5);
@@ -176,7 +182,9 @@ function browser(js){
  elements.role.value='4467b80';elements.role.onchange();assert.equal(elements.count.textContent,'31 groups · 1,518 call sites');
  elements.unknown.onclick();assert.equal(elements.count.textContent,'88 groups · 1,107 call sites');
  elements.base.onclick();assert.equal(elements.count.textContent,'2 groups · 200 call sites');
- elements.differences.onclick();assert.equal(elements.count.textContent,'48 groups · 64 call sites');
+ elements.characters.onclick();assert.equal(elements.count.textContent,'3 groups · 28 call sites');assert(details().includes('Persistent-characters.html#'));
+ location.hash='#eb70469c.44674f0.4bdc9720';window.onhashchange();assert(details().includes('player_jason')&&details().includes('Persistent-characters.html#072b3ff4'));
+ elements.differences.onclick();assert.equal(elements.count.textContent,'51 groups · 67 call sites');
  elements.clear.onclick();assert.equal(elements.count.textContent,'27,131 groups · 213,795 call sites');
  elements.q.value='0xda8c78d3 hopoutambush';elements.q.oninput();assert(details().includes('Gallivanter Baller')&&details().includes('Vapid Sandking XL'));
  elements.q.value='nothing_matches_this_lookup';elements.q.oninput();assert(!elements.detail.children.length&&elements.count.textContent.startsWith('No matches'));
@@ -194,7 +202,7 @@ function verify(db,privateScan=false){
  assert.deepEqual(titles,out.titles);
  assert.equal(read('Lookup-data.js')===out.js,true);
  browser(out.js);
- console.log('Verified 226552 lookup calls, 27131 grouped keys, 43419 layout rows, program links and lookup filters.');
+ console.log('Verified 226552 lookup calls, 27131 grouped keys, 44600 layout rows, program links and lookup filters.');
 }
 if(require.main===module){
  const db=new DatabaseSync(local('events.sqlite')),out=validate(db,scan(db));
@@ -204,6 +212,8 @@ if(require.main===module){
   for(const [t,[name,head]] of Object.entries(tables)){
    const fields=head.split(' ');
    db.exec('CREATE TABLE IF NOT EXISTS '+t+'('+fields.map(f=>f+' TEXT NOT NULL').join(',')+');DELETE FROM '+t);
+   const existing=new Set(db.prepare('PRAGMA table_info('+t+')').all().map(r=>r.name));
+   for(const field of fields)if(!existing.has(field))db.exec("ALTER TABLE "+t+" ADD COLUMN "+field+" TEXT NOT NULL DEFAULT ''");
    const put=db.prepare('INSERT INTO '+t+' VALUES('+fields.map(()=>'?').join(',')+')');
    for(const row of out.data[t])put.run(...row);
    db.prepare('DELETE FROM coverage WHERE dataset=?').run(t);

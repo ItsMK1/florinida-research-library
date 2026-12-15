@@ -114,4 +114,4 @@ function scan(db){
  }
  return {rows,info,...derive(db,rows)};
 }
-module.exports={scan,canonical,archive};
+module.exports={scan,canonical,archive,unpack};

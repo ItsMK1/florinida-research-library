@@ -17,7 +17,7 @@ label{display:grid;gap:5px;font-weight:600;font-size:.88rem}input,button,select{
 .tag{color:#ffda97;letter-spacing:.04em;font-weight:600;font-size:13px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}td,th{vertical-align:top;border-bottom:1px solid #31505e;padding:9px 12px 9px 0}td{overflow-wrap:anywhere;min-width:86px}th{color:#afc5d4;font-weight:600}td small,td code{display:block}td code{font-size:13px;color:#9fd5fc}summary{cursor:pointer;color:#8ae4c6;margin:15px 0}#detail:empty,#list:empty{display:none}
 @media(max-width:800px){.grid{display:flex;flex-direction:column}.grid>*{width:100%}#list{max-height:280px;overflow:auto}#detail{max-height:none;position:static}.bar label{width:100%}nav span{margin-left:0}#detail{padding:14px}}
 </style></head><body><main>
-<nav><a href="Library.html">← Library</a><a href="Script-lookups.md">How to read the evidence</a><a href="Lookup-keys.csv">Keys CSV</a><a href="Lookup-matches.csv">Layouts CSV</a><a href="Lookup-sites.csv">Sites CSV</a><span>Series X · 1.0.2.1</span></nav>
+<nav><a href="Library.html">← Library</a><a href="Persistent-characters.html">Characters</a><a href="Script-lookups.md">How to read the evidence</a><a href="Lookup-keys.csv">Keys CSV</a><a href="Lookup-matches.csv">Layouts CSV</a><a href="Lookup-sites.csv">Sites CSV</a><span>Series X · 1.0.2.1</span></nav>
 <h1>Script lookups</h1>
 <p>Find which layouts use a script key and how the model varies by location. Each result groups one program, lookup function and key.</p>
 <div class="bar">
@@ -25,12 +25,12 @@ label{display:grid;gap:5px;font-weight:600;font-size:.88rem}input,button,select{
 <label>Function<select id="role"><option value="">All functions</option></select></label>
 <label>Evidence<select id="status"><option value="">All evidence</option></select></label>
 <button id="clear">Clear</button></div>
-<div class="actions"><button id="example">12 locations</button><button id="variants">Model variants</button><button id="base">Same base vehicle</button><button id="unknown">Unnamed scripts</button><button id="differences">Role differences</button></div>
+<div class="actions"><button id="example">12 locations</button><button id="variants">Model variants</button><button id="characters">Character variants</button><button id="base">Same base vehicle</button><button id="unknown">Unnamed scripts</button><button id="differences">Role differences</button></div>
 <div class="stats"><span id="count" role="status"></span><div><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div></div>
 <div class="grid"><section id="list" aria-label="Lookup groups"></section><section id="detail" aria-label="Selected lookup" aria-live="polite"></section></div>
 <p>These are static candidates. A linked layout can contain several stages. One input can lead to different objects at runtime.</p>
 </main>
-<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.6% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.5% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Lookup-data.js"></script>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.5% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.4% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Lookup-data.js"></script>
 <script>
 const $=id=>document.getElementById(id),{labels,roles,short,lookup}=lookupData,fmt=n=>n.toLocaleString('en-US');
 function add(p,t,s,cls=''){const e=document.createElement(t);e.textContent=s;e.className=cls;p.append(e);return e}
@@ -56,15 +56,15 @@ function pick(x){
  if(x.status==='outside')add(d,'p','This key occurs only outside the layouts referenced by this program. The rows below are comparison records.');
  else if(x.status==='unmatched')add(d,'p','No match in the indexed fields of the 2,309 layouts. Other fields may still contain the key.');
  else if(x.status==='role_difference')add(d,'p','The matched record type differs from the usual type for this function. The key alone cannot confirm the target.');
- else add(d,'p',x.layouts+' linked layout'+(x.layouts===1?'':'s')+' · '+x.world+' in the full archive. '+(x.same?'All matched presets resolve to the same base vehicle.':x.status==='model_variants'?'The stored model key changes across layouts.':''));
+ else add(d,'p',x.layouts+' linked layout'+(x.layouts===1?'':'s')+' · '+x.world+' in the full archive. '+(x.same?'All matched presets resolve to the same base vehicle.':x.status==='character_variants'?'Different layouts point to different character IDs.':x.status==='model_variants'?'The stored model key changes across layouts.':''));
  if(x.joins)add(d,'p',x.joins+' site(s) have an incoming branch that may supply a different input.');
  if(x.hits.length){
   add(d,'h3',x.status==='outside'?'Other layouts':'Layout records');
   const body=table(d,['Layout','Role and model','Identity','Records']);
-  for(const [id,proof,kind,n,stages,model,asset,vehicle,label,name,suffix] of x.hits){
+  for(const [id,proof,kind,n,stages,model,asset,vehicle,label,name,suffix,character,pedSet,candidate] of x.hits){
    const tr=add(body,'tr',''),l=add(tr,'td',name||(suffix?'Possible '+suffix:''));add(l,'code',id);add(l,'small',proof.replaceAll('_',' '));
    const r=add(tr,'td',kind);if(model)add(r,'code',(vehicle?'preset ':'')+model);
-   const desc=add(tr,'td',label||'—');if(vehicle)add(desc,'code','vehicle '+vehicle);if(asset)add(desc,'code','asset '+asset);
+   const desc=add(tr,'td',character?'':label||'—');if(character){add(desc,'a',candidate?'Candidate '+candidate:character).href='Persistent-characters.html#'+character;if(candidate)add(desc,'code',character);add(desc,'code','ped set '+pedSet)}if(vehicle)add(desc,'code','vehicle '+vehicle);if(asset)add(desc,'code','asset '+asset);
    const last=add(tr,'td',n);if(stages){const exp=add(last,'details','');add(exp,'summary',stages.split(' ').length+' stages');add(exp,'code',stages)}
   }
  }
@@ -89,7 +89,7 @@ function search(){
 function choose(q='',status=''){ $('q').value=q;$('status').value=status;$('role').value='';search() }
 $('q').oninput=search;$('role').onchange=search;$('status').onchange=search;
 $('prev').onclick=()=>{if(offset){offset-=12;render()}};$('next').onclick=()=>{if(offset+12<results.length){offset+=12;render()}};
-$('clear').onclick=()=>choose();$('example').onclick=()=>choose('28497506','shared_model');$('unknown').onclick=()=>choose('Unnamed script');$('base').onclick=()=>choose('same base vehicle');$('variants').onclick=()=>choose('','model_variants');$('differences').onclick=()=>choose('','role_difference');
+$('characters').onclick=()=>choose('','character_variants');$('clear').onclick=()=>choose();$('example').onclick=()=>choose('28497506','shared_model');$('unknown').onclick=()=>choose('Unnamed script');$('base').onclick=()=>choose('same base vehicle');$('variants').onclick=()=>choose('','model_variants');$('differences').onclick=()=>choose('','role_difference');
 function loadHash(){const ref=location.hash.slice(1);choose(Object.hasOwn(lookup,ref)?ref:'')}
 window.onhashchange=loadHash;loadHash();
 </script></body></html>

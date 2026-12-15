@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 05:32:09 | Indexed 3,689 persistent characters and 6,861 placement records. Linked 41,026 script calls to compatible profiles and kept 160 name candidates provisional. Ten script na | 443,011 | +3,689 | 81 + no-match |
 | 2026-12-15 05:14:27 | Indexed 226,552 lookup calls and 27,131 program, function and key groups. Compared 2,710 groups across multiple layouts and kept differences visible. Ten scripts and 103  | 439,322 | +27,131 | 81 + no-match |
 | 2026-12-15 04:59:24 | Four provisional labels supported by 401 local calls and 560 comparisons. Checked 23 event removal pairs and the entity used across twelve layouts in 28497506. Ten script | 412,191 | +401 | 81 + no-match |
 | 2026-12-15 04:40:25 | Traced 996 recording paths and checked 672 waypoint inputs. Found candidates for 196 previously unmatched calls, including 74 vehicle tasks, and alternatives at seven ear | 411,790 | +672 | 81 + no-match |
@@ -171,7 +172,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | loco_collections | 3,541 |
 | loco_records | 16,953 |
 | lookup_keys | 27,131 |
-| lookup_matches | 43,419 |
+| lookup_matches | 44,600 |
 | lookup_sites | 226,552 |
 | menu_entries | 35,173 |
 | menu_identity_matches | 822 |
@@ -186,6 +187,10 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | natives | 6,829 |
 | networks | 190 |
 | performance_part_evidence | 115 |
+| persistent_candidates | 261 |
+| persistent_characters | 3,689 |
+| persistent_links | 1,095 |
+| persistent_placements | 6,861 |
 | placed_presets | 13,941 |
 | prefetch | 1,099 |
 | presets | 3,879 |
