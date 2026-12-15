@@ -2,7 +2,7 @@
 
 [Explore the calls](Contexts.html) · [Input totals](Context-inputs.csv) · [Call sites](Context-sites.csv) · [Main search](Library.html)
 
-The seven proposed names come from the OpenRage annotations. Their relationships can be checked against the local scripts even while the names remain provisional. The busiest disputed native, `a2bd4f18e965537b`, still has a signature conflict. No script or native has been renamed from this evidence.
+The seven proposed names come from the OpenRage annotations. Their relationships can be checked against the local scripts even while the names remain provisional. The [signature checks](Native-signatures.md) now support a provisional activation label for `a2bd4f18e965537b`. The original record remains unchanged.
 
 ## What the scripts show
 

@@ -15,6 +15,7 @@ for(const [f,digest] of Object.entries(inputs))assert.equal(sha(dir+f),digest,f)
 const db=new DatabaseSync('events.sqlite'),all=s=>db.prepare(s).all();
 const resources=new DatabaseSync('Resources.sqlite',{readOnly:true});
 const archives=resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscript'").all();
+const signatureNotes=require('./native-signatures.cjs').verify(db,resources);
 resources.close();
 const files=new Map(archives.map(r=>[r.joaat,r.hash]));
 assert.equal(files.size,746);
@@ -108,8 +109,6 @@ for(const {hash,rva,metadata} of base){
    if(aliases.has(hash)){
     assert.deepEqual(reasons,['alternate label differs']);assert(s?.sites&&v.confidence!=='low');
     status='provisional';decision=aliases.get(hash);
-   }else if(hash==='0aefbbf666eba88c'){
-    decision+=' despite '+check[10]+' calls near a text table ID';
    }
   }
   if(operands.held.has(hash)){assert.equal(status,'review');decision=branchNotes.get(hash)||operands.held.get(hash)}
@@ -118,6 +117,11 @@ for(const {hash,rva,metadata} of base){
    const matched=db.prepare("SELECT count(*) n FROM waypoint_calls WHERE rva=? AND route_id IS NOT NULL").get(rva);
    assert.equal(matched.n,358);
    decision='Keep open: vehicle waypoint role supported by 358 route literals and 161 adjacent vehicle lookups. Source signature warning remains';
+  }
+  if(signatureNotes.has(hash)){
+   assert.equal(status,'review');assert.deepEqual(reasons,['source signature warning']);
+   assert.deepEqual([v.arg_cells,v.return_cells],[1,1]);assert(s.sites>0&&s.scripts===+h[7]);
+   status='provisional';decision=signatureNotes.get(hash);
   }
   const sample=example.get(rva);
   decisions.push({hash,rva,label,alternate:different?alt:'',original_flags:flags.join(' / '),status,decision,
@@ -131,7 +135,7 @@ for(const {hash,rva,metadata} of base){
 }
 assert.equal(records.length,4776);
 assert.equal(decisions.length,378);
-assert.equal(decisions.filter(d=>d.status==='provisional').length,268);
+assert.equal(decisions.filter(d=>d.status==='provisional').length,271);
 const columns=Object.keys(records[0]);
 const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462,baselineNativeLabels:2053,followup:{newScripts:67,reviewed:378,provisional:137,held:241,readerSites:1310990,programs:746},
  textPass:{newScripts:73,reviewed:241,provisional:24,held:217,sites:31725,textTables:2347,textKeys:579458},
@@ -144,6 +148,7 @@ const report={build:merged.build,inputs,scripts:scripts.length,baselineNames:462
  requestPass:{reviewed:3,sites:1456,provisional:3,controlKeys:9,keyMatches:51},
  inputPass:{sites:11225,linked:607,queryLinks:47,sharedConstants:420,firstSites:1333},
  typePass:{reviewed:2,provisional:1,held:1,flagSites:129,activationPattern:2886,deactivationPattern:2884},
+ signaturePass:{reviewed:3,provisional:3,sites:4367,staticReads:8,textMatches:165,registrationMatches:83},
  nativeRows:records.length,localSites:records.reduce((a,r)=>a+r.sites,0),
  siteDifferences:records.filter(r=>r.sites!==r.source_sites).length,withoutSites:records.filter(r=>!r.sites).length,
  statuses:Object.fromEntries(['provisional','review','estimate'].map(k=>[k,records.filter(r=>r.status===k).length]))};

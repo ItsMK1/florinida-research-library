@@ -16,10 +16,10 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 736 | 746 | 10 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
-| Native labels including provisional | 4,664 | 6,829 | 2,165 unresolved (110 review, 2,055 estimates) |
+| Native labels including provisional | 4,667 | 6,829 | 2,162 unresolved (107 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
 
-The native total includes 2,611 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
+The native total includes 2,614 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
 
 The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. No overall percentage or completion date has been established.
 
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 03:56:12 | Checked 4,367 local calls against VISE v0.6.0 research. Moved three labels to provisional and retained the source warnings. 107 native reviews and ten unnamed scripts rem | 405,170 | 0 | 81 + no-match |
 | 2026-12-15 03:38:52 | Recovered 34 missing story layouts with 13,285 placements. Rechecked all 2,309 files, retired 26 false matches and preserved 2,883 ambiguous sites. | 405,170 | +464 | 81 + no-match |
 | 2026-12-15 03:23:56 | Indexed 1,913 enumeration definitions and 33,900 members. Retained 1,889 conflicting mappings and 4,340 numeric script leads without relabeling. | 404,706 | +1,913 | 81 + no-match |
 | 2026-12-15 03:10:30 | Indexed 1,053 player action records and linked 17,812 calls. Matched 19 verb prompts and checked 64 paired branches. Kept the disputed native under review. | 402,793 | +1,053 | 81 + no-match |

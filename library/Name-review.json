@@ -90,13 +90,21 @@
     "activationPattern": 2886,
     "deactivationPattern": 2884
   },
+  "signaturePass": {
+    "reviewed": 3,
+    "provisional": 3,
+    "sites": 4367,
+    "staticReads": 8,
+    "textMatches": 165,
+    "registrationMatches": 83
+  },
   "nativeRows": 4776,
   "localSites": 400605,
   "siteDifferences": 199,
   "withoutSites": 24,
   "statuses": {
-    "provisional": 2611,
-    "review": 110,
+    "provisional": 2614,
+    "review": 107,
     "estimate": 2055
   }
 }

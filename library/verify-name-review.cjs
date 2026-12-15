@@ -110,7 +110,17 @@ const goalID='a2bd4f18e965537b';
 branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
  assert.deepEqual(report.typePass,{reviewed:2,provisional:1,held:1,flagSites:129,activationPattern:2886,deactivationPattern:2884});assert.equal(aliases.size,131);
  assert.deepEqual(report.branchPass,{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225});
- for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,branchNotes.get(h)||note);
+ const signatureNotes=require('./native-signatures.cjs').verify(db,resources);
+ assert.deepEqual(report.signaturePass,{reviewed:3,provisional:3,sites:4367,staticReads:8,textMatches:165,registrationMatches:83});
+ for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,signatureNotes.get(h)||branchNotes.get(h)||note);
+ for(const [h,note] of signatureNotes){
+  assert(!aliases.has(h));assert.equal(decisions.get(h).decision,note);
+  const r=reviews.find(row=>row.hash===h);
+  assert.equal(r.status,'provisional');assert.deepEqual([r.args,r.results,r.callers],[1,1,r.source_callers]);
+  assert.equal(r.flags,(h===goalID?'site count differs / ':'')+'source signature warning');
+  assert.equal(r.sites-r.source_sites,h===goalID?4:0);
+  assert(r.source_confidence.includes('signature-differs'));
+ }
  assert.deepEqual(report.routinePass,{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766});
  assert.deepEqual(report.neighborPass,{newScripts:23,reviewed:217,provisional:37,held:180,sites:26731});
  const conflicts=new Map(checks.map(row=>[row[1],{row,previous:new Map(),first:null}]));
@@ -154,7 +164,8 @@ branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
   conflictSites+=+n;
   if(aliases.has(hash)){
    assert(+n);assert.equal(decisions.get(hash).decision,aliases.get(hash));
-  }else assert(decisions.get(hash).decision.startsWith('Keep open'));
+  }else if(signatureNotes.has(hash))assert.equal(decisions.get(hash).decision,signatureNotes.get(hash));
+  else assert(decisions.get(hash).decision.startsWith('Keep open'));
  }
  assert.equal(conflictSites,31725);assert.equal(empty,14);
  assert.equal(require('node:crypto').createHash('sha256').update(read('Native-conflict-checks.csv').trim().replaceAll('\r','')).digest('hex'),'b21bea03c132b9c05734204f95d1e7e2d46d87daab53de9a6ada3fb52e4b1dbc');
@@ -181,14 +192,14 @@ branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
    assert.equal(decisionLines.shift(),row.map(v=>'"'+v+'"').join(','));
   }
   if(r.status==='provisional'){
-   if(r.flags){assert(d);assert(['site count differs','site count differs / caller count differs'].includes(r.flags)||['27af2b2cb362ac7b','6fd083ffcf8d1155'].includes(r.hash)||(aliases.has(r.hash)&&conflicts.has(r.rva)&&r.flags.endsWith('alternate label differs')));assert.notEqual(r.hash,'bf3072e0cffae89e')}
-   assert(r.sites&&r.source_confidence!=='low'&&!r.source_confidence.includes('signature-differs'));
+   if(r.flags){assert(d);assert(signatureNotes.has(r.hash)||['site count differs','site count differs / caller count differs'].includes(r.flags)||['27af2b2cb362ac7b','6fd083ffcf8d1155'].includes(r.hash)||(aliases.has(r.hash)&&conflicts.has(r.rva)&&r.flags.endsWith('alternate label differs')));assert.notEqual(r.hash,'bf3072e0cffae89e')}
+   assert(r.sites&&r.source_confidence!=='low'&&(!r.source_confidence.includes('signature-differs')||signatureNotes.has(r.hash)));
    assert(!original.has(r.label.split('::')[1].toLowerCase().replace(/^_+/,'')));
   }else if(r.status==='review')assert(r.flags);
   else assert.equal(r.source_confidence,'low');
   totals[r.status]++;sites+=r.sites;
  }
- assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2611);assert.equal(totals.review,110);
+ assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2614);assert.equal(totals.review,107);
  assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
  assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
  assert.equal(reviews.filter(r=>!r.sites).length,24);

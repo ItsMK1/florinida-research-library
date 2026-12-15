@@ -20,15 +20,14 @@ Candidates include local animation dictionary names, verified program and model 
 
 ## Script and native overlap
 
-Ten programs remain unnamed. The [call-site export](Script-review-overlap.csv) joins their local calls with the 110 native labels still under review. Eight unnamed programs use ten of those natives across 114 sites. Rank uses total local calls across all programs, breaking ties by hash.
+Ten programs remain unnamed. The [call-site export](Script-review-overlap.csv) joins their local calls with the 107 native labels still under review. Four unnamed programs use seven of those natives across 43 sites. Rank uses total local calls across all programs, breaking ties by hash.
 
 | Native ID | Sites across the build | Sites in unnamed programs |
 |---|---:|---:|
-| a2bd4f18e965537b | 3,973 | 64 |
 | bf3072e0cffae89e | 1,923 | 32 |
 | 24e30812cedc0559 | 573 | 2 |
 | f3ec1be581569450 | 309 | 2 |
 
-The four most frequently used disputed IDs account for 100 of the 114 sites. Use the program, routine and site columns to look up individual calls. Counts provide leads for review. No label or script name was promoted from these connections. A vocabulary search including the December 14 Kerosene names reproduced the two recently confirmed names but found no further dual-hash matches.
+The three most frequently used disputed IDs account for 36 of the 43 sites. The [signature checks](Native-signatures.md) moved three labels covering 71 earlier sites into the provisional group. Use the program, routine and site columns to look up individual calls. Counts provide leads for review. No label or script name was promoted from these connections. A vocabulary search including the December 14 Kerosene names reproduced the two recently confirmed names but found no further dual-hash matches.
 
 The portable verifier in the release pack recomputes the archive matches, file export, grouped search titles and script review sites using only the two packaged databases. No archive writes or game launch are required.

@@ -64,6 +64,13 @@
     "Other records can depend indirectly on upstream names and tools. The remainder is not claimed as wholly original.",
     "Percentages describe this snapshot only."
   ],
+  "vise": {
+    "version": "0.6.0",
+    "commit": "e3be05ee3bf494edc08623b4a35f9392225013b2",
+    "signature_reviews": 3,
+    "local_calls": 4367,
+    "additional_catalog_entries": 0
+  },
   "openrage": {
     "version": "0.2.0",
     "native_annotations": 4776,

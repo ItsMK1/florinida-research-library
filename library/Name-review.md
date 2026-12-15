@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Three provisional signature decisions
+
+[Native signature checks](Native-signatures.md) compare the VISE v0.6.0 reports by letilav0 and contributors with 4,367 local calls. The goal context, text block and scene ownership proposals are now provisional. The [site export](Native-signature-sites.csv) includes 186 comparison calls. Original labels and warnings are preserved.
+
 ## Waypoint evidence
 
 [Route metadata and call checks](Waypoints.md) support a vehicle waypoint task for native 24e30812cedc0559. The source signature warning remains open. The analysis also connects unnamed programs 3696363d and 28497506 with recorded routes at different evidence levels.
@@ -49,17 +53,17 @@ The shared values are research leads. A script title still requires both archive
 
 ## Native labels
 
-The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,611 provisional additions, or 4,664 of 6,829. The other 2,165 remain unresolved.
+The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,614 provisional additions, or 4,667 of 6,829. The other 2,162 remain unresolved.
 
 | Status | IDs | Meaning |
 | --- | ---: | --- |
-| Provisional | 2,611 | The original 2,343 provisional suggestions plus 268 from successive reviews. All have matching call and caller totals from both current readers. |
-| Review | 110 | 71 alternate labels, 10 reused names, 14 signature warnings, 14 without a local call and one interaction-label conflict. |
+| Provisional | 2,614 | The original 2,343 provisional suggestions plus 271 from successive reviews. All have matching call and caller totals from both current readers. |
+| Review | 107 | 71 alternate labels, 10 reused names, 11 signature warnings, 14 without a local call and one interaction-label conflict. |
 | Estimate | 2,055 | The merged file itself leaves the name blank or as a hash placeholder and offers a low-confidence guess. |
 
 ### Comparing type numbers across programs
 
-The [script type browser](Script-types.html) resolves per-program type numbers through 5,617 module ranges. At all 129 calls to `abadde9e489fcd2a` the nearest allocation resolves to type 624 of the native module. Byte writes and separate robbery operations in the same routines support the provisional robbery flags label. The [type comparison](Script-types.md) explains the limits and the matching virtual slots at 5,770 goal-context sites. That signature review remains open. There are now 110 reviews covering 8,729 sites.
+The [script type browser](Script-types.html) resolves per-program type numbers through 5,617 module ranges. At all 129 calls to `abadde9e489fcd2a` the nearest allocation resolves to type 624 of the native module. Byte writes and separate robbery operations in the same routines support the provisional robbery flags label. The [type comparison](Script-types.md) explains the limits and the matching virtual slots at 5,770 goal-context sites. The [new checks](Native-signatures.md) support the provisional activation label. There are now 107 reviews covering 4,362 sites.
 
 ### What feeds the disputed check
 
@@ -90,7 +94,7 @@ A separate spelling search tried insertions, deletions, substitutions and neighb
 
 ## Branch and result checks for the two busiest open cases
 
-The follow-up covers [1,923 interaction queries](Native-branch-sites.csv) and [3,973 goal context results](Native-goal-results.csv). Both [decisions](Native-branch-notes.csv) remain open. The two cases are already part of the 110 outstanding reviews.
+The follow-up covers [1,923 interaction queries](Native-branch-sites.csv) and [3,973 goal context results](Native-goal-results.csv). The [earlier decisions](Native-branch-notes.csv) left both cases open. The activation label is now provisional. The interaction query remains open.
 
 ### What does `bf3072e0cffae89e` check?
 
@@ -110,7 +114,7 @@ Among the 1,088 sites, 217 repeat one load, 264 repeat a field access chain, 191
 
 ### Where does the result of `a2bd4f18e965537b` go?
 
-Of 3,973 calls, 3,721 immediately discard the result, 234 write instance fields, six write static fields, eight use indirect stores, three store locals and one feeds a virtual call. At 225 of the 240 field stores, the same program contains a proposed deactivation using a matching field category and offset. These 225 stores span 71 programs. The comparison accepts direct field reads and a field address followed by a zero-offset read. The count in each row is the number of matching deactivation sites. Different objects can share offsets. We have no proof that the stored value reaches that call, and the original signature warning remains.
+Of 3,973 calls, 3,721 immediately discard the result, 234 write instance fields, six write static fields, eight use indirect stores, three store locals and one feeds a virtual call. At 225 of the 240 field stores, the same program contains a proposed deactivation using a matching field category and offset. These 225 stores span 71 programs. The comparison accepts direct field reads and a field address followed by a zero-offset read. The count in each row is the number of matching deactivation sites. Different objects can share offsets. We have no proof that the stored value reaches that call, and the [subsequent signature checks](Native-signatures.md) retain that limitation.
 
 The [local scanner](scan-native-branches.cjs) needs private SixNG listings. The [portable checks](native-branches.cjs) verify the two reports against hashed exports, routine membership, peer identifiers and input slot counts.
 
@@ -120,7 +124,7 @@ The [operand comparison](Native-operand-checks.csv) covers 15,709 sites for 109 
 
 | ID | Calls | Finding |
 | --- | ---: | --- |
-| `a2bd4f18e965537b` | 3,973 | **Open.** At 3,491 sites a nearby literal also occurs before proposed deactivation in the same script. The result is discarded at 3,721 sites. The source signature warning remains. |
+| `a2bd4f18e965537b` | 3,973 | **Provisional after [signature checks](Native-signatures.md).** At 3,491 sites a nearby literal also occurs before proposed deactivation in the same script. The result is discarded at 3,721 sites. The original warning is retained. |
 | `395269f19e3f424e` | 3,174 | **Provisional.** All sites load three 32-bit fields at offsets 0, 4 and 8. At 3,118 the three loads use the same preceding instruction. A door lookup appears nearby before 2,156. Both names describe a flag request. We kept the primary spelling for search. |
 | `8077c1877e7f2923` | 2,085 | **Provisional.** At 86 sites a literal recurs before nearby registration of an entity trigger. At 237 sites a proposed clear call in the same program has a matching literal. The operation may also serve as a tag. |
 | `bf3072e0cffae89e` | 1,923 | **Open.** At 1,914 sites a zero or nonzero branch immediately follows. At 175 sites a repeated load follows the branch and feeds an interaction operation. These include the 154 earlier conditional removals. Player control remains a disputed label. |
@@ -189,7 +193,7 @@ The [24 provisional decisions](Native-alias-notes.csv) retain the primary OpenRa
 
 - `6377bda09140ef83` favors a prompt label over a generic interaction preset. Of 3,600 calls, 2,808 have a nearby text key. Of those, 2,568 also immediately follow the pointer store.
 - `c05ac6e32bfbac7f` has two credits-related proposals. Its only callers are `finalecredits` and `introprologue`.
-- `0aefbbf666eba88c` remains open despite 169 of 227 calls near a text table ID. The source signature warning is unresolved.
+- `0aefbbf666eba88c` had 169 of 227 calls near a text table ID. The later [construction check](Native-signatures.md) retained 165 matches and supports provisional status.
 
 ## Follow-up on the original 378 review cases
 

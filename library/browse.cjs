@@ -62,7 +62,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 <p><a href="Interactions.md">Player actions and verbs</a> &nbsp; 1,053 records · <a href="Interaction-calls.csv">18,366 calls</a> · <a href="Interaction-guards.csv">Paired checks</a></p>
 <p><a href="Contexts.html">Goal context inputs</a> &nbsp; 314 IDs · 10,109 calls · <a href="Contexts.md">Evidence and remaining gaps</a></p>
 <p><a href="Waypoints.html">Waypoint recordings</a> &nbsp; 3,855 routes · 270,335 primary nodes · <a href="Waypoints.md">Call evidence and methods</a></p>
-<p><a href="Archive-names.md">Archive name coverage</a> &nbsp; <a href="Archive-name-matches.csv">72,579 file matches</a> &nbsp; <a href="Script-review-overlap.csv">114 disputed native calls in unnamed scripts</a></p>
+<p><a href="Archive-names.md">Archive name coverage</a> &nbsp; <a href="Archive-name-matches.csv">72,579 file matches</a> &nbsp; <a href="Script-review-overlap.csv">43 disputed native calls in unnamed scripts</a> &nbsp; <a href="Native-signatures.md">Native signature checks</a></p>
 <p><a href="Kerosene-research.html">Kerosene Research comparison</a> &nbsp; <a href="Kerosene-research-source.json">Source hashes</a> &nbsp; 22,023 new records in search. Choose the full snapshot to include shared entries and alternate areas. &nbsp; <a href="Script-name-kerosene.csv">Two verified script names</a></p>
 <p><a href="Menu-catalogs.html">Animations, spawners and menu catalogs</a> &nbsp; <a href="Menu-notes.md">What was missing and what was checked</a></p>
 <p><a href="ViceHook.html">ViceHook research, SDK and catalogs</a> &nbsp; <a href="ViceHook-notes.md">Imported findings and local cross-checks</a></p>

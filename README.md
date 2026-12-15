@@ -26,7 +26,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Archive names and unresolved scripts
 
-[Archive name search](library/Archive-names.md) links **58,157 distinct names** to 72,579 previously unnamed file entries. Of those entries, 44,495 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 114 calls from unnamed programs to disputed natives. All 110 label reviews remain open.
+[Archive name search](library/Archive-names.md) links **58,157 distinct names** to 72,579 previously unnamed file entries. Of those entries, 44,495 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 43 calls from unnamed programs to disputed natives. 107 label reviews remain open.
 
 ## Kerosene Research
 
@@ -42,7 +42,7 @@ Download the **full offline pack** from [Releases](https://github.com/ItsMK1/flo
 
 The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
 
-- [Script names and native label checks](library/Name-review.md) · 736 named scripts and 4,664 native labels including provisional names. 10 scripts and 2,165 native IDs remain unresolved.
+- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 736 named scripts and 4,667 native labels including provisional names. 10 scripts and 2,162 native IDs remain unresolved.
 - [Script type browser](library/Script-types.html) · 167,026 type records with [5,617 imported module ranges](library/Script-types.md) and 1,473 distinct verified type names.
 - [Menu animation and spawner research](library/Menu-notes.md)
 - [Scenario definitions and story animation references](library/Scenario-links-notes.md)
