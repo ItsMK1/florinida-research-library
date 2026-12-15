@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 07:49:17 | Matched 40,281 enum positions with linked layouts. Eight unnamed programs account for 231 positions. Ten script names and 102 native label reviews remain open. | 475,709 | +5,825 | 81 + no-match |
 | 2026-12-15 07:40:36 | Indexed 605,352 values in 27,663 script enum candidates across 722 programs. Nine unnamed scripts contain 157 lists. Ten names and 102 native label reviews remain open. | 469,884 | +722 | 81 + no-match |
 | 2026-12-15 07:29:36 | Traced 1,068 slot paths to 450 disputed sites across 40 native IDs. 407 sites extend the earlier named interface matches. Ten names and 102 native label reviews remain op | 469,162 | +450 | 81 + no-match |
 | 2026-12-15 07:19:58 | Found 5,176 named interface references and 2,029 annotated calls. 43 sites involve nine disputed IDs. Ten names and 102 native label reviews remain open. | 468,712 | +5,176 | 81 + no-match |
@@ -155,6 +156,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | driving_args | 24 |
 | driving_controls | 352 |
 | encounter_pairs | 908 |
+| enum_layout_controls | 2,597 |
+| enum_layout_hits | 69,233 |
+| enum_layout_totals | 24,521 |
 | escape_patterns | 650 |
 | escape_routes | 364 |
 | event_candidates | 62 |

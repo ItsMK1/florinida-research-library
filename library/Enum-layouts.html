@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enum layout matches · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
+<nav><a href="Library.html">Library</a><a href="Script-enums.html">Script enums</a><a href="Script-lookups.html">Script lookups</a><a href="Enum-layouts.md">Method</a><a href="Enum-layout-hits.csv">Matches</a><a href="Enum-layout-controls.csv">Comparisons</a><a href="Enum-layout-totals.csv">Totals</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
+<h1>Enum layout matches</h1>
+<p>40,281 positions in 5,825 script lists match keys in linked layouts. A lookup link means that the same script uses the key in a call. It cannot establish which list supplied that value.</p>
+<div class="tools"><input id="q" type="search" aria-label="Search lists" placeholder="Program, type, layout name, role or hexadecimal key">
+<select id="filter" aria-label="Filter lists"><option value="">All matching lists</option><option value="unnamed">Unnamed scripts</option><option value="lookup">Includes a lookup key</option><option value="unseen">Includes a key without a lookup</option><option value="full">Every position matched</option><option value="multiple">Includes multiple layouts per key</option><option value="control">Includes a comparison match</option></select><button id="clear">Reset</button></div>
+<div class="tabs"><small>Examples</small><button id="volumes">39 volume keys</button><button id="locations">12 locations</button><button id="shared">Shared stage key</button><button id="object">Seven prop calls</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-label="Layout evidence" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.0% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.8% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Enum-layout-data.js"></script><script>
+const $=s=>document.getElementById(s),all=window.enumLayouts,info=$('info'),idx=new Map(all.map(x=>[x[0],x])),q=$('q'),filter=$('filter');
+const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
+const hay=new Map(all.map(r=>[r[0],r.flat(Infinity).join(' ').toLowerCase()]));
+let start=0,rows=[],active;
+function show(r){
+ info.replaceChildren();info.scrollTop=0;
+ const [ref,name,bits,size,flags,positions]=r,script=ref.slice(0,8);
+ const withCalls=positions.filter(x=>x[3].length).length,compare=positions.filter(x=>x[4].length).length;
+ add(info,'strong',name+'  /  '+ref);
+ add(info,'h2',positions.length+' of '+size+' positions matched');
+ add(info,'p',withCalls+' with a lookup key · '+(positions.length-withCalls)+' without · '+compare+' also in comparison layouts');
+ add(info,'a','Open original list').href='Script-enums.html#'+ref;
+ const tools=add(info,'div');tools.className='tabs';
+ const pick=add(tools,'select');pick.setAttribute('aria-label','Show matched positions');
+ for(const [k,label] of [['','All positions with matches'],['calls','With a lookup'],['none','Without a lookup'],['shared','Multiple linked layouts'],['compare','Also in comparisons']])add(pick,'option',label).value=k;
+ const count=add(tools,'small'),wrap=add(info,'div');wrap.className='wrap';
+ const words=q.value.toLowerCase().trim().split(/\s+/);
+ const relevant=p=>words.some(w=>w.length>=4&&p.flat(Infinity).join(' ').toLowerCase().includes(w));
+ function draw(){
+  wrap.replaceChildren();wrap.scrollTop=0;
+  const visible=positions.filter(p=>({calls:!!p[3].length,none:!p[3].length,shared:p[2].length>1,compare:!!p[4].length,'':true})[pick.value]);
+  count.textContent=visible.length+' shown';
+  const t=add(wrap,'table'),h=add(add(t,'thead'),'tr');for(const label of ['Index and key','Linked layouts and roles','Same-script lookups'])add(h,'th',label);
+  const body=add(t,'tbody');
+  for(const [j,key,links,lookups,cmp] of visible.sort((a,b)=>Number(relevant(b))-Number(relevant(a)))){
+   const tr=add(body,'tr'),c=add(tr,'td',String(j));add(c,'code',key);
+   const mid=add(tr,'td');
+   for(const [id,title,suffix,evidence,roles] of links){
+    const row=add(mid,'div');add(row,'code',id+' '+(title||suffix));add(row,'span',roles.join(', '));add(row,'small',' · '+evidence.replaceAll('_',' '));
+   }
+   if(cmp.length)add(mid,'strong','Comparison match · '+cmp.join(', '));
+   const last=add(tr,'td');
+   if(!lookups.length)add(last,'small','No recorded lookup');
+   for(const [rva,role,n] of lookups){add(last,'a',role+' · '+n+(n==='1'?' call':' calls')).href='Script-lookups.html#'+script+'.'+rva+'.'+key;add(last,'br')}
+  }
+ }
+ pick.onchange=draw;draw();
+ add(info,'p','Layout evidence describes how the program links to a layout. Comparison matches show the same key in layouts outside that set. Position numbers start at zero.');
+}
+function paint(){
+ $('records').replaceChildren();info.replaceChildren();
+ $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+rows.length:'No matching lists';
+ $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
+ for(const row of rows.slice(start,start+10)){
+  const btn=add($('records'),'button',row[1]);add(btn,'small',row[0]+' · '+row[5].length+'/'+row[3]+' matched');
+  btn.setAttribute('aria-pressed',String(active===row[0]));btn.onclick=()=>{active=row[0];paint();};
+  if(row[0]===active)show(row);
+ }
+}
+function search(){
+ const words=q.value.toLowerCase().split(/\s+/);rows=all.filter(r=>(!filter.value||r[4].includes(filter.value))&&words.every(w=>hay.get(r[0]).includes(w)));
+ start=0;active=rows[0]?.[0];paint();
+}
+function jump(ref){q.value='';filter.value='';if(ref.length===8){q.value=ref;search();return}rows=all;const i=all.indexOf(idx.get(ref));start=i<0?0:10*Math.floor(i/10);active=i<0?rows[0][0]:ref;paint()}
+for(const [id,r]of Object.entries({volumes:'eb70469c.55',locations:'28497506.38',shared:'eb70469c.102',object:'3696363d.6'}))$(id).onclick=()=>jump(r);
+q.oninput=filter.onchange=search;$('clear').onclick=()=>jump('');
+$('prev').onclick=()=>{start-=10;active=rows[start][0];paint()};$('next').onclick=()=>{start+=10;active=rows[start][0];paint()};
+window.onhashchange=()=>jump(location.hash.slice(1));jump(location.hash.slice(1)||'eb70469c.55');
+</script></main></body></html>

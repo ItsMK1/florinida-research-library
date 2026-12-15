@@ -4,6 +4,8 @@ Series X 1.0.2.1 · [Open the lookup browser](Script-lookups.html) · [Main libr
 
 The browser groups a **program, lookup function and literal key**. These three values identify a result. The main library links to its layout records, stage IDs and call sites. Search by script name, key, layout, vehicle name, preset, asset, routine or site. A function and an area can use the same key for different purposes.
 
+[Enum layout matches](Enum-layouts.html) links list positions to the lookup groups in this browser when both the program and key agree.
+
 ## Examples
 
 - Choose **12 locations**. Unnamed script **28497506** uses two pedestrian keys and two vehicle keys at 483 calls. Each key keeps the same stored model value across the twelve linked layouts. Vehicle key **3cc9ea0d** has 94 calls and resolves through preset **16e031c4** to the Pegassi Tempesta. Key **a4d2dfbe** has 90 calls and resolves through **ffba5e01** to the Interstate '80 Yankee. Each vehicle has five placement records per layout. The two pedestrian keys are **32782ce0** and **2093475c**. See also the [event result written to field 278](Native-call-patterns.md).

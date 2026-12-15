@@ -4,6 +4,8 @@ Series X 1.0.2.1 · [Search](Library.html) · [Layout pairs](Story-layout-pairs.
 
 Choose **Layout identifiers** to search by program, layout, archive key or full file hash. Search for `57612abc` to see the Fleeca lead or choose **Numbered locations** to see twelve related layouts. Read identifier columns as hexadecimal text, retaining leading zeroes.
 
+[Enum layout matches](Enum-layouts.md) compares the values in script type records to layout keys using these program and layout pairs.
+
 ## Which program has both keys?
 
 Each file has a 64-bit archive hash and a 32-bit archive key. The layout inside has a separate 32-bit ID. For all 1,634 named layouts the basename reproduces the internal ID through lowercase JOAAT. Adding `scriptlayout/` before the basename reproduces the archive key through JOAAT and the stored file hash through the low 64 bits of MurmurHash3 x64_128 with seed zero.

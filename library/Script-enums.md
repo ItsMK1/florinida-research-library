@@ -2,6 +2,8 @@
 
 Series X 1.0.2.1 · [Browser](Script-enums.html) · [Library](Library.html) · [Lists](Script-enum-lists.csv) · [Member keys](Script-enum-keys.csv) · [Programs](Script-enum-programs.csv)
 
+Explore [matches to story layouts](Enum-layouts.html) including the keys that also occur in script lookup calls. See the [comparison method](Enum-layouts.md).
+
 ## Comparing lists
 
 The [three-position list](Script-enums.html#48391b87.638) and [four-position list](Script-enums.html#48391b87.1557) share the same three keys in the same order. Their assigned values differ.
