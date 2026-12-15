@@ -61,17 +61,17 @@ The shared values are research leads. A script title still requires both archive
 
 ## Native labels
 
-The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,614 provisional additions, or 4,667 of 6,829. The other 2,162 remain unresolved.
+The original NativeDB has 2,053 labels of varying confidence and 4,776 placeholders. All 4,776 placeholders now have a separate OpenRage comparison. The progress panel counts the original labels plus 2,618 provisional additions, or 4,671 of 6,829. The other 2,158 remain unresolved.
 
 | Status | IDs | Meaning |
 | --- | ---: | --- |
-| Provisional | 2,614 | The original 2,343 provisional suggestions plus 271 from successive reviews. All have matching call and caller totals from both current readers. |
-| Review | 107 | 71 alternate labels, 10 reused names, 11 signature warnings, 14 without a local call and one interaction-label conflict. |
+| Provisional | 2,618 | The original 2,343 provisional suggestions plus 275 from successive reviews. All have matching call and caller totals from both current readers. |
+| Review | 103 | 71 alternate labels, 10 reused names, 7 signature warnings, 14 without a local call and one interaction-label conflict. |
 | Estimate | 2,055 | The merged file itself leaves the name blank or as a hash placeholder and offers a low-confidence guess. |
 
 ### Comparing type numbers across programs
 
-The [script type browser](Script-types.html) resolves per-program type numbers through 5,617 module ranges. At all 129 calls to `abadde9e489fcd2a` the nearest allocation resolves to type 624 of the native module. Byte writes and separate robbery operations in the same routines support the provisional robbery flags label. The [type comparison](Script-types.md) explains the limits and the matching virtual slots at 5,770 goal-context sites. The [new checks](Native-signatures.md) support the provisional activation label. There are now 107 reviews covering 4,362 sites.
+The [script type browser](Script-types.html) resolves per-program type numbers through 5,617 module ranges. At all 129 calls to `abadde9e489fcd2a` the nearest allocation resolves to type 624 of the native module. Byte writes and separate robbery operations in the same routines support the provisional robbery flags label. The [type comparison](Script-types.md) explains the limits and the matching virtual slots at 5,770 goal-context sites. The [new checks](Native-signatures.md) support the provisional activation label. The [event, vehicle and task checks](Native-call-patterns.md) support four more provisional labels at 401 sites. There are now 103 reviews covering 3,961 sites.
 
 ### What feeds the disputed check
 
@@ -219,7 +219,7 @@ These references use the pinned Kerosene snapshot. Kerosene contributors’ test
 
 Search **Names and IDs** in [Functions](Functions.html) for `SET_HELI_WAYPOINT_SPEED_MULTIPLIER` or a status. The main library shows the primary proposal on the existing native entry. Functions and the CSV also show alternate suggestions. Use the original ID for joins. No extra catalog rows were counted for aliases.
 
-The two OpenRage sources can differ. For instance, the merged estimate for `024b350665f335d4` and the standalone estimate disagree. Both remain visible. For a named row the alternate comes from the merged estimate field. For an estimate row it comes from the standalone TSV. Alternate spellings are retained. The name comparison ignores namespace, case and leading underscores. The namespace is a separate classification. Among the provisional names, 303 have a different namespace from a populated NativeDB namespace. For example, NativeDB groups `004eea922f2370bd` under TASK and OpenRage under VEHICLE. Functions displays both. Source confidence text belongs to OpenRage. Even a source label containing “verified” does not mean that this project tested it in game.
+The two OpenRage sources can differ. For instance, the merged estimate for `024b350665f335d4` and the standalone estimate disagree. Both remain visible. For a named row the alternate comes from the merged estimate field. For an estimate row it comes from the standalone TSV. Alternate spellings are retained. The name comparison ignores namespace, case and leading underscores. The namespace is a separate classification. Among the provisional names, 304 have a different namespace from a populated NativeDB namespace. For example, NativeDB groups `004eea922f2370bd` under TASK and OpenRage under VEHICLE. Functions displays both. Source confidence text belongs to OpenRage. Even a source label containing “verified” does not mean that this project tested it in game.
 
 All 4,776 hashes, RVAs and input slot counts match the baseline. The saved SixNG instruction listings for 746 programs contain 1,310,990 native instructions. Of these, 400,605 target the comparison set. We checked each native instruction's encoded RVA, argument and result bytes against its program, routine and site in the local database. Observed output counts agree with OpenRage wherever a local call exists. 24 IDs have no local call. For 199 IDs the local listings contain more calls than the upstream totals, a difference of 711 sites. Both current decoders agree on the larger totals. The exact reason the bundled table differs remains unknown. Flags can overlap. Slot counts cannot confirm argument meanings, return types or runtime effects.
 

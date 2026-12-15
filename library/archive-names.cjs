@@ -123,7 +123,7 @@ const review= `WITH ranked AS (SELECT hash,rva,sites,row_number() OVER(ORDER BY 
 function build(){
  const db=new DatabaseSync(file('events.sqlite')),res=new DatabaseSync(file('Resources.sqlite'),{readOnly:true});
  const entries=discover(db,res),index=titles(entries),calls=db.prepare(review).all().map(Object.values);
- assert.equal(entries.length,72761);assert.equal(index.length,58339);assert.equal(calls.length,43);
+ assert.equal(entries.length,72761);assert.equal(index.length,58339);assert.equal(calls.length,42);
  assert.equal(entries.filter(x=>x[4]!==null).length,44677);
  db.exec('BEGIN IMMEDIATE');
  try{
@@ -155,7 +155,7 @@ exports.verify=function(db,res){
  const read=n=>fs.readFileSync(file(n),'utf8').replaceAll('\r','');
  assert.equal(read('Archive-name-matches.csv')===csv(head,rows).replaceAll('\r',''),true);
  const sites=db.prepare(review).all().map(Object.values);
- assert.equal(sites.length,43);assert.equal(sites.filter(r=>r[5]<=4).length,36);
+ assert.equal(sites.length,42);assert.equal(sites.filter(r=>r[5]<=4).length,36);
  assert.equal(read('Script-review-overlap.csv')===csv(callHead,sites).replaceAll('\r',''),true);
  console.log('Verified archive name candidates, search entries, and disputed native sites in unnamed scripts.',rows.length,sites.length);
 };

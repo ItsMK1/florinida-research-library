@@ -20,7 +20,7 @@ Candidates include local animation dictionary names, verified program and model 
 
 ## Script and native overlap
 
-Ten programs remain unnamed. The [call-site export](Script-review-overlap.csv) joins their local calls with the 107 native labels still under review. Four unnamed programs use seven of those natives across 43 sites. Rank uses total local calls across all programs, breaking ties by hash.
+Ten programs remain unnamed. The [call-site export](Script-review-overlap.csv) joins their local calls with the 103 native labels still under review. Four unnamed programs use six of those natives across 42 sites. Rank uses total local calls across all programs, breaking ties by hash.
 
 | Native ID | Sites across the build | Sites in unnamed programs |
 |---|---:|---:|
@@ -28,6 +28,6 @@ Ten programs remain unnamed. The [call-site export](Script-review-overlap.csv) j
 | 24e30812cedc0559 | 573 | 2 |
 | f3ec1be581569450 | 309 | 2 |
 
-The three most frequently used disputed IDs account for 36 of the 43 sites. The [signature checks](Native-signatures.md) moved three labels covering 71 earlier sites into the provisional group. Use the program, routine and site columns to look up individual calls. Counts provide leads for review. No label or script name was promoted from these connections. A vocabulary search including the December 14 Kerosene names reproduced the two recently confirmed names but found no further dual-hash matches.
+The three most frequently used disputed IDs account for 36 of the 42 sites. The [event comparison](Native-call-patterns.md) moved the call at 00e529 in 28497506 into the provisional group. The [signature checks](Native-signatures.md) moved three labels covering 71 earlier sites into the provisional group. Use the program, routine and site columns to look up individual calls. Counts provide leads for review. No label or script name was promoted from these connections. A vocabulary search including the December 14 Kerosene names reproduced the two recently confirmed names but found no further dual-hash matches.
 
 The portable verifier in the release pack recomputes the archive matches, file export, grouped search titles and script review sites using only the two packaged databases. No archive writes or game launch are required.

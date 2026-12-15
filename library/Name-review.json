@@ -98,13 +98,20 @@
     "textMatches": 165,
     "registrationMatches": 83
   },
+  "patternPass": {
+    "reviewed": 4,
+    "provisional": 4,
+    "sites": 401,
+    "comparisons": 560,
+    "removalPairs": 23
+  },
   "nativeRows": 4776,
   "localSites": 400605,
   "siteDifferences": 199,
   "withoutSites": 24,
   "statuses": {
-    "provisional": 2614,
-    "review": 107,
+    "provisional": 2618,
+    "review": 103,
     "estimate": 2055
   }
 }

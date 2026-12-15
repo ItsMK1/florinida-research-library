@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**411,790 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**412,191 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Story layouts
 
@@ -34,7 +34,9 @@ Choose **Waypoint inputs** to search [672 recording inputs](library/Waypoint-inp
 
 Choose **Layout identifiers** to search [2,597 script and layout links](library/Layout-pairs.md). The new [182 layout names](library/Story-name-matches.csv) match both file hashes and the internal layout ID.
 
-[Archive name search](library/Archive-names.md) links **58,339 distinct names** to 72,761 previously unnamed file entries. Of those entries, 44,677 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 43 calls from unnamed programs to disputed natives. 107 label reviews remain open.
+[Archive name search](library/Archive-names.md) links **58,339 distinct names** to 72,761 previously unnamed file entries. Of those entries, 44,677 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 42 calls from unnamed programs to disputed natives. 103 label reviews remain open.
+
+**Native call patterns** links [401 local calls and 560 comparisons](library/Native-call-patterns.md). Four more OpenRage labels are provisional. Three of these checks use VISE v0.6.0 signature research from letilav0 and contributors.
 
 ## Kerosene Research
 
@@ -50,7 +52,7 @@ Download the **full offline pack** from [Releases](https://github.com/ItsMK1/flo
 
 The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
 
-- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 736 named scripts and 4,667 native labels including provisional names. 10 scripts and 2,162 native IDs remain unresolved.
+- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 736 named scripts and 4,671 native labels including provisional names. 10 scripts and 2,158 native IDs remain unresolved.
 - [Script type browser](library/Script-types.html) · 167,026 type records with [5,617 imported module ranges](library/Script-types.md) and 1,473 distinct verified type names.
 - [Menu animation and spawner research](library/Menu-notes.md)
 - [Scenario definitions and story animation references](library/Scenario-links-notes.md)
@@ -71,7 +73,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**9.2% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 411,790 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**9.2% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 412,191 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (10.1%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

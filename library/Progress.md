@@ -16,10 +16,10 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 736 | 746 | 10 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
-| Native labels including provisional | 4,667 | 6,829 | 2,162 unresolved (107 review, 2,055 estimates) |
+| Native labels including provisional | 4,671 | 6,829 | 2,158 unresolved (103 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
 
-The native total includes 2,614 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
+The native total includes 2,618 additional provisional OpenRage labels. [Name checks and limitations](Name-review.md).
 
 The inventory covers 22 local archives. Search entries include selected summaries and references. Dataset rows can overlap. A label, argument or layout match does not confirm the behavior in game. No overall percentage or completion date has been established.
 
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 04:59:24 | Four provisional labels supported by 401 local calls and 560 comparisons. Checked 23 event removal pairs and the entity used across twelve layouts in 28497506. Ten script | 412,191 | +401 | 81 + no-match |
 | 2026-12-15 04:40:25 | Traced 996 recording paths and checked 672 waypoint inputs. Found candidates for 196 previously unmatched calls, including 74 vehicle tasks, and alternatives at seven ear | 411,790 | +672 | 81 + no-match |
 | 2026-12-15 04:26:52 | Matched 182 additional story layout names on all three identifiers. Indexed 2,464 archive key literals and 2,597 script and layout pairs. Ten scripts and 107 native label | 411,118 | +2,779 | 81 + no-match |
 | 2026-12-15 04:08:38 | Indexed 1,284,365 virtual slots and 3,169 callback sites. Traced 2,711 bindings and found 34 distinct disputed checks using callback fields. Runtime meaning remains open. | 408,339 | +3,169 | 81 + no-match |

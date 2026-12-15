@@ -112,7 +112,9 @@ branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
  assert.deepEqual(report.branchPass,{reviewed:2,sites:5896,held:2,nonzeroMatches:1088,fieldMatches:225});
  const signatureNotes=require('./native-signatures.cjs').verify(db,resources);
  assert.deepEqual(report.signaturePass,{reviewed:3,provisional:3,sites:4367,staticReads:8,textMatches:165,registrationMatches:83});
- for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,signatureNotes.get(h)||branchNotes.get(h)||note);
+ const patterns=require('./native-call-patterns.cjs').verify(db);
+ assert.deepEqual(report.patternPass,{reviewed:4,provisional:4,sites:401,comparisons:560,removalPairs:23});
+ for(const [h,note] of operands.held)assert.equal(decisions.get(h).decision,patterns.get(h)||signatureNotes.get(h)||branchNotes.get(h)||note);
  for(const [h,note] of signatureNotes){
   assert(!aliases.has(h));assert.equal(decisions.get(h).decision,note);
   const r=reviews.find(row=>row.hash===h);
@@ -120,6 +122,14 @@ branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
   assert.equal(r.flags,(h===goalID?'site count differs / ':'')+'source signature warning');
   assert.equal(r.sites-r.source_sites,h===goalID?4:0);
   assert(r.source_confidence.includes('signature-differs'));
+ }
+ for(const [h,note] of patterns){
+  assert(!aliases.has(h)&&!signatureNotes.has(h));assert.equal(decisions.get(h).decision,note);
+  const r=reviews.find(x=>x.hash===h),extra=r.rva==='4a944e0'?1:0;
+  assert.equal(r.status,'provisional');assert.equal(r.callers,r.source_callers);
+  assert.equal(r.flags,(extra?'site count differs / ':'')+'source signature warning');
+  assert.equal(r.sites-r.source_sites,extra);assert(r.source_confidence.includes('signature-differs'));
+  signatureNotes.set(h,note);
  }
  assert.deepEqual(report.routinePass,{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766});
  assert.deepEqual(report.neighborPass,{newScripts:23,reviewed:217,provisional:37,held:180,sites:26731});
@@ -199,7 +209,7 @@ branchNotes.set(goalID,branchNotes.get(goalID)+'. '+typeCheck.goal);
   else assert.equal(r.source_confidence,'low');
   totals[r.status]++;sites+=r.sites;
  }
- assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2614);assert.equal(totals.review,107);
+ assert.equal(decisionLines.length,0);assert.equal(totals.provisional,2618);assert.equal(totals.review,103);
  assert.deepEqual(totals,report.statuses);assert.equal(totals.estimate,2055);assert.equal(sites,400605);
  assert.equal(reviews.filter(r=>r.sites!==r.source_sites).length,199);
  assert.equal(reviews.filter(r=>!r.sites).length,24);
