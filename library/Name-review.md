@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Native call counts
+
+[Native call paths](Native-paths.md) compares all local sites to the OpenRage summary. The four IDs with disputed labels and extra sites have paths to every call from their routine entries.
+
 ## Direct and helper paths
 
 [Slot paths](Slot-paths.md) finds 450 disputed call sites across 40 IDs, including 154 checks for bf3072e0cffae89e and 87 calls to 24e30812cedc0559. The slot relationships document possible callers. They leave the native names open.

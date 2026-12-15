@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 08:08:54 | Checked 1,310,990 native calls against entry paths and the OpenRage summary. Preserved 351 sites outside entry paths. Ten script names and 102 native reviews remain open. | 478,771 | +590 | 81 + no-match |
 | 2026-12-15 07:57:00 | Checked 36,510 asset IDs against placements and archives. Matched 16,742 names and retained one missing vehicle ID. Ten script names and 102 native label reviews remain o | 478,181 | +2,472 | 81 + no-match |
 | 2026-12-15 07:49:17 | Matched 40,281 enum positions with linked layouts. Eight unnamed programs account for 231 positions. Ten script names and 102 native label reviews remain open. | 475,709 | +5,825 | 81 + no-match |
 | 2026-12-15 07:40:36 | Indexed 605,352 values in 27,663 script enum candidates across 722 programs. Nine unnamed scripts contain 157 lists. Ten names and 102 native label reviews remain open. | 469,884 | +722 | 81 + no-match |
@@ -211,6 +212,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | motion_symbols | 25,223 |
 | named_placements | 41,121 |
 | native_label_review | 4,776 |
+| native_path_sites | 351 |
+| native_path_totals | 6,829 |
 | native_review_decisions | 378 |
 | natives | 6,829 |
 | networks | 190 |
