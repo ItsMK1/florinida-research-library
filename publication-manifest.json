@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-15",
-  "release": "v2026.12.15.33",
-  "searchable_entries": 478771,
+  "release": "v2026.12.15.34",
+  "searchable_entries": 479360,
   "files": [
     {
       "path": ".github/catalog.cjs",
@@ -21,12 +21,12 @@
     {
       "path": "attribution.json",
       "bytes": 2380,
-      "sha256": "87d88ed56fb5f967fa530fe51cfdb8ab4c33d7beefddd4380ada44409b3d2958"
+      "sha256": "c41bfc6154af23bea16e8cf9f903260a6cdd2ca7d9deed7cd85e9356bd5c687a"
     },
     {
       "path": "ATTRIBUTION.md",
       "bytes": 6717,
-      "sha256": "3a1f7350035aefda36fa415efd3fb3485467a898b5a0a9717f31c0c95fbb5f2e"
+      "sha256": "35c72da2e1e99231aaecc83e0446c2d4dc865e6efa19329561d444e3d56d7a67"
     },
     {
       "path": "DATA-LICENSE.md",
@@ -164,6 +164,36 @@
       "sha256": "79388c7fa304dc17923b67f06737fd93faa839cfbb3b96f90ec8a089bdd00de7"
     },
     {
+      "path": "library/Audio-key-data.js",
+      "bytes": 138229,
+      "sha256": "60b4e894f401a7594964553cbb78ddb6a507c71675418d0511adfa71d6e2d60c"
+    },
+    {
+      "path": "library/Audio-key-sites.csv",
+      "bytes": 347174,
+      "sha256": "1c7045decf237e5fa75d171d99f7ef03cf1df3326acdb12aad07f98195fad5e2"
+    },
+    {
+      "path": "library/Audio-key-totals.csv",
+      "bytes": 504,
+      "sha256": "3f64201a779fe84aac69798cb5c5c88bfa36713abe673a2fc0336e615d21af65"
+    },
+    {
+      "path": "library/audio-keys.cjs",
+      "bytes": 8187,
+      "sha256": "c39f14517370247b7781ecf8b0721e185a53cf546dad59ff71809b5537075426"
+    },
+    {
+      "path": "library/Audio-keys.html",
+      "bytes": 8125,
+      "sha256": "1b460d42af18c35b5fcaf76264d361f28614d4a5691c36b24c6817db5c329597"
+    },
+    {
+      "path": "library/Audio-keys.md",
+      "bytes": 2515,
+      "sha256": "02d513ec9f16aee423e8acbbbe3881d42081dbc015dc5f43a5674033fa4e3b3b"
+    },
+    {
       "path": "library/Audio-routes.csv",
       "bytes": 1908,
       "sha256": "77d5e3c0488a516be7d26b2d48b927d0df3d7f6c42fc5b6ffc7a16aacbde8d3d"
@@ -185,8 +215,8 @@
     },
     {
       "path": "library/browse.cjs",
-      "bytes": 25710,
-      "sha256": "bc16717060b66e568199f80a84c6879773ecfb23c33b1822656a0efc9070a4ae"
+      "bytes": 25939,
+      "sha256": "df2a9237490b1a75828f659d9f6281705aa4cffbc2ac95e69819b5e5a4d0872a"
     },
     {
       "path": "library/catalog.cjs",
@@ -410,8 +440,8 @@
     },
     {
       "path": "library/events.sqlite",
-      "bytes": 1427468288,
-      "sha256": "386f31fd4861f92645fbc94690518810f12f08542c4a6c7053b7703b5de6875d"
+      "bytes": 1428176896,
+      "sha256": "287255c9b44d761a36d08d36350d41bb7cdc4012ccfb7e61214b59f75f1bbc85"
     },
     {
       "path": "library/evidence.cjs",
@@ -636,7 +666,7 @@
     {
       "path": "library/Inventory.md",
       "bytes": 5366,
-      "sha256": "7f880488e85e60bb20d895cb0c022dc8ccf6601e4aa4fb038e6eb029992b3178"
+      "sha256": "1ece566f80a20e1d01b8ec34580afd96ec358a832c4a0b665f9011cbcffb9183"
     },
     {
       "path": "library/Investigation-calls.csv",
@@ -710,8 +740,8 @@
     },
     {
       "path": "library/Library.html",
-      "bytes": 100475766,
-      "sha256": "d548ecfc7b8c61433c0d44b404cb615911ef4d6c087a5e69ca5f407fe8433c60"
+      "bytes": 100537918,
+      "sha256": "285e3381b7b37ddb27cdf69fae7581ad4d61dd3a87ce642bdbd7ec2a5c8dff57"
     },
     {
       "path": "library/links.cjs",
@@ -845,8 +875,8 @@
     },
     {
       "path": "library/Name-review.md",
-      "bytes": 38576,
-      "sha256": "1c0486cfea172d6d19b288828bdafba9f7d1fd56e36f6c04038c44a96788d657"
+      "bytes": 38787,
+      "sha256": "a3266294a80a1d06322086c974458dc7e9b01b5f688a752d504de81fc0393030"
     },
     {
       "path": "library/named-placement-links.cjs",
@@ -1131,7 +1161,7 @@
     {
       "path": "library/Overall.json",
       "bytes": 301,
-      "sha256": "9a433f1dba4ba3db2464d38155b9d9ff7ecda1a4b6fd52bc26cb0be11927f270"
+      "sha256": "f42ddb79e4c452b4081b64b95ab6fd399b3de80f9d54c04bddfccf84101437db"
     },
     {
       "path": "library/Patrol-liveries.csv",
@@ -1200,8 +1230,8 @@
     },
     {
       "path": "library/progress-panel.js",
-      "bytes": 4040,
-      "sha256": "38ce7567c8f3eda146fb8dfc30b20c644df483c2b4e076d35f6c5f49abf66b69"
+      "bytes": 4053,
+      "sha256": "c7871367c08035eb5f15c094d2bcd065b46320aa498c98cf5e2a60e6d44756a5"
     },
     {
       "path": "library/progress.cjs",
@@ -1210,13 +1240,13 @@
     },
     {
       "path": "library/Progress.json",
-      "bytes": 377252,
-      "sha256": "1948a63f0c2fbbed7dcc242d3c45dd0958c394cdb7237a7607a63a3edb5ede0e"
+      "bytes": 384280,
+      "sha256": "b12479759bcdb128ffdeb7acdac5db13e52405f5276f998700cf99e91e30fa2e"
     },
     {
       "path": "library/Progress.md",
-      "bytes": 24772,
-      "sha256": "bd5c9c8968c254fe8fba4db051774ebc1bc1112721aaecffc7b81138d7eb2e96"
+      "bytes": 25058,
+      "sha256": "7634e8d96b9a3939089f101cab761b045b298fadc68b299e045015bea9bdcc37"
     },
     {
       "path": "library/Radio-events.csv",
@@ -2055,8 +2085,8 @@
     },
     {
       "path": "library/verify.cjs",
-      "bytes": 21641,
-      "sha256": "70865f1fbd7812ec970bdb0aeae6efaac2679d67a88b9302b520a0165fc8c553"
+      "bytes": 21851,
+      "sha256": "fb5595bec05e2907fbbc7202ef772b65bab73cfc8dbf79f1f54c7bf3af5c63c5"
     },
     {
       "path": "library/ViceHook-call-evidence.csv",
@@ -2380,13 +2410,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 15071,
-      "sha256": "2ffc7daa601ca3036b8ab042317128c430219bfff6561fd3abd17d705499b35f"
+      "bytes": 15400,
+      "sha256": "3c35bbdf4336f661bc6354fcce9ee03a613f86674d740dce207a88e925779fb7"
     },
     {
       "path": "tools/verify-release.cjs",
-      "bytes": 16725,
-      "sha256": "0090fbef07172c78d8b0fc43f385b3ba27dfdec1bf0b9afee2c11ba1c054b57d"
+      "bytes": 16859,
+      "sha256": "22b889a42dadb4ea65132217e6fdd7ede4e5dfb73665552771ef8bb944fe4a85"
     }
   ],
   "scope": "Full offline research pack. SQLite databases are release assets, excluded from Git history."

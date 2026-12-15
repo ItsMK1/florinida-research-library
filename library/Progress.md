@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 08:14:43 | Compared 589 audio keys at 1159 calls, including 14 guarded pairs. Kept both uses of the shared audio label visible. Ten script names and 102 native reviews remain open. | 479,360 | +589 | 81 + no-match |
 | 2026-12-15 08:08:54 | Checked 1,310,990 native calls against entry paths and the OpenRage summary. Preserved 351 sites outside entry paths. Ten script names and 102 native reviews remain open. | 478,771 | +590 | 81 + no-match |
 | 2026-12-15 07:57:00 | Checked 36,510 asset IDs against placements and archives. Matched 16,742 names and retained one missing vehicle ID. Ten script names and 102 native label reviews remain o | 478,181 | +2,472 | 81 + no-match |
 | 2026-12-15 07:49:17 | Matched 40,281 enum positions with linked layouts. Eight unnamed programs account for 231 positions. Ten script names and 102 native label reviews remain open. | 475,709 | +5,825 | 81 + no-match |
@@ -145,6 +146,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | audio_calls | 2,607 |
 | audio_events | 46,130 |
 | audio_files | 7,180 |
+| audio_key_sites | 9,834 |
+| audio_key_totals | 11 |
 | audio_links | 340,575 |
 | audio_routes | 32 |
 | callback_checks | 64 |

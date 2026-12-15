@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Reused audio label
+
+[Audio keys](Audio-keys.md) compares the 14 direct keys of be5c23272279a9d1 and the three of 5bfcb7262f8cf3e0. They have different uses in the observed calls. The label remains disputed.
+
 ## Native call counts
 
 [Native call paths](Native-paths.md) compares all local sites to the OpenRage summary. The four IDs with disputed labels and extra sites have paths to every call from their routine entries.
