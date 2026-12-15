@@ -1,0 +1,659 @@
+program,routine,site,role,load_site,expression,origin,store_site,origin_site,lookup_site,vehicle_key
+0045711d,2c54,002c94,target,002c8e,ldloc.vec 0 count=2,vehicle lookup,002c70,002c68,002c68,1a50807b
+0045711d,2c54,002ca4,target,002c9e,ldloc.vec 0 count=2,vehicle lookup,002c70,002c68,002c68,1a50807b
+0045711d,2c54,002cde,target,002cd4,ldloc.vec 0 count=2,vehicle lookup,002c70,002c68,002c68,1a50807b
+0045711d,2c54,002cf2,target,002ce8,ldloc.vec 0 count=2,vehicle lookup,002c70,002c68,002c68,1a50807b
+0045711d,2c54,002d2c,target,002d22,ldloc.vec 0 count=2,vehicle lookup,002c70,002c68,002c68,1a50807b
+0045711d,2c54,002d40,target,002d36,ldloc.vec 0 count=2,vehicle lookup,002c70,002c68,002c68,1a50807b
+0045711d,2c54,002d7a,target,002d70,ldloc.vec 0 count=2,vehicle lookup,002c70,002c68,002c68,1a50807b
+0045711d,2c54,002d8e,target,002d84,ldloc.vec 0 count=2,vehicle lookup,002c70,002c68,002c68,1a50807b
+0045711d,2d9f,002dfe,target,002df4,ldloc.vec 0 count=2,vehicle lookup,002db0,002da8,002da8,1a50807b
+0045711d,2d9f,002e5a,target,002e50,ldloc.vec 0 count=2,vehicle lookup,002db0,002da8,002da8,1a50807b
+0045711d,11ac9,011be8,target,011bdc,ldloc.vec 7 count=2,other writes or address,,,,
+033d1cb3,223cf,0225c4,target,0225b4,native 0x4467b80 args=1 results=2,vehicle lookup,,0225b4,0225b4,cb252681
+054f6c98,fc94,00fcb6,target,00fca6,native 0x4bf5050 args=3 results=2,vehicle in use,,00fca6,,
+054f6c98,fd58,00fd7a,target,00fd6a,native 0x4bf5050 args=3 results=2,vehicle in use,,00fd6a,,
+054f6c98,1c518,01c673,target,01c663,native 0x4467b80 args=1 results=2,vehicle lookup,,01c663,01c663,7060fc63
+054f6c98,25708,0258db,target,0258cb,native 0x4467b80 args=1 results=2,vehicle lookup,,0258cb,0258cb,7060fc63
+054f6c98,25708,025909,target,0258f9,native 0x4467b80 args=1 results=2,vehicle lookup,,0258f9,0258f9,bf426bc7
+08d17348,5ac9ca,5acad7,target,5acacb,ldloc.vec 2 count=2,incomplete source,,,,
+08d17348,78a684,78a7cf,target,78a7c3,ldloc.vec 2 count=2,incomplete source,,,,
+08d17348,7e69b6,7e6b29,target,7e6b1d,ldloc.vec 2 count=2,incomplete source,,,,
+098c0329,1ea62,01eb45,target,01eb3d,ldfld.blk +0x4 size=0x10,ldfld.blk +0x4 size=0x10,,01eb3d,,
+098c0329,1ea62,01ee41,target,01ee39,ldfld.blk +0x4 size=0x10,ldfld.blk +0x4 size=0x10,,01ee39,,
+098c0329,1ea62,01f2a4,target,01f298,ldfld.blk +0x4 size=0x10,ldfld.blk +0x4 size=0x10,,01f298,,
+098c0329,1ea62,01f3a8,target,01f39c,ldfld.blk +0x4 size=0x10,ldfld.blk +0x4 size=0x10,,01f39c,,
+098c0329,23ffd,0243f5,target,0243e9,ldloc.vec 3 count=2,incomplete source,,,,
+098c0329,23ffd,02453f,target,024533,ldloc.vec 3 count=2,incomplete source,,,,
+098c0329,3d85d,03dce2,target,03dcd6,ldloc.vec 3 count=2,incomplete source,,,,
+098c0329,3d85d,03de0c,target,03de00,ldloc.vec 3 count=2,incomplete source,,,,
+09c642ee,18c7b,018f14,target,018f04,native 0x4467b80 args=1 results=2,vehicle lookup,,018f04,018f04,15cd8ae7
+09c642ee,21f41,022070,target,022060,native 0x4467b80 args=1 results=2,vehicle lookup,,022060,022060,15cd8ae7
+0b496285,cb36,00d1b9,target,00d1ad,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,00d1ad,,
+0b496285,32fb6,0331cf,target,0331c3,ldloc.vec 22 count=2,vehicle lookup,033134,03312c,03312c,ca172ac7
+0cb10ef9,16883,016ae6,target,016ada,ldloc.vec 2 count=2,incomplete source,,,,
+0cb10ef9,1ca9c,01ccd0,target,01ccc4,ldloc.vec 2 count=2,vehicle lookup,01cac2,01caba,01caba,4e3e1e7e
+0cb10ef9,2de74,02dfb4,target,02dfa6,ldfld.blk.w +0x2f0 size=0x10,ldfld.blk.w +0x2f0 size=0x10,,02dfa6,,
+0e8e47d1,c40f7,0c420c,target,0c4200,ldloc.vec 0 count=2,incomplete source,,,,
+0e8e47d1,293c6a,29401b,target,29400f,ldfld.blk +0xe0 size=0x10,ldfld.blk +0xe0 size=0x10,,29400f,,
+12a06bc0,194e6,01960a,target,0195e9,native 0x4467b80 args=1 results=2,vehicle lookup,,0195e9,0195e9,8d1f40b6
+12a06bc0,1e40a,01e625,target,01e619,ldloc.vec 0 count=2,vehicle lookup,01e59a,01e592,01e592,8d1f40b6
+12a06bc0,25ab1,026140,target,02611e,native 0x4467b80 args=1 results=2,vehicle lookup,,02611e,02611e,8d1f40b6
+12a06bc0,28f7f,029823,target,029817,ldloc.vec 1 count=2,incomplete source,,,,
+12a06bc0,2d769,02d852,target,02d846,ldloc.vec 7 count=2,incomplete source,,,,
+12a06bc0,2d769,02dbdb,target,02dbcf,ldloc.vec 7 count=2,incomplete source,,,,
+12a06bc0,2d769,02e2ee,target,02e2e2,ldloc.vec 7 count=2,incomplete source,,,,
+12a06bc0,34dbf,035134,target,035116,ldloc.vec 5 count=2,vehicle lookup,034dff,034df7,034df7,8d1f40b6
+12a06bc0,34dbf,035d84,target,035d66,ldloc.vec 5 count=2,vehicle lookup,034dff,034df7,034df7,8d1f40b6
+12a06bc0,34dbf,035e36,target,035e24,ldloc.vec 5 count=2,vehicle lookup,034dff,034df7,034df7,8d1f40b6
+12a06bc0,38d5f,03928b,target,03926d,ldloc.vec 1 count=2,vehicle lookup,038dae,038da6,038da6,8d1f40b6
+12a06bc0,38d5f,0392f4,target,0392d6,ldloc.vec 1 count=2,vehicle lookup,038dae,038da6,038da6,8d1f40b6
+14407421,1e0bf,01e144,target,01e138,ldloc.vec 0 count=2,vehicle lookup,01e0e8,01e0e0,01e0e0,ea0fa562
+14407421,22398,02240d,target,022401,ldloc.vec 0 count=2,vehicle lookup,0223c1,0223b9,0223b9,ea0fa562
+14407421,224df,0224f8,target,0224e8,native 0x4467b80 args=1 results=2,vehicle lookup,,0224e8,0224e8,b6257f6b
+14407421,262a5,0264d3,target,0264c7,ldloc.vec 1 count=2,vehicle lookup,026442,02643a,02643a,b6257f6b
+15aa1361,2af32,02bcb5,target,02bca5,native 0x4467b80 args=1 results=2,vehicle lookup,,02bca5,02bca5,5a671db5
+15aa1361,2af32,02cf61,target,02cf51,native 0x4467b80 args=1 results=2,vehicle lookup,,02cf51,02cf51,5a671db5
+15aa1361,2af32,02d054,target,02d044,native 0x4467b80 args=1 results=2,vehicle lookup,,02d044,02d044,5a671db5
+15aa1361,2af32,02d21c,target,02d20c,native 0x4467b80 args=1 results=2,vehicle lookup,,02d20c,02d20c,5a671db5
+15aa1361,36a7c,036b96,target,036b86,native 0x4467b80 args=1 results=2,vehicle lookup,,036b86,036b86,5a671db5
+15aa1361,42213,043a0e,target,0439fe,native 0x4467b80 args=1 results=2,vehicle lookup,,0439fe,0439fe,5a671db5
+15aa1361,42213,043a2c,target,043a1c,native 0x4467b80 args=1 results=2,vehicle lookup,,043a1c,043a1c,4e7b264f
+15aa1361,42213,043a75,target,043a65,native 0x4467b80 args=1 results=2,vehicle lookup,,043a65,043a65,5a671db5
+15aa1361,42213,043b50,target,043b40,native 0x4467b80 args=1 results=2,vehicle lookup,,043b40,043b40,5a671db5
+15aa1361,42213,043b6e,target,043b5e,native 0x4467b80 args=1 results=2,vehicle lookup,,043b5e,043b5e,4e7b264f
+15aa1361,43da7,04482e,target,044822,ldloc.vec 12 count=2,store count 5,,,,
+15aa1361,46d20,046ed0,target,046ec0,native 0x4467b80 args=1 results=2,vehicle lookup,,046ec0,046ec0,5a671db5
+15aa1361,46d20,0477cf,target,0477bf,native 0x4467b80 args=1 results=2,vehicle lookup,,0477bf,0477bf,5a671db5
+15aa1361,56227,0565af,target,05659f,native 0x4467b80 args=1 results=2,vehicle lookup,,05659f,05659f,5a671db5
+1689ef4b,2ca4e,02cfb5,target,02cfa5,native 0x4467b80 args=1 results=2,vehicle lookup,,02cfa5,02cfa5,08f1d0fe
+1689ef4b,2ca4e,02cfd6,target,02cfc6,native 0x4467b80 args=1 results=2,vehicle lookup,,02cfc6,02cfc6,08f1d0fe
+16966c32,24073,02448d,target,024481,ldloc.vec 3 count=2,vehicle lookup,0240a1,024099,024099,ebc2fdf1
+1ad09e00,70f0,007114,target,007108,ldloc.vec 0 count=2,vehicle lookup,007104,0070fc,0070fc,e871390f
+1ad09e00,2d073,02d251,target,02d245,ldfld.blk +0x0 size=0x10,ldfld.blk +0x0 size=0x10,,02d245,,
+1ad09e00,2d073,02d2bc,target,02d2b0,ldfld.blk +0x0 size=0x10,ldfld.blk +0x0 size=0x10,,02d2b0,,
+1ad09e00,6eb1e,06f06b,target,06f05f,ldloc.vec 18 count=2,incomplete source,,,,
+1e1804f6,9bb8,00a0d6,target,00a0ca,ldloc.vec 4 count=2,vehicle lookup,009be8,009be0,009be0,
+1e8470fe,3066b,030d10,target,030d06,ldloc.vec 0 count=2,vehicle lookup,03067f,030677,030677,52590003
+1e8470fe,3066b,031140,target,031136,ldloc.vec 0 count=2,vehicle lookup,03067f,030677,030677,52590003
+1e8470fe,3066b,0311df,target,0311d5,ldloc.vec 0 count=2,vehicle lookup,03067f,030677,030677,52590003
+21734ac6,28a6d,029279,target,02926d,ldloc.vec 0 count=2,vehicle lookup,028a81,028a79,028a79,a1795566
+21734ac6,307c2,0309fb,target,0309da,native 0x4467b80 args=1 results=2,vehicle lookup,,0309da,0309da,b3975f23
+21734ac6,3cdaf,03d3b2,target,03d391,native 0x4467b80 args=1 results=2,vehicle lookup,,03d391,03d391,b3975f23
+21734ac6,48cec,049165,target,049159,ldloc.vec 30 count=2,vehicle lookup,0490d2,0490ca,0490ca,a1795566
+21734ac6,49d72,04a18d,target,04a181,ldloc.vec 27 count=2,vehicle lookup,04a0fa,04a0f2,04a0f2,a1795566
+21734ac6,4d6a9,04db00,target,04daf4,ldloc.vec 28 count=2,vehicle lookup,04da6d,04da65,04da65,a1795566
+21ce9ff5,65f3,0067de,target,0067ce,native 0x4467b80 args=1 results=2,vehicle lookup,,0067ce,0067ce,78db4924
+220b60aa,41886,042b46,target,042b36,native 0x4467b80 args=1 results=2,vehicle lookup,,042b36,042b36,2b61de16
+220b60aa,41886,042bea,target,042bda,native 0x4467b80 args=1 results=2,vehicle lookup,,042bda,042bda,3523f19a
+220b60aa,41886,042c8e,target,042c7e,native 0x4467b80 args=1 results=2,vehicle lookup,,042c7e,042c7e,53162dce
+220b60aa,41886,042d32,target,042d22,native 0x4467b80 args=1 results=2,vehicle lookup,,042d22,042d22,3c680072
+220b60aa,582c6,058ce8,target,058cd8,native 0x4467b80 args=1 results=2,vehicle lookup,,058cd8,058cd8,81e1789f
+22b017c9,bdd6,00be0c,target,00bdfc,native 0x4bf5050 args=3 results=2,vehicle in use,,00bdfc,,
+22b017c9,14cea,014d9f,target,014d8f,native 0x4467b80 args=1 results=2,vehicle lookup,,014d8f,014d8f,1cf21ad5
+22b017c9,1f38b,01f560,target,01f550,native 0x4bf5050 args=3 results=2,vehicle in use,,01f550,,
+22b017c9,317b5,0323a9,target,032399,native 0x4467b80 args=1 results=2,vehicle lookup,,032399,032399,43fca345
+22b017c9,317b5,0323c7,target,0323b7,native 0x4467b80 args=1 results=2,vehicle lookup,,0323b7,0323b7,1492406b
+22b017c9,34007,034d50,target,034d40,native 0x4467b80 args=1 results=2,vehicle lookup,,034d40,034d40,43fca345
+274a038c,1a09d,01a803,target,01a7f9,ldloc.vec 5 count=2,vehicle lookup,01a0dd,01a0d5,01a0d5,d4412308
+274a038c,1a09d,01a886,target,01a882,ldloc.vec 5 count=2,vehicle lookup,01a0dd,01a0d5,01a0d5,d4412308
+274a038c,1b311,01b444,target,01b423,native 0x4467b80 args=1 results=2,vehicle lookup,,01b423,01b423,0a210bdc
+274a038c,1b311,01b473,target,01b452,native 0x4467b80 args=1 results=2,vehicle lookup,,01b452,01b452,0a210bdc
+28810676,144ec,0148de,target,0148c4,ldloc.vec 0 count=2,vehicle in use,014504,0144fc,,
+28810676,144ec,014968,target,01494e,ldloc.vec 0 count=2,vehicle in use,014504,0144fc,,
+28810676,144ec,0149e6,target,0149cc,ldloc.vec 0 count=2,vehicle in use,014504,0144fc,,
+28810676,144ec,014a16,target,0149fc,ldloc.vec 0 count=2,vehicle in use,014504,0144fc,,
+2af71dd2,5adc,005b27,target,005b17,native 0x4467b80 args=1 results=2,vehicle lookup,,005b17,005b17,375a6560
+2af71dd2,f66d,00f6ff,target,00f6ef,native 0x4467b80 args=1 results=2,vehicle lookup,,00f6ef,00f6ef,375a6560
+2e193303,261d1,026cbf,target,026cb3,ldfld.blk.w +0x2d0 size=0x10,ldfld.blk.w +0x2d0 size=0x10,,026cb3,,
+2e7a0f25,1e2c,001e73,target,001e63,native 0x4467b80 args=1 results=2,vehicle lookup,,001e63,001e63,0d0cb242
+303574b3,19238,019268,target,019258,native 0x4467b80 args=1 results=2,vehicle lookup,,019258,019258,78972114
+303574b3,19238,019286,target,019276,native 0x4467b80 args=1 results=2,vehicle lookup,,019276,019276,a4e2016a
+303574b3,19238,0192a4,target,019294,native 0x4467b80 args=1 results=2,vehicle lookup,,019294,019294,171465cd
+303574b3,194cf,0194ff,target,0194ef,native 0x4467b80 args=1 results=2,vehicle lookup,,0194ef,0194ef,78972114
+303574b3,194cf,01951d,target,01950d,native 0x4467b80 args=1 results=2,vehicle lookup,,01950d,01950d,a4e2016a
+303574b3,194cf,01953b,target,01952b,native 0x4467b80 args=1 results=2,vehicle lookup,,01952b,01952b,171465cd
+31db86d3,eba9,00ed38,target,00ed28,native 0x4467b80 args=1 results=2,vehicle lookup,,00ed28,00ed28,30b1e54a
+32bc00f2,24cbc,024df3,target,024de3,native 0x4467b80 args=1 results=2,vehicle lookup,,024de3,024de3,389004bf
+32bc00f2,24e07,024e91,target,024e81,native 0x4467b80 args=1 results=2,vehicle lookup,,024e81,024e81,389004bf
+32bc00f2,24e9b,024f2e,target,024f1e,native 0x4467b80 args=1 results=2,vehicle lookup,,024f1e,024f1e,389004bf
+32bc00f2,24f42,024fd5,target,024fc5,native 0x4467b80 args=1 results=2,vehicle lookup,,024fc5,024fc5,389004bf
+32bc00f2,2ac0b,02ad29,target,02ad08,native 0x4467b80 args=1 results=2,vehicle lookup,,02ad08,02ad08,389004bf
+32bc00f2,32604,0327fb,target,0327eb,native 0x4467b80 args=1 results=2,vehicle lookup,,0327eb,0327eb,916081d1
+32bc00f2,32946,032bae,target,032b9e,native 0x4467b80 args=1 results=2,vehicle lookup,,032b9e,032b9e,389004bf
+32bc00f2,32fda,033212,target,033202,native 0x4467b80 args=1 results=2,vehicle lookup,,033202,033202,389004bf
+32bc00f2,33431,033a2c,target,033a0b,native 0x4467b80 args=1 results=2,vehicle lookup,,033a0b,033a0b,389004bf
+32bc00f2,348fd,034bdb,target,034bcb,native 0x4467b80 args=1 results=2,vehicle lookup,,034bcb,034bcb,916081d1
+32bc00f2,359ce,035fe4,target,035fd4,native 0x4467b80 args=1 results=2,vehicle lookup,,035fd4,035fd4,389004bf
+32bc00f2,3c92b,03cbbc,target,03cb9b,native 0x4467b80 args=1 results=2,vehicle lookup,,03cb9b,03cb9b,389004bf
+32bc00f2,4476e,0447fb,target,0447da,native 0x4467b80 args=1 results=2,vehicle lookup,,0447da,0447da,389004bf
+33cd097c,2884c,028893,target,028887,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,028887,,
+33cd097c,2930e,0294d0,target,0294c4,ldarg.vec 3 count=2,ldarg.vec 3 count=2,,0294c4,,
+33cd097c,53ba4,05443b,target,05442f,ldfld.blk.w +0x1f8 size=0x10,ldfld.blk.w +0x1f8 size=0x10,,05442f,,
+33cd097c,7f453,07f6dd,target,07f6d1,ldloc.vec 24 count=2,incomplete source,,,,
+33cd097c,7f453,07f7b2,target,07f7a6,ldloc.vec 42 count=2,incomplete source,,,,
+33cd097c,7f453,07f887,target,07f87b,ldloc.vec 60 count=2,incomplete source,,,,
+33cd097c,7f453,07f973,target,07f967,ldloc.vec 80 count=2,incomplete source,,,,
+33cd097c,7f453,07fa48,target,07fa3c,ldloc.vec 98 count=2,incomplete source,,,,
+33cd097c,7f453,07fb1d,target,07fb11,ldloc.vec 116 count=2,incomplete source,,,,
+3401d520,53580,0536db,target,0536cf,ldloc.vec 0 count=2,vehicle in use,053696,05368e,,
+359b4f78,4c9f,004ccf,target,004cc3,ldloc.vec 0 count=2,vehicle lookup,004cbf,004cb7,004cb7,b2172eb3
+359b4f78,7488,0074b5,target,0074b1,ldfld.blk +0x0 size=0x10,ldfld.blk +0x0 size=0x10,,0074b1,,
+359b4f78,123b5,0124b1,target,0124a1,native 0x4467b80 args=1 results=2,vehicle lookup,,0124a1,0124a1,9e4e4107
+359b4f78,1391b,01392d,target,013921,ldfld.blk +0x0 size=0x10,ldfld.blk +0x0 size=0x10,,013921,,
+359b4f78,14aae,014e0e,target,014dfe,native 0x4467b80 args=1 results=2,vehicle lookup,,014dfe,014dfe,51da0f04
+359b4f78,221ab,022567,target,022563,ldloc.vec 2 count=2,vehicle lookup,0221d1,0221c9,0221c9,eabcc43a
+359b4f78,221ab,022658,target,02264e,ldloc.vec 2 count=2,vehicle lookup,0221d1,0221c9,0221c9,eabcc43a
+359b4f78,221ab,022696,target,02268c,ldloc.vec 2 count=2,vehicle lookup,0221d1,0221c9,0221c9,eabcc43a
+359b4f78,221ab,0226a2,target,02269e,ldloc.vec 2 count=2,vehicle lookup,0221d1,0221c9,0221c9,eabcc43a
+359b4f78,221ab,0226bd,target,0226b9,ldloc.vec 2 count=2,vehicle lookup,0221d1,0221c9,0221c9,eabcc43a
+359b4f78,25d6b,026279,target,02626b,native 0x4467b80 args=1 results=2,vehicle lookup,,02626b,02626b,27948012
+359b4f78,25d6b,026295,target,026287,native 0x4467b80 args=1 results=2,vehicle lookup,,026287,026287,fe422d6e
+359b4f78,25d6b,0265be,target,0265b0,native 0x4467b80 args=1 results=2,vehicle lookup,,0265b0,0265b0,27948012
+359b4f78,25d6b,0265da,target,0265cc,native 0x4467b80 args=1 results=2,vehicle lookup,,0265cc,0265cc,fe422d6e
+359b4f78,25d6b,026bc5,target,026bb7,native 0x4467b80 args=1 results=2,vehicle lookup,,026bb7,026bb7,27948012
+359b4f78,25d6b,026be1,target,026bd3,native 0x4467b80 args=1 results=2,vehicle lookup,,026bd3,026bd3,fe422d6e
+359b4f78,33abc,033b59,target,033b49,native 0x4467b80 args=1 results=2,vehicle lookup,,033b49,033b49,51da0f04
+359b4f78,33b65,033c1a,target,033c12,native 0x4467b80 args=1 results=2,vehicle lookup,,033c12,033c12,27948012
+359b4f78,33b65,033c30,target,033c28,native 0x4467b80 args=1 results=2,vehicle lookup,,033c28,033c28,fe422d6e
+359b4f78,346a6,0347ce,target,0347c2,ldloc.vec 0 count=2,vehicle lookup,0346f0,0346e8,0346e8,51180729
+359b4f78,346a6,03494b,target,03493f,ldfld.blk +0x10 size=0x10,ldfld.blk +0x10 size=0x10,,03493f,,
+359b4f78,346a6,034c98,target,034c8c,ldfld.blk +0x10 size=0x10,ldfld.blk +0x10 size=0x10,,034c8c,,
+359b4f78,346a6,034e52,target,034e46,ldfld.blk +0x10 size=0x10,ldfld.blk +0x10 size=0x10,,034e46,,
+359b4f78,3cc60,03d016,target,03d006,native 0x4467b80 args=1 results=2,vehicle lookup,,03d006,03d006,db61cb32
+359b4f78,3cc60,03d034,target,03d024,native 0x4467b80 args=1 results=2,vehicle lookup,,03d024,03d024,8da0afb1
+359b4f78,3f97e,03fab8,target,03faa8,native 0x4467b80 args=1 results=2,vehicle lookup,,03faa8,03faa8,51da0f04
+359b4f78,41208,0412eb,target,0412db,native 0x4467b80 args=1 results=2,vehicle lookup,,0412db,0412db,51da0f04
+359b4f78,43153,04365e,target,043652,ldloc.vec 0 count=2,incomplete source,,,,
+359b4f78,449f6,044ccd,target,044cbd,native 0x4467b80 args=1 results=2,vehicle lookup,,044cbd,044cbd,cd7db8db
+359b4f78,472ff,0474fe,target,0474ee,native 0x4467b80 args=1 results=2,vehicle lookup,,0474ee,0474ee,51da0f04
+359b4f78,585eb,05884c,speed,05883c,native 0x4504480 args=0 results=2,player character,,05883c,,
+359b4f78,585eb,05884c,target,058838,ldloc.vec 3 count=2,other writes or address,,,,
+359b4f78,585eb,0588c1,target,0588bd,ldloc.vec 3 count=2,other writes or address,,,,
+359b4f78,5a9bf,05ae72,target,05ae6e,ldind.blk size=0x10,ldind.blk size=0x10,,05ae6e,,
+359b4f78,5a9bf,05b292,speed,05b282,native 0x4504480 args=0 results=2,player character,,05b282,,
+359b4f78,5a9bf,05b292,target,05b27e,ldind.blk size=0x10,ldind.blk size=0x10,,05b27e,,
+359b4f78,5a9bf,05b30e,target,05b30a,ldind.blk size=0x10,ldind.blk size=0x10,,05b30a,,
+359b4f78,5a9bf,05b356,target,05b352,ldind.blk size=0x10,ldind.blk size=0x10,,05b352,,
+359b4f78,5c092,05c2bb,speed,05c2ab,native 0x4504480 args=0 results=2,player character,,05c2ab,,
+359b4f78,5c092,05c2bb,target,05c2a7,ldind.blk size=0x10,ldind.blk size=0x10,,05c2a7,,
+359b4f78,5c092,05c3f9,target,05c3f5,ldind.blk size=0x10,ldind.blk size=0x10,,05c3f5,,
+359b4f78,5d53b,05d846,target,05d83c,ldloc.vec 19 count=2,incomplete source,,,,
+359b4f78,5d53b,05d86a,target,05d860,ldloc.vec 19 count=2,incomplete source,,,,
+359b4f78,5d53b,05d879,target,05d875,ldloc.vec 19 count=2,incomplete source,,,,
+359b4f78,5f1f8,05f282,target,05f276,ldloc.vec 11 count=2,store count 2,,,,
+359b4f78,5f28c,05f301,target,05f2f5,ldloc.vec 0 count=2,vehicle lookup,05f2f1,05f2e9,05f2e9,b2172eb3
+359b4f78,6035f,0606ab,target,06069f,ldloc.vec 0 count=2,store count 2,,,,
+359b4f78,623c1,062567,target,06255f,native 0x4467b80 args=1 results=2,vehicle lookup,,06255f,06255f,51da0f04
+359b4f78,62f3a,062f53,target,062f43,native 0x4467b80 args=1 results=2,vehicle lookup,,062f43,062f43,51da0f04
+394f3921,4afc,004b89,target,004b79,native 0x4467b80 args=1 results=2,vehicle lookup,,004b79,004b79,4ba9fec4
+3953cce8,9a0f,009d33,target,009d27,ldloc.vec 15 count=2,other writes or address,,,,
+3953cce8,9a0f,009e42,target,009e36,ldloc.vec 31 count=2,other writes or address,,,,
+3a73c1ad,7a40,007ad2,target,007ac6,ldloc.vec 0 count=2,vehicle lookup,007a51,007a49,007a49,c98ccfd6
+3a73c1ad,253bd,02557d,target,025571,ldloc.vec 0 count=2,vehicle lookup,0253d1,0253c9,0253c9,16488da8
+3a73c1ad,253bd,0255eb,target,0255df,ldloc.vec 2 count=2,vehicle lookup,0253e3,0253db,0253db,71e244da
+3a73c1ad,3d0ef,03d2ab,target,03d29f,ldloc.vec 8 count=2,incomplete source,,,,
+3a73c1ad,4b77a,04bf65,target,04bf59,ldloc.vec 61 count=2,vehicle lookup,04bf45,04bf3d,04bf3d,71e244da
+3b87e6a5,40c01,040c78,target,040c6a,ldfld.blk.w +0x310 size=0x10,ldfld.blk.w +0x310 size=0x10,,040c6a,,
+3c428ac5,15321,01559d,target,015593,ldloc.vec 10 count=2,vehicle lookup,0154e4,0154dc,0154dc,
+3dbf3026,599d,005aad,target,005a90,ldloc.vec 0 count=2,vehicle in use,0059b5,0059ad,,
+3dbf3026,599d,005b94,target,005b77,ldloc.vec 0 count=2,vehicle in use,0059b5,0059ad,,
+3dbf3026,599d,005c7f,target,005c62,ldloc.vec 0 count=2,vehicle in use,0059b5,0059ad,,
+3dbf3026,599d,005cb2,target,005c95,ldloc.vec 0 count=2,vehicle in use,0059b5,0059ad,,
+3dbf3026,599d,005ce5,target,005cc8,ldloc.vec 0 count=2,vehicle in use,0059b5,0059ad,,
+3dbf3026,599d,005d5b,target,005d3e,ldloc.vec 0 count=2,vehicle in use,0059b5,0059ad,,
+3dbf3026,599d,005d8e,target,005d71,ldloc.vec 0 count=2,vehicle in use,0059b5,0059ad,,
+3dbf3026,9372,009566,target,00955a,ldloc.vec 1 count=2,store count 2,,,,
+3dbf3026,13d3d,013d8f,target,013d81,native 0x4bf5050 args=3 results=2,vehicle in use,,013d81,,
+3dbf3026,13d3d,013fde,target,013fd0,native 0x4bf5050 args=3 results=2,vehicle in use,,013fd0,,
+3dbf3026,13d3d,01429e,target,014290,native 0x4bf5050 args=3 results=2,vehicle in use,,014290,,
+3dbf3026,165a5,0165dc,target,0165ba,native 0x4bf5050 args=3 results=2,vehicle in use,,0165ba,,
+3dbf3026,1a6db,01a71d,target,01a714,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,01a714,,
+3dbf3026,1a6db,01a769,target,01a75d,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,01a75d,,
+3dbf3026,1a6db,01a7b5,target,01a7a9,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,01a7a9,,
+3dbf3026,1a6db,01a801,target,01a7f5,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,01a7f5,,
+3dbf3026,1aa93,01ab7b,target,01ab5e,ldloc.vec 2 count=2,vehicle in use,01aac2,01aaba,,
+3dbf3026,1aa93,01aced,speed,01ace1,ldloc.vec 0 count=2,vehicle lookup,01aaa7,01aa9f,01aa9f,47c00f06
+3dbf3026,1aa93,01aced,target,01acca,ldloc.vec 2 count=2,vehicle in use,01aac2,01aaba,,
+3dbf3026,1aa93,01ad14,target,01acf7,ldloc.vec 2 count=2,vehicle in use,01aac2,01aaba,,
+3dbf3026,1aa93,01ae3c,target,01ae1f,ldloc.vec 2 count=2,vehicle in use,01aac2,01aaba,,
+3dbf3026,1aa93,01ae63,target,01ae46,ldloc.vec 2 count=2,vehicle in use,01aac2,01aaba,,
+3dbf3026,1ae6d,01af38,target,01af17,native 0x4bf5050 args=3 results=2,vehicle in use,,01af17,,
+3dbf3026,1cd06,01ce9a,target,01ce61,native 0x4467b80 args=1 results=2,vehicle lookup,,01ce61,01ce61,636a4ccd
+3dbf3026,1d161,01d313,target,01d309,ldloc.vec 4 count=2,vehicle lookup,01d199,01d191,01d191,8dccbdf7
+3dbf3026,1e612,01e6b3,target,01e691,native 0x4bf5050 args=3 results=2,vehicle in use,,01e691,,
+3dbf3026,30b7c,030ee8,target,030ecb,ldloc.vec 8 count=2,vehicle lookup,030bd8,030bd0,030bd0,636a4ccd
+3dbf3026,37117,037461,target,037453,native 0x4bf5050 args=3 results=2,vehicle in use,,037453,,
+3e1bb587,11d1,001b5a,target,001b4e,ldloc.vec 22 count=2,vehicle lookup,001afe,001af6,001af6,b9cf77c0
+3e1bb587,11d1,001d09,target,001cfd,ldloc.vec 46 count=2,vehicle lookup,001cb3,001cab,001cab,b9cf77c0
+3e3771a3,41737,041a10,target,041a02,ldfld.blk.w +0x308 size=0x10,ldfld.blk.w +0x308 size=0x10,,041a02,,
+4049d28b,15f20,015f39,target,015f29,native 0x4bf5050 args=3 results=2,vehicle in use,,015f29,,
+4049d28b,18b4a,018d7f,target,018d6f,native 0x4467b80 args=1 results=2,vehicle lookup,,018d6f,018d6f,13afd152
+4049d28b,18b4a,018f0a,target,018efa,native 0x4467b80 args=1 results=2,vehicle lookup,,018efa,018efa,644797fe
+4049d28b,19511,019756,target,019746,native 0x4467b80 args=1 results=2,vehicle lookup,,019746,019746,bc9c3495
+4049d28b,19511,01980a,target,0197fa,native 0x4467b80 args=1 results=2,vehicle lookup,,0197fa,0197fa,d0cc5cf1
+4049d28b,887c4,088817,target,088809,ldfld.blk.w +0x280 size=0x10,ldfld.blk.w +0x280 size=0x10,,088809,,
+4049d28b,8c199,08c63e,target,08c630,ldfld.blk.w +0x280 size=0x10,ldfld.blk.w +0x280 size=0x10,,08c630,,
+41a9f97b,33bb3,033c01,target,033bf5,ldloc.vec 0 count=2,vehicle lookup,033bcf,033bc7,033bc7,720618c2
+43d21990,440,000459,target,000449,native 0x4467b80 args=1 results=2,vehicle lookup,,000449,000449,9c7185f9
+448db034,4998f,04a335,target,04a327,native 0x4467b80 args=1 results=2,vehicle lookup,,04a327,04a327,dbcb8755
+448db034,4998f,04a456,target,04a44e,native 0x4467b80 args=1 results=2,vehicle lookup,,04a44e,04a44e,dbcb8755
+448db034,4998f,04a4c7,target,04a4b7,native 0x4467b80 args=1 results=2,vehicle lookup,,04a4b7,04a4b7,dbcb8755
+448db034,4998f,04a6d1,target,04a6c3,native 0x4467b80 args=1 results=2,vehicle lookup,,04a6c3,04a6c3,dbcb8755
+448db034,4998f,04a7bd,target,04a7af,native 0x4467b80 args=1 results=2,vehicle lookup,,04a7af,04a7af,dbcb8755
+448db034,4998f,04a8d7,target,04a8ca,native 0x4467b80 args=1 results=2,vehicle lookup,,04a8ca,04a8ca,dbcb8755
+448db034,4998f,04aa24,target,04aa16,native 0x4467b80 args=1 results=2,vehicle lookup,,04aa16,04aa16,dbcb8755
+448db034,4998f,04afcd,target,04afc5,native 0x4467b80 args=1 results=2,vehicle lookup,,04afc5,04afc5,dbcb8755
+448db034,4998f,04b03e,target,04b02e,native 0x4467b80 args=1 results=2,vehicle lookup,,04b02e,04b02e,dbcb8755
+4b3cabc3,37a6,003ba2,target,003b92,native 0x4467b80 args=1 results=2,vehicle lookup,,003b92,003b92,c6de7cda
+4b3cabc3,37a6,003cb9,target,003ca9,native 0x4467b80 args=1 results=2,vehicle lookup,,003ca9,003ca9,1eadcaa4
+4b3cabc3,37a6,003d5a,target,003d4a,native 0x4467b80 args=1 results=2,vehicle lookup,,003d4a,003d4a,17856832
+4d27c0b1,a1ed,00a3ea,target,00a3de,ldarg.vec 3 count=2,ldarg.vec 3 count=2,,00a3de,,
+4d27c0b1,a1ed,00a4cf,target,00a4c3,ldarg.vec 3 count=2,ldarg.vec 3 count=2,,00a4c3,,
+50d5cf7b,9fe,000b88,target,000b67,native 0x4467b80 args=1 results=2,vehicle lookup,,000b67,000b67,08412340
+50d5cf7b,b6ea,00c55c,target,00c53e,native 0x4467b80 args=1 results=2,vehicle lookup,,00c53e,00c53e,54ba8a0e
+50d5cf7b,2d9c7,02da5c,target,02da4c,native 0x4467b80 args=1 results=2,vehicle lookup,,02da4c,02da4c,54a11222
+50d5cf7b,3037d,0304f9,target,0304e9,native 0x4467b80 args=1 results=2,vehicle lookup,,0304e9,0304e9,54ba8a0e
+50d5cf7b,3037d,030517,target,030507,native 0x4467b80 args=1 results=2,vehicle lookup,,030507,030507,ac550936
+50d5cf7b,31e72,031ef3,target,031ee3,native 0x4467b80 args=1 results=2,vehicle lookup,,031ee3,031ee3,08412340
+50d5cf7b,31e72,031f11,target,031f01,native 0x4467b80 args=1 results=2,vehicle lookup,,031f01,031f01,ac550936
+50d5cf7b,34550,03477b,target,03476f,ldloc.vec 0 count=2,vehicle lookup,034587,03457f,03457f,b4833714
+50d5cf7b,34f05,034f56,target,034f46,native 0x4467b80 args=1 results=2,vehicle lookup,,034f46,034f46,08412340
+50d5cf7b,36cb0,036d11,target,036d01,native 0x4467b80 args=1 results=2,vehicle lookup,,036d01,036d01,08412340
+50d5cf7b,36d74,036dd5,target,036dc5,native 0x4467b80 args=1 results=2,vehicle lookup,,036dc5,036dc5,08412340
+50d5cf7b,432d7,04359f,target,043581,native 0x4467b80 args=1 results=2,vehicle lookup,,043581,043581,54ba8a0e
+50d5cf7b,54387,0545a6,target,054596,native 0x4467b80 args=1 results=2,vehicle lookup,,054596,054596,54ba8a0e
+50d5cf7b,54755,05493d,target,05491f,native 0x4467b80 args=1 results=2,vehicle lookup,,05491f,05491f,54ba8a0e
+50d5cf7b,551b7,0553bf,target,0553af,native 0x4467b80 args=1 results=2,vehicle lookup,,0553af,0553af,54ba8a0e
+50d5cf7b,558cf,055a59,target,055a3b,native 0x4467b80 args=1 results=2,vehicle lookup,,055a3b,055a3b,54ba8a0e
+50d5cf7b,55c4a,055dc7,target,055db7,native 0x4467b80 args=1 results=2,vehicle lookup,,055db7,055db7,54ba8a0e
+50d5cf7b,57c57,057dd8,target,057dc8,native 0x4467b80 args=1 results=2,vehicle lookup,,057dc8,057dc8,54ba8a0e
+50d5cf7b,57c57,057df6,target,057de6,native 0x4467b80 args=1 results=2,vehicle lookup,,057de6,057de6,ac550936
+50d5cf7b,57c57,057e14,target,057e04,native 0x4467b80 args=1 results=2,vehicle lookup,,057e04,057e04,f369659d
+50d5cf7b,72426,0726fc,target,0726de,native 0x4467b80 args=1 results=2,vehicle lookup,,0726de,0726de,54ba8a0e
+50d5cf7b,76779,076858,target,076837,native 0x4467b80 args=1 results=2,vehicle lookup,,076837,076837,08412340
+50d5cf7b,76b6e,076c55,target,076c45,native 0x4467b80 args=1 results=2,vehicle lookup,,076c45,076c45,08412340
+50d5cf7b,81735,0818c9,target,0818b9,native 0x4467b80 args=1 results=2,vehicle lookup,,0818b9,0818b9,54ba8a0e
+530a87aa,49d90,049db2,target,049d95,ldfld.blk +0xdc size=0x10,ldfld.blk +0xdc size=0x10,,049d95,,
+530a87aa,49f49,049f78,target,049f5b,ldfld.blk +0xdc size=0x10,ldfld.blk +0xdc size=0x10,,049f5b,,
+54e02ca3,21c7f,021e62,target,021e54,ldfld.blk.w +0x2d4 size=0x10,ldfld.blk.w +0x2d4 size=0x10,,021e54,,
+557d0eb1,12056,01214d,target,012145,ldloc.vec 0 count=2,vehicle lookup,0120dc,0120d4,0120d4,8b235f61
+5cbda7ae,480a,004f9b,target,004f91,ldarg.vec 3 count=2,ldarg.vec 3 count=2,,004f91,,
+5cbda7ae,1c11c,01c484,target,01c476,ldfld.blk.w +0x430 size=0x10,ldfld.blk.w +0x430 size=0x10,,01c476,,
+5ec51e5b,9704,0097db,target,0097cb,native 0x4467b80 args=1 results=2,vehicle lookup,,0097cb,0097cb,106b6450
+61184e47,2633d,026c73,target,026c65,native 0x4467b80 args=1 results=2,vehicle lookup,,026c65,026c65,36217ab2
+61184e47,2633d,026d04,target,026cf6,native 0x4467b80 args=1 results=2,vehicle lookup,,026cf6,026cf6,09592122
+61184e47,2633d,026d94,target,026d86,native 0x4467b80 args=1 results=2,vehicle lookup,,026d86,026d86,ffaf0dce
+64101d5d,f464,00f55b,target,00f54b,native 0x4467b80 args=1 results=2,vehicle lookup,,00f54b,00f54b,67f4642b
+6a131547,24f6,0026b4,target,0026a4,native 0x4467b80 args=1 results=2,vehicle lookup,,0026a4,0026a4,f9dadb74
+6a131547,24f6,00273e,target,00272e,native 0x4467b80 args=1 results=2,vehicle lookup,,00272e,00272e,8b995feb
+6a131547,24f6,00277a,target,00276a,native 0x4467b80 args=1 results=2,vehicle lookup,,00276a,00276a,8b995feb
+6b668875,6dff,006e76,target,006e6a,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,006e6a,,
+6b668875,6dff,006ec2,target,006eb6,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,006eb6,,
+6b668875,19bfb,01a3fa,target,01a3ea,native 0x4467b80 args=1 results=2,vehicle lookup,,01a3ea,01a3ea,e2d05e3c
+6bda3a96,3d32a,03d5d7,target,03d5c7,native 0x4467b80 args=1 results=2,vehicle lookup,,03d5c7,03d5c7,ccf52743
+6bda3a96,42e07,043028,target,043018,native 0x4467b80 args=1 results=2,vehicle lookup,,043018,043018,ccf52743
+6bda3a96,46bc3,046e6a,target,046e5e,ldloc.vec 0 count=2,store count 2,,,,
+6bda3a96,46bc3,046f49,target,046f3d,ldloc.vec 0 count=2,store count 2,,,,
+6bda3a96,55953,0559f5,target,0559e5,native 0x4bf5050 args=3 results=2,vehicle in use,,0559e5,,
+6d4c9187,17729,017b09,speed,017af7,native 0x4467b80 args=1 results=2,vehicle lookup,,017af7,017af7,f76f85b3
+6d4c9187,17729,017b09,target,017ae9,native 0x4467b80 args=1 results=2,vehicle lookup,,017ae9,017ae9,f76f85b3
+6d4c9187,2e277,02ea01,speed,02e9ef,native 0x4467b80 args=1 results=2,vehicle lookup,,02e9ef,02e9ef,f76f85b3
+6d4c9187,2e277,02ea01,target,02e9e1,native 0x4467b80 args=1 results=2,vehicle lookup,,02e9e1,02e9e1,f76f85b3
+6d4c9187,2eb91,02f2a5,speed,02f293,native 0x4467b80 args=1 results=2,vehicle lookup,,02f293,02f293,f76f85b3
+6d4c9187,2eb91,02f2a5,target,02f285,native 0x4467b80 args=1 results=2,vehicle lookup,,02f285,02f285,f76f85b3
+713fd424,6656,006987,target,006977,native 0x4467b80 args=1 results=2,vehicle lookup,,006977,006977,190d7387
+713fd424,6656,006aad,target,006a9d,native 0x4467b80 args=1 results=2,vehicle lookup,,006a9d,006a9d,190d7387
+713fd424,6656,006bd3,target,006bc3,native 0x4467b80 args=1 results=2,vehicle lookup,,006bc3,006bc3,190d7387
+713fd424,b93d,00bbb9,target,00bba9,native 0x4467b80 args=1 results=2,vehicle lookup,,00bba9,00bba9,190d7387
+71bd9cf7,41673,041911,target,041906,ldval.blk slots=4 +0x0 size=0x10,ldval.blk slots=4 +0x0 size=0x10,,041906,,
+71bd9cf7,41673,041977,target,04196c,ldval.blk slots=4 +0x0 size=0x10,ldval.blk slots=4 +0x0 size=0x10,,04196c,,
+71bd9cf7,516fd,051d78,target,051d70,ldloc.vec 2 count=2,incomplete source,,,,
+72e73a29,27d52,028a5b,target,028a4b,native 0x4467b80 args=1 results=2,vehicle lookup,,028a4b,028a4b,2a157e53
+72e73a29,3a699,03bd97,target,03bd8b,native 0x4bf5050 args=3 results=2,vehicle in use,,03bd8b,,
+72e73a29,5bda9,05bf67,target,05bf57,native 0x4467b80 args=1 results=2,vehicle lookup,,05bf57,05bf57,6682df88
+72e73a29,6e3fa,071568,target,071558,native 0x4467b80 args=1 results=2,vehicle lookup,,071558,071558,d2f476d4
+72e73a29,6e3fa,07169e,target,07168e,native 0x4467b80 args=1 results=2,vehicle lookup,,07168e,07168e,af29064e
+72e73a29,6e3fa,0717c2,target,0717b2,native 0x4467b80 args=1 results=2,vehicle lookup,,0717b2,0717b2,b761bfaf
+72e73a29,6e3fa,071854,target,071844,native 0x4467b80 args=1 results=2,vehicle lookup,,071844,071844,b761bfaf
+72e73a29,6e3fa,071904,target,0718f4,native 0x4467b80 args=1 results=2,vehicle lookup,,0718f4,0718f4,954a6902
+72e73a29,6e3fa,071996,target,071986,native 0x4467b80 args=1 results=2,vehicle lookup,,071986,071986,954a6902
+72e73a29,75a12,078326,target,078318,native 0x4467b80 args=1 results=2,vehicle lookup,,078318,078318,f0982ef6
+72e73a29,7e8d6,07e9c0,target,07e9b0,native 0x4467b80 args=1 results=2,vehicle lookup,,07e9b0,07e9b0,6682df88
+73e0c081,6b102,06b2a5,target,06b299,ldloc.vec 0 count=2,incomplete source,,,,
+73e0c081,d3c19,0d438b,target,0d437f,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,0d437f,,
+73e0c081,d3c19,0d453d,target,0d4531,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,0d4531,,
+73e0c081,f84d1,0fc16e,target,0fc16a,ldloc.vec 55 count=2,incomplete source,,,,
+73e0c081,f84d1,0fc34f,target,0fc34b,ldloc.vec 55 count=2,incomplete source,,,,
+73e0c081,f84d1,0fc6fd,target,0fc6f9,ldloc.vec 72 count=2,incomplete source,,,,
+73e0c081,f84d1,0fcb3c,target,0fcb30,ldloc.vec 91 count=2,incomplete source,,,,
+73e0c081,fe737,0fef8a,target,0fef7e,ldloc.vec 13 count=2,vehicle lookup,0fed89,0fed81,0fed81,
+73e0c081,fe737,0ff51a,target,0ff50e,ldloc.vec 19 count=2,vehicle lookup,0ff319,0ff311,0ff311,
+73e0c081,fe737,0ffa25,target,0ffa19,ldloc.vec 24 count=2,vehicle lookup,0ff900,0ff8f8,0ff8f8,
+73e0c081,115d05,115dda,target,115dca,native 0x4467b80 args=1 results=2,vehicle lookup,,115dca,115dca,5cc25a39
+73e0c081,115d05,115df8,target,115de8,native 0x4467b80 args=1 results=2,vehicle lookup,,115de8,115de8,09fbb55b
+73e0c081,119734,11983f,target,11982f,native 0x4467b80 args=1 results=2,vehicle lookup,,11982f,11982f,09fbb55b
+73e0c081,1487a7,148949,target,148939,native 0x4467b80 args=1 results=2,vehicle lookup,,148939,148939,5cc25a39
+73e0c081,1487a7,148b59,target,148b49,native 0x4467b80 args=1 results=2,vehicle lookup,,148b49,148b49,09fbb55b
+73e0c081,1487a7,148bc9,target,148bb9,native 0x4467b80 args=1 results=2,vehicle lookup,,148bb9,148bb9,09fbb55b
+73e0c081,173404,175179,target,17516f,ldloc.vec 5 count=2,vehicle lookup,17516b,175163,175163,24173b98
+73e0c081,19751b,1978d1,target,1978c1,native 0x4467b80 args=1 results=2,vehicle lookup,,1978c1,1978c1,5cc25a39
+73e0c081,19751b,1978ef,target,1978df,native 0x4467b80 args=1 results=2,vehicle lookup,,1978df,1978df,09fbb55b
+73e0c081,1978fb,1983da,target,1983ca,native 0x4467b80 args=1 results=2,vehicle lookup,,1983ca,1983ca,5cc25a39
+73e0c081,1978fb,1983f8,target,1983e8,native 0x4467b80 args=1 results=2,vehicle lookup,,1983e8,1983e8,09fbb55b
+73e0c081,1a3b47,1a3f78,target,1a3f68,native 0x4467b80 args=1 results=2,vehicle lookup,,1a3f68,1a3f68,5cc25a39
+73e0c081,1a3f84,1a46d5,target,1a46c5,native 0x4467b80 args=1 results=2,vehicle lookup,,1a46c5,1a46c5,5cc25a39
+73e0c081,1fd7bf,1fdc53,target,1fdc43,native 0x4467b80 args=1 results=2,vehicle lookup,,1fdc43,1fdc43,09fbb55b
+73e0c081,1fdc6f,1fe853,target,1fe843,native 0x4467b80 args=1 results=2,vehicle lookup,,1fe843,1fe843,09fbb55b
+73e0c081,1fdc6f,1fe896,target,1fe886,native 0x4467b80 args=1 results=2,vehicle lookup,,1fe886,1fe886,09fbb55b
+781a4398,52ab3,053614,target,053604,native 0x4467b80 args=1 results=2,vehicle lookup,,053604,053604,d7f2aecf
+7915dfdf,19dcd,01a11f,target,01a111,ldfld.blk.w +0x4a0 size=0x10,ldfld.blk.w +0x4a0 size=0x10,,01a111,,
+7915dfdf,19dcd,01a13a,target,01a12c,ldfld.blk.w +0x4a0 size=0x10,ldfld.blk.w +0x4a0 size=0x10,,01a12c,,
+7915dfdf,2f139,02f4fc,target,02f4ee,ldfld.blk.w +0x4a0 size=0x10,ldfld.blk.w +0x4a0 size=0x10,,02f4ee,,
+7915dfdf,2f139,02f517,target,02f509,ldfld.blk.w +0x4a0 size=0x10,ldfld.blk.w +0x4a0 size=0x10,,02f509,,
+7937ee84,474dc,04801e,target,04800e,native 0x4467b80 args=1 results=2,vehicle lookup,,04800e,04800e,
+7937ee84,60331,060757,target,060747,native 0x4467b80 args=1 results=2,vehicle lookup,,060747,060747,
+7937ee84,60761,060abb,target,060aab,native 0x4467b80 args=1 results=2,vehicle lookup,,060aab,060aab,
+7937ee84,73ad4,073c95,target,073c85,native 0x4467b80 args=1 results=2,vehicle lookup,,073c85,073c85,3aafc734
+7937ee84,7f3ee,07f543,target,07f533,native 0x4467b80 args=1 results=2,vehicle lookup,,07f533,07f533,3aafc734
+7937ee84,93b71,0949dd,target,0949d1,ldloc.vec 36 count=2,vehicle lookup,0947c1,0947b9,0947b9,
+7937ee84,93b71,094d8d,target,094d7d,native 0x4467b80 args=1 results=2,vehicle lookup,,094d7d,094d7d,c17a7a2e
+7937ee84,93b71,0952e8,target,0952de,ldloc.vec 16 count=2,vehicle lookup,0952da,0952d2,0952d2,99fd6f87
+7937ee84,977a6,097daf,target,097d9f,native 0x4467b80 args=1 results=2,vehicle lookup,,097d9f,097d9f,d94cb9b1
+7937ee84,a211f,0a2f8b,target,0a2f7f,ldloc.vec 36 count=2,vehicle lookup,0a2d6f,0a2d67,0a2d67,
+7937ee84,a211f,0a333b,target,0a332b,native 0x4467b80 args=1 results=2,vehicle lookup,,0a332b,0a332b,c17a7a2e
+7937ee84,a211f,0a3896,target,0a388c,ldloc.vec 16 count=2,vehicle lookup,0a3888,0a3880,0a3880,99fd6f87
+7937ee84,b1732,0b22b0,target,0b22a0,native 0x4467b80 args=1 results=2,vehicle lookup,,0b22a0,0b22a0,3aafc734
+7937ee84,b3678,0b41e3,target,0b41d3,native 0x4467b80 args=1 results=2,vehicle lookup,,0b41d3,0b41d3,d94cb9b1
+7937ee84,b8020,0b9753,target,0b9743,native 0x4467b80 args=1 results=2,vehicle lookup,,0b9743,0b9743,3aafc734
+7937ee84,b8020,0b9af2,target,0b9ae2,native 0x4467b80 args=1 results=2,vehicle lookup,,0b9ae2,0b9ae2,3aafc734
+7937ee84,b8020,0b9c3f,target,0b9c2f,native 0x4467b80 args=1 results=2,vehicle lookup,,0b9c2f,0b9c2f,3aafc734
+7937ee84,bf80a,0c05d7,target,0c05c7,native 0x4467b80 args=1 results=2,vehicle lookup,,0c05c7,0c05c7,
+7937ee84,bf80a,0c05f5,target,0c05e5,native 0x4467b80 args=1 results=2,vehicle lookup,,0c05e5,0c05e5,
+7937ee84,bf80a,0c0613,target,0c0603,native 0x4467b80 args=1 results=2,vehicle lookup,,0c0603,0c0603,
+7937ee84,c123b,0c14bc,target,0c14ac,native 0x4467b80 args=1 results=2,vehicle lookup,,0c14ac,0c14ac,
+79996b4f,3e135,03e2a1,target,03e291,native 0x4467b80 args=1 results=2,vehicle lookup,,03e291,03e291,ec95dd5c
+80b5a349,1f38,0022fb,target,0022ef,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,0022ef,,
+82159daf,5fc,000752,target,000742,native 0x4467b80 args=1 results=2,vehicle lookup,,000742,000742,0bc41a91
+8588f643,208be,020ae2,target,020ad6,ldloc.vec 10 count=2,vehicle lookup,020a92,020a8a,020a8a,5561bedd
+8588f643,208be,020f58,target,020f4c,ldloc.vec 42 count=2,vehicle lookup,020f08,020f00,020f00,5561bedd
+8588f643,21025,021120,target,021114,ldloc.vec 5 count=2,vehicle lookup,0210d0,0210c8,0210c8,5561bedd
+87478ab6,2abc4,02ad3b,target,02ad2f,ldfld.blk +0x0 size=0x10,ldfld.blk +0x0 size=0x10,,02ad2f,,
+87478ab6,2abc4,02adb7,target,02adab,ldfld.blk +0x0 size=0x10,ldfld.blk +0x0 size=0x10,,02adab,,
+87478ab6,2d286,02d407,target,02d3fb,ldloc.vec 0 count=2,other writes or address,,,,
+87478ab6,536e4,0539be,speed,0539ac,native 0x4467b80 args=1 results=2,vehicle lookup,,0539ac,0539ac,1ca4f4a2
+87478ab6,536e4,0539be,target,0539a2,ldloc.vec 7 count=2,vehicle lookup,05385f,053857,053857,
+87478ab6,56553,0566a2,target,056685,ldloc.vec 2 count=2,vehicle lookup,056625,05661d,05661d,1ca4f4a2
+88766808,24a1,00259a,target,00258a,native 0x4467b80 args=1 results=2,vehicle lookup,,00258a,00258a,b3487f92
+88766808,24a1,00260a,target,0025fa,native 0x4467b80 args=1 results=2,vehicle lookup,,0025fa,0025fa,3cf2eb3b
+88766808,24a1,0026ca,target,0026ba,native 0x4467b80 args=1 results=2,vehicle lookup,,0026ba,0026ba,901055e7
+88a997d7,1da5c,01dffd,target,01dff3,ldloc.vec 4 count=2,incomplete source,,,,
+88a997d7,1da5c,01e087,target,01e07d,ldloc.vec 6 count=2,incomplete source,,,,
+88a997d7,1e30e,01e99b,target,01e991,ldloc.vec 4 count=2,vehicle lookup,01e7d0,01e7c8,01e7c8,2b6b3745
+88a997d7,1e30e,01ea76,target,01ea6c,ldloc.vec 6 count=2,vehicle lookup,01e7e2,01e7da,01e7da,37e1d032
+88a997d7,27fc0,02822e,target,028220,ldfld.blk.w +0x280 size=0x10,ldfld.blk.w +0x280 size=0x10,,028220,,
+8f03f4f9,33be,00389e,target,003894,ldloc.vec 2 count=2,incomplete source,,,,
+8f03f4f9,33be,003a46,target,003a3c,ldloc.vec 2 count=2,incomplete source,,,,
+8f03f4f9,33be,003c27,target,003c1d,ldloc.vec 2 count=2,incomplete source,,,,
+8f03f4f9,177a3,0177bc,target,0177ac,native 0x4467b80 args=1 results=2,vehicle lookup,,0177ac,0177ac,aa114486
+8f03f4f9,1d0b2,01d504,target,01d4fa,ldloc.vec 2 count=2,vehicle lookup,01d0eb,01d0e3,01d0e3,9744c345
+8f03f4f9,300af,03072e,target,030724,ldloc.vec 2 count=2,vehicle lookup,0300e8,0300e0,0300e0,9744c345
+8f03f4f9,300af,030abe,target,030ab4,ldloc.vec 2 count=2,vehicle lookup,0300e8,0300e0,0300e0,9744c345
+8f03f4f9,40c21,040d0d,target,040d03,ldloc.vec 2 count=2,incomplete source,,,,
+8f03f4f9,40c21,040d1c,target,040d18,ldloc.vec 2 count=2,incomplete source,,,,
+8f03f4f9,448b9,044a27,target,044a1b,ldloc.vec 1 count=2,vehicle lookup,0448d5,0448cd,0448cd,aa114486
+8f03f4f9,448b9,044c73,target,044c69,ldloc.vec 1 count=2,vehicle lookup,0448d5,0448cd,0448cd,aa114486
+8f03f4f9,45c06,046538,target,04652e,ldloc.vec 1 count=2,vehicle lookup,045c22,045c1a,045c1a,aa114486
+91247c37,1e294,01e2cc,target,01e2bf,native 0x4467b80 args=1 results=2,vehicle lookup,,01e2bf,01e2bf,f29c1724
+91247c37,20f41,020f79,target,020f6c,native 0x4467b80 args=1 results=2,vehicle lookup,,020f6c,020f6c,f29c1724
+91247c37,3da2c,03db18,target,03daf7,native 0x4467b80 args=1 results=2,vehicle lookup,,03daf7,03daf7,f29c1724
+91247c37,3ebf4,03ec61,target,03ec44,ldloc.vec 1 count=2,vehicle lookup,03ec08,03ec00,03ec00,f29c1724
+91247c37,59547,059596,target,059575,native 0x4467b80 args=1 results=2,vehicle lookup,,059575,059575,f29c1724
+91247c37,65f6b,066346,target,06633c,ldloc.vec 32 count=2,incomplete source,,,,
+91247c37,65f6b,06635b,target,066351,ldloc.vec 32 count=2,incomplete source,,,,
+91247c37,65f6b,06636a,target,066366,ldloc.vec 32 count=2,incomplete source,,,,
+92e4b039,29f54,02a34d,target,02a341,ldloc.vec 18 count=2,vehicle lookup,02a33d,02a335,02a335,f582ee57
+92e4b039,51cf6,0521f9,target,0521e9,native 0x4467b80 args=1 results=2,vehicle lookup,,0521e9,0521e9,
+93c25f1f,8095,00827d,target,00826d,native 0x4bf5050 args=3 results=2,vehicle in use,,00826d,,
+93c25f1f,f962,00fa89,target,00fa7b,ldfld.blk.w +0x30c size=0x10,ldfld.blk.w +0x30c size=0x10,,00fa7b,,
+93c25f1f,fd72,00fee5,target,00fed5,native 0x4bf5050 args=3 results=2,vehicle in use,,00fed5,,
+93c25f1f,fd72,010058,target,010048,native 0x4bf5050 args=3 results=2,vehicle in use,,010048,,
+93c25f1f,1257e,012647,target,01263f,ldloc.vec 5 count=2,store count 2,,,,
+93c25f1f,12ea9,012fc9,target,012fbb,ldfld.blk.w +0x30c size=0x10,ldfld.blk.w +0x30c size=0x10,,012fbb,,
+974213cc,7d61,00815c,target,008150,ldloc.vec 2 count=2,vehicle lookup,007d7f,007d77,007d77,
+974213cc,7d61,008221,target,008215,ldloc.vec 2 count=2,vehicle lookup,007d7f,007d77,007d77,
+974213cc,77e29,0780f8,target,0780ec,ldloc.vec 2 count=2,vehicle lookup,07805e,078056,078056,5ba535af
+974213cc,8b1fe,08b968,target,08b947,native 0x4467b80 args=1 results=2,vehicle lookup,,08b947,08b947,2f9ff236
+974213cc,8c2df,08c73f,target,08c71e,native 0x4467b80 args=1 results=2,vehicle lookup,,08c71e,08c71e,2f9ff236
+974213cc,8e75a,08ee06,target,08edfa,ldloc.vec 2 count=2,vehicle lookup,08ed6c,08ed64,08ed64,5ba535af
+99a94129,3c73d,03d181,target,03d177,ldloc.vec 1 count=2,incomplete source,,,,
+99a94129,6c45d,06c87a,target,06c86a,native 0x4bf5050 args=3 results=2,vehicle in use,,06c86a,,
+99a94129,88db8,088f7f,target,088f73,ldfld.blk +0x28 size=0x10,ldfld.blk +0x28 size=0x10,,088f73,,
+99a94129,8d5a4,08da23,target,08da17,ldloc.vec 1 count=2,other writes or address,,,,
+99a94129,98d2f,098ff9,target,098fe9,native 0x4bf5050 args=3 results=2,vehicle in use,,098fe9,,
+9a376125,10732,010c8c,target,010c7c,native 0x4bf5050 args=3 results=2,vehicle in use,,010c7c,,
+9a376125,10732,010f0e,target,010f00,native 0x4bf5050 args=3 results=2,vehicle in use,,010f00,,
+9bb3a5aa,244d8,024fc7,target,024fb7,native 0x4467b80 args=1 results=2,vehicle lookup,,024fb7,024fb7,f46c87e2
+9bb3a5aa,244d8,025071,target,025061,native 0x4467b80 args=1 results=2,vehicle lookup,,025061,025061,e6866c16
+9bb3a5aa,2b85e,02c57b,target,02c56b,native 0x4467b80 args=1 results=2,vehicle lookup,,02c56b,02c56b,e6866c16
+9d86d5eb,1b648,01bb14,target,01bb06,ldfld.blk.w +0x4a0 size=0x10,ldfld.blk.w +0x4a0 size=0x10,,01bb06,,
+9d86d5eb,1b648,01bb2f,target,01bb21,ldfld.blk.w +0x4a0 size=0x10,ldfld.blk.w +0x4a0 size=0x10,,01bb21,,
+9e0594ca,187e3,0189ac,target,0189a0,ldloc.vec 6 count=2,vehicle lookup,01899c,018994,018994,cd609507
+9edaab12,d7b9f,0d7c9c,target,0d7c94,ldarg.vec 0 count=2,ldarg.vec 0 count=2,,0d7c94,,
+a06a51d6,5597,005938,target,00592c,ldloc.vec 2 count=2,incomplete source,,,,
+a06a51d6,8638,0087da,target,0087cf,ldfld.blk.w +0x2cc size=0x10,ldfld.blk.w +0x2cc size=0x10,,0087cf,,
+a2845437,1c3f8,01c418,target,01c410,ldfld.blk +0x10 size=0x10,ldfld.blk +0x10 size=0x10,,01c410,,
+a2845437,28bb4,028db2,target,028da6,ldloc.vec 0 count=2,other writes or address,,,,
+a2845437,41a25,041ac5,target,041ab7,ldfld.blk.w +0x2d0 size=0x10,ldfld.blk.w +0x2d0 size=0x10,,041ab7,,
+a2845437,47722,047926,target,047918,ldfld.blk.w +0x2d0 size=0x10,ldfld.blk.w +0x2d0 size=0x10,,047918,,
+a38f3719,2d054,02d120,target,02d114,ldloc.vec 2 count=2,vehicle lookup,02d0a5,02d09d,02d09d,08f8c4da
+a38f3719,37b94,03817a,target,038161,ldloc.vec 0 count=2,vehicle lookup,037ba4,037b9c,037b9c,
+a38f3719,6108a,061175,target,06116f,ldloc.vec 0 count=2,incomplete source,,,,
+a38f3719,686bb,06887d,target,068871,ldloc.vec 10 count=2,vehicle lookup,068802,0687fa,0687fa,08f8c4da
+a38f3719,8d33f,08d4ed,target,08d4e1,ldloc.vec 48 count=2,vehicle lookup,08d471,08d469,08d469,44e8e0ee
+a65f57a9,3af6,00411c,target,004118,ldloc.vec 4 count=2,incomplete source,,,,
+a65f57a9,1d28c,01d373,target,01d369,ldarg.vec 4 count=2,ldarg.vec 4 count=2,,01d369,,
+a65f57a9,1d28c,01d44b,target,01d447,ldarg.vec 4 count=2,ldarg.vec 4 count=2,,01d447,,
+a65f57a9,274c4,0277bf,target,0277bb,ldloc.vec 1 count=2,store count 2,,,,
+a65f57a9,299e2,029f47,target,029f3b,ldfld.blk +0x40 size=0x10,ldfld.blk +0x40 size=0x10,,029f3b,,
+a65f57a9,31daa,0326f8,target,0326f4,ldloc.vec 3 count=2,store count 2,,,,
+a6ba36fb,6f59,0071c1,target,0071b5,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,0071b5,,
+a6ba36fb,6f59,0071d7,target,0071cb,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,0071cb,,
+a6ba36fb,a20c,00a45f,target,00a453,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,00a453,,
+a6ba36fb,a20c,00a475,target,00a469,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,00a469,,
+a8d81ada,584e,0063c9,target,0063bd,ldloc.vec 6 count=2,vehicle lookup,00613f,006137,006137,cc306474
+abe30df4,15739,016992,target,016984,native 0x4467b80 args=1 results=2,vehicle lookup,,016984,016984,426f6580
+ad760abe,1e29,002356,target,00234a,ldloc.vec 30 count=2,vehicle lookup,00230a,002302,002302,f7f79613
+ad760abe,1e29,0025ef,target,0025e3,ldloc.vec 46 count=2,vehicle lookup,0025a9,0025a1,0025a1,f7f79613
+b01828c8,604,0006fb,target,0006ef,ldfld.blk.w +0x260 size=0x10,ldfld.blk.w +0x260 size=0x10,,0006ef,,
+b01828c8,11b7,0011f2,target,0011d3,ldfld.blk.w +0x2a0 size=0x10,ldfld.blk.w +0x2a0 size=0x10,,0011d3,,
+b01828c8,11b7,001220,target,001201,ldfld.blk.w +0x2a0 size=0x10,ldfld.blk.w +0x2a0 size=0x10,,001201,,
+b01828c8,cd04,00ceea,target,00cede,ldfld.blk.w +0x260 size=0x10,ldfld.blk.w +0x260 size=0x10,,00cede,,
+b01828c8,cd04,00d36c,target,00d360,ldfld.blk.w +0x260 size=0x10,ldfld.blk.w +0x260 size=0x10,,00d360,,
+b01828c8,cd04,00daef,target,00dae3,ldfld.blk.w +0x260 size=0x10,ldfld.blk.w +0x260 size=0x10,,00dae3,,
+b01828c8,cd04,00db73,target,00db67,ldfld.blk.w +0x260 size=0x10,ldfld.blk.w +0x260 size=0x10,,00db67,,
+b4a14a2f,1ce46,01d30e,target,01d302,ldloc.vec 0 count=2,incomplete source,,,,
+b4a14a2f,1ce46,01d428,target,01d41c,ldloc.vec 0 count=2,incomplete source,,,,
+b4a14a2f,1ce46,01d5bb,target,01d5af,ldloc.vec 2 count=2,incomplete source,,,,
+b4a14a2f,1ce46,01d6d5,target,01d6c9,ldloc.vec 2 count=2,incomplete source,,,,
+b4a14a2f,1fe5b,01ff8b,target,01ff7b,native 0x4467b80 args=1 results=2,vehicle lookup,,01ff7b,01ff7b,ae4f88a7
+b5ddd565,21abf,021ca0,target,021c98,ldloc.vec 9 count=2,vehicle in use,021c17,021c0f,,
+b63fe7d7,12fe2,013116,target,0130fc,ldloc.vec 2 count=2,other writes or address,,,,
+b63fe7d7,133fc,013565,target,01354b,ldloc.vec 0 count=2,other writes or address,,,,
+b63fe7d7,1a8ef,01a9f8,target,01a9f4,ldloc.vec 2 count=2,other writes or address,,,,
+b63fe7d7,1b256,01b676,target,01b65c,ldloc.vec 6 count=2,other writes or address,,,,
+b63fe7d7,1e61a,01ed68,target,01ed5c,ldloc.vec 0 count=2,store count 2,,,,
+b63fe7d7,20615,020a2e,target,020a2a,ldloc.vec 32 count=2,other writes or address,,,,
+b87825f4,412a,004148,target,004138,native 0x4467b80 args=1 results=2,vehicle lookup,,004138,004138,27781c26
+b87825f4,412a,004166,target,004156,native 0x4467b80 args=1 results=2,vehicle lookup,,004156,004156,67e055d9
+b87825f4,412a,004184,target,004174,native 0x4467b80 args=1 results=2,vehicle lookup,,004174,004174,59aa396d
+b87825f4,412a,0041a2,target,004192,native 0x4467b80 args=1 results=2,vehicle lookup,,004192,004192,1f4ae0fb
+b87825f4,4f2a,004f59,target,004f49,native 0x4467b80 args=1 results=2,vehicle lookup,,004f49,004f49,dc47c101
+b87825f4,6858,0068d3,target,0068c3,native 0x4467b80 args=1 results=2,vehicle lookup,,0068c3,0068c3,67e055d9
+b87825f4,6858,006953,target,006943,native 0x4467b80 args=1 results=2,vehicle lookup,,006943,006943,59aa396d
+b87825f4,2592e,0259b8,target,0259ac,ldarg.vec 3 count=2,ldarg.vec 3 count=2,,0259ac,,
+b87825f4,2592e,025d64,target,025d58,ldarg.vec 3 count=2,ldarg.vec 3 count=2,,025d58,,
+b87825f4,29eb5,02a21d,target,02a1fc,native 0x4467b80 args=1 results=2,vehicle lookup,,02a1fc,02a1fc,27781c26
+b87825f4,2a430,02a49b,target,02a48d,native 0x4467b80 args=1 results=2,vehicle lookup,,02a48d,02a48d,67e055d9
+b87825f4,2a430,02a4b7,target,02a4a9,native 0x4467b80 args=1 results=2,vehicle lookup,,02a4a9,02a4a9,59aa396d
+b87825f4,2e496,02e6f4,target,02e6d7,ldloc.vec 0 count=2,vehicle lookup,02e4a6,02e49e,02e49e,
+b87825f4,3e8c9,03e916,target,03e906,native 0x4467b80 args=1 results=2,vehicle lookup,,03e906,03e906,27781c26
+b87825f4,42dbb,042f64,target,042f56,native 0x4467b80 args=1 results=2,vehicle lookup,,042f56,042f56,27781c26
+b87825f4,44be8,044c6a,target,044c5a,native 0x4467b80 args=1 results=2,vehicle lookup,,044c5a,044c5a,27781c26
+b87825f4,44be8,044c88,target,044c78,native 0x4467b80 args=1 results=2,vehicle lookup,,044c78,044c78,67e055d9
+b87825f4,44be8,044ca6,target,044c96,native 0x4467b80 args=1 results=2,vehicle lookup,,044c96,044c96,59aa396d
+b87825f4,4a9ab,04aafb,target,04aaef,ldloc.vec 0 count=2,incomplete source,,,,
+b87825f4,4e9c9,04eb16,target,04eb06,native 0x4467b80 args=1 results=2,vehicle lookup,,04eb06,04eb06,27781c26
+b87825f4,4e9c9,04eb34,target,04eb24,native 0x4467b80 args=1 results=2,vehicle lookup,,04eb24,04eb24,67e055d9
+b87825f4,4e9c9,04eb52,target,04eb42,native 0x4467b80 args=1 results=2,vehicle lookup,,04eb42,04eb42,59aa396d
+b87825f4,52b0f,0539d1,target,0539bc,native 0x4467b80 args=1 results=2,vehicle lookup,,0539bc,0539bc,27781c26
+b87825f4,579c9,057b7a,target,057b5d,ldloc.vec 4 count=2,vehicle lookup,057a5d,057a55,057a55,27781c26
+b87825f4,579c9,058016,target,058012,ldloc.vec 4 count=2,vehicle lookup,057a5d,057a55,057a55,27781c26
+b87825f4,579c9,058245,target,05823b,ldloc.vec 4 count=2,vehicle lookup,057a5d,057a55,057a55,27781c26
+b87825f4,59637,0599a8,target,05999c,ldloc.vec 4 count=2,vehicle lookup,05966f,059667,059667,dc47c101
+b87825f4,5b8b0,05b8fd,target,05b8ed,native 0x4467b80 args=1 results=2,vehicle lookup,,05b8ed,05b8ed,27781c26
+b90c3361,16586,01680d,target,016801,ldfld.blk.w +0x4b0 size=0x10,ldfld.blk.w +0x4b0 size=0x10,,016801,,
+bd0a8d9b,17ff,001b3f,target,001b33,ldloc.vec 0 count=2,vehicle lookup,001810,001808,001808,5944a576
+c734c960,c75,000ce6,target,000cc5,native 0x4bf5050 args=3 results=2,vehicle in use,,000cc5,,
+c734c960,c75,000d4f,target,000d2e,native 0x4bf5050 args=3 results=2,vehicle in use,,000d2e,,
+c734c960,c75,000ea4,target,000e83,native 0x4bf5050 args=3 results=2,vehicle in use,,000e83,,
+c734c960,c75,000ee3,target,000ec2,native 0x4bf5050 args=3 results=2,vehicle in use,,000ec2,,
+c734c960,c75,000f4f,target,000f2e,native 0x4bf5050 args=3 results=2,vehicle in use,,000f2e,,
+c734c960,c75,001046,target,001025,native 0x4bf5050 args=3 results=2,vehicle in use,,001025,,
+c734c960,c75,0010b1,target,001090,native 0x4bf5050 args=3 results=2,vehicle in use,,001090,,
+c734c960,689b,00691d,target,006911,ldloc.vec 2 count=2,vehicle lookup,0068c1,0068b9,0068b9,566d317c
+c734c960,14e85,01512e,speed,01511c,native 0x4467b80 args=1 results=2,vehicle lookup,,01511c,01511c,29a1503f
+c734c960,14e85,01512e,target,015112,ldloc.vec 0 count=2,incomplete source,,,,
+c734c960,39612,0396df,target,0396d1,ldfld.blk.w +0x2a0 size=0x10,ldfld.blk.w +0x2a0 size=0x10,,0396d1,,
+c734c960,62e2a,062fbf,speed,062fad,native 0x4467b80 args=1 results=2,vehicle lookup,,062fad,062fad,29a1503f
+c734c960,62e2a,062fbf,target,062fa3,ldloc.vec 2 count=2,vehicle lookup,062e48,062e40,062e40,
+c734c960,62e2a,0630df,speed,0630cf,native 0x4bf5050 args=3 results=2,vehicle in use,,0630cf,,
+c734c960,62e2a,0630df,target,0630bb,ldloc.vec 2 count=2,vehicle lookup,062e48,062e40,062e40,
+c734c960,8a23b,08a3cc,target,08a3c0,ldloc.vec 0 count=2,vehicle lookup,08a261,08a259,08a259,1b243418
+c734c960,8a23b,08a579,target,08a56d,ldloc.vec 4 count=2,vehicle lookup,08a40e,08a406,08a406,bb57f479
+c734c960,8a23b,08a729,target,08a71d,ldloc.vec 8 count=2,vehicle lookup,08a5bb,08a5b3,08a5b3,c1f440ad
+c734c960,8a23b,08a8d9,target,08a8cd,ldloc.vec 12 count=2,vehicle lookup,08a76b,08a763,08a763,df0f7ae3
+c734c960,8a23b,08a9e5,target,08a9d9,ldloc.vec 16 count=2,vehicle lookup,08a91b,08a913,08a913,3cf566ea
+c734c960,8a23b,08aafb,target,08aaef,ldloc.vec 18 count=2,vehicle lookup,08aa31,08aa29,08aa29,2f344b68
+c734c960,8dcc6,08ef56,speed,08ef46,native 0x4bf5050 args=3 results=2,vehicle in use,,08ef46,,
+c734c960,8dcc6,08ef56,target,08ef38,ldloc.vec 5 count=2,incomplete source,,,,
+c734c960,a78cd,0a7cf2,target,0a7ce2,native 0x4467b80 args=1 results=2,vehicle lookup,,0a7ce2,0a7ce2,a9638143
+c734c960,a78cd,0a8177,target,0a8167,native 0x4467b80 args=1 results=2,vehicle lookup,,0a8167,0a8167,fb17ef5f
+c734c960,b67b1,0b6927,target,0b6906,native 0x4467b80 args=1 results=2,vehicle lookup,,0b6906,0b6906,e2064781
+c734c960,c0731,0c102e,target,0c100d,native 0x4467b80 args=1 results=2,vehicle lookup,,0c100d,0c100d,31c6f185
+cf4876ea,15e5b,01613c,speed,016130,ldloc.vec 7 count=2,vehicle lookup,0160d0,0160c8,0160c8,40a1d9b4
+cf4876ea,15e5b,01613c,target,016119,ldloc.vec 2 count=2,vehicle lookup,015e81,015e79,015e79,b49268b1
+cf4876ea,15e5b,01614a,target,016144,ldloc.vec 2 count=2,vehicle lookup,015e81,015e79,015e79,b49268b1
+cf4876ea,15e5b,0161a2,speed,016196,ldloc.vec 7 count=2,vehicle lookup,0160d0,0160c8,0160c8,40a1d9b4
+cf4876ea,15e5b,0161a2,target,01617f,ldloc.vec 2 count=2,vehicle lookup,015e81,015e79,015e79,b49268b1
+cf4876ea,15e5b,0161ae,target,0161aa,ldloc.vec 2 count=2,vehicle lookup,015e81,015e79,015e79,b49268b1
+cf4876ea,15e5b,0161dc,speed,0161d0,ldloc.vec 7 count=2,vehicle lookup,0160d0,0160c8,0160c8,40a1d9b4
+cf4876ea,15e5b,0161dc,target,0161b9,ldloc.vec 2 count=2,vehicle lookup,015e81,015e79,015e79,b49268b1
+cf4876ea,15e5b,0161e8,target,0161e4,ldloc.vec 2 count=2,vehicle lookup,015e81,015e79,015e79,b49268b1
+cf4876ea,15e5b,016243,speed,016237,ldloc.vec 7 count=2,vehicle lookup,0160d0,0160c8,0160c8,40a1d9b4
+cf4876ea,15e5b,016243,target,016220,ldloc.vec 2 count=2,vehicle lookup,015e81,015e79,015e79,b49268b1
+cf4876ea,15e5b,01624f,target,01624b,ldloc.vec 2 count=2,vehicle lookup,015e81,015e79,015e79,b49268b1
+cf4876ea,2ea17,02ed8b,target,02ed7b,native 0x4467b80 args=1 results=2,vehicle lookup,,02ed7b,02ed7b,40a1d9b4
+cf4876ea,2f8f6,02f97e,target,02f961,native 0x4467b80 args=1 results=2,vehicle lookup,,02f961,02f961,0082c606
+cf4876ea,2f993,02fa1b,target,02f9fe,native 0x4467b80 args=1 results=2,vehicle lookup,,02f9fe,02f9fe,0082c606
+cf4876ea,2fa30,02fab8,target,02fa9b,native 0x4467b80 args=1 results=2,vehicle lookup,,02fa9b,02fa9b,0082c606
+cf4876ea,3d905,03e10d,target,03e0f0,native 0x4467b80 args=1 results=2,vehicle lookup,,03e0f0,03e0f0,0082c606
+cf4876ea,46588,046613,target,0465fa,ldloc.vec 2 count=2,vehicle lookup,0465b9,0465b1,0465b1,0082c606
+cf4876ea,519df,052125,target,05210b,ldloc.vec 4 count=2,vehicle lookup,051a17,051a0f,051a0f,0082c606
+cf4876ea,519df,05215a,target,052141,ldloc.vec 4 count=2,vehicle lookup,051a17,051a0f,051a0f,0082c606
+cf4876ea,5a3f7,05a6aa,target,05a69e,ldfld.blk +0x0 size=0x10,ldfld.blk +0x0 size=0x10,,05a69e,,
+cfbacd79,b0f0,00b102,target,00b0f6,ldfld.blk +0x8 size=0x10,ldfld.blk +0x8 size=0x10,,00b0f6,,
+cfbacd79,b0f0,00b118,target,00b10c,ldfld.blk +0x18 size=0x10,ldfld.blk +0x18 size=0x10,,00b10c,,
+cfbacd79,b0f0,00b12e,target,00b122,ldfld.blk +0x28 size=0x10,ldfld.blk +0x28 size=0x10,,00b122,,
+cfbacd79,34f44,03546e,target,035462,ldloc.vec 51 count=2,store count 2,,,,
+cfbacd79,34f44,0354d0,target,0354c4,ldloc.vec 59 count=2,store count 2,,,,
+cfbacd79,34f44,035532,target,035526,ldloc.vec 67 count=2,store count 2,,,,
+d7fa93b8,2d847,02d92a,target,02d926,ldarg.vec 3 count=2,ldarg.vec 3 count=2,,02d926,,
+d8fde5e2,44670,044b5e,target,044b4e,native 0x4467b80 args=1 results=2,vehicle lookup,,044b4e,044b4e,2ea12023
+d8fde5e2,44670,044d20,target,044d10,native 0x4467b80 args=1 results=2,vehicle lookup,,044d10,044d10,2ea12023
+d8fde5e2,44670,044d9c,target,044d8c,native 0x4467b80 args=1 results=2,vehicle lookup,,044d8c,044d8c,13da00d7
+d8fde5e2,44670,045e75,target,045e69,ldloc.vec 4 count=2,store count 2,,,,
+d8fde5e2,49522,049600,target,0495f0,native 0x4467b80 args=1 results=2,vehicle lookup,,0495f0,0495f0,2ea12023
+d8fde5e2,59782,059fae,target,059fa2,ldloc.vec 5 count=2,incomplete source,,,,
+da8b7054,7d3c,007fad,target,007fa1,ldloc.vec 6 count=2,vehicle lookup,007df2,007dea,007dea,0b1c9fc2
+da8b7054,7d3c,00811a,target,00810e,ldloc.vec 14 count=2,vehicle lookup,00809f,008097,008097,f9cb2a09
+da8b7054,376af,037dde,target,037dbd,native 0x4bf5050 args=3 results=2,vehicle in use,,037dbd,,
+de343eee,133d5,013aac,speed,013a9a,native 0x4467b80 args=1 results=2,vehicle lookup,,013a9a,013a9a,276c6ad8
+de343eee,133d5,013aac,target,013a8c,native 0x4bf5050 args=3 results=2,vehicle in use,,013a8c,,
+de343eee,13d0d,013ed6,target,013eca,ldloc.vec 0 count=2,vehicle lookup,013d21,013d19,013d19,276c6ad8
+de343eee,13d0d,014088,target,01407e,ldloc.vec 0 count=2,vehicle lookup,013d21,013d19,013d19,276c6ad8
+de343eee,296de,02970b,target,0296fb,native 0x4467b80 args=1 results=2,vehicle lookup,,0296fb,0296fb,276c6ad8
+dfbba237,825,00094d,target,00093d,native 0x4467b80 args=1 results=2,vehicle lookup,,00093d,00093d,b815e69f
+dfbba237,825,000a3b,target,000a2b,native 0x4467b80 args=1 results=2,vehicle lookup,,000a2b,000a2b,b815e69f
+dfbba237,67c0,0069cf,target,0069bf,native 0x4467b80 args=1 results=2,vehicle lookup,,0069bf,0069bf,925d3aef
+e27526d0,15c1e,015c7f,target,015c71,native 0x4467b80 args=1 results=2,vehicle lookup,,015c71,015c71,f9a930dc
+e27526d0,15c1e,015cc1,target,015cb3,native 0x4467b80 args=1 results=2,vehicle lookup,,015cb3,015cb3,f9a930dc
+e27526d0,1754d,0175f9,target,0175eb,native 0x4467b80 args=1 results=2,vehicle lookup,,0175eb,0175eb,f9a930dc
+e27526d0,1754d,01763c,target,01762e,native 0x4467b80 args=1 results=2,vehicle lookup,,01762e,01762e,f9a930dc
+e27526d0,2b281,02bc99,target,02bc8b,native 0x4467b80 args=1 results=2,vehicle lookup,,02bc8b,02bc8b,f9a930dc
+e27526d0,2c3a1,02d177,target,02d169,native 0x4467b80 args=1 results=2,vehicle lookup,,02d169,02d169,f9a930dc
+e379e0d9,2f82,0031ef,target,0031df,native 0x4467b80 args=1 results=2,vehicle lookup,,0031df,0031df,a2bb4719
+e379e0d9,2f82,0032d5,target,0032c5,native 0x4467b80 args=1 results=2,vehicle lookup,,0032c5,0032c5,a2bb4719
+e379e0d9,2f82,00335d,target,00334f,native 0x4467b80 args=1 results=2,vehicle lookup,,00334f,00334f,a2bb4719
+e379e0d9,2f82,0033f8,target,0033f0,native 0x4467b80 args=1 results=2,vehicle lookup,,0033f0,0033f0,a2bb4719
+e37e6c8f,d3af,00d585,target,00d575,native 0x4467b80 args=1 results=2,vehicle lookup,,00d575,00d575,22f81e3c
+e991e78d,1e3db,01e46f,target,01e465,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,01e465,,
+e991e78d,1e3db,01e484,target,01e47a,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,01e47a,,
+e991e78d,20a62,020a7b,target,020a6b,native 0x4467b80 args=1 results=2,vehicle lookup,,020a6b,020a6b,a0f41aef
+e991e78d,2ab8d,02acba,target,02acaa,native 0x4467b80 args=1 results=2,vehicle lookup,,02acaa,02acaa,04aaf0a1
+e991e78d,41ee7,041f8b,target,041f81,ldarg.vec 1 count=2,ldarg.vec 1 count=2,,041f81,,
+e991e78d,582ff,059838,target,05982e,ldloc.vec 0 count=2,other writes or address,,,,
+e991e78d,582ff,0598e2,target,0598d8,ldloc.vec 0 count=2,other writes or address,,,,
+edfb7f73,3e4,000590,target,000584,ldloc.vec 2 count=2,vehicle lookup,000401,0003f9,0003f9,
+edfb7f73,208b8,02098c,target,020980,ldloc.vec 0 count=2,vehicle lookup,02092f,020927,020927,b92c84f7
+edfb7f73,25868,025939,target,02592d,ldloc.vec 0 count=2,vehicle lookup,0258dc,0258d4,0258d4,b92c84f7
+edfb7f73,25dd8,025f3b,target,025f2f,ldloc.vec 0 count=2,vehicle lookup,025ede,025ed6,025ed6,b92c84f7
+edfb7f73,262bf,026570,target,02654f,native 0x4467b80 args=1 results=2,vehicle lookup,,02654f,02654f,b92c84f7
+edfb7f73,466b0,046a4d,target,046a2c,native 0x4467b80 args=1 results=2,vehicle lookup,,046a2c,046a2c,b92c84f7
+ee3186af,87bb,008c28,target,008c18,native 0x4467b80 args=1 results=2,vehicle lookup,,008c18,008c18,befc9d5a
+ee3186af,35d07,035f0e,target,035efe,native 0x4467b80 args=1 results=2,vehicle lookup,,035efe,035efe,d339030a
+ee3186af,35d07,036098,target,036088,native 0x4467b80 args=1 results=2,vehicle lookup,,036088,036088,e5aca7f1
+ee3186af,577a9,057a4b,target,057a3b,native 0x4467b80 args=1 results=2,vehicle lookup,,057a3b,057a3b,05fb127a
+f731eb9d,12adb,012b11,target,012af0,native 0x4467b80 args=1 results=2,vehicle lookup,,012af0,012af0,144da3af
+f731eb9d,12adb,012b2d,target,012b1f,native 0x4467b80 args=1 results=2,vehicle lookup,,012b1f,012b1f,144da3af
+f731eb9d,2e03c,02e150,target,02e12f,native 0x4467b80 args=1 results=2,vehicle lookup,,02e12f,02e12f,144da3af
+f731eb9d,2e03c,02e16c,target,02e15e,native 0x4467b80 args=1 results=2,vehicle lookup,,02e15e,02e15e,144da3af
+f88ecfb8,6c1f,006f07,target,006efb,ldloc.vec 0 count=2,store count 3,,,,
+f88ecfb8,912e,0094ae,target,0094a4,ldloc.vec 0 count=2,vehicle lookup,00913e,009136,009136,
+f88ecfb8,9a0f,009b2f,target,009b23,ldarg.vec 3 count=2,ldarg.vec 3 count=2,,009b23,,
+f88ecfb8,b63c,00b67d,target,00b671,ldloc.vec 0 count=2,vehicle lookup,00b65b,00b653,00b653,b8a41ca5
+f88ecfb8,1f715,01f96c,target,01f960,ldloc.vec 2 count=2,incomplete source,,,,
+f88ecfb8,219ac,0221f1,speed,0221e1,native 0x4467b80 args=1 results=2,vehicle lookup,,0221e1,0221e1,7fa4d5f6
+f88ecfb8,219ac,0221f1,target,0221d7,ldarg.vec 2 count=2,ldarg.vec 2 count=2,,0221d7,,
+f88ecfb8,26452,026608,target,0265f8,native 0x4467b80 args=1 results=2,vehicle lookup,,0265f8,0265f8,7fa4d5f6
+f88ecfb8,272b8,027536,target,027526,native 0x4467b80 args=1 results=2,vehicle lookup,,027526,027526,7fa4d5f6
+f88ecfb8,295a2,029740,target,029730,native 0x4467b80 args=1 results=2,vehicle lookup,,029730,029730,7fa4d5f6
+f88ecfb8,29cc3,029ea8,target,029e98,native 0x4467b80 args=1 results=2,vehicle lookup,,029e98,029e98,b8a41ca5
+f88ecfb8,29cc3,029ec6,target,029eb6,native 0x4467b80 args=1 results=2,vehicle lookup,,029eb6,029eb6,fe2925d0
+f88ecfb8,29cc3,029ee4,target,029ed4,native 0x4467b80 args=1 results=2,vehicle lookup,,029ed4,029ed4,9f8f5e3e
+f88ecfb8,29cc3,029f02,target,029ef2,native 0x4467b80 args=1 results=2,vehicle lookup,,029ef2,029ef2,8841362a
+f88ecfb8,29cc3,029f20,target,029f10,native 0x4467b80 args=1 results=2,vehicle lookup,,029f10,029f10,85d32750
+f88ecfb8,29cc3,029f3e,target,029f2e,native 0x4467b80 args=1 results=2,vehicle lookup,,029f2e,029f2e,7fa4d5f6
+f88ecfb8,29cc3,029f5c,target,029f4c,native 0x4467b80 args=1 results=2,vehicle lookup,,029f4c,029f4c,c1e89110
+f88ecfb8,2b2c3,02b4fa,target,02b4ea,native 0x4467b80 args=1 results=2,vehicle lookup,,02b4ea,02b4ea,fe2925d0
+f88ecfb8,2b2c3,02b518,target,02b508,native 0x4467b80 args=1 results=2,vehicle lookup,,02b508,02b508,9f8f5e3e
+f88ecfb8,2b2c3,02b536,target,02b526,native 0x4467b80 args=1 results=2,vehicle lookup,,02b526,02b526,8841362a
+f88ecfb8,2b2c3,02b554,target,02b544,native 0x4467b80 args=1 results=2,vehicle lookup,,02b544,02b544,85d32750
+f88ecfb8,2b2c3,02b572,target,02b562,native 0x4467b80 args=1 results=2,vehicle lookup,,02b562,02b562,7fa4d5f6
+f88ecfb8,2b2c3,02b590,target,02b580,native 0x4467b80 args=1 results=2,vehicle lookup,,02b580,02b580,c1e89110
+f88ecfb8,31480,031d08,target,031cfc,ldloc.vec 114 count=2,vehicle lookup,031c65,031c5d,031c5d,7fa4d5f6
+fc5335b8,29dc3,02a956,target,02a948,native 0x4467b80 args=1 results=2,vehicle lookup,,02a948,02a948,72670f8e
+fc5335b8,29dc3,02a972,target,02a964,native 0x4467b80 args=1 results=2,vehicle lookup,,02a964,02a964,8d48c551
+fc5335b8,421fc,0424c1,target,0424b3,native 0x4467b80 args=1 results=2,vehicle lookup,,0424b3,0424b3,055e3669
+fc5335b8,53703,053b42,target,053b32,native 0x4467b80 args=1 results=2,vehicle lookup,,053b32,053b32,055e3669
+fc5335b8,66f6d,068c86,target,068c7b,native 0x4467b80 args=1 results=2,vehicle lookup,,068c7b,068c7b,055e3669
+fc5335b8,66f6d,068d25,target,068d1b,native 0x4467b80 args=1 results=2,vehicle lookup,,068d1b,068d1b,055e3669
+fc5335b8,694f2,069d4a,target,069d40,ldloc.vec 2 count=2,incomplete source,,,,
+fc5335b8,6aa63,06b671,target,06b665,ldloc.vec 2 count=2,incomplete source,,,,
+fd559ac6,3e8e,003ef7,target,003eeb,ldloc.vec 0 count=2,incomplete source,,,,
+fedf9406,1657d,0167cc,target,0167c2,ldloc.vec 0 count=2,vehicle lookup,01658d,016585,016585,
+fedf9406,1657d,01686a,target,016860,ldloc.vec 0 count=2,vehicle lookup,01658d,016585,016585,
+fedf9406,1657d,016a72,target,016a68,ldloc.vec 0 count=2,vehicle lookup,01658d,016585,016585,
+fedf9406,1bbf7,01c0d6,target,01c0ca,ldloc.vec 8 count=2,vehicle lookup,01bfdd,01bfd5,01bfd5,
+fedf9406,2a0c1,02a25c,target,02a250,ldloc.vec 0 count=2,vehicle lookup,02a1c3,02a1bb,02a1bb,031306c7
+fedf9406,2dfb2,02e157,target,02e14b,ldloc.vec 0 count=2,incomplete source,,,,

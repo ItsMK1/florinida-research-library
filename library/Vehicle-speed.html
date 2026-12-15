@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle speed · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
+<nav><a href="Library.html">← Library</a><a href="Vehicle-speed.md">Evidence guide</a><a href="Speed-calls.csv">Calls</a><a href="Speed-sources.csv">Input sources</a><small class="over">SERIES X · 1.0.2.1</small></nav>
+<h1>Vehicle speed</h1>
+<p>846 calls in 132 scripts · 86 calls under comparison. Five of those 86 receive a measured speed. The purpose of the stored value is still open.</p>
+<div class="tools"><input type="search" aria-label="Search speed evidence" id="query" placeholder="Try Baller, a script name, vehicle key or native ID"><select id="filter" aria-label="Show records"><option value="">All calls</option><option value="focus">Two IDs under comparison</option><option value="removal">Disputed removal</option><option value="counterpart">Possible counterpart</option><option value="read">Measured speeds</option><option value="next">Followed by playback</option><option value="float">Literal values</option><option value="linked">Literal vehicle keys</option><option value="many">Multiple models</option><option value="forward">Forward speed</option><option value="playback override">Playback override</option><option value="playback default">Playback default</option><option value="partial">Partial switch lists</option><option value="join">Branch joins</option></select><button id="clear">Clear</button></div>
+<div class="tabs"><button id="cars">Two vehicle keys</button><button id="bike">Sanchez speed</button><button id="branch">Field +0x68</button><button id="ratio">Fractional inputs</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.3% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.2% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Speed-data.js"></script><script>
+const {items,rows,labels,origins,models}=window.speedEvidence,$=id=>document.getElementById(id),q=$('query'),f=$('filter'),info=$('info'),records=$('records');
+const add=(root,tag,text)=>{const e=document.createElement(tag);e.textContent=text;root.append(e);return e};
+let page=0,chosen=location.hash.slice(1);
+function show(n){
+ const x=items[n],[p,fn,s,r,argc,results,arg,operand,bits,v,flag,wrapper,,,,read,,last,next,start,flow]=rows[n],l=labels[r],o=origins[x.ref]||{};
+ info.replaceChildren();info.scrollTop=0;
+ const line=(tag,t)=>add(info,tag,t);
+ line('small',x.title+' · '+p+' / '+fn+' / '+s);line('h2',x.role);
+ if(x.focus)line('strong','INTERPRETATION OPEN');
+ line('code',l.label||l.name);line('small',(l.status||l.confidence)+' · '+l.hash+' · RVA '+r+' · '+argc+' in / '+results+' out');
+ if(x.focus){
+  line('p',r==='4a8ce90'?'OpenRage also proposes '+l.alternate+'. Both proposals describe removal. The scripts cannot settle what the stored value controls.':'The original flight ratio label is inferred. OpenRage proposes VEHICLE::_ADD_ENTITY_CLEARANCE_RADIUS. A speed input alone cannot establish the effect.');
+ }
+ if(flow!=='listed')line('strong',flow==='join'?'A branch enters this span. The preceding operation may be bypassed.':'This routine has a partial switch listing. Other paths may exist.');
+ line('h3',read?'Measured input':bits?'Literal input':r==='4a970c0'?'Default playback':'Instruction before the call or final flag');
+ if(bits)line('code',v+' · float32 · 0x'+bits);
+ line('code',(arg?arg+' · ':'')+operand+(flag!==''?' · final flag '+flag:''));
+ line('small','Span '+start+' – '+s+(wrapper?' · '+wrapper+' wrapper':''));
+ function source(title,y){
+  if(!y)return;
+  line('h3',title);line('code',y.load+' · '+y.expr);
+  if(y.store)line('small','Stored at '+y.store+' from '+y.site);
+  if(y.origin!==y.expr)line('p',y.origin);
+  if(y.link){
+   const z=models[y.link];
+   line('a','Inspect vehicle key '+y.key).href='Script-lookups.html#'+y.link;
+   line('code',z.ids.length?z.ids.join(' / '):'No model resolved');
+   if(z.names.length)line('p',z.names.join(' / '));
+   if(z.ids.length>1)line('strong','Multiple model candidates');
+  }
+ }
+ source('Speed source',o.speed);source('Target input',o.target);
+ if(o.speed?.key&&o.target?.key&&o.speed.key!==o.target.key)line('p','The two script keys differ. A shared model cannot establish which vehicles were present at runtime.');
+ if(last){line('h3','Same target local, next call');line('a',last+' · '+labels[next].name).href='Vehicle-speed.html#'+p+'.'+last}
+ const prev=rows.find(y=>y[0]===p&&y[17]===s);
+ if(prev)line('a','Previous input at '+prev[2]).href='Vehicle-speed.html#'+p+'.'+prev[2];
+ if(p==='cf4876ea'&&['052125','05215a'].includes(s)){
+  line('h3','Field +0x68 on alternate paths');line('p','When +0x64 is negative, the script saves the measured speed at 05213e and passes zero to the removal call. The other path adjusts +0x68 and passes it to the counterpart. These instructions lie on different branches.');
+  const other=s==='052125'?'05215a':'052125';line('a','Compare '+other).href='Vehicle-speed.html#'+p+'.'+other;
+ }
+ if(p==='91247c37'&&['03db18','03ec61','059596'].includes(s))line('p','If the number is in metres per second it corresponds to about '+(Number(v)/0.44704).toFixed(1)+' mph. The units are unverified.');
+}
+function draw(){
+ const words=q.value.trim().toLowerCase().split(/\s+/),by=f.value;
+ const list=items.map((x,i)=>i).filter(i=>{
+  const x=items[i],r=rows[i],src=Object.values(origins[x.ref]||{});
+  return words.every(w=>x.text.toLowerCase().includes(w))&&(!by||by===x.role||({focus:x.focus,read:r[15],next:r[17],float:r[8],linked:src.some(y=>y.key),many:src.some(y=>models[y.link]?.ids.length>1),partial:r[20]==='partial',join:r[20]==='join'})[by]);
+ });
+ const found=list.findIndex(i=>items[i].ref===chosen);
+ if(found>=0)page=Math.floor(found/10);
+ const part=list.slice(page*10,page*10+10);records.replaceChildren();info.replaceChildren();
+ $('total').textContent=list.length?(page*10+1)+' – '+(page*10+part.length)+' of '+list.length:'No matching calls';
+ $('prev').disabled=!page;$('next').disabled=(page+1)*10>=list.length;
+ if(!part.length)return;
+ const current=found>=0?list[found]:part[0];
+ for(const i of part){
+  const x=items[i],r=rows[i],btn=add(records,'button',x.role+' · '+(r[15]?'measured':r[9]||r[3]));
+  btn.setAttribute('aria-pressed',String(i===current));add(btn,'small',x.title+' · '+r[2]);add(btn,'small',models[origins[x.ref]?.target?.link]?.names.join(' / ')||r[20]);
+  btn.onclick=()=>{chosen=x.ref;location.hash=chosen;draw()};
+ }
+ show(current);
+}
+function reset(){page=0;chosen='';draw()}
+q.oninput=f.onchange=reset;
+for(const [id,v] of Object.entries({clear:'',cars:'01613c cf4876ea',bike:'01aced 3dbf3026',branch:'05215a cf4876ea',ratio:'91247c37 under comparison'}))$(id).onclick=()=>{q.value=v;f.value='';reset()};
+$('prev').onclick=()=>{page--;chosen='';draw()};$('next').onclick=()=>{page++;chosen='';draw()};
+window.onhashchange=()=>{if(chosen===location.hash.slice(1))return;chosen=location.hash.slice(1);if(!items.some(x=>x.ref===chosen))return;f.value=q.value='';draw()};
+draw();
+</script></main></body></html>
