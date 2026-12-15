@@ -4,6 +4,8 @@
 
 The Series X 1.0.2.1 inventory contains 745 ZMT files under the four conversation archives. Candidate names are available for 738 lists, including 736 additions and two names present in the original inventory. The same scan supplied 45 new table names across 13 locales, covering another 585 files.
 
+The [structural comparison](Conversation-keys.md) identifies the seven unnamed files as four indexes and three empty lists. [Search 68,695 conversation records](Conversation-keys.html).
+
 ## Following a script key
 
 [Script f826e688](Conversations.html#4972406c) supplies the key 4972406c at 16 call sites. The value occurs at offsets 16,240, 33,536 and 33,592 in [ie_secdd_convlist](Conversation-files.html#c4c70031b43a84f0). The code ie_secdd also appears in [a story dictionary](Story-motion.html#36e44ebc). The script name remains unresolved.

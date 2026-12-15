@@ -2,6 +2,8 @@
 
 ## Animation coverage
 
+[Conversation keys](Conversation-keys.html) covers 68,695 records and 68,452 candidate labels. [Verification and limits](Conversation-keys.md).
+
 [Conversation files](Conversation-files.html) links 684 direct script keys to 132 named lists. [Evidence and limitations](Conversation-files.md).
 
 [Names from animations](Motion-matches.html) matches 1,778 candidate spellings from animation vocabulary to 3,177 more files. [Method and limitations](Motion-matches.md).

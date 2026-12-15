@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 12:47:49 | Reconciled 68,695 conversation keys across 741 lists and four indexes. Linked 684 direct keys and 106 text calls. Six script names and 102 native reviews remain open. | 561,680 | +684 | 81 + no-match |
 | 2026-12-15 12:36:41 | Named 736 conversation lists and 585 language files. Matched 684 direct script keys. Six scripts and 102 native reviews remain open. | 560,996 | +745 | 81 + no-match |
 | 2026-12-15 12:24:59 | Matched 1,778 animation-derived candidate names to 3,177 more files, including 1,208 with two stored keys. Six scripts and 102 native reviews remain open. | 560,251 | +1,778 | 81 + no-match |
 | 2026-12-15 12:13:52 | Recovered 30,863 new archive names across 34,051 ZPM and ZAD files. Six scripts and 102 native reviews remain open. | 558,473 | +11,041 | 81 + no-match |
@@ -187,6 +188,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | clips | 4,679 |
 | conversation_choices | 7 |
 | conversation_files | 745 |
+| conversation_keys | 68,695 |
+| conversation_lists | 741 |
 | conversation_occurrences | 2,654 |
 | conversation_sites | 25,475 |
 | conversation_stops | 184 |

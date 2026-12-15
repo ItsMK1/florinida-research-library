@@ -30,6 +30,8 @@ Three unnamed programs have 41 calls here. The scan traces 17 inputs across thos
 
 The [13-locale comparison](Language-tables.md) also found no table or row key matching cb832294 or 303860ab. All 13 copies of discoscs3 have the same single key.
 
+A [comparison with conversation lists](Conversation-keys.md) links these two inputs to list IDs. The code cb832294 matches con_ptfr and 303860ab matches ie_secdd. The earlier language-table results are unchanged.
+
 ## Verification and interpretation
 
 The local scan checks call addresses, input and output cell counts and routine IDs against the SixNG listings. It recognizes a one-slot construction followed by a direct store, a preserved local value or two consecutive locals read together. The asynchronous operation additionally requires two specific trailing loads. The earlier [request analysis](Native-signatures.md) supplies an independent list of request candidates. Every one of its 227 sites agrees.

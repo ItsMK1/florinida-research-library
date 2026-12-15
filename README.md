@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**560,996 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**561,680 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Six script names still open
 
@@ -41,6 +41,10 @@ Open [Script lookups](library/Script-lookups.html) in the offline pack to search
 The [233 recovered recording names](library/Waypoint-names.csv) match both stored hashes, bringing the named total to 447. See [a traffic route with a vehicle task candidate](library/Waypoints.html#5c318812).
 
 Open the [route browser](library/Waypoints.html) to explore **3,855 recordings** and 270,335 primary nodes. Search for **3696363d** to see the recording linked to an unnamed program. The [evidence report](library/Waypoints.md) distinguishes 6,213 matched calls from indirect choices and unresolved sites.
+
+## Conversation keys
+
+[Search 68,695 keys](library/Conversation-keys.html) across 741 lists and four indexes, including 684 direct script inputs. The [evidence](library/Conversation-keys.md) separates 68,363 matching prefixes, 89 spelling proposals and 243 unresolved keys. Two earlier text-call inputs match list IDs, including [303860ab](library/Conversation-keys.html#4972406c) in unnamed script f826e688.
 
 ## Conversation files
 
@@ -221,7 +225,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**6.7% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 560,996 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**6.7% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 561,680 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (7.4%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

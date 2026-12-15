@@ -2,7 +2,7 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-15 12:36:41 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-15 12:47:49 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
@@ -11,6 +11,7 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | [Player actions](Interactions.md) | 1,053 records | 17,812 of 18,366 calls have literal matches. 554 remain unlinked. 19 verb prompts match, three candidates are unverified and nine verbs are unnamed. |
 | [Goal context inputs](Contexts.html) | 10,109 calls | 8,285 have a literal input. 1,824 remain unresolved. All 16 hash candidates are unverified. [Methods](Contexts.md). |
 | [Waypoint recordings](Waypoints.html) | 3,855 routes | 270,335 primary nodes, 102 secondary records and 6,213 linked calls. [Methods](Waypoints.md). |
+| [Conversation keys](Conversation-keys.html) | 68,695 keys | 741 lists and four indexes. 68,452 candidate labels and 243 unresolved keys. 684 keys match direct script inputs. [Evidence](Conversation-keys.md). |
 | [Conversation files](Conversation-files.html) | 745 files | 738 named lists, seven unresolved files and 585 language files with new names. 684 of 687 direct keys match named lists. [Method](Conversation-files.md). |
 | [Names from animations](Motion-matches.html) | 3,177 files | 1,778 candidate names from clip and dictionary text. 1,208 files have two stored identifiers. [Evidence](Motion-matches.md). |
 | [Embedded animation names](Embedded-names.html) | 34,051 files | 8,443 ZPM and 25,608 ZAD files checked against both archive keys. 3,188 were already named. [Evidence](Embedded-names.md). |
