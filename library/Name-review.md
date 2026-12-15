@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Indexed inputs for bf3072e0cffae89e
+
+[Interaction arrays](Interaction-arrays.md) links 346 checks to possible writes of interaction results. Four checks retain multiple action IDs. The matches do not identify the exact condition tested.
+
 ## Conversation evidence in unnamed scripts
 
 [Conversation paths](Conversations.md) records eight guarded stops in f826e688 and two character checks in 97b68a88. The new paths leave both program names open.

@@ -1,6 +1,6 @@
 # Attribution and entry-count methodology
 
-Snapshot: December 15, 2026. Denominator: **479,694 searchable catalog entries** in events.sqlite.
+Snapshot: December 15, 2026. Denominator: **480,536 searchable catalog entries** in events.sqlite.
 
 | Direct source category | Entries | Share |
 |---|---:|---:|

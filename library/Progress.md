@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 08:31:47 | Compared 842 array reads with 751 interaction writes. Matched 346 checks by program, field and index while retaining ambiguous actions. Ten script names and 102 native re | 480,536 | +842 | 81 + no-match |
 | 2026-12-15 08:24:45 | Checked 25,475 conversation calls and 184 stop pairs. Found 167 additional keys and traced nine keys in two unnamed scripts. Ten script names and 102 native reviews remai | 479,694 | +334 | 81 + no-match |
 | 2026-12-15 08:14:43 | Compared 589 audio keys at 1159 calls, including 14 guarded pairs. Kept both uses of the shared audio label visible. Ten script names and 102 native reviews remain open. | 479,360 | +589 | 81 + no-match |
 | 2026-12-15 08:08:54 | Checked 1,310,990 native calls against entry paths and the OpenRage summary. Preserved 351 sites outside entry paths. Ten script names and 102 native reviews remain open. | 478,771 | +590 | 81 + no-match |
@@ -224,6 +225,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | native_review_decisions | 378 |
 | natives | 6,829 |
 | networks | 190 |
+| option_array_links | 356 |
+| option_array_reads | 842 |
+| option_array_writes | 751 |
 | performance_part_evidence | 115 |
 | persistent_candidates | 261 |
 | persistent_characters | 3,689 |

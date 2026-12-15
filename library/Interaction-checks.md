@@ -4,6 +4,8 @@ Series X 1.0.2.1 · [Browse the evidence](Interaction-checks.html) · [Library](
 
 **The name of native bf3072e0cffae89e remains disputed.** OpenRage proposes PLAYER::IS_PLAYER_CONTROL_ON. Repeated reads, callback bindings and modifier keys support an interaction-related input. They do not establish the exact condition, the identity of a runtime object, or the original spelling.
 
+[Interaction arrays](Interaction-arrays.html) compares indexed reads before 842 checks with 751 stores of interaction results. Each read links back to its branch evidence here.
+
 ## Follow a call in the browser
 
 - **Paired callback** opens program **0e8e47d1** at **03bf51**. The nonzero path reads field **+0x2f8** again, constructs a callback to **3b8a8** and calls the proposed trigger removal at **03bf6f**. Another read precedes the proposed standalone removal at **03bf7d**. In the same program, registration **22de90** uses the same offset and callback target. The earlier [callback index](Interaction-callbacks.md) links it to action **fa7cd27f**. Different objects can have the same offset.
