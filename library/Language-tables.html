@@ -15,7 +15,7 @@ table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{v
 <nav><a href="Library.html">Library</a><a href="Text-keys.html">Text keys</a><a href="Text-calls.html">Text calls</a><a href="Language-tables.md">Method</a><a href="Language-tables.csv">Tables</a><a href="Language-differences.csv">Differences</a><a href="Language-key-links.csv">Script links</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
 <h1>Language tables</h1><p>Compare 2,347 tables across 13 locales. Of 28,164 comparisons against American English, 89 have a different set of keys. These differences alone cannot establish a missing translation.</p>
 <div class="tools"><input id="q" type="search" aria-label="Search language tables" placeholder="Table name, file hash, changed key or unnamed script ID">
-<select id="filter" aria-label="Filter tables"><option value="">All tables</option><option value="changed">Different keys</option><option value="same">Same keys</option><option value="extra">Extra keys</option><option value="script">Differences with script matches</option><option value="unnamed">Matches in unnamed scripts</option><option value="unresolved">Unknown names</option></select><button id="clear">Reset</button></div>
+<select id="filter" aria-label="Filter tables"><option value="">All tables</option><option value="changed">Different keys</option><option value="same">Same keys</option><option value="extra">Extra keys</option><option value="script">Differences with script matches</option><option value="unnamed">Matches in unnamed scripts</option><option value="candidate">Candidate names</option><option value="recovered">324 new name matches</option><option value="unresolved">Unknown names</option></select><button id="clear">Reset</button></div>
 <div class="tabs"><small>Examples</small><button id="first">Settings key</button><button id="second">Global differences</button><button id="third">One-row table</button></div>
 <div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
 <div class="panes"><div id="records"></div><section id="info" aria-label="Match evidence" aria-live="polite"></section></div>
@@ -35,6 +35,7 @@ function grid(root,labels){
 function show([hash,name,id,archive,tags,entries,values,differences]){
  info.scrollTop=0;
  add(info,'h2',name||'Unresolved table name');add(info,'code',id+' · '+hash);add(info,'small',archive);
+ if(tags.includes('candidate'))add(info,'a',tags.includes('recovered')?'Candidate name · both hashes verified in 13 locales · '+tags[tags.indexOf('recovered')+1].replaceAll('_',' '):'Candidate name · prior archive match').href=tags.includes('recovered')?'Language-tables.md':'Archive-names.md';
  add(info,'a','Link to this table').href='#'+hash;
  add(info,'p',differences?differences+' localized tables differ from English across '+values.length+' distinct keys.':'All 13 locales have the same keys.');
  const byLocale=grid(info,['Locale','Keys','Absent','Extra','Bytes']);

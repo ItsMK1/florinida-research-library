@@ -39,7 +39,7 @@ function show([key,people,origins,uses,tags]){
   const [hash,archive,name,table,alt]=row;
   const box=add(info,'div');box.className='arm';
   add(box,'b',name||alt||'Unresolved name');
-  add(box,'code','Table '+table+' · file '+hash);
+  add(box,'a','Table '+table+' · file '+hash).href='Language-tables.html#'+hash;
   add(box,'small',archive+(alt&&!name?' · candidate name':''));
  }
  const names=new Map(people);

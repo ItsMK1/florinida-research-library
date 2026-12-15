@@ -2,11 +2,11 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-15 10:42:02 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-15 10:50:25 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
-| Files in 22 archives | 1,255,039 | 643,935 original names and 72,761 [additional matches](Archive-names.md). 538,343 unnamed. |
+| Files in 22 archives | 1,255,039 | 643,935 original names and 72,761 [archive matches](Archive-names.md) plus 4,212 [language file matches](Language-tables.md) from 324 candidate names and 233 [route names](Waypoint-names.csv). 533,898 unnamed entries across 393,426 distinct hashes. |
 | [Enumerations](Enumerations.html) | 33,900 member rows | 1,884 IDs across 1,913 definitions. 11 IDs have conflicting member values. [Scope and exclusions](Enumerations.md). |
 | [Player actions](Interactions.md) | 1,053 records | 17,812 of 18,366 calls have literal matches. 554 remain unlinked. 19 verb prompts match, three candidates are unverified and nine verbs are unnamed. |
 | [Goal context inputs](Contexts.html) | 10,109 calls | 8,285 have a literal input. 1,824 remain unresolved. All 16 hash candidates are unverified. [Methods](Contexts.md). |

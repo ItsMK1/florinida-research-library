@@ -6,7 +6,7 @@ Series X 1.0.2.1 · 15 December 2026 · [Library](Library.html) · [File matches
 
 ## File coverage
 
-The original Resources.sqlite listing contains 1,255,039 entries across 22 archives. It supplies 643,935 names. This pass proposes names for 72,761 additional entries, bringing coverage including candidates to 716,696 entries (57.1%). There are 538,343 entries without a name candidate. Separate files can share a single name key.
+The original Resources.sqlite listing contains 1,255,039 entries across 22 archives. It supplies 643,935 names. This pass proposes names for 72,761 additional entries, bringing coverage including candidates to 716,696 entries (57.1%). That search left 538,343 entries without a name candidate. The [current inventory](Inventory.md) also counts [route names](Waypoint-names.csv) and [language file matches](Language-tables.md) separately after checking for overlap by archive and ordinal. Separate files can share a single name key.
 
 | Evidence | File entries |
 |---|---:|

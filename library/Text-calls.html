@@ -48,7 +48,7 @@ function show([ref,name,[p,r,s,v,l,key,form,slot,prior],[hash,label,status,args,
  for(const [kind,h,table,title,n,m,k,blockSite,rowSite,example] of sources){
   const box=add(info,'div');box.className=kind==='table'?'arm':'arm zero';
   add(box,'h3',(kind==='table'?'Table ID':'Row key')+' · '+(title||'Unresolved file name'));
-  add(box,'code','Table '+table+' · file '+h);
+  add(box,'a','Table '+table+' · file '+h).href='Language-tables.html#'+h;
   if(kind==='row')add(box,'a','See key '+key).href='Text-keys.html#'+key;
   if(n||m||k){
    add(box,'p','In this program · '+n+' table calls · '+m+' label or context calls · '+k+' distinct row keys');

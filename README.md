@@ -40,6 +40,8 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Language tables
 
+[324 candidate table names](library/Language-names.csv) match two stored hashes in [4,212 files](library/Language-name-matches.csv). Try [snapmatic](library/Language-tables.html#5a40a3009664d604) or [trackid](library/Language-tables.html#b45c3b6ff744ce46). Of 2,347 tables, 896 still lack a name.
+
 [Compare 2,347 tables across 13 locales](library/Language-tables.html). The [file comparison](library/Language-tables.md) found 1,068 distinct keys that differ from the English index. All twelve additional entries are the same [Settings key](library/Language-tables.html#5cc2b01908233324). The release contains metadata only.
 
 ## Text calls

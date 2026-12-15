@@ -188,6 +188,7 @@ els.kind.value='interaction';els.query.value='prompt match talk';els.search.onin
 els.kind.value='contextkey';els.query.value='PhoneUnavailable';els.search.oninput();assert(JSON.stringify(els.results.children).includes('d96f2b85'));
 els.kind.value='waypoint';els.query.value='mny_car_traffic_a_03';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Waypoints.html#5c318812'));
 els.kind.value='waypoint';els.query.value='3696363d';els.search.oninput();assert(JSON.stringify(els.results.children).includes('51d8e65c'));
+els.kind.value='langtable';els.query.value='snapmatic recovered';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Language-tables.html#5a40a3009664d604'));
 els.kind.value='langtable';els.query.value='settings 5cc2b01908233324';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Language-tables.html#5cc2b01908233324'));
 els.kind.value='textcall';els.query.value='e15a8196 000342';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Text-calls.html#e15a8196.000342'));
 els.kind.value='textkey';els.query.value='57612abc 2b180578';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Text-keys.html#2b180578'));

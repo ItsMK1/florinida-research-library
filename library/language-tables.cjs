@@ -3,6 +3,8 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const file=n=>path.join(__dirname,n),read=n=>fs.readFileSync(file(n),'utf8').replaceAll('\r','');
 const sha=b=>require('node:crypto').createHash('sha256').update(b).digest('hex');
 const tables={
+ language_names:['Language-names.csv','file_hash table_id candidate method'],
+ language_name_matches:['Language-name-matches.csv','file_hash locale archive ordinal table_id candidate'],
  language_tables:['Language-tables.csv','file_hash locale parent_hash ordinal bytes sha256 key_count key_digest same_keys'],
  language_differences:['Language-differences.csv','file_hash locale label difference'],
  language_key_links:['Language-key-links.csv','file_hash label english_sites scripts unnamed_programs']
@@ -58,9 +60,28 @@ function derive(db,privateScan=false){
  const {parents,dirs}=inventory(),lookup=new Map();
  const english=new Map(q('select * from text_key_sources order by file_hash').map(x=>[x.file_hash,x]));
  const candidate=new Map(q("select distinct hash,name from archive_name_matches where kind='zldbmt'").map(x=>[x.hash,x.name]));
+ const proposed=load('language_names'),methods=new Map(),knownNames=new Set([...english.values()].filter(x=>x.name).map(x=>x.name));
+ const {joaat,name64}=require('./archive-names.cjs');
+ assert.equal(knownNames.size,1126);
+ for(const x of english.values())if(x.name){
+  assert.equal(name64(x.name),x.file_hash);assert.equal(joaat(x.name),x.table_id);
+ }
+ assert.equal(candidate.size,1);
+ for(const [hash,id,name,method] of proposed){
+  assert(/^[a-z0-9_]+$/.test(name)&&!candidate.has(hash)&&!english.get(hash).name);
+  assert.equal(english.get(hash).table_id,id);assert.equal(joaat(name),id);assert.equal(name64(name),hash);
+  if(method==='append_au')assert(name.endsWith('au')&&knownNames.has(name.slice(0,-2)));
+  if(method==='remove_au')assert(knownNames.has(name+'au'));
+  candidate.set(hash,name);methods.set(hash,method);
+ }
+ assert.equal(methods.size,324);assert.equal(new Set(proposed.map(x=>x[2])).size,324);
+ const matches=[];
  for(const [dir,items] of Object.entries(dirs)){
   const locale=dir.split('/').pop().split('_')[0],parent=parents.get(dir);
-  for(const f of items)lookup.set(f.hash+'.'+locale,[parent.hash,String(f.ordinal),String(f.bytes),f.joaat,f.archive]);
+  for(const f of items){
+   const method=methods.get(f.hash);if(method)assert(!f.name&&f.joaat===joaat(candidate.get(f.hash))&&f.hash===name64(candidate.get(f.hash)));
+   lookup.set(f.hash+'.'+locale,[parent.hash,String(f.ordinal),String(f.bytes),f.joaat,f.archive]);
+  }
  }
  assert.equal(lookup.size,30511);
  const changed=Object.groupBy(diff,x=>x[0]+'.'+x[1]),groups=Object.groupBy(docs,x=>x[0]);
@@ -71,6 +92,12 @@ function derive(db,privateScan=false){
   const rows=groups[hash],base=rows.find(x=>x[1]==='american');
   assert.equal(rows.length,13);assert.equal(base[5],meta.sha256);assert.equal(base[6],meta.label_count);
   const name=meta.name||candidate.get(hash)||'',tags=[name?'named':'unresolved'],keys=new Map();
+  if(candidate.has(hash))tags.push('candidate');
+  if(methods.has(hash)){
+   tags.push('recovered',methods.get(hash));
+   assert.equal(new Set(rows.map(x=>x[1])).size,13);
+   for(const [,locale,,ordinal] of rows)matches.push([hash,locale,meta.archive,ordinal,meta.table_id,name]);
+  }
   let differences=0;
   for(const [h,locale,parent,n,bytes,sum,count,sig,same] of rows){
    const id=h+'.'+locale;
@@ -99,7 +126,8 @@ function derive(db,privateScan=false){
   catalog.push([hash,[name,meta.table_id,meta.archive,...tags,base[6]+' English keys',differences+' locales with changes'].filter(Boolean).join(' ')]);
  }
  assert.equal(lookup.size,0);
- const data={language_tables:docs,language_differences:diff,language_key_links:[...links.values()].sort((a,b)=>a.join(' ')<b.join(' ')?-1:1)};
+ assert.equal(matches.length,4212);
+ const data={language_names:proposed,language_name_matches:matches,language_tables:docs,language_differences:diff,language_key_links:[...links.values()].sort((a,b)=>a.join(' ')<b.join(' ')?-1:1)};
  return {data,catalog,cards,js:'window.languageTables='+JSON.stringify(cards)+';\n'};
 }
 function browser(js){
@@ -115,13 +143,16 @@ function browser(js){
  els.second.onclick();assert(details().includes('global')&&details().includes('11 localized tables')&&details().includes('of 869'));
  els.third.onclick();assert(details().includes('discoscs3')&&details().includes('same keys'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',2347],['named',1127],['unresolved',1220],['same',2312],['changed',35],['extra',1],['script',18],['unnamed',2]]){
+ for(const [f,n] of [['',2347],['named',1451],['unresolved',896],['candidate',325],['recovered',324],['same',2312],['changed',35],['extra',1],['script',18],['unnamed',2]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='global 4fdf20e8';els.q.oninput();assert(details().includes('Text-keys.html#4fdf20e8'));
+ els.q.value='snapmatic';els.q.oninput();assert(details().includes('5a40a3009664d604')&&details().includes('Candidate name'));
  els.q.value='nowhere-invalid';els.q.oninput();assert.equal(els.info.children.length,0);
 }
 const pins={
+ language_names:'6373f54dfc6140052878e0129078e92cd046387039d53bd4ecb069441773cae5',
+ language_name_matches:'069e07a657aa178c725aab27d80013b074245bcb614610096b5df14a0b8d92ae',
  language_tables:'e483219c65a4e7544d82d673272a09b2a1673b2d67401b31a9ae5dc653d12a14',
  language_differences:'84a39eab45626328781b0b7e619ebd98ff04ba33946dc71657b8f7c14168d01c',
  language_key_links:'652d1462505505d23ec2f4eb06e18d7978a3744b642a659c359cdf75dbc96a96'};
@@ -133,7 +164,7 @@ function verify(db,privateScan=false){
  }
  assert.deepEqual(db.prepare("SELECT ref,title FROM catalog WHERE kind='langtable' ORDER BY rowid").all().map(Object.values),out.catalog);
  assert(read('Language-data.js')===out.js);browser(out.js);
- console.log('Verified 30,511 language tables, 3,078 key differences and 1,068 key comparisons.');
+ console.log('Verified 324 candidate names, 4,212 newly matched files, 30,511 language tables, 3,078 key differences and 1,068 key comparisons.');
 }
 if(require.main===module){
  const db=new DatabaseSync(file('events.sqlite'));
@@ -151,7 +182,7 @@ if(require.main===module){
    db.prepare('INSERT INTO coverage VALUES(?,?,?)').run(t,data[t].length,'Language tables. See Language-tables.md.');
    fs.writeFileSync(file(name),csv(t,data[t]).replaceAll('\n','\r\n'));
   }
-  for(const [t,cols] of Object.entries({language_tables:'file_hash,locale',language_differences:'file_hash,locale,label',language_key_links:'file_hash,label'}))db.exec('CREATE UNIQUE INDEX IF NOT EXISTS '+t+'_key ON '+t+'('+cols+')');
+  for(const [t,cols] of Object.entries({language_names:'file_hash',language_name_matches:'archive,ordinal',language_tables:'file_hash,locale',language_differences:'file_hash,locale,label',language_key_links:'file_hash,label'}))db.exec('CREATE UNIQUE INDEX IF NOT EXISTS '+t+'_key ON '+t+'('+cols+')');
   const add=db.prepare("INSERT INTO catalog VALUES('langtable',?,?)");for(const row of out.catalog)add.run(...row);
   fs.writeFileSync(file('Language-data.js'),out.js);
   verify(db);db.exec('COMMIT');
