@@ -33,6 +33,8 @@ The [guard table](Interaction-guards.csv) contains 295 checks followed by propos
 
 In unnamed program `eb70469c`, 17 such pairs occur. Seven share the same two field offsets as a [setup sequence](Interaction-setups.csv) in that program. The setup requires a group registration result stored in a field followed by a reload of that offset, a constant action ID, an option addition and a store to a different field. The cleanup matches cover actions `881f0204` and `86466347`. Distinct objects can reuse the same field offsets. This evidence cannot identify the instance or name the program.
 
+The [callback comparison](Interaction-callbacks.md) links 34 distinct disputed checks to registered or removed callbacks by field and routine. One in `e15a8196` tests a field also compared to the callback argument. The exact predicate remains open.
+
 ## Reproduction
 
 The local scanner compares the XML tables, script listings and 2,347 English text tables. The portable verifier checks the SQLite tables against the six exports, validates cross-references, checks native call sites, compares all 47 transfers to the independent earlier table and regenerates the search titles. Rechecking branch targets and prompt spellings requires the private inputs. No runtime behavior was tested.

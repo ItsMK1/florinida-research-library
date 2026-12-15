@@ -95,7 +95,7 @@ function verify(db,resources){
  const branchNotes=require('./native-branches.cjs').verify(db);
 const inputEvidence=require('./native-inputs.cjs').verify(db);
 const disputed='bf3072e0cffae89e';
-branchNotes.set(disputed,branchNotes.get(disputed)+'. '+inputEvidence.detail);
+branchNotes.set(disputed,branchNotes.get(disputed)+'. '+inputEvidence.detail+'. '+require('./interaction-callbacks.cjs').note);
  assert.deepEqual(report.inputPass,{sites:11225,linked:607,queryLinks:47,sharedConstants:420,firstSites:1333});
  const scriptTitle=db.prepare("SELECT title FROM catalog WHERE kind='script' AND ref=?");
  for(const [id,keys] of inputEvidence.clues)assert(scriptTitle.get(id).title.endsWith(' / Shared constants '+keys.join(' ')));

@@ -88,11 +88,11 @@ exports.save=(types,imports)=>{
  for(const [i,rows] of [types,imports].entries())fs.writeFileSync(file(files[i]),csv(i,rows));
  fs.writeFileSync(file('Script-type-data.js'),js(groups));
 };
-function checkBrowser(groups){
+function checkBrowser(groups,slots){
  const html=fs.readFileSync(file('Script-types.html'),'utf8'),ui={};
  assert(html.includes('<script src="Script-type-data.js">'));
  function element(){return {value:'',children:[],replaceChildren(){this.children=[]},append(...items){this.children.push(...items)}}}
- new Function('scriptModules','document',html.split('<script>')[1].split('</script>')[0])(groups,{createElement:element,getElementById:id=>ui[id]??=element()});
+ new Function('scriptModules','scriptSlots','document',html.split('<script>')[1].split('</script>')[0])(groups,slots,{createElement:element,getElementById:id=>ui[id]??=element()});
  const status=()=>ui.status.textContent,results=()=>JSON.stringify(ui.results.children);
  assert.equal(ui.programs.children.length,746);assert(status().endsWith('1,799 records'));
  ui.fresh.onclick();assert(status().endsWith('87 records'));ui.next.onclick();assert(status().startsWith('41'));ui.prev.onclick();assert(status().startsWith('1–'));
@@ -100,6 +100,11 @@ function checkBrowser(groups){
  ui.number.value='30226';ui.number.oninput();assert(results().includes('ISerializedObject'));
  ui.number.value='0';ui.number.oninput();assert(results().includes('00927a031a3a05a1'));
  ui.number.value='0xfffffff';ui.number.oninput();assert.equal(ui.results.children.length,0);
+ ui.callback.onclick();assert(results().includes('Slot 6 · gamemodes.story000 · 0e8e47d1 / routine 0x3d614e'));
+ ui.caller.value='e15a8196';ui.number.value='11';ui.number.oninput();
+ assert(results().includes('Slot 6 · americas.worldevents.openworld · 0206057f / routine 0x2d062'));
+ ui.number.value='12';ui.number.oninput();assert(results().includes('0x96b · flag 0x100'));
+ ui.number.value='13';ui.number.oninput();assert(results().includes('Slot 21 · Empty')&&results().includes('Slot 0 · Special code 0x1'));
  ui.collision.onclick();assert(results().includes('362681ac2f722e71')&&results().includes('54eb15f32481f72c'));
  ui.reset.onclick();
  for(const [q,key] of [['RobberyCabinetInfo','86336a77439ca07e'],['0x4da0b18b','RobberyTillInfo'],['5c0f9f1a','2644334787948aa2'],['ISerializedObject','f87dc0f5']]){
@@ -116,7 +121,7 @@ exports.verify=db=>{
  });
  const groups=audit(db,...data);
  assert(fs.readFileSync(file('Script-type-data.js'),'utf8').trim()===js(groups).trim());
- checkBrowser(groups);return groups;
+ checkBrowser(groups,require('./script-slots.cjs').verify(db));return groups;
 };
 if(require.main===module){
  const db=new DatabaseSync(file('events.sqlite'),{readOnly:true});

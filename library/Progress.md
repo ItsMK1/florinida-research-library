@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 04:08:38 | Indexed 1,284,365 virtual slots and 3,169 callback sites. Traced 2,711 bindings and found 34 distinct disputed checks using callback fields. Runtime meaning remains open. | 408,339 | +3,169 | 81 + no-match |
 | 2026-12-15 03:56:12 | Checked 4,367 local calls against VISE v0.6.0 research. Moved three labels to provisional and retained the source warnings. 107 native reviews and ten unnamed scripts rem | 405,170 | 0 | 81 + no-match |
 | 2026-12-15 03:38:52 | Recovered 34 missing story layouts with 13,285 placements. Rechecked all 2,309 files, retired 26 false matches and preserved 2,883 ambiguous sites. | 405,170 | +464 | 81 + no-match |
 | 2026-12-15 03:23:56 | Indexed 1,913 enumeration definitions and 33,900 members. Retained 1,889 conflicting mappings and 4,340 numeric script leads without relabeling. | 404,706 | +1,913 | 81 + no-match |
@@ -123,6 +124,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | audio_files | 7,180 |
 | audio_links | 340,575 |
 | audio_routes | 32 |
+| callback_checks | 64 |
+| callback_sites | 3,169 |
 | carry_fields | 2,369 |
 | carry_keys | 1,075 |
 | carry_refs | 767 |
@@ -203,6 +206,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | scenes | 516,183 |
 | scenes WHERE peds=2 | 48,082 |
 | script_imports | 5,617 |
+| script_slots | 167,026 |
 | script_types | 167,026 |
 | service_entries | 30,776 |
 | service_sounds | 129 |

@@ -25,6 +25,26 @@ The [reader](scan-script-types.cjs) checks the SHA-256 of each unpacked program 
 
 The [OpenRage](https://github.com/openragee/openrage) 0.2.0 Windows x64 file `gta6_script_names/names-types.tsv` supplied 1,386 distinct spellings. Copyright 2026 OpenRage contributors, MIT. Its pinned SHA-256 is `d046bc1278a2b0c9b22fe1587be030662902e7b11391022d4128c3e833373412`. The local search combined type fragments and common words from script vocabulary with naming patterns in the source. It found 29 additional spellings, then another 58 by testing generic type templates with matching arguments. [Local matches](Script-type-matches.json) retain the exact spellings. The [verifier](script-types.cjs) recalculates lowercase JOAAT and the low 64 bits of zero-seed MurmurHash3 x64 **with original case**. The script archive naming check uses lowercase for both. These numbers describe this build only.
 
+## Virtual slots
+
+In the [type browser](Script-types.html), select **Callback slots in 0e8e47d1**. Type 0x991 has 18 slots. Slot 6 identifies routine 0x3d614e. This is a declared target for a [callback](Interaction-callbacks.md). The runtime receiver can select an override.
+
+The 167,026 local types contain 1,284,365 positions. There are 970 types with no slots. All 588,407 script references resolve to one of 385,251 distinct program/routine pairs in the existing procedure index.
+
+| Entry | Positions | Example of the stored notation |
+|---|---:|---|
+| Local routine | 461,778 | `3d614e` |
+| Imported routine | 64,205 | `1:2d062` uses module 1 of the type owner |
+| Local routine with an additional flag | 62,424 | `*96b` retains flag 0x100 of unknown meaning |
+| Special code | 554,204 | `x1` is one of 11 codes with selector 0xff |
+| Empty pair | 141,754 | `-` denotes two all-ones values |
+
+Each row of the SQLite table `script_slots` stores one local type's ordered list as space-separated tokens. Positions are zero-based. Empty lists use an empty string. Numeric module prefixes are decimal. Routine addresses and special codes are hexadecimal. [Browser data](Script-slots.js) groups these same lists by owning program and local index. The special and empty entries have no script routine assigned.
+
+The [scanner](script-slots.cjs) checks every input body against its previously recorded SHA-256. Within the 136-byte record the pointer at +88 and the 16-bit count at +126 describe a list of eight-byte pairs. The first word supplies the routine offset or special code. The second word identifies a module, flag or special case. Testing all references against the 572,590 known procedure boundaries found no unmatched script targets. For the 59 virtual callback references, all 21 distinct program/type/slot combinations were in range and resolved to local procedures. These are static findings for this build.
+
+The portable check verifies the pinned index, both database and browser representations, order, counts, import targets and procedure boundaries. Reproducing the extraction requires the private program bodies. In the working library run `node script-slots.cjs` after the script type scan and before `node interaction-callbacks.cjs`.
+
 ## Native comparisons
 
 - At all 129 sites for `abadde9e489fcd2a`, the nearest earlier allocation in the routine resolves to **native index 624** across 45 encoded numbers in 50 scripts. The intervening instructions write byte fields, with 36 distinct offsets. At 128 sites no other native intervenes. At 27 sites across 19 scripts the same routine includes a separate proposed robbery operation. Alongside the upstream analysis, this favors setting robbery flags over generic map data flags. The name remains provisional. Listing order cannot prove the argument was the same object or establish the effect of each field.

@@ -52,14 +52,14 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 </style><main>
 <header>FLORINIDA FR &nbsp; / &nbsp; SERIES X &nbsp; 1.0.2.1</header>
 <h1>Event library</h1>
-<p><a href="Script-types.html">Script types and import lookup</a> &nbsp; 167,026 records · 1,473 distinct names &nbsp; <a href="Script-types.md">Methods</a> &nbsp; <a href="Native-type-sites.csv">Native type evidence</a></p>
+<p><a href="Script-types.html">Script types and import lookup</a> &nbsp; 167,026 records · 1,473 distinct names · 1,284,365 virtual slots &nbsp; <a href="Script-types.md">Methods</a> &nbsp; <a href="Native-type-sites.csv">Native type evidence</a></p>
 <p><a href="Walking-styles.html">Walking styles and locomotion</a> &nbsp; <a href="Weapon-options.html">Weapon attachments and modifications</a> &nbsp; <a href="Walk-weapon-notes.md">Coverage and source checks</a></p>
 <p><a href="Ambient-modelsets.html">Ambient character and weapon sets</a> &nbsp; <a href="Ambient-modelsets-notes.md">Source checks and world-point joins</a></p>
 <p><a href="Scenario-links.html">Scenario definitions and animation chains</a> &nbsp; <a href="Scenario-links-notes.md">Local source checks</a> &nbsp; <a href="Scenario-story-clips.csv">256 additional story clips</a></p>
 <p><a href="Global-parts-notes.md">Global vehicle parts and performance evidence</a> &nbsp; <a href="Global-part-slots.csv">699 slot IDs</a> &nbsp; <a href="Global-vehicle-parts.csv">32,804 records</a></p>
 <p><a href="Story-layouts.md">Story layout checks</a> &nbsp; 34 recovered layouts · <a href="Story-inputs.csv">4,533 script references</a> · <a href="Story-ambiguous.csv">Ambiguous sites</a></p>
 <p><a href="Enumerations.html">Enumeration lookup</a> &nbsp; 1,913 definitions · 33,900 members · <a href="Enumerations.md">Compare versions</a></p>
-<p><a href="Interactions.md">Player actions and verbs</a> &nbsp; 1,053 records · <a href="Interaction-calls.csv">18,366 calls</a> · <a href="Interaction-guards.csv">Paired checks</a></p>
+<p><a href="Interactions.md">Player actions and verbs</a> &nbsp; 1,053 records · <a href="Interaction-calls.csv">18,366 calls</a> · <a href="Interaction-guards.csv">Paired checks</a> &nbsp; <a href="Interaction-callbacks.md">Callback evidence</a> · <a href="Interaction-callbacks.csv">3,169 sites</a></p>
 <p><a href="Contexts.html">Goal context inputs</a> &nbsp; 314 IDs · 10,109 calls · <a href="Contexts.md">Evidence and remaining gaps</a></p>
 <p><a href="Waypoints.html">Waypoint recordings</a> &nbsp; 3,855 routes · 270,335 primary nodes · <a href="Waypoints.md">Call evidence and methods</a></p>
 <p><a href="Archive-names.md">Archive name coverage</a> &nbsp; <a href="Archive-name-matches.csv">72,579 file matches</a> &nbsp; <a href="Script-review-overlap.csv">43 disputed native calls in unnamed scripts</a> &nbsp; <a href="Native-signatures.md">Native signature checks</a></p>
@@ -144,7 +144,7 @@ presets.unshift(['Named cash props','cash_bundle','namedplacement'],['Firefighte
 presets.unshift(['Scenario animations','Dance','menuanimation'],['Animal spawners','alligator','menuspawner'],['Menu wardrobe','T-Shirts','menuwardrobe']);
 presets.unshift(['Performance evidence','','performancecheck'],['Global engine parts','Engine','globalpart'],['Model part links','Lowline','partmodel']);
 presets.unshift(['Local scenario definitions','','scenariodef'],['Fishing animation links','fishing','animroute'],['Story character clips','tyrone','storyclip']);
-presets.unshift(['Recovered layouts','recovered layout','layout'],['Enumerations','','enumeration'],['Multiple versions','versions','enumeration'],['Player actions','','interaction'],['Interaction verbs','player verb','interaction'],['Goal context inputs','','contextkey'],['Waypoint recordings','','waypoint'],['Unnamed route script','3696363d','waypoint'],['Archive names','','archivename'],['Kerosene additions','','kerosene'],['Kerosene full snapshot','','kerosene-source']);
+presets.unshift(['Interaction callbacks','','callback'],['Callback field checks','callback field check','callback'],['Recovered layouts','recovered layout','layout'],['Enumerations','','enumeration'],['Multiple versions','versions','enumeration'],['Player actions','','interaction'],['Interaction verbs','player verb','interaction'],['Goal context inputs','','contextkey'],['Waypoint recordings','','waypoint'],['Unnamed route script','3696363d','waypoint'],['Archive names','','archivename'],['Kerosene additions','','kerosene'],['Kerosene full snapshot','','kerosene-source']);
 function choose(q,k){el('query').value=q;el('kind').value=k;start=0;show()}
 for(const [label,q,k] of presets){const b=document.createElement('button');b.textContent=label;b.onclick=()=>choose(q,k);el('topics').append(b)}
 el('search').oninput=()=>{start=0;show()};el('search').onsubmit=e=>e.preventDefault();el('search').onreset=()=>{start=0;setTimeout(show,0)};

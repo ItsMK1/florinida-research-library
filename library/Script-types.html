@@ -16,25 +16,27 @@ nav{justify-content:space-between;margin-top:14px}nav span{display:flex;gap:8px}
 article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.4fr) minmax(175px,1fr);gap:22px;border-top:1px solid #304b59;padding:16px 3px;overflow-wrap:anywhere}
 small{display:block;color:#acc7d4;font-size:.84rem;margin-top:4px}strong{color:#9beacb}code{font: .96rem/1.5 Consolas,monospace;color:#dfebf2}#results{margin:14px 0}
 @media(max-width:720px){article{grid-template-columns:1fr;gap:8px}main{padding:20px 5vw}section{align-items:stretch;flex-direction:column}label{width:100%}}
+details{grid-column:1/-1}summary{cursor:pointer;color:#a2ead2;font-size:.94rem}details div{max-height:18rem;overflow:auto;padding:6px 0}details code{display:block;padding:4px 6px}details code:nth-child(odd){background:#122b36}
 </style>
 <main>
 <header><a href="Library.html">← FLORINIDA FR</a><span>SERIES X &nbsp; / &nbsp; 1.0.2.1</span></header>
 <h1>Script types</h1>
-<p>167,026 records in 746 programs · 1,473 distinct names verified by two hashes · 5,617 imports</p>
+<p>167,026 records in 746 programs · 1,473 distinct names verified by two hashes · 5,617 imports · 1,284,365 virtual slots</p>
 <section aria-label="Search and resolve types">
 <label>Name, hash or owning program<input type="search" id="query" placeholder="RobberyCabinetInfo or 9b9cf860" autocomplete="off"></label>
 <label>Calling script<input id="caller" list="programs" placeholder="All programs" autocomplete="off"><datalist id="programs"></datalist></label>
 <label>Type number<input id="number" placeholder="Decimal or 0x…" autocomplete="off"></label>
 <label>Show<select id="source"><option value="named">Named types</option><option value="all">All types</option><option value="local">Local matches</option><option value="OpenRage">OpenRage matches</option><option value="unknown">Unnamed types</option></select></label>
 </section>
-<div class="examples">Try <button id="fresh">87 local matches</button><button id="example">Resolve 0x7882 in cashiercooperates</button><button id="collision">Shared 32-bit hash</button><button id="reset">Reset</button></div>
+<div class="examples">Try <button id="fresh">87 local matches</button><button id="example">Resolve 0x7882 in cashiercooperates</button><button id="callback">Callback slots in 0e8e47d1</button><button id="collision">Shared 32-bit hash</button><button id="reset">Reset</button></div>
 <p>Choose a calling script to include imported types and see its numbering. Without a script, type numbers refer to the owning program. Entering a number or hash shows unnamed matches too.</p>
 <nav><b id="status" aria-live="polite"></b><span><button id="prev">Previous</button><button id="next">Next</button></span></nav>
 <div id="results"></div>
 <nav><a href="Script-types.csv">Type records</a><a href="Script-imports.csv">Module ranges</a><a href="Script-types.md">Method and limits</a><a href="Functions.html">Native functions</a></nav>
-<p>Type names from OpenRage 0.2.0 and local searches. The numbers describe compiled references. Runtime behavior remains untested.</p>
+<p>Declared targets can change with the runtime object. See <a href="Interaction-callbacks.md">interaction callbacks</a>. Type names from OpenRage 0.2.0 and local searches. The numbers describe compiled references. Runtime behavior remains untested.</p>
 </main>
-<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>9.3% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>10.3% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Script-type-data.js"></script>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>9.3% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>10.2% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Script-type-data.js"></script>
+<script src="Script-slots.js"></script>
 <script>
 const get=id=>document.getElementById(id);
 const element=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
@@ -57,7 +59,25 @@ function render(message){
   title.append(element('strong',name||'Unnamed type'),element('small',origin?(origin==='local'?'Local search':'OpenRage')+' · both hashes verified':'No verified spelling'));
   owner.append(element('b',program||id),element('small',id+' · local index '+index),element('code',(imported?'Imported':'Local')+' 0x'+value.toString(16)+' · '+value));
   hash.append(element('code',key),element('small','JOAAT '+j));
-  row.append(title,owner,hash);list.append(row);
+  row.append(title,owner,hash);
+  const slots=scriptSlots[id][index];
+  if(slots){
+   const items=slots.split(' '),panel=element('details',''),lines=element('div','');
+   panel.append(element('summary',items.length+' virtual slots · declared targets'));
+   items.forEach((s,k)=>{
+    let label;
+    if(s==='-')label='Empty';
+    else if(s[0]==='x')label='Special code 0x'+s.slice(1);
+    else{
+     const parts=s.split(':'),dest=parts.length===2?modules.get(id)[3][Number(parts[0])-1][0]:id;
+     const name=modules.get(dest)[1];
+     label=(name?name+' · ':'')+dest+' / routine 0x'+parts.at(-1).replace('*','')+(s[0]==='*'?' · flag 0x100':'');
+    }
+    lines.append(element('code','Slot '+k+' · '+label));
+   });
+   panel.append(lines);panel.open=matches.length===1;row.append(panel);
+  }else title.append(element('small','No declared slots'));
+  list.append(row);
  }
 }
 function search(){
@@ -91,6 +111,7 @@ get('next').onclick=()=>{if(offset+count<matches.length)offset+=count;render()};
 get('reset').onclick=()=>preset();
 get('fresh').onclick=()=>preset('','','','local');
 get('collision').onclick=()=>preset('02227788','','','all');
+get('callback').onclick=()=>preset('','0e8e47d1','0x991','all');
 get('example').onclick=()=>preset('','cashiercooperates','0x7882','all');
 preset();
 </script>

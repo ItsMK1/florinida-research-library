@@ -35,7 +35,7 @@ for(const [hash,note] of operands.accepted){assert(!aliases.has(hash));aliases.s
 const branchNotes=require('./native-branches.cjs').verify(db);
 const evidence=require('./native-inputs.cjs').verify(db);
 const disputed='bf3072e0cffae89e';
-branchNotes.set(disputed,branchNotes.get(disputed)+'. '+evidence.detail);
+branchNotes.set(disputed,branchNotes.get(disputed)+'. '+evidence.detail+'. '+require('./interaction-callbacks.cjs').note);
 for(const hash of branchNotes.keys())assert(operands.held.has(hash));
 const requests=require('./native-requests.cjs').verify(db);
 for(const [hash,note] of requests){assert(!aliases.has(hash));aliases.set(hash,note)}

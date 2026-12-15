@@ -182,6 +182,8 @@ els.kind.value='layout';els.query.value='recovered layout clubheli';els.search.o
 els.kind.value='enumeration';els.query.value='54095694';els.search.oninput();assert(JSON.stringify(els.results.children).includes('ce566a0f.1b533565'));
 require('./contexts.cjs').verify(db,true);
 require('./interactions.cjs').verify(db,true);
+require('./interaction-callbacks.cjs').verify(db,true);
+els.kind.value='callback';els.query.value='e15a8196';els.search.oninput();assert(JSON.stringify(els.results.children).includes('argument equality 003be9'));
 els.kind.value='interaction';els.query.value='prompt match talk';els.search.oninput();assert(JSON.stringify(els.results.children).includes('e546133a'));
 els.kind.value='contextkey';els.query.value='PhoneUnavailable';els.search.oninput();assert(JSON.stringify(els.results.children).includes('d96f2b85'));
 els.kind.value='waypoint';els.query.value='3696363d';els.search.oninput();assert(JSON.stringify(els.results.children).includes('51d8e65c'));

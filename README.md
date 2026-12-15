@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**405,170 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**408,339 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Story layouts
 
@@ -13,6 +13,8 @@ Choose **Recovered layouts** in the [offline library](library/Library.html) to f
 Open the [offline lookup](library/Enumerations.html) to compare 1,913 definitions with 33,900 member rows. Choose **Compare versions** for a member whose value changed across two source files. [Coverage and methods](library/Enumerations.md) show which 11 enumeration IDs have multiple value mappings and how to inspect script leads.
 
 ## Player actions and verbs
+
+Choose **Interaction callbacks** for [3,169 callback sites](library/Interaction-callbacks.md) across 300 programs. Of these, 2,711 link to direct routines or declared virtual targets. The [script type browser](library/Script-types.html) now shows 1,284,365 virtual slots. Both local and imported routine references are checked against script procedure boundaries.
 
 Choose **Interaction verbs** in the [offline library](library/Library.html) to explore 31 verb IDs. Nineteen have matching English prompts. The [evidence guide](library/Interactions.md) links 1,053 records to the call tables and documents 64 pairs of checks that bear on a disputed native label.
 
@@ -63,9 +65,9 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**9.3% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 405,170 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**9.3% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 408,339 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
-**[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (10.3%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
+**[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (10.2%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 
 These percentages count search entries, not code, authorship, bytes or research effort. A model record and its menu membership count as separate entries. Independently checked local metadata is not counted as a direct import, and the remaining percentage is not claimed as wholly original. See [ATTRIBUTION.md](ATTRIBUTION.md) and the reproducible counts in [attribution.json](attribution.json).
 

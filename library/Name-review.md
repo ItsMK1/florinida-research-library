@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Interaction callback evidence
+
+[Callback and field checks](Interaction-callbacks.md) link 54 bindings to 34 distinct calls to `bf3072e0cffae89e`. The same first-argument field is used in a registration and a callback equality test in `e15a8196`. The source proposal remains under review.
+
 ## Three provisional signature decisions
 
 [Native signature checks](Native-signatures.md) compare the VISE v0.6.0 reports by letilav0 and contributors with 4,367 local calls. The goal context, text block and scene ownership proposals are now provisional. The [site export](Native-signature-sites.csv) includes 186 comparison calls. Original labels and warnings are preserved.
