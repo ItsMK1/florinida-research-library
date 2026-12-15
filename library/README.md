@@ -2,6 +2,8 @@
 
 ## Animation coverage
 
+[Conversation files](Conversation-files.html) links 684 direct script keys to 132 named lists. [Evidence and limitations](Conversation-files.md).
+
 [Names from animations](Motion-matches.html) matches 1,778 candidate spellings from animation vocabulary to 3,177 more files. [Method and limitations](Motion-matches.md).
 
 [Search embedded animation names](Embedded-names.html) across 8,443 ZPM files and 25,608 ZAD files. The [method](Embedded-names.md) explains the 30,863 new matches and one unmatched ZAD stem shared by six files.

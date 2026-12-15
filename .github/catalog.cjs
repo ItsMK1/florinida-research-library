@@ -28,7 +28,7 @@ const groups=[
 ['places','Locations & layouts','layout placement namedplacement menulocation upstreamplace identity'],
 ['models','Models & spawners','model menuspawner prop upstreammodel ambient ambientset ambientmember'],
 ['dispatch','Police & services','dispatch custody alarm role evidence service escape flight carry guard status race'],
-['audio','Audio & radio','audio radio sound soundusage soundcheck'],
+['audio','Audio & radio','audio radio sound soundusage soundcheck conversationfile'],
 ['movement','Movement','walkingstyle motion locorecord lococollection lococlipref'],
 ['timing','Clip timings','timings'],
 ['dictionaries','Dictionaries','dictionary'],
