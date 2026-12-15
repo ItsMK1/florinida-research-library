@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**468,712 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**469,162 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Story layouts
 
@@ -35,6 +35,10 @@ Open [Script lookups](library/Script-lookups.html) in the offline pack to search
 ## Waypoint recordings
 
 Open the [route browser](library/Waypoints.html) to explore **3,855 recordings** and 270,335 primary nodes. Search for **3696363d** to see the recording linked to an unnamed program. The [evidence report](library/Waypoints.md) distinguishes 6,213 matched calls from indirect choices and unresolved sites.
+
+## Slot paths to disputed calls
+
+[Inspect 450 disputed sites](library/Slot-paths.html) across 40 native IDs. Follow a [waypoint helper](library/Slot-paths.html#074c5c69.0c8cc2) back to two owners or compare [two paths to one interaction check](library/Slot-paths.html#17ca1d94.2df8d8). The [method](library/Slot-paths.md) explains how each site is counted once.
 
 ## Interface slots
 
@@ -109,7 +113,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**8.1% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 468,712 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**8.1% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 469,162 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (8.9%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

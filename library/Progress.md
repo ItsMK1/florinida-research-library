@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 07:29:36 | Traced 1,068 slot paths to 450 disputed sites across 40 native IDs. 407 sites extend the earlier named interface matches. Ten names and 102 native label reviews remain op | 469,162 | +450 | 81 + no-match |
 | 2026-12-15 07:19:58 | Found 5,176 named interface references and 2,029 annotated calls. 43 sites involve nine disputed IDs. Ten names and 102 native label reviews remain open. | 468,712 | +5,176 | 81 + no-match |
 | 2026-12-15 07:09:32 | Mapped 25,244 type references into 8,308 families. All ten unnamed programs share four imported targets. Ten names and 102 disputed labels remain open. | 463,536 | +8,308 | 81 + no-match |
 | 2026-12-15 07:00:38 | Traced 18 measured speeds and 398 vehicle key links in 846 calls. Five speed reads reach two IDs under comparison. Ten script names and 102 disputed labels remain open. | 455,228 | +846 | 81 + no-match |
@@ -243,6 +244,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | service_sounds | 129 |
 | shop_points | 9 |
 | signal_sequences | 16 |
+| slot_bridges | 296 |
+| slot_paths | 1,068 |
+| slot_sites | 450 |
 | sound_constants | 561 |
 | sound_edges | 251,929 |
 | sound_objects | 241,999 |

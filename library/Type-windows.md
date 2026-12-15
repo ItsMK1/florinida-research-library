@@ -2,6 +2,8 @@
 
 Series X 1.0.2.1 · [Browser](Type-windows.html) · [Library](Library.html) · [Raw pairs](Type-maps.csv) · [Slot ranges](Type-windows.csv) · [Call sites](Type-window-sites.csv)
 
+[Slot paths](Slot-paths.html) extends the native review to unnamed targets and one level of direct helper calls.
+
 ## Follow an update
 
 Open [57612abc, type 3](Type-windows.html#57612abc.3.5). The sixth pair points to IOnDynamicUpdate. Its one slot begins at 62 and resolves to routine 13fa in program 28810676. The [next named interface](Type-windows.html#57612abc.3.7) covers slots 63 through 65. Compare [eb70469c, type 123](Type-windows.html#eb70469c.123.4), which supplies a local routine at 53ee1 for the first interface. Across these two unnamed programs, 15 types reference both interfaces. A shared routine gives little evidence for an exact script spelling.

@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Direct and helper paths
+
+[Slot paths](Slot-paths.md) finds 450 disputed call sites across 40 IDs, including 154 checks for bf3072e0cffae89e and 87 calls to 24e30812cedc0559. The slot relationships document possible callers. They leave the native names open.
+
 ## Interface calls
 
 [Interface slots](Type-windows.md) connects candidate routines to 43 call sites for nine disputed IDs. Fifteen types in two unnamed programs have ranges for both dynamic update interfaces. Shared routines and local routines are distinguished. The associations leave the labels open.
