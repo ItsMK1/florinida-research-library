@@ -12,7 +12,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
-| Archive file names including candidates | 734,492 | 1,255,039 | 520,547 unnamed |
+| Archive file names including candidates | 765,355 | 1,255,039 | 489,684 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 740 | 746 | 6 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 12:13:52 | Recovered 30,863 new archive names across 34,051 ZPM and ZAD files. Six scripts and 102 native reviews remain open. | 558,473 | +11,041 | 81 + no-match |
 | 2026-12-15 11:59:55 | Indexed 272 dictionaries and 2,979 clips across five more archives. Withheld 418 timings. Reconciled 62,384 ZCD files. Six scripts and 102 native reviews remain open. | 547,432 | +272 | 81 + no-match |
 | 2026-12-15 11:49:51 | Verified ambientobjectiveflowtasks, trunkcollisionpredatoralligator and one matching layout. 740 of 746 scripts named. Six scripts and 102 native reviews remain open. | 547,160 | +3 | 81 + no-match |
 | 2026-12-15 11:34:07 | Verified two script names and two layout names from story animation clues. 738 of 746 scripts named. Eight scripts and 102 native reviews remain open. | 547,157 | +4 | 81 + no-match |
@@ -191,6 +192,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | dispatch_vehicles | 82 |
 | driving_args | 24 |
 | driving_controls | 352 |
+| embedded_names | 34,051 |
 | encounter_pairs | 908 |
 | enum_layout_controls | 2,597 |
 | enum_layout_hits | 69,233 |
