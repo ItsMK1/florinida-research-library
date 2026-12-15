@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-15",
-  "release": "v2026.12.15.44",
-  "searchable_entries": 503601,
+  "release": "v2026.12.15.45",
+  "searchable_entries": 503961,
   "files": [
     {
       "path": ".github/catalog.cjs",
@@ -21,12 +21,12 @@
     {
       "path": "attribution.json",
       "bytes": 2380,
-      "sha256": "e0d90befe391ee27a669e3fb1d1107095952ed756a266c32df0d7f562f1a08ca"
+      "sha256": "413851e56798bece57b9e566a2710b493a077be4e63e0e964bc48351a83603b3"
     },
     {
       "path": "ATTRIBUTION.md",
       "bytes": 6717,
-      "sha256": "31419393fe82df7d959ef8db0d0606f4cb56d888c0258469bdda626d151cae67"
+      "sha256": "7c1351060849b70c1cd2b1a1aa905f6fb2656aa47324d19d012cd5e1456da17c"
     },
     {
       "path": "DATA-LICENSE.md",
@@ -250,8 +250,8 @@
     },
     {
       "path": "library/browse.cjs",
-      "bytes": 29343,
-      "sha256": "e74172694bbc5d7a12c2b09cfcb53c64bd68c6fd7e1f8ac021a6718bd9c39773"
+      "bytes": 29614,
+      "sha256": "ee98c1270c168a5db1d9f2cf7dae9a8690a1bec51e59690da2609464831b7009"
     },
     {
       "path": "library/catalog.cjs",
@@ -510,8 +510,8 @@
     },
     {
       "path": "library/events.sqlite",
-      "bytes": 1461719040,
-      "sha256": "d236a49632786a3d86ea08fc81df73b9b108d51208d9447cc5dbd34830a80292"
+      "bytes": 1461829632,
+      "sha256": "5cc0595521214e438895c0e9694d20ff8a6f223442aa5654b828fe7745b5c344"
     },
     {
       "path": "library/evidence.cjs",
@@ -695,8 +695,8 @@
     },
     {
       "path": "library/Interaction-checks.md",
-      "bytes": 6036,
-      "sha256": "9e29e642757eb5d3910c446fa55c155e3b271edfeb388762009b5bce261ced08"
+      "bytes": 6180,
+      "sha256": "7e857c2e60c8d27fb08ba951df00b570d283003352f8f7bcf4335642bd6758dc"
     },
     {
       "path": "library/Interaction-edges.csv",
@@ -727,6 +727,21 @@
       "path": "library/Interaction-guards.csv",
       "bytes": 40826,
       "sha256": "1cf07563fc7e1e0b3c4995eb21f56cc2156e2ea232c3a41fa2e3fda1483f46bb"
+    },
+    {
+      "path": "library/interaction-inputs.cjs",
+      "bytes": 10861,
+      "sha256": "fb737be48a67135c59d2155a46b84065d5ff1b62f382fc913252e0254a7c670b"
+    },
+    {
+      "path": "library/Interaction-inputs.html",
+      "bytes": 10127,
+      "sha256": "ee97fed675a043d89540c5ee45823dac9922aaacd856794afa4e891949b2758d"
+    },
+    {
+      "path": "library/Interaction-inputs.md",
+      "bytes": 3099,
+      "sha256": "901bdb64e768b636ee44604a92f7006153db2e4357d0af9a593ed5777270353b"
     },
     {
       "path": "library/Interaction-keys.csv",
@@ -771,7 +786,7 @@
     {
       "path": "library/Inventory.md",
       "bytes": 5366,
-      "sha256": "a706c7b85189f35ccd1386eda579f58cc79762f6d7fb152c8dbd555a20fcb375"
+      "sha256": "9441609679a04ce4134d36d6385160af6f11d7314ded2c3bc222154b28080583"
     },
     {
       "path": "library/Investigation-calls.csv",
@@ -845,8 +860,8 @@
     },
     {
       "path": "library/Library.html",
-      "bytes": 92248089,
-      "sha256": "2abd1ed39787fb916cce12ed035ac7003ec52a53b7a7f6bb76fcd834747a01bb"
+      "bytes": 92286460,
+      "sha256": "e5db78e54eb871670838cb56cd2cbd3fc7949d867b00a84946cb506e3f3dd4dd"
     },
     {
       "path": "library/links.cjs",
@@ -980,8 +995,8 @@
     },
     {
       "path": "library/Name-review.md",
-      "bytes": 40879,
-      "sha256": "ca7164765d28bea1d1863f1ba855ae589a4ea5586b1632454d1e43e92dea707d"
+      "bytes": 41146,
+      "sha256": "cf78f1cd3e101318b5fb6f76ca09f2b480533048d5240e9f7bc352e1673c6455"
     },
     {
       "path": "library/named-placement-links.cjs",
@@ -1299,6 +1314,26 @@
       "sha256": "c842e75d0e52872139ee0f1d15306897e0a3f994cbd5ad24c3645007d88766a9"
     },
     {
+      "path": "library/Option-input-branches.csv",
+      "bytes": 233,
+      "sha256": "dce16fb45393ec6333153a23842d3f856818fb43bcc6c40cae5a423f3c579970"
+    },
+    {
+      "path": "library/Option-input-candidates.csv",
+      "bytes": 1915,
+      "sha256": "e75d56572ef70ca53e207247cc9e450372444177b5459d9cdaa2a0ce0ed2ec85"
+    },
+    {
+      "path": "library/Option-input-data.js",
+      "bytes": 72997,
+      "sha256": "be632ee83b6e6e307cf4efb91fbfb598a7851df1cc1a08381fcbb200361123ff"
+    },
+    {
+      "path": "library/Option-remaining-inputs.csv",
+      "bytes": 28334,
+      "sha256": "7af54c78199349156e9053ed7da853b734da68818d649cd8c6b3caff62158891"
+    },
+    {
       "path": "library/overall.cjs",
       "bytes": 3114,
       "sha256": "f33710c7558fd05e174063542603d93be2d30de5802c7d1ad93721084d3be9d0"
@@ -1306,7 +1341,7 @@
     {
       "path": "library/Overall.json",
       "bytes": 301,
-      "sha256": "800b5de6b81fd68a2a332a91dc70620a396cc4330ec116c69b416618f2fadba2"
+      "sha256": "90af08ab39881665ec7bb6645e606a53f5d544471675e6fdd67c2c723c80133a"
     },
     {
       "path": "library/Patrol-liveries.csv",
@@ -1375,8 +1410,8 @@
     },
     {
       "path": "library/progress-panel.js",
-      "bytes": 4080,
-      "sha256": "9f9c330594083b5f6459431ac9aa91a9bb02f66320ea33dfaa2d2afb88ccfbb3"
+      "bytes": 3946,
+      "sha256": "41af68d30fb8c460b546fa31609d9549827a87fd245843fc3a1e2b4de3023a93"
     },
     {
       "path": "library/progress.cjs",
@@ -1385,13 +1420,13 @@
     },
     {
       "path": "library/Progress.json",
-      "bytes": 460371,
-      "sha256": "470114a53c705fe043bcf8c31e939fd78af8b99ce2fa8048db84a833cf0859b2"
+      "bytes": 468641,
+      "sha256": "bf6c47f4f9a0f4503e07d7bbfb399ca3e857e0ec9be120ec71118f9d22ebde8b"
     },
     {
       "path": "library/Progress.md",
-      "bytes": 28534,
-      "sha256": "dfc58a9618ba7056fbce55b9230ccd58d1154efc3609417eeee4ae446cc518dc"
+      "bytes": 28835,
+      "sha256": "8aa2580923d4c25ca566a04fcf475899ecaf10be7886062b03783779ec76942b"
     },
     {
       "path": "library/Radio-events.csv",
@@ -2430,8 +2465,8 @@
     },
     {
       "path": "library/verify.cjs",
-      "bytes": 24105,
-      "sha256": "1e3324794c9da30de85e1b1d4379700b5caca0cafc3beb8caebf2f04c03cf28f"
+      "bytes": 24342,
+      "sha256": "4b42621558cd98d75f5439199fa34bfa8409c75cae8477d2f597e505b226e71b"
     },
     {
       "path": "library/ViceHook-call-evidence.csv",
@@ -2760,13 +2795,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 19068,
-      "sha256": "bfe7ae1d1b90b01e2acfe31299a212232a22fc330db3c6c9e45db3e851421f9e"
+      "bytes": 19497,
+      "sha256": "a8ab618d5079bf668eb3d25dc567d6de175659b0ffb241ff57948893f7edb61b"
     },
     {
       "path": "tools/verify-release.cjs",
-      "bytes": 18419,
-      "sha256": "9d0a715e6df9a77d306f9fae8c839fcef4b417d80e74f27e14f6892669e7b8ce"
+      "bytes": 18581,
+      "sha256": "04d127008522af02e878d9c5a091e7185a7bf9f1bcf0607bf8a99a3a3051f910"
     }
   ],
   "scope": "Full offline research pack. SQLite databases are release assets, excluded from Git history."

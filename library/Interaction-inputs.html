@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interaction inputs · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}td code{overflow-wrap:anywhere}#info td{min-width:62px}#info .wide{min-width:148px}#info td:last-child{min-width:105px}#info details{margin:16px 0}.wrap{margin-top:8px}#info h3{margin:14px 0 5px}#info p{margin:8px 0 16px}#info small{display:block;margin-bottom:8px}#info .ok{color:#8ee5c9}#info .warn{color:#ffc491}#info table{font-size:13px}</style></head><body><main>
+<nav><a href="Library.html">Library</a><a href="Interaction-checks.html">Checks</a><a href="Interaction-fields.html">Fields</a><a href="Interaction-arrays.html">Arrays</a><a href="Interaction-inputs.md">Method</a><a href="Option-remaining-inputs.csv">Inputs</a><a href="Option-input-branches.csv">Branches</a><a href="Option-input-candidates.csv">Candidates</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
+<h1>Interaction inputs</h1><p>Explore the 360 checks outside the earlier array and first-argument field samples. Together the three sets cover 1,923 calls to bf3072e0cffae89e. The proposed name IS_PLAYER_CONTROL_ON remains disputed.</p>
+<div class="tools"><input id="q" type="search" aria-label="Search inputs" placeholder="Script, address, operation or action ID">
+<select id="filter" aria-label="Filter checks"><option value="">All 360 checks</option><option value="field">Field loads</option><option value="candidate">Matching field writes</option><option value="nearby">Both offsets present</option><option value="alternate">Two input paths</option><option value="lookup">Earlier lookup links</option><option value="pointer">Pointer offset</option><option value="indirect">Indirect</option><option value="argument">Argument</option><option value="local">Local</option><option value="helper">Helper call</option><option value="static">Static</option><option value="copy">Saved copy</option></select><button id="clear">Reset</button></div>
+<div class="tabs"><small>Examples</small><button id="first">Unnamed script</button><button id="second">Alternate inputs</button><button id="third">Lookup with copy</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-label="Match evidence" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>7.5% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.3% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Option-input-data.js"></script><script>
+const $=s=>document.getElementById(s),all=window.optionInputs,info=$('info'),idx=new Map(all.map(x=>[x[0],x])),q=$('q'),filter=$('filter');
+const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
+const hay=new Map(all.map(r=>[r[0],r.flat(Infinity).join(' ').toLowerCase()]));
+let start=0,rows=[],active;
+
+
+const forms={field:'Field load',alternate:'Two input paths',lookup:'Earlier lookup',pointer:'Pointer offset',indirect:'Indirect read',argument:'Argument',local:'Local',helper:'Helper call',static:'Static load'};
+function show([id,name,[p,r,s,f,l,op,off,os,owner,local,peek,rva],branch,tags,pairs,existing,[test,nz,z]]){
+ info.scrollTop=0;
+ add(info,'strong',name===p?'UNNAMED SCRIPT':name);
+ add(info,'h2',forms[f]+' · '+s);
+ add(info,'code',p+' / routine '+r+' / 4503000');
+ add(info,'p',test==='none'?'No immediate result branch was indexed.':'One input and one result. The next branch tests for '+(test==='z'?'zero.':'a nonzero value.'));
+ if(branch){
+  const [,,decision,slot,value,vo,jump,to,lookup,first,second]=branch;
+  add(info,'h3','Selection at '+decision);
+  add(info,'p','Read +0x'+vo+' from local '+slot+'. The zero branch goes to '+to+'. Both inputs reach the same check at '+s+'.');
+  const stored=add(info,'div');stored.className='arm';add(stored,'h3','Nonzero · stored value');add(stored,'code',value+'  read +0x'+vo);add(stored,'code',jump+'  jump to '+s);
+  const fresh=add(info,'div');fresh.className='arm zero';add(fresh,'h3','Zero · lookup');add(fresh,'code',to+'  read +0x'+first+' and +0x'+second);add(fresh,'code',lookup+'  '+op);
+ }else{
+  add(info,'h3','Before the check');
+  if(owner)add(info,'code',os+'  '+owner);
+  add(info,'code',l+'  '+op);
+  if(peek)add(info,'code',peek+'  save a local copy');
+  if(existing)add(info,'p','Earlier interaction index · '+existing[0]+' / '+(existing[1]||'No literal input'));
+ }
+ if(f==='field'&&!pairs.length)add(info,'p','No same-program write in the earlier sample matches this field offset.');
+ for(const [,,field,fn,site,store,action,source,near] of pairs){
+  add(info,'h3','Possible action '+action);
+  add(info,'code','Routine '+fn+'  /  setup '+site+'  /  write '+store);
+  add(info,'p','The setup reads +0x'+source+' and writes its result to +0x'+field+'.');
+  if(near)add(info,'p','At '+near+', the listing reads +0x'+source+' through local '+local+' within 24 instructions of the check.');
+  add(info,'small','Shared offsets cannot establish that both routines used the same object.');
+ }
+ add(info,'h3','After the check');add(info,'code','Nonzero '+(nz||'unknown')+'  /  Zero '+(z||'unknown'));
+ add(info,'a','Inspect branch evidence').href='Interaction-checks.html#'+id;
+}
+function paint(){
+ $('records').replaceChildren();info.replaceChildren();
+ $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+rows.length:'No matching sites';
+ $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
+ for(const row of rows.slice(start,start+10)){
+  const btn=add($('records'),'button',row[1]+' / '+row[2][2]);add(btn,'small',forms[row[2][3]]+' · '+row[2][4]);
+  btn.setAttribute('aria-pressed',String(active===row[0]));btn.onclick=()=>{active=row[0];paint();};
+  if(row[0]===active)show(row);
+ }
+}
+function search(){
+ const words=q.value.toLowerCase().split(/\s+/);rows=all.filter(r=>(!filter.value||r[4].includes(filter.value))&&words.every(w=>hay.get(r[0]).includes(w)));
+ start=0;active=rows[0]?.[0];paint();
+}
+function jump(ref){q.value='';filter.value='';rows=all;const i=all.indexOf(idx.get(ref));start=i<0?0:10*Math.floor(i/10);active=i<0?rows[0][0]:ref;paint()}
+for(const [id,r]of Object.entries({first:'eb70469c.03cfe4',second:'0206057f.031356',third:'08d17348.3acd41'}))$(id).onclick=()=>jump(r);
+q.oninput=filter.onchange=search;$('clear').onclick=()=>jump('');
+$('prev').onclick=()=>{start-=10;active=rows[start][0];paint()};$('next').onclick=()=>{start+=10;active=rows[start][0];paint()};
+window.onhashchange=()=>jump(location.hash.slice(1));jump(location.hash.slice(1)||'eb70469c.03cfe4');
+</script></main></body></html>

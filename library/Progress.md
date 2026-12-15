@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 10:05:37 | Classified 360 further inputs to the busiest disputed native, including two alternate paths. Ten scripts and 102 native reviews remain open. | 503,961 | +360 | 81 + no-match |
 | 2026-12-15 09:57:39 | Matched 478,746 existing point records to 9,466 archive files. Kept 1,403 missing definitions by point and 150 partial file indexes visible. Ten scripts and 102 native reviews remain open. | 503,601 | +9,466 | 81 + no-match |
 | 2026-12-15 09:49:24 | Checked 2,307 scenario calls, traced 1,622 candidate IDs and replayed 25 switches. Two IDs lack definitions. Ten scripts and 102 native reviews remain open. | 494,135 | +2,307 | 81 + no-match |
 | 2026-12-15 09:35:14 | Compared 7,051 group references with 7,255 member entries. The two directions agree on 7,012 occurrences. Discrepancies remain in 97 layouts. | 491,828 | +3,218 | 81 + no-match |
@@ -243,6 +244,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | option_field_links | 430 |
 | option_field_reads | 721 |
 | option_field_writes | 301 |
+| option_input_branches | 2 |
+| option_input_candidates | 32 |
+| option_remaining_inputs | 360 |
 | performance_part_evidence | 115 |
 | persistent_candidates | 261 |
 | persistent_characters | 3,689 |
