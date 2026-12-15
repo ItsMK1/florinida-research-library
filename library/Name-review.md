@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Text calls in unnamed scripts
+
+[Text calls](Text-calls.md) traces 43 inputs in seven unnamed scripts. One [proposed table request](Text-calls.html#e15a8196.000342) in e15a8196 identifies a table with just one row. The same program uses that row key before a proposed prompt call.
+
 ## English text keys in unnamed scripts
 
 [Text keys](Text-keys.md) compares 652 occurrences in the ten unnamed scripts with local table indexes. The [Ocean Beach key](Text-keys.html#2b180578) occurs in four scripts. A [different key in murderisland](Text-keys.html#f9cbfff2) precedes a disputed call. Both questions remain open.

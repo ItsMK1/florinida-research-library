@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 10:33:15 | Checked 6,580 calls to eleven functions. Traced 4,409 candidate inputs and 21 consecutive pairs. Ten scripts and 102 native reviews remain open. | 530,544 | +6,580 | 81 + no-match |
 | 2026-12-15 10:24:35 | Matched 19,817 English text keys at 57,846 script sites. All ten unnamed programs have matches. Ten scripts and 102 native reviews remain open. | 523,964 | +19,817 | 81 + no-match |
 | 2026-12-15 10:13:35 | Compared 186 waypoint field reads with 98 writes. At 31 reads a listed path connects to a matching write. Ten scripts and 102 native reviews remain open. | 504,147 | +186 | 81 + no-match |
 | 2026-12-15 10:05:37 | Classified 360 further inputs to the busiest disputed native, including two alternate paths. Ten scripts and 102 native reviews remain open. | 503,961 | +360 | 81 + no-match |
@@ -329,6 +330,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | stage_records | 15,487 |
 | task_checks | 5,879 |
 | task_guards | 964 |
+| text_call_inputs | 6,580 |
+| text_call_links | 697 |
+| text_call_matches | 6,580 |
 | text_key_files | 19,821 |
 | text_key_sites | 57,846 |
 | text_key_sources | 2,347 |

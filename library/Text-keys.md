@@ -4,6 +4,8 @@
 
 Of 1,554,728 scalar constants in 746 programs, 57,846 have the same 32-bit value as an English text key. These matches cover 19,817 keys in 680 programs, drawn from 542 of the 2,347 text tables. A key may also be used as another kind of identifier. The browser shows where each number occurs and the next listed operation. The release contains metadata only.
 
+[Text calls](Text-calls.md) follows constructed keys through eleven selected functions, with separate columns for table and row matches.
+
 ## Unnamed scripts
 
 All ten unnamed scripts have matches. Together they account for 652 sites and 369 distinct keys. The three largest groups belong to eb70469c (432 sites), 97b68a88 (125) and 28497506 (52).
