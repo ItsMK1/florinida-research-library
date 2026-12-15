@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 07:40:36 | Indexed 605,352 values in 27,663 script enum candidates across 722 programs. Nine unnamed scripts contain 157 lists. Ten names and 102 native label reviews remain open. | 469,884 | +722 | 81 + no-match |
 | 2026-12-15 07:29:36 | Traced 1,068 slot paths to 450 disputed sites across 40 native IDs. 407 sites extend the earlier named interface matches. Ten names and 102 native label reviews remain op | 469,162 | +450 | 81 + no-match |
 | 2026-12-15 07:19:58 | Found 5,176 named interface references and 2,029 annotated calls. 43 sites involve nine disputed IDs. Ten names and 102 native label reviews remain open. | 468,712 | +5,176 | 81 + no-match |
 | 2026-12-15 07:09:32 | Mapped 25,244 type references into 8,308 families. All ten unnamed programs share four imported targets. Ten names and 102 disputed labels remain open. | 463,536 | +8,308 | 81 + no-match |
@@ -237,6 +238,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | scenario_story_dictionaries | 255 |
 | scenes | 516,183 |
 | scenes WHERE peds=2 | 48,082 |
+| script_enum_keys | 10 |
+| script_enum_lists | 27,663 |
+| script_enum_programs | 722 |
 | script_imports | 5,617 |
 | script_slots | 167,026 |
 | script_types | 167,026 |

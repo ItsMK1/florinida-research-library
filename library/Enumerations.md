@@ -2,6 +2,8 @@
 
 [Open the lookup](Enumerations.html) · [Member rows](Enum-members.csv) · [Definition sources](Enum-sources.csv) · [File checksums](Enum-inventory.csv) · [Call sites](Enum-calls.csv)
 
+[Script enums](Script-enums.md) covers a separate collection embedded in script type records. Names and identifiers do not automatically carry over between formats.
+
 ## Compare a member
 
 Choose **Compare versions** in the lookup. Member `54095694` appears under enumeration `ce566a0f` with hexadecimal value `37` in definition `1b533565` and `36` in definition `1c7c64a8`. Click the count in the Sources column to see which archive entries carry each definition. Use the archive name and ordinal together to look up the file in Resources.sqlite.

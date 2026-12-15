@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · [Search types](Script-types.html) · [Library](Library.html) · [Type records](Script-types.csv) · [Module ranges](Script-imports.csv) · [Native sites](Native-type-sites.csv)
 
+## Browse value lists
+
+[Script enums](Script-enums.html) groups 605,352 values by program and local type, with [field checks and limitations](Script-enums.md).
+
 ## Compare related records
 
 [Type families](Type-families.html) follows 25,244 references at byte offset 32 across the same import ranges. See the [comparison method](Type-families.md) for evidence and limits.

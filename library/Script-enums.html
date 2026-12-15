@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Script enums · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
+<nav><a href="Library.html">Library</a><a href="Enumerations.html">Archive enums</a><a href="Script-types.html">Script types</a><a href="Script-enums.md">Method</a><a href="Script-enum-lists.csv">All lists</a><a href="Script-enum-keys.csv">Member keys</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
+<h1>Script enums</h1>
+<p>Explore 605,352 stored values across 27,663 candidate enum types in 722 scripts. Values follow the original order. A repeated value can occupy more than one position.</p>
+<div class="tools"><input id="q" aria-label="Search script types" placeholder="Search by program, type, identifier or member key" type="search">
+<input id="value" aria-label="Find an exact hexadecimal value" placeholder="Exact hex value, e.g. 80054033" type="search" style="flex:1 1 235px">
+<select id="filter" aria-label="Filter types"><option value="">All types</option><option value="keys">With member keys</option><option value="named">Named types</option><option value="unnamed">Unnamed scripts</option><option value="wide">64-bit values</option><option value="sequential">Counting from zero</option><option value="bits">Successive powers of two</option><option value="repeated">Repeated values</option><option value="empty">Empty lists</option></select><button id="clear">Reset</button></div>
+<div class="tabs"><small>Examples</small><button id="keys">Member keys</button><button id="flags">Companion flags</button><button id="byte">One-byte values</button><button id="large">41,210 positions</button><button id="anon">Unnamed script</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-label="Type details" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.1% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.9% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Script-enum-data.js"></script><script>
+const $=s=>document.getElementById(s),{items:all,candidates}=window.enumLists,info=$('info'),idx=new Map(all.map(x=>[x[0],x])),q=$('q'),filter=$('filter'),value=$('value');
+const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
+const hay=new Map(all.map(r=>[r[0],[...r.slice(0,5),...r[8],...r[8].map(k=>candidates[k]||'')].join(' ').toLowerCase()]));
+let start=0,rows=[],active,needle='';
+function match(s,w){return (' '+s+' ').includes(' '+needle.padStart(w*2,'0')+' ')}
+function show(r){
+ info.replaceChildren();info.scrollTop=0;
+ const [ref,script,name,hash,h64,w,n,packed,labels,tags]=r;
+ add(info,'strong',script+'  /  '+ref);
+ add(info,'h2',name||'Unnamed type');
+ add(info,'code','JOAAT '+hash+' · 64-bit ID '+h64);
+ add(info,'p',n.toLocaleString('en-US')+' positions · '+w*8+' bits per value'+(tags.includes('repeated')?' · repeated values retained':''));
+ if(!n){add(info,'p','The record declares zero positions. There is no value list.');return}
+ if(labels.length)add(info,'p','Member spellings are candidates from single hash matches.');
+ if(ref==='48391b87.638'||ref==='48391b87.1557'){const other='48391b87.'+(ref.endsWith('.638')?'1557':'638');add(info,'p','Two lists share a sequence of member keys but assign different values.');const a=add(info,'a','Compare the companion list');a.href='#'+other;a.onclick=()=>{if(location.hash==='#'+other)jump(other)}}
+ const values=packed.split(' '),positions=values.map((v,i)=>i).filter(i=>!needle||values[i]===needle.padStart(w*2,'0'));
+ const tools=add(info,'div');tools.className='paging';const total=add(tools,'span'),back=add(tools,'button','Earlier values'),next=add(tools,'button','More values');
+ const wrap=add(info,'div');wrap.className='wrap';const t=add(wrap,'table'),th=add(add(t,'thead'),'tr');
+ for(const h of ['Index','Raw hex','Unsigned','Signed',...(labels.length?['Member key and candidate']:[])])add(th,'th',h);
+ const body=add(t,'tbody');let from=0;
+ function page(){
+  body.replaceChildren();wrap.scrollTop=0;
+  total.textContent=(from+1)+'–'+Math.min(from+50,positions.length)+' of '+positions.length+(needle?' matches':'');
+  back.disabled=from===0;next.disabled=from+50>=positions.length;
+  for(const k of positions.slice(from,from+50)){
+   const tr=add(body,'tr'),v=BigInt('0x'+values[k]);
+   add(tr,'td',k);add(add(tr,'td'),'code',values[k]);add(tr,'td',String(v));add(tr,'td',String(BigInt.asIntN(w*8,v)));
+   if(labels.length){const cell=add(tr,'td');add(cell,'code',labels[k]);add(cell,'span',candidates[labels[k]]||'Unknown')}
+  }
+ }
+ back.onclick=()=>{from-=50;page()};next.onclick=()=>{from+=50;page()};page();
+ add(info,'p','The decimal columns show two interpretations of the same bits. Signedness and gameplay use remain open.');
+}
+function paint(){
+ $('records').replaceChildren();info.replaceChildren();
+ $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+rows.length:'No matching types';
+ $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
+ for(const row of rows.slice(start,start+10)){
+  const btn=add($('records'),'button',row[2]||row[1]);add(btn,'small',row[0]+' · '+row[6]+' values');
+  btn.setAttribute('aria-pressed',String(active===row[0]));btn.onclick=()=>{active=row[0];paint();};
+  if(row[0]===active)show(row);
+ }
+}
+function search(){
+ needle=value.value.trim().toLowerCase().replace(/^0x/,'').replace(/^0+(?=.)/,'');const words=q.value.toLowerCase().split(/\s+/);rows=all.filter(r=>(!filter.value||r[9].includes(filter.value))&&(!needle||(/^[0-9a-f]{1,16}$/.test(needle)&&match(r[7],r[5])))&&words.every(w=>hay.get(r[0]).includes(w)));
+ start=0;active=rows[0]?.[0];paint();
+}
+function jump(ref){needle=value.value=q.value='';filter.value='';if(ref.length===8){q.value=ref;search();return}rows=all;const i=all.indexOf(idx.get(ref));start=i<0?0:10*Math.floor(i/10);active=i<0?rows[0][0]:ref;paint()}
+for(const [id,r]of Object.entries({keys:'48391b87.638',flags:'48391b87.1557',byte:'48391b87.2795',large:'48391b87.1599',anon:'eb70469c.6'}))$(id).onclick=()=>jump(r);
+q.oninput=value.oninput=filter.onchange=search;$('clear').onclick=()=>jump('');
+$('prev').onclick=()=>{start-=10;active=rows[start][0];paint()};$('next').onclick=()=>{start+=10;active=rows[start][0];paint()};
+window.onhashchange=()=>jump(location.hash.slice(1));jump(location.hash.slice(1)||'48391b87.638');
+</script></main></body></html>
