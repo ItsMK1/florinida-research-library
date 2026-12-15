@@ -4,18 +4,18 @@ Series X 1.0.2.1 · [Browser](Type-families.html) · [Library](Library.html) · 
 
 The [interface map](Type-windows.md) at offset 96 also lists every direct and transitive base reference at offset zero.
 
-## Four leads across ten unnamed scripts
+## Four leads across eight unnamed scripts
 
-The ten programs have 96 outgoing type links. Nineteen cross into another module. Choose **Unnamed script families** in the library to see those four targets. The browser places unnamed children first. An identifier after a dot is a decimal type index within that program.
+The eight programs have 84 outgoing type links. Seventeen cross into another module. Choose **Unnamed script families** in the library to see those four targets. The browser places unnamed children first. An identifier after a dot is a decimal type index within that program.
 
 | Target | Unnamed program IDs | Evidence |
 |---|---|---|
 | [Ambient 78](Type-families.html#28810676.78) | 57612abc | Type 3 matches 60 of 71 methods. All five other children belong to named Cuban robbery scripts. |
 | [Ambient 22](Type-families.html#28810676.22) | eb70469c | Ten children match 41 to 52 of 60 methods. This broader group includes tip programs and Ambient 78 itself. |
-| [Explorable content 4](Type-families.html#b95f45c9.4) | 3696363d, b1501266, c4b4af16, e15a8196 | Four children match 79 to 84 of 91 methods. |
+| [Explorable content 4](Type-families.html#b95f45c9.4) | 3696363d, b1501266 | These two children match 79 and 83 of 91 methods. The other two, c4b4af16 and e15a8196, now have [verified script names](Name-review.md). |
 | [Open world 358](Type-families.html#0206057f.358) | 28497506, 6d980871, 97b68a88, f826e688 | Four children match 74 to 80 of 89 methods. The target has 310 children, so this connection alone says little about location or activity. |
 
-Shared structure helps narrow possible names. Exact script names still need to reproduce the stored 32-bit and 64-bit identifiers. No name was promoted.
+Shared structure helps narrow possible names. Exact script names still need to reproduce the stored 32-bit and 64-bit identifiers. This comparison alone established no names.
 
 ## Reading the field
 

@@ -117,7 +117,7 @@ function build(db,res,rows){
  assert.deepEqual([pairs.length,pairs.filter(r=>r[8]==='same_routine').length,pairs.filter(r=>r[8]==='internal_only').length],[2597,1194,294]);
  const shared=pairs.filter(r=>r[0]===r[1]);assert.equal(shared.length,531);
  for(const row of shared){assert.equal(row[10],scripts.get(row[0])||'');assert.equal(row[0],row[4])}
- assert.equal(shared.filter(r=>r[10]).length,525);
+ assert.equal(shared.filter(r=>r[10]).length,526);
  return {pairs,titles};
 }
 

@@ -7,7 +7,7 @@ Series X 1.0.2.1 · [Stage browser](Stage-records.html) · [Script lookups](Scri
 ## Follow an unnamed script
 
 - Choose **Grocery delivery**. In routine **bc98** of unnamed program **eb70469c**, site **00bcc7** supplies a literal equal to entity **96d0ef1f** in field 544 of layout **4928d7aa** (keysgroceriesdeliver). The next instruction at **00bccd** calls native **3e87dbfd88373c07**. Another key, **17693b73**, occurs at **00bcf7** in the same routine, which also contains the [persistent character lookup](Persistent-characters.md). The program has 27 matches across 21 keys in four routines.
-- Choose **Unnamed script matches** and search **e15a8196**. Its routine **17b6** compares the values **b3959cbc** and **e4f12a8e**. Both keys occur in field 544 of layout **e15a8196**. There are three literal occurrences and six stage records. Neither example establishes the name of the program.
+- Clear the filter and search **e15a8196** (smallcamperspotsmithridatismguy). Its routine **17b6** compares the values **b3959cbc** and **e4f12a8e**. Both keys occur in field 544 of layout **e15a8196**. There are three literal occurrences and six stage records. The name comes from [independent hash checks](Name-review.md).
 - Choose **Placed entity calls**. All 1,687 matched sites followed by native **3e87dbfd88373c07** involve field 544. These calls span 175 programs, out of 1,993 total call sites in 235 programs for this native. Its existing placed-entity label remains provisional.
 - Choose **77 points** for a group with several point lists. The stage and item columns distinguish lists. Each index starts at zero. The browser rounds coordinates to three decimals and the CSV preserves the source float values.
 

@@ -34,7 +34,7 @@ Choose **Additional comparisons** for 43 groups from the last row with separate 
 
 The first six rows represent 26,332 candidate groups and 212,729 sites. The [earlier layout index](Story-layouts.md) required a globally unique layout and role. Of the candidate groups here, 3,715 covering 100,696 calls lack that earlier program and key combination. The earlier index and its ambiguity records remain unchanged.
 
-Eight of the ten unnamed programs have direct keys in this set. Their 88 groups cover 1,107 calls. Of these, 86 groups covering 1,105 calls have a matching layout and usual role. Another 49 calls from unnamed programs have no direct key under this scan. A recurring vehicle or location can narrow a search for a script name. It cannot prove its spelling.
+Seven of the eight unnamed programs have direct keys in this set. Their 79 groups cover 1,097 calls. Of these, 77 groups covering 1,095 calls have a matching layout and usual role. Another 45 calls from unnamed programs have no direct key under this scan. A recurring vehicle or location can narrow a search for a script name. It cannot prove its spelling.
 
 ## Evidence and limits
 

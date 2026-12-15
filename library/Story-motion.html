@@ -37,9 +37,9 @@ function show([id,hash,name,source,ordinal,anims,checked,flagged,tags,items]){
  if(+flagged)add(info,'strong','Flagged rows have unresolved animation windows. Their duration is withheld here.');
  if(id==='e428b918'){
   const note=add(info,'div');note.className='arm';
-  add(note,'a','Text call in unnamed script e15a8196').href='Text-calls.html#e15a8196.000342';
+  add(note,'a','Text call in smallcamperspotsmithridatismguy (e15a8196)').href='Text-calls.html#e15a8196.000342';
   add(note,'a',' · Placement model').href='Asset-list.html#10328931058ed165';
-  add(note,'p','The recording path includes the table name discoscs3. The clip name shares its model stem with a placement in that script’s layout. Playback and the script name remain unconfirmed.');
+  add(note,'p','The recording path includes the table name discoscs3. The clip name shares its model stem with a placement in that script’s layout. Both script hashes match the name. Playback remains unverified.');
  }
  const find=add(info,'input');find.type='search';find.placeholder='Filter clips in this dictionary';find.setAttribute('aria-label',find.placeholder);
  const words=q.value.toLowerCase().trim().split(/\s+/).filter(s=>s&&!(id+' '+hash+' '+name+' '+source+' '+ordinal+' '+tags.join(' ')).toLowerCase().includes(s));

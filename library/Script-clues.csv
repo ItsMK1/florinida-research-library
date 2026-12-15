@@ -7,7 +7,7 @@ id,candidate_literals,research_lead
 97b68a88,ie_tcanm hat gator cargo rewardarea,Animal transport and reward references
 ab797626,ie_trapf paramedic doorblocked ambulance,Compare the emergency response and blocked door prompts
 b1501266,prop unlocked discoverables,Investigate the unlock check alongside other discoverable sites
-c4b4af16,civ event_entity_destroyed exit,Generic conversation and entity references. No unique title established
-e15a8196,discoscs3 toad put_back sec_loop,Compare the toad reference and interaction loop
+c4b4af16,civ event_entity_destroyed exit,Story dictionary 210b6720 adds the sunning guys clue. Both script hashes match
+e15a8196,discoscs3 toad put_back sec_loop,Story recording e428b918 adds the mithridatism clue. Both script hashes match
 eb70469c,keysbosscleanupintro keysbossshoprent addictrecoverycenter mechanicintro,Several known scripts are referenced here. Check for a shared task controller
 f826e688,guardiabrothers rel_gang_guardia handover_money shootout,Compare the handover and encounter branches

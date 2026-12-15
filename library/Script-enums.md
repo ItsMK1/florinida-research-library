@@ -23,7 +23,7 @@ Each spelling reproduces the key with lowercase JOAAT. Single hashes cannot esta
 
 Search the exact hexadecimal value 80054033 to compare several large tables, or 8000df75e55c8e96 to inspect an eight-byte value. The browser uses integer arithmetic for both signed and unsigned readings. A match alone cannot establish a model, asset or runtime meaning. The two decimal columns give alternative readings of the stored bits.
 
-The main library indexes 722 program summaries. Within them, 27,570 nonempty lists contain 605,352 positions and 93 records have no list. The 27,663 records include 233 lists with repeated values and six types with existing names. Nine unnamed programs account for 157 lists and 1,632 positions. [Program eb70469c](Script-enums.html#eb70469c) alone has 72 lists and 741 positions. Program 57612abc has no record with this marker.
+The main library indexes 722 program summaries. Within them, 27,570 nonempty lists contain 605,352 positions and 93 records have no list. The 27,663 records include 233 lists with repeated values and six types with existing names. Seven unnamed programs account for 153 lists and 1,617 positions. [Program eb70469c](Script-enums.html#eb70469c) alone has 72 lists and 741 positions. Program 57612abc has no record with this marker.
 
 These are script records. The [archive enum browser](Enumerations.html) reads a different format. No automatic name or identity transfer was made.
 

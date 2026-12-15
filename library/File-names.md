@@ -25,4 +25,4 @@ Both tests derive the local patterns again, compare the low 64 bits of MurmurHas
 
 * [117 script assets](Asset-list.md) gained name candidates. Sixteen have matching placement model keys, including [tl_notebook_page_08](Asset-list.html#0aa200e56a51322e).
 * [Eight table names](Language-tables.md) matched in all 13 locales. The [collehunttut table](File-names.html#27dd738f5d3893d2) contains [key 317d48db](Text-keys.html#317d48db).
-* The 17 script keys with newly named sources occur at 23 sites. None belongs to the ten unnamed programs or directly precedes a native under review. All ten script names and 102 native reviews remain open.
+* The 17 script keys with newly named sources occur at 23 sites. None belongs to the eight unnamed programs or directly precedes a native under review. All eight script names and 102 native reviews remain open.

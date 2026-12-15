@@ -63,6 +63,8 @@ for(const x of fileDB.prepare("select archive,ordinal,hash from files where name
 }
 assert.equal(seen.size+candidates.size,0);
 assert.equal(unnamedEntries,611104-n('archive_name_matches')-supplements.length);
+assert(fs.readFileSync('Library.html','utf8').includes(num(1255039-unnamedEntries)+' of 1,255,039 · '+num(unnamedEntries)+' still unnamed'));
+assert(fs.readFileSync('Progress.md','utf8').includes('| Archive file names including candidates | '+num(1255039-unnamedEntries)+' | 1,255,039 | '+num(unnamedEntries)+' unnamed |'));
 const progress=['# Florinida FR · Series X 1.0.2.1 research inventory','',preview||pending.length?'Interim audit. Scanning is incomplete. See Progress.md for the current batch.':'Offline inventory and consistency checks complete. Runtime behavior still needs testing.','',last.when+' · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)','',
 '| Coverage | Indexed | Unresolved or qualified |','| --- | ---: | --- |',
 '| Files in 22 archives | 1,255,039 | 643,935 original names and '+num(n('archive_name_matches'))+' [archive matches](Archive-names.md) plus '+num(n('language_name_matches'))+' [language file matches](Language-tables.md) from '+num(n('language_names'))+' candidate names, '+num(n('waypoint_names'))+' [route names](Waypoint-names.csv), '+num(n('file_name_evidence'))+' [additional file matches](File-names.md) and '+num(storyNames)+' [story dictionary names](Story-motion.md). '+num(unnamedEntries)+' unnamed entries across '+num(stillUnknown.size)+' distinct hashes. |',

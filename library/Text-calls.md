@@ -22,9 +22,9 @@ The first six functions have 364 matches to table IDs. The other five have 4,000
 
 ## Evidence in unnamed scripts
 
-Seven unnamed programs have 87 calls here. The scan traces 43 inputs across those seven programs.
+Five unnamed programs have 79 calls here. The scan traces 37 inputs across those five programs. The examples also include a program named with help from [story animations](Name-review.md).
 
-- [e15a8196](Text-calls.html#e15a8196.000342) uses 0450da8b before a proposed request. This identifies discoscs3. The [action prompt at 001a6e](Text-calls.html#e15a8196.001a6e) uses e39c7f14, the sole row key in that table. These are separate routines.
+- smallcamperspotsmithridatismguy [e15a8196](Text-calls.html#e15a8196.000342) uses 0450da8b before a proposed request. This identifies discoscs3. The [action prompt at 001a6e](Text-calls.html#e15a8196.001a6e) uses e39c7f14, the sole row key in that table. These are separate routines.
 - [28497506](Text-calls.html#28497506.004943) uses local 1 and key 5524a1b5 at 004922 and 004943. Seven such pairs occur in this program. The two proposed function names are estimates. Each of the 21 pairs across four programs loads the same local slot before constructing the same key for both calls.
 - [eb70469c](Text-calls.html#eb70469c.01903c) uses cb832294 at 01901d and 01903c. [f826e688](Text-calls.html#f826e688.015aff) uses 303860ab at 015aff and 0161cc. Both numbers lack a match in the English table and row indexes.
 

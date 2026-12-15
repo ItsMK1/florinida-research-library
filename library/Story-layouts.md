@@ -21,7 +21,7 @@ All 2,309 ZMT files under the final story layout archive now have an entry. The 
 
 The full archive contributes 92,031 character, vehicle and object placements. Of those, 41,121 join to verified character and prop names by both model and asset ID, and 13,941 vehicles join to factory presets. A separate set of 1,452 layout names comes from the credited Kerosene comparison. Their file identities match both stored hashes, and the name following the scriptlayout prefix reproduces the internal layout ID. Thirty of these names apply to recovered records.
 
-[A further 182 layout names](Story-name-matches.csv) bring the named count to 1,634. The other 675 remain unnamed. Search **Layout identifiers** in the library for the [new comparisons](Layout-pairs.md) using both the archive key and internal ID.
+[A further 184 layout names](Story-name-matches.csv) bring the named count to 1,636. The other 673 remain unnamed. Search **Layout identifiers** in the library for the [new comparisons](Layout-pairs.md) using both the archive key and internal ID.
 
 ## Script evidence
 
@@ -30,7 +30,7 @@ The full archive contributes 92,031 character, vehicle and object placements. Of
 * [Placement cross-check](Scenario-cross-check.csv) groups 255,414 constant sites across 846 layouts. The referenced stage, group or entity key must be unique to one layout and role. Of these sites, 253,694 occur in programs that also contain a direct layout ID candidate.
 * [Ambiguous sites](Story-ambiguous.csv) preserve 2,883 earlier assignments involving 191 keys that lost uniqueness when the missing layouts were added. The table shows the previous assignment for review. These sites are no longer counted as unique links.
 
-Six layouts lack either kind of script match. They are `442dc11f`, `b90da8d6`, `902b43a0`, `1d78614a`, `e13fe8d2` and `d6fbd44a`. Six of the ten unnamed programs share an ID with a layout. These are different sets. None of those six programs gains a verified spelling from the match.
+Six layouts lack either kind of script match. They are `442dc11f`, `b90da8d6`, `902b43a0`, `1d78614a`, `e13fe8d2` and `d6fbd44a`. Five of the eight unnamed programs share an ID with a layout. These are different sets. None of those five programs gains a verified spelling from the match.
 
 ## Verification
 

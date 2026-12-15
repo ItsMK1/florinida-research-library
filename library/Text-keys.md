@@ -8,7 +8,7 @@ Of 1,554,728 scalar constants in 746 programs, 57,846 have the same 32-bit value
 
 ## Unnamed scripts
 
-All ten unnamed scripts have matches. Together they account for 652 sites and 369 distinct keys. The three largest groups belong to eb70469c (432 sites), 97b68a88 (125) and 28497506 (52).
+All eight unnamed scripts have matches. Together they account for 629 sites and 360 distinct keys. The three largest groups belong to eb70469c (432 sites), 97b68a88 (125) and 28497506 (52).
 
 - [2b180578](Text-keys.html#2b180578) occurs at 00023c in 57612abc. The earlier [layout comparison](Layout-pairs.md) linked it to Fleeca at Ocean Beach. It also occurs in airportheistdrone, story000 and robberbankjob. A single key cannot establish the program name.
 - [2c3e4deb](Text-keys.html#2c3e4deb) in 28497506 matches a row in ie_dlsup. [2de61fa9](Text-keys.html#2de61fa9) in 97b68a88 matches a row in ie_tcanm. These are row keys within the tables referenced in the earlier [script clues](Script-clues.csv).

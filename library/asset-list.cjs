@@ -113,7 +113,7 @@ function browser(js){
  els.unfiled.onclick();assert(details().includes('No file')&&details().includes('35 placement rows'));
  els.zero.onclick();assert(details().includes('POSITION 0')&&details().includes('Name unresolved'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',36510],['archive',31900],['unresolved',19651],['placed',2472],['no-file',4610],['named',16859],['multiple',8159],['both-hashes',8230],['unnamed-script',49],['model-key',2319]]){
+ for(const [f,n] of [['',36510],['archive',31900],['unresolved',19651],['placed',2472],['no-file',4610],['named',16859],['multiple',8159],['both-hashes',8230],['unnamed-script',45],['model-key',2319]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='b1501266 notes_markings';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));

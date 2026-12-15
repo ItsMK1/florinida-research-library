@@ -236,7 +236,7 @@ function browser(js){
  els.mod.onclick();assert(els.total.textContent.endsWith(' of 264'));els.anonymous.onclick();assert(els.total.textContent.endsWith(' of 2')&&details().includes('4aa41c5d'));
  els.extra.onclick();assert(els.total.textContent.endsWith(' of 187'));els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
  els.clear.onclick();assert(els.total.textContent.endsWith(' of 2,348'));
- for(const [f,n] of [['checks','1,923'],['zero',7],['both',5],['reset',113],['callback',92],['paired',27],['join',12],['none',550],['unnamed',34],['args',425],['missing',6]]){
+ for(const [f,n] of [['checks','1,923'],['zero',7],['both',5],['reset',113],['callback',92],['paired',27],['join',12],['none',550],['unnamed',33],['args',425],['missing',6]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.q.value='nothing_matches_this_record';els.q.oninput();assert.equal(els.info.children.length,0);

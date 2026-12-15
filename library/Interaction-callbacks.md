@@ -8,7 +8,7 @@ Choose **Interaction callbacks** in the library to search all 3,169 calls across
 
 OpenRage labels `bf3072e0cffae89e` as `PLAYER::IS_PLAYER_CONTROL_ON`. Its input often looks like an interaction option. The callback comparison finds **34 distinct calls** in 12 programs that read the same first-argument field as a callback binding. There are 64 relationships because the same routine can be referenced from several places. Nine of the 34 calls also appear in the earlier [removal guards](Interaction-guards.csv).
 
-In unnamed script `e15a8196` the instructions show this sequence.
+In `smallcamperspotsmithridatismguy` (`e15a8196`) the instructions show this sequence.
 
 | Routine | Site | Observation |
 |---|---|---|
@@ -20,7 +20,7 @@ In unnamed script `e15a8196` the instructions show this sequence.
 
 This is the only linked comparison with that exact equality-and-return pattern. The field can change between reads. Neither runtime object identity nor the meaning of a positive result is established. The original label remains disputed.
 
-Unnamed script `eb70469c` has two more direct links, to routines 1eaa8 and 200dd. The latter links to the same action ID, `86466347`, through field +0x1c. Among all ten unnamed scripts, four contain 23 callback sites, 18 with targets. The other two are `b1501266` and `c4b4af16`. None of these clues establish a script name.
+Unnamed script `eb70469c` has two more direct links, to routines 1eaa8 and 200dd. The latter links to the same action ID, `86466347`, through field +0x1c. Two of the eight unnamed scripts, `eb70469c` and `b1501266`, contain 17 callback sites, 14 with targets. The callbacks alone do not establish a script name.
 
 ## Coverage and limitations
 

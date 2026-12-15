@@ -16,11 +16,11 @@ The story000.rpf inventory contains 9,189 ZCD files. The earlier [scenario searc
 
 Every clip name reproduces its stored 32-bit ID and every duration field contains a finite nonnegative number. SixNG reports 143,374 missing windows across the flagged rows. The [mixed example](Story-motion.html#000e96b7) has ten checked and ten flagged clips. Flagged rows retain reported values in the CSV for review. The browser withholds their timing. The cause of the missing windows remains open. Neither a successful metadata check nor a missing window establishes whether a clip plays in game.
 
-## Evidence for unnamed script e15a8196
+## Evidence for smallcamperspotsmithridatismguy (e15a8196)
 
 The [recording](Story-motion.html#e428b918) at file ordinal 99680 contains the path segment discoscs3. That name hashes to 0450da8b, the literal at the [table request candidate](Text-calls.html#e15a8196.000342). The [language table](Language-tables.html#9ab599d75296e446) has one key in each locale.
 
-The recording has a single clip, ex_discoscmg_m_00^0. Removing the occurrence suffix gives ex_discoscmg_m_00. That spelling reproduces both the asset ID 10328931058ed165 and model key 6e28fb17 in [a placement](Asset-list.html#10328931058ed165) in layout e15a8196. These two matches suggest an encounter association. The program name, runtime path and playback remain unverified.
+The recording has a single clip, ex_discoscmg_m_00^0. Removing the occurrence suffix gives ex_discoscmg_m_00. That spelling reproduces both the asset ID 10328931058ed165 and model key 6e28fb17 in [a placement](Asset-list.html#10328931058ed165) in layout e15a8196. These two matches suggest an encounter association. The [name review](Name-review.md) confirms the program and layout spellings against their stored identifiers. The runtime path and playback remain unverified.
 
 ## Verification
 

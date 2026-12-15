@@ -2980,9 +2980,9 @@ c41c3def,compoundcriminalcartheftring,c41c3def,waypoints,25,16,1
 c485fe4d,banklombankpeacockbay,c485fe4d,group,8,8,1
 c485fe4d,banklombankpeacockbay,c485fe4d,peds,8,4,1
 c485fe4d,banklombankpeacockbay,c485fe4d,volumes,9,7,1
-c4b4af16,,8193cbb1,peds,6,3,1
-c4b4af16,,8193cbb1,vehicles,7,3,1
-c4b4af16,,8193cbb1,volumes,4,3,1
+c4b4af16,smallcamperspotsperineumsunningguys,8193cbb1,peds,6,3,1
+c4b4af16,smallcamperspotsperineumsunningguys,8193cbb1,vehicles,7,3,1
+c4b4af16,smallcamperspotsperineumsunningguys,8193cbb1,volumes,4,3,1
 c51852ed,frontcriminalelderlypharmaceuticals,c51852ed,peds,3,2,1
 c51852ed,frontcriminalelderlypharmaceuticals,c51852ed,stage,1,1,1
 c6168629,compoundcriminalgraffitilab,c6168629,group,73,48,1
@@ -3366,7 +3366,7 @@ e0deb6bb,keysbosssalvagedrugsaftermath,e0deb6bb,peds,11,1,1
 e0deb6bb,keysbosssalvagedrugsaftermath,e0deb6bb,volumes,8,3,1
 e0deb6bb,keysbosssalvagedrugsaftermath,e0deb6bb,waypoints,3,2,1
 e0fa7f78,dirtycopshakedownfounddrugs,3a07fdc4,volumes,3,1,1
-e15a8196,,e15a8196,peds,3,2,1
+e15a8196,smallcamperspotsmithridatismguy,e15a8196,peds,3,2,1
 e1986541,billionairehouseattack,e1986541,group,44,21,1
 e1986541,billionairehouseattack,e1986541,objects,49,26,1
 e1986541,billionairehouseattack,e1986541,peds,848,104,1

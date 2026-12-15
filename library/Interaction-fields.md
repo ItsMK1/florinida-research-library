@@ -12,7 +12,7 @@ Of 721 reads, 246 have one candidate action, 21 have multiple candidates and 454
 - [Story Hubs](Interaction-fields.html#074c5c69.12f169) has two candidate writes for +0x34c. One occurs earlier in the same routine. The other is in a routine called directly with the first argument. Both have action d338bd4d.
 - [Club Video](Interaction-fields.html#3a73c1ad.0037fa) illustrates ambiguity. Offset +0x40 matches both 9ce3cbae and ca2a4b00.
 
-Across the 30 sampled reads in eb70469c, 24 match 86466347, five match 881f0204 and one matches fa7cd27f. One additional sampled read in unnamed script e15a8196 has no matching write.
+Across the 30 sampled reads in eb70469c, 24 match 86466347, five match 881f0204 and one matches fa7cd27f. One additional sampled read in smallcamperspotsmithridatismguy (e15a8196) has no matching write.
 
 ## Checks and limits
 

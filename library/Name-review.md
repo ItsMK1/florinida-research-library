@@ -2,17 +2,28 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
-## Story recording in e15a8196
+## Two names from story animations
 
-The [recording dictionary](Story-motion.html#e428b918) includes the same table name used at [call 000342](Text-calls.html#e15a8196.000342). Its only clip shares a model name with [a placement](Asset-list.html#10328931058ed165) in the corresponding layout. [Both comparisons](Story-motion.md) support a connection to the encounter. The program name remains open.
+The [two script spellings](Script-name-recordings.csv) bring the total to **738 of 746** programs. The [layout records](Story-name-matches.csv) supply a separate check. Each script name reproduces the stored JOAAT and 64-bit archive hash. Each layout basename reproduces the internal layout ID, and adding `scriptlayout/` reproduces both archive identifiers. Both layout keys occur in the same routine in each corresponding program.
+
+| Program | Verified name | Layout basename |
+| --- | --- | --- |
+| e15a8196 | smallcamperspotsmithridatismguy | smallcamperspotsmithridatismguy |
+| c4b4af16 | smallcamperspotsperineumsunningguys | perineumsunningguys |
+
+The [sunning guys dictionary](Story-motion.html#210b6720) provided a search phrase for c4b4af16. The model stem `ex_discoscpsg_m_00` matches asset 6a67a1ed8e0cddd5 and model ee14eafd in layout 8193cbb1. The animation and model clues led to candidates. Only the hash checks established the spellings. Actual playback remains untested.
+
+### Story recording in e15a8196
+
+The [recording dictionary](Story-motion.html#e428b918) includes the same table name used at [call 000342](Text-calls.html#e15a8196.000342). Its only clip shares a model name with [a placement](Asset-list.html#10328931058ed165) in the corresponding layout. [Both comparisons](Story-motion.md) support a connection to the encounter. The recording path contains the phrase `mithridatism_guy`.
 
 ## Text calls in unnamed scripts
 
-[Text calls](Text-calls.md) traces 43 inputs in seven unnamed scripts. One [proposed table request](Text-calls.html#e15a8196.000342) in e15a8196 identifies a table with just one row. The same program uses that row key before a proposed prompt call.
+[Text calls](Text-calls.md) traces 37 inputs in five unnamed scripts. In a newly named program, one [proposed table request](Text-calls.html#e15a8196.000342) in e15a8196 identifies a table with just one row. The same program uses that row key before a proposed prompt call.
 
 ## English text keys in unnamed scripts
 
-[Text keys](Text-keys.md) compares 652 occurrences in the ten unnamed scripts with local table indexes. The [Ocean Beach key](Text-keys.html#2b180578) occurs in four scripts. A [different key in murderisland](Text-keys.html#f9cbfff2) precedes a disputed call. Both questions remain open.
+[Text keys](Text-keys.md) compares 629 occurrences in the eight unnamed scripts with local table indexes. The [Ocean Beach key](Text-keys.html#2b180578) occurs in four scripts. A [different key in murderisland](Text-keys.html#f9cbfff2) precedes a disputed call. Both questions remain open.
 
 ## Scenario constants in b1501266 and eb70469c
 
@@ -64,9 +75,9 @@ The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matc
 
 [Interface slots](Type-windows.md) connects candidate routines to 43 call sites for nine disputed IDs. Fifteen types in two unnamed programs have ranges for both dynamic update interfaces. Shared routines and local routines are distinguished. The associations leave the labels open.
 
-## Shared types in the ten unnamed programs
+## Shared types in the eight unnamed programs
 
-[Type families](Type-families.md) finds 19 imported links to four target types. Program `57612abc` shares a target with five Cuban robbery scripts. The evidence narrows possible names without establishing the exact spelling. All ten remain open.
+[Type families](Type-families.md) finds 17 imported links to four target types. Program `57612abc` shares a target with five Cuban robbery scripts. The evidence narrows possible names without establishing the exact spelling. All eight remain open.
 
 ## Vehicle speed and clearance
 
@@ -86,7 +97,7 @@ The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matc
 
 ## Layout identifiers in unnamed scripts
 
-[Layout pairs](Layout-pairs.md) cover 38 pairs across the ten unnamed programs. Six programs share their internal ID with a layout. The Fleeca comparison now includes a local label and five related virtual tables. Twelve layouts in `28497506` fit a shared prefix and numbered suffixes. Neither pattern establishes a script spelling.
+[Layout pairs](Layout-pairs.md) cover 36 pairs across the eight unnamed programs. Five programs share their internal ID with a layout. The Fleeca comparison now includes a local label and five related virtual tables. Twelve layouts in `28497506` fit a shared prefix and numbered suffixes. Neither pattern establishes a script spelling.
 
 ## Interaction callback evidence
 
@@ -102,7 +113,7 @@ The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matc
 
 ## Script identities
 
-[Kerosene Research](https://kerosene.gg/research/database/) by ACDevkit and contributors supplied [two script names](Script-name-kerosene.csv), `atvspeedersstunt4x4` and `iecarcrashtrappedinfire`. Both matched the local JOAAT and 64-bit archive keys. This brings the library to 736 named programs out of 746, leaving 10 unresolved.
+[Kerosene Research](https://kerosene.gg/research/database/) by ACDevkit and contributors supplied [two script names](Script-name-kerosene.csv), `atvspeedersstunt4x4` and `iecarcrashtrappedinfire`. Both matched the local JOAAT and 64-bit archive keys. At that stage 736 of 746 programs had names. The two story animation matches above bring the total to 738.
 
 The [preceding two matches](Script-name-references.csv) brought the library to 734. Search for `keysgohomeandsleep` or `compoundbikerdrugfacility` in the library or use **Called by script** in Functions.
 
@@ -132,7 +143,7 @@ All 12 have [searchable clues](Script-clues.csv) with [116 constant occurrences]
 
 Search the script category by an eight-digit hexadecimal value, such as `d8c2c581`. The [first occurrence table](Script-shared-constants.csv) lists 1,333 program and literal pairs. It covers 420 distinct values from the 12 scripts then unnamed and 268 named programs. Across all 746 listings we took only explicit `const.u32` instructions with values from `00010000` through `fffeffff`, shared by two to six programs. Each row gives the first occurrence in listing order within that program. High and low values outside that range include many small integers and masks. A matching constant can represent an unrelated value.
 
-| Search | Unnamed script | Where to compare |
+| Search | Script at time of comparison | Where to compare |
 | --- | --- | --- |
 | `5da34baa` | `57612abc` | The script returns this value. cubancontact compares it in a branch and story000 also contains it. |
 | `d8c2c581` | `6d980871` | This value occurs only here and in clubpromoter. The unnamed script uses it near an audio mix call. |

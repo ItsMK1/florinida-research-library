@@ -2,7 +2,11 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**547,153 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**547,157 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+
+## Script names from story animations
+
+[Two script names](library/Script-name-recordings.csv) bring coverage to **738 of 746**. The [evidence](library/Name-review.md) connects each name to a story dictionary and a layout. Both script identifiers and all three layout identifiers match. Eight scripts remain unnamed.
 
 ## Story layouts
 
@@ -20,7 +24,7 @@ Choose **Interaction verbs** in the [offline library](library/Library.html) to e
 
 ## Goal context research
 
-Use the [offline call browser](library/Contexts.html) to trace 314 input IDs across seven proposed native operations. Filter by unnamed scripts to inspect 147 calls, including four callback pairs in **eb70469c**. The [evidence notes](library/Contexts.md) explain the 16 tentative hash matches and why the activation label remains disputed.
+Use the [offline call browser](library/Contexts.html) to trace 314 input IDs across seven proposed native operations. Filter by unnamed scripts to inspect 111 calls, including four callback pairs in **eb70469c**. The [evidence notes](library/Contexts.md) explain the 16 tentative hash matches and why the activation label remains disputed.
 
 ## Script lookups
 
@@ -58,7 +62,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Text keys in scripts
 
-[Browse 19,817 English text keys](library/Text-keys.html) that match script constants at 57,846 sites. The [comparison](library/Text-keys.md) covers all ten unnamed programs and retains [ambiguous sources](library/Text-keys.html#22216576). Check the [disputed native example](library/Text-keys.html#f9cbfff2) alongside six other programs using the same number.
+[Browse 19,817 English text keys](library/Text-keys.html) that match script constants at 57,846 sites. The [comparison](library/Text-keys.md) covers all eight unnamed programs and retains [ambiguous sources](library/Text-keys.html#22216576). Check the [disputed native example](library/Text-keys.html#f9cbfff2) alongside six other programs using the same number.
 
 ## Route fields
 
@@ -122,7 +126,7 @@ The [layout comparison](library/Enum-layouts.html) connects 40,281 script list p
 
 ## Script enums
 
-The [script enum browser](library/Script-enums.html) shows 605,352 values from 722 programs, including nine unnamed scripts. Compare [two lists sharing three keys](library/Script-enums.html#48391b87.638) or search the original values in hexadecimal. The [evidence guide](library/Script-enums.md) explains the candidate names and how these lists differ from archived definitions.
+The [script enum browser](library/Script-enums.html) shows 605,352 values from 722 programs, including seven unnamed scripts. Compare [two lists sharing three keys](library/Script-enums.html#48391b87.638) or search the original values in hexadecimal. The [evidence guide](library/Script-enums.md) explains the candidate names and how these lists differ from archived definitions.
 
 ## Slot paths to disputed calls
 
@@ -160,9 +164,9 @@ Choose **Waypoint inputs** to search [672 recording inputs](library/Waypoint-inp
 
 ## Archive names and unresolved scripts
 
-Choose **Layout identifiers** to search [2,597 script and layout links](library/Layout-pairs.md). The new [182 layout names](library/Story-name-matches.csv) match both file hashes and the internal layout ID.
+Choose **Layout identifiers** to search [2,597 script and layout links](library/Layout-pairs.md). The new [184 layout names](library/Story-name-matches.csv) match both file hashes and the internal layout ID.
 
-[Archive name search](library/Archive-names.md) links **58,339 distinct names** to 72,761 previously unnamed file entries. Of those entries, 44,677 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 42 calls from unnamed programs to disputed natives. 102 label reviews remain open.
+[Archive name search](library/Archive-names.md) links **58,343 distinct names** to 72,765 previously unnamed file entries. Of those entries, 44,681 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 39 calls from unnamed programs to disputed natives. 102 label reviews remain open.
 
 **Native call patterns** links [401 local calls and 560 comparisons](library/Native-call-patterns.md). Four more OpenRage labels are provisional. Three of these checks use VISE v0.6.0 signature research from letilav0 and contributors.
 
@@ -180,7 +184,7 @@ Download the **full offline pack** from [Releases](https://github.com/ItsMK1/flo
 
 The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
 
-- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 736 named scripts and 4,672 native labels including provisional names. 10 scripts and 2,157 native IDs remain unresolved.
+- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 738 named scripts and 4,672 native labels including provisional names. 8 scripts and 2,157 native IDs remain unresolved.
 - [Script type browser](library/Script-types.html) · 167,026 type records with [5,617 imported module ranges](library/Script-types.md) and 1,473 distinct verified type names.
 - [Menu animation and spawner research](library/Menu-notes.md)
 - [Scenario definitions and story animation references](library/Scenario-links-notes.md)
@@ -201,7 +205,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**6.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 547,153 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**6.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 547,157 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (7.6%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

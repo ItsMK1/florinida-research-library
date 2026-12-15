@@ -102,7 +102,7 @@ function browser(js){
  els.shared.onclick();assert(details().includes('Comparison match')&&details().includes('27eb33d7'));
  els.object.onclick();assert(details().includes('PROP · 7 calls'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',5825],['lookup',3559],['unseen',3823],['full',5597],['multiple',1061],['control',353],['unnamed',40]]){
+ for(const [f,n] of [['',5825],['lookup',3559],['unseen',3823],['full',5597],['multiple',1061],['control',353],['unnamed',37]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='eb70469c.55 07fc59a4';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));

@@ -212,7 +212,7 @@ function derive(db,res,rows,points,lits){
  const hits=[...distinct.values()],native=hits.filter(x=>x[8]),direct=native.filter(x=>x[9]==='1'&&x[3]==='02e');
  assert.deepEqual([rows.length,points.length,lits.length,hits.length,native.length,direct.length],[15487,7085,4580,3119,2124,2105]);
  assert.equal(new Set(rows.map(x=>x[0])).size,775);assert.equal(catalog.length,5254);assert.equal(Object.keys(traces).length,1593);
- assert.equal(hits.filter(x=>!programs[x[0]]).length,30);
+ assert.equal(hits.filter(x=>!programs[x[0]]).length,27);
  const top=direct.filter(x=>x[8]==='4467610');assert.equal(top.length,1687);assert(top.every(x=>x[13]==='544'));assert.equal(unique(top.map(x=>x[0])).length,175);
  assert.equal(hits.filter(x=>x[11]==='join').length,0);
  for(const [kind,n,total] of [['stage_key',19,30],['profile_id',24,36]]){
@@ -235,9 +235,9 @@ function browser(js){
  assert(details().includes('prop_am_con_crate_pallet_01a')&&details().includes('Unnamed script (eb70469c)'));
  els.groceries.onclick();assert(details().includes('00bcc7')&&details().includes('3e87dbfd88373c07')&&details().includes('keysgroceriesdeliver'));
  els.route.onclick();assert(details().includes('77 points'));els.calls.onclick();assert(els.total.textContent.endsWith(' of 753'));
- els.unnamed.onclick();assert(els.total.textContent.endsWith(' of 23'));els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
+ els.unnamed.onclick();assert(els.total.textContent.endsWith(' of 21'));els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
  els.clear.onclick();assert(els.total.textContent.endsWith(' of 5,254'));
- for(const [f,n] of [['named','1,552'],['missing',108],['literal','1,593'],['direct',987],['anonymous',66],['points',405]]){
+ for(const [f,n] of [['named','1,552'],['missing',108],['literal','1,593'],['direct',987],['anonymous',64],['points',405]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.slot.value='400';els.slot.onchange();assert(els.total.textContent.endsWith(' of 1,660'));

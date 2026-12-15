@@ -57,7 +57,7 @@ function discover(db,res){
  scan("select 'scriptlayout/'||json_extract(data,'$[0]') name from kerosene_research where topic='scripts' and json_extract(data,'$[1]')='Script layout'",'Kerosene layout');
  scan("select json_extract(data,'$[0]') name from kerosene_research where topic='scripts' and json_extract(data,'$[1]')='Parsed script data'",'Kerosene parsed data');
  const story=fs.readFileSync(file('Story-name-matches.csv'),'utf8').replaceAll('\r','');
- assert.equal(require('node:crypto').createHash('sha256').update(story).digest('hex'),'248d1ee418c8fc97a9d6df7380b91a7790119aef660483ff5ebd193971d5997e');
+ assert.equal(require('node:crypto').createHash('sha256').update(story).digest('hex'),'6627c54bdc5f4698b83389e54e4f0cb129ea65bded5fab10aba10f8ea8c970f1');
  const local=new Map(db.prepare('SELECT layout,hash FROM layout_files').all().map(r=>[r.layout,r.hash]));
  const scripts=new Map(db.prepare('SELECT id,name FROM program_names').all().map(r=>[r.id,r.name]));
  const keys=new Map(res.prepare("SELECT hash,joaat FROM files WHERE kind='zmt' AND archive='pack/story000/story000_script.rpf'").all().map(r=>[r.hash,r.joaat]));
@@ -123,8 +123,8 @@ const review= `WITH ranked AS (SELECT hash,rva,sites,row_number() OVER(ORDER BY 
 function build(){
  const db=new DatabaseSync(file('events.sqlite')),res=new DatabaseSync(file('Resources.sqlite'),{readOnly:true});
  const entries=discover(db,res),index=titles(entries),calls=db.prepare(review).all().map(Object.values);
- assert.equal(entries.length,72761);assert.equal(index.length,58339);assert.equal(calls.length,42);
- assert.equal(entries.filter(x=>x[4]!==null).length,44677);
+ assert.equal(entries.length,72765);assert.equal(index.length,58343);assert.equal(calls.length,39);
+ assert.equal(entries.filter(x=>x[4]!==null).length,44681);
  db.exec('BEGIN IMMEDIATE');
  try{
   db.exec(`CREATE TABLE IF NOT EXISTS archive_name_matches(archive TEXT,ordinal INTEGER,kind TEXT,hash TEXT,stored_joaat TEXT,name TEXT,source TEXT,PRIMARY KEY(archive,ordinal)) WITHOUT ROWID;
@@ -147,17 +147,17 @@ exports.joaat=joaat;
 exports.name64=name64;
 exports.verify=function(db,res){
  const expected=discover(db,res);
- assert.equal(expected.length,72761);
+ assert.equal(expected.length,72765);
  const rows=db.prepare('select * from archive_name_matches order by archive,ordinal').all().map(Object.values);
  assert.deepEqual(rows,expected);
  const ids=new Map(db.prepare("select ref,title from catalog where kind='archivename'").all().map(r=>[r.ref,r.title]));
- assert.equal(ids.size,58339);
+ assert.equal(ids.size,58343);
  for(const [hash,title] of titles(expected)){assert.equal(ids.get(hash),title);ids.delete(hash)}
  assert.equal(ids.size,0);
  const read=n=>fs.readFileSync(file(n),'utf8').replaceAll('\r','');
  assert.equal(read('Archive-name-matches.csv')===csv(head,rows).replaceAll('\r',''),true);
  const sites=db.prepare(review).all().map(Object.values);
- assert.equal(sites.length,42);assert.equal(sites.filter(r=>r[5]<=4).length,36);
+ assert.equal(sites.length,39);assert.equal(sites.filter(r=>r[5]<=4).length,35);
  assert.equal(read('Script-review-overlap.csv')===csv(callHead,sites).replaceAll('\r',''),true);
  console.log('Verified archive name candidates, search entries, and disputed native sites in unnamed scripts.',rows.length,sites.length);
 };
