@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle inputs · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
+<nav><a href="Library.html">← Library</a><a href="Vehicle-inputs.md">Method</a><a href="Vehicle-inputs.csv">Calls</a><a href="Vehicle-input-names.csv">Names</a><a href="Vehicle-input-matches.csv">Metadata</a><small class="over">SERIES X · 1.0.2.1</small></nav>
+<h1>Vehicle inputs</h1>
+<p>209 calls in 67 scripts · 23 literal values · 15 with possible names. The 81 flag calls include 34 zeros, 32 ones and 15 expressions. Which state enables input remains open.</p>
+<div class="tools"><input type="search" aria-label="Search calls" id="query" placeholder="Try steering, a script name or an input hash"><select id="filter" aria-label="Evidence"><option value="">All calls</option><option value="flag">Disputed flag</option><option value="zero">Flag 0</option><option value="one">Flag 1</option><option value="expr">Variable or comparison</option><option value="float">Float writes</option><option value="integer">Integer writes</option><option value="read">Possible reads</option><option value="unknown">No spelling</option><option value="collision">Hash collision</option><option value="hint">Field hints</option><option value="partial">Partial switch lists</option></select><button id="clear">Clear</button></div>
+<div class="tabs"><button id="pitch">Pitch collision</button><button id="bike">Bike jump</button><button id="lights">Headlights</button><button id="dynamic">Runtime key</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.3% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.2% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Vehicle-input-data.js"></script><script>
+const {items,labels,rows,matches,sources}=window.vehicleEvidence,$=id=>document.getElementById(id),q=$('query'),f=$('filter'),info=$('info'),records=$('records');
+const add=(root,tag,text)=>{const e=document.createElement(tag);e.textContent=text;root.append(e);return e};
+let page=0,chosen=location.hash.slice(1);
+function show(n){
+ const x=items[n],[p,fn,s,r,args,results,a,b,how,source,field,write,start,value,last,flow]=rows[n],l=labels[r];
+ info.replaceChildren();info.scrollTop=0;
+ const line=(tag,t)=>add(info,tag,t);
+ line('small',x.title+' · '+p+' / '+fn+' / '+s);
+ line('h2',x.role+' · '+(a||'runtime input')+(b?' + '+b:''));
+ if(x.collision)line('strong','HASH COLLISION');
+ line('p',x.candidate||'No proposed spelling for this input.');
+ if(x.collision)line('p','Pitch also occurs as a script token. Its hash sits next to roll and yaw in metadata block 461d44a8. The other spelling is generated.');
+ line('code',l.label);if(l.alternate)line('code',l.alternate);
+ line('small',l.status+' · '+l.hash+' · RVA '+r+' · '+args+' in / '+results+' out');
+ line('h3',x.role==='flag'?'Flag expression':results==='1'?'Output address':'Value expression');
+ line('code',value);if(args==='5')line('small','Last operand · '+last);
+ if(x.role==='flag')line('p','The flag direction is unresolved. Zero and one are raw arguments.');
+ line('h3','Source · '+how);line('code','Span '+start+' – '+s+(source?' · literal '+source:'')+(write?' · store '+write+' at +0x'+field:''));
+ if(how==='field hint')line('strong','Only the program and field offset match. The instance and value can change.');
+ if(how==='field reload')line('p','The field is read back after a vehicle lookup. Side effects are possible.');
+ if(how==='two literals')line('p','Values follow instruction order. Their roles within the pair are uncertain.');
+ if(how==='helper')line('code','Constructor 48391b87 / 2700b');
+ if(flow!=='listed')line('strong','Partial switch list. Other incoming paths are possible.');
+ const others=items.map((t,i)=>i).filter(i=>a&&rows[i][6]===a&&rows[i][7]===b&&i!==n);
+ if(others.length){
+  line('h3','Same input in other calls · '+others.length);
+  const box=line('div','');box.className='wrap';
+  for(const i of others){const t=items[i],d=rows[i];add(box,'a',t.title+' · '+d[2]+' · '+t.role+' · '+d[13]+' ('+d[8]+')').href='Vehicle-inputs.html#'+t.ref;add(box,'br','')}
+ }
+ const hits=matches.filter(m=>m[0]===a||m[0]===b);
+ line('h3','Aligned metadata matches · '+hits.length);
+ line('p','Three metadata files were checked. Equal 32-bit values can have different uses.');
+ for(const id of Object.keys(sources)){
+  const h=hits.filter(m=>m[1]===id);if(!h.length)continue;
+  line('p',sources[id]);for(const m of h)line('code',m[0]+' · block '+m[4]+' / '+m[5]+' + '+m[6]+' · byte '+m[7]);
+ }
+}
+function draw(){
+ const words=q.value.trim().toLowerCase().split(/\s+/),by=f.value;
+ const list=items.map((x,i)=>i).filter(i=>{
+  const x=items[i],r=rows[i],flag=x.role==='flag',v=r[13];
+  return words.every(w=>x.text.toLowerCase().includes(w))&&(!by||by===x.role||({zero:flag&&v==='const.0',one:flag&&v==='const.1',expr:flag&&!['const.0','const.1'].includes(v),read:r[5]==='1',unknown:!x.candidate,collision:x.collision,hint:r[8]==='field hint',partial:r[15]==='partial'})[by]);
+ });
+ const found=list.findIndex(i=>items[i].ref===chosen);
+ if(found>=0)page=Math.floor(found/10);
+ const part=list.slice(page*10,page*10+10);records.replaceChildren();info.replaceChildren();
+ $('total').textContent=list.length?(page*10+1)+' – '+(page*10+part.length)+' of '+list.length:'No matching calls';
+ $('prev').disabled=!page;$('next').disabled=(page+1)*10>=list.length;
+ if(!part.length)return;
+ const current=found>=0?list[found]:part[0];
+ for(const i of part){
+  const x=items[i],r=rows[i],btn=add(records,'button',x.role+' · '+(r[6]||'dynamic'));
+  btn.setAttribute('aria-pressed',String(i===current));add(btn,'small',x.title+' · '+r[2]);add(btn,'small',x.candidate||r[8]);
+  btn.onclick=()=>{chosen=x.ref;location.hash=chosen;draw()};
+ }
+ show(current);
+}
+function reset(){page=0;chosen='';draw()}
+q.oninput=f.onchange=reset;
+for(const [id,v] of Object.entries({clear:'',pitch:'pitch',bike:'bikejump',lights:'headlightsstate',dynamic:'dynamic'}))$(id).onclick=()=>{q.value=v;f.value='';reset()};
+$('prev').onclick=()=>{page--;chosen='';draw()};$('next').onclick=()=>{page++;chosen='';draw()};
+window.onhashchange=()=>{if(chosen===location.hash.slice(1))return;chosen=location.hash.slice(1);if(!items.some(x=>x.ref===chosen))return;f.value=q.value='';draw()};
+draw();
+</script></main></body></html>

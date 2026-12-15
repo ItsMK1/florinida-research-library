@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Vehicle input flag
+
+[Vehicle inputs](Vehicle-inputs.md) traces all 81 calls to `ce8d72ffbb04e340`. Of these, 34 pass zero, 32 pass one and 15 compute the flag. Both directions remain possible. The 128 related calls supply additional evidence for input identifiers.
+
 ## Layout identifiers in unnamed scripts
 
 [Layout pairs](Layout-pairs.md) cover 38 pairs across the ten unnamed programs. Six programs share their internal ID with a layout. The Fleeca comparison now includes a local label and five related virtual tables. Twelve layouts in `28497506` fit a shared prefix and numbered suffixes. Neither pattern establishes a script spelling.
