@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle tasks · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
+<nav><a href="Library.html">← Library</a><a href="Vehicle-tasks.md">Evidence guide</a><a href="Vehicle-task-calls.csv">Call table</a><a href="Vehicle-task-pairs.csv">Pairs</a><small class="over">SERIES X · 1.0.2.1</small></nav>
+<h1>Vehicle tasks</h1>
+<p>791 calls in 140 scripts · 48 pairs repeat an input or copy it on the stack. Two IDs share a proposed name. The effect of each call remains uncertain.</p>
+<div class="tools"><input type="search" aria-label="Search calls" id="query" placeholder="Try a vehicle, script, task ID or layout key"><select id="filter" aria-label="Evidence"><option value="">All calls</option><option value="disputed">Disputed ID</option><option value="guide">Guide ID</option><option value="secondary">Secondary ID</option><option value="paired">All paired sites</option><option value="copied">Shared stack copy</option><option value="reloaded">Repeated input</option><option value="key">Literal lookup</option><option value="one">One possible model</option><option value="many">Several models</option><option value="join">Branch joins</option><option value="partial">Partial switch lists</option><option value="stack">Unresolved stack</option></select><button id="clear">Clear</button></div>
+<div class="tabs"><button id="air">Airgator pair</button><button id="dodo">Dodo stack copy</button><button id="control">Repeated guide call</button><button id="both">Paired disputed calls</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.3% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>9.2% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Vehicle-task-data.js"></script><script>
+const {items,rows,natives,review,layout}=window.vehicleTaskEvidence,$=id=>document.getElementById(id),q=$('query'),f=$('filter'),info=$('info'),records=$('records');
+const add=(root,tag,text)=>{const e=document.createElement(tag);e.textContent=text;root.append(e);return e};
+let page=0,chosen=location.hash.slice(1);
+function show(n){
+ const x=items[n],[p,fn,s,r,,,form,start,op,site,key,flow]=rows[n],l=natives[r],hits=layout[x.link]||[];
+ info.replaceChildren();info.scrollTop=0;
+ const line=(tag,t)=>add(info,tag,t);
+ line('small',x.title+' · '+p+' / '+fn+' / '+s);
+ line('h2',x.labels.join(' / ')||key||form);
+ line('code',l.name);line('small',l.confidence+' · '+l.hash+' · RVA '+r+' · 2 in / 0 out');
+ if(x.role==='disputed'){line('strong','NAME UNDER REVIEW');line('code',review.label);line('p','This proposed name also appears on the guide ID 7283aad6ebe439b3. The calls cannot be treated as interchangeable.')}
+ line('h3','Input · '+form);line('code','Span '+start+' – '+s+' · previous instruction '+op);
+ if(form==='stack unresolved')line('p','The preceding call has no result. The source of this input remains open.');
+ if(flow==='partial')line('strong','A switch list is truncated. Other incoming paths may exist.');
+ if(flow==='join')line('strong','A branch enters this span. The preceding instruction may be bypassed.');
+ for(const other of x.other){
+  const t=items.find(i=>i.ref===other.target);
+  line('h3',other.kind==='copied'?'Shared stack copy':'Repeated input');
+  line('p',other.kind==='copied'?'The script duplicates the lookup result before the first call.':'Both calls use the same instruction sequence. The value could change between reads.');
+  line('code','Start '+other.start+' · '+other.flow);
+  line('a',(other.dir==='then'?'Next':'Previous')+' · '+t.role+' · '+other.target).href='Vehicle-tasks.html#'+other.target;
+  if(other.role===x.role)line('p','This script repeats the same task ID. A pair by itself cannot establish distinct effects.');
+ }
+ if(site)line('code','Vehicle lookup '+site+' · '+(key||'variable key'));
+ if(!key)return;
+ line('h3',x.status+' · '+hits.length+' layout matches');
+ line('a','Inspect lookup '+key+' across layouts').href='Script-lookups.html#'+x.link;
+ if(!hits.length)return;
+ line('p','Rows show possible script placements. A match cannot establish which vehicle was present at runtime.');
+ const box=line('div','');box.className='wrap';const table=add(box,'table',''),head=add(table,'tr','');
+ for(const t of ['Layout','Model','Evidence'])add(head,'th',t);
+ for(const [id,name,preset,model,label,evidence,stages,count] of hits){
+  const tr=add(table,'tr',''),a=add(tr,'td',name||id);if(name)add(a,'code',id);
+  const b=add(tr,'td',label||model||'Unresolved');if(label)add(b,'code',model);if(preset)add(b,'code','Key '+preset);
+  const c=add(tr,'td',evidence.replaceAll('_',' '));add(c,'small',' · '+count+' records');
+ }
+}
+function draw(){
+ const words=q.value.trim().toLowerCase().split(/\s+/),by=f.value;
+ const list=items.map((x,i)=>i).filter(i=>{
+  const x=items[i],r=rows[i];
+  return words.every(w=>x.text.toLowerCase().includes(w))&&(!by||by===x.role||({paired:x.other.length,copied:x.other.some(y=>y.kind==='copied'),reloaded:x.other.some(y=>y.kind==='reloaded'),key:x.link,one:x.models.length===1,many:x.models.length>1,join:r[11]==='join',partial:r[11]==='partial',stack:r[6]==='stack unresolved'})[by]);
+ });
+ const found=list.findIndex(i=>items[i].ref===chosen);
+ if(found>=0)page=Math.floor(found/10);
+ const part=list.slice(page*10,page*10+10);records.replaceChildren();info.replaceChildren();
+ $('total').textContent=list.length?(page*10+1)+' – '+(page*10+part.length)+' of '+list.length:'No matching calls';
+ $('prev').disabled=!page;$('next').disabled=(page+1)*10>=list.length;
+ if(!part.length)return;
+ const current=found>=0?list[found]:part[0];
+ for(const i of part){
+  const x=items[i],r=rows[i],btn=add(records,'button',x.role+' · '+(r[6]||'dynamic'));
+  btn.setAttribute('aria-pressed',String(i===current));add(btn,'small',x.title+' · '+r[2]);add(btn,'small',x.labels.join(' / ')||r[10]||r[3]);
+  btn.onclick=()=>{chosen=x.ref;location.hash=chosen;draw()};
+ }
+ show(current);
+}
+function reset(){page=0;chosen='';draw()}
+q.oninput=f.onchange=reset;
+for(const [id,v] of Object.entries({clear:'',air:'013d54 dd945a8c',dodo:'0028ce bf72e980',control:'0267a4 e27526d0',both:'44bd890 paired'}))$(id).onclick=()=>{q.value=v;f.value='';reset()};
+$('prev').onclick=()=>{page--;chosen='';draw()};$('next').onclick=()=>{page++;chosen='';draw()};
+window.onhashchange=()=>{if(chosen===location.hash.slice(1))return;chosen=location.hash.slice(1);if(!items.some(x=>x.ref===chosen))return;f.value=q.value='';draw()};
+draw();
+</script></main></body></html>

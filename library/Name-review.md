@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Reused vehicle task name
+
+[Vehicle tasks](Vehicle-tasks.md) compares all 72 calls to `6c140cf048131153` with 719 calls to the guide and secondary IDs. A copied input reaches both competing IDs in two places. A repeated guide call shows why repetition alone cannot identify their effects. Keep the label under review.
+
 ## Vehicle input flag
 
 [Vehicle inputs](Vehicle-inputs.md) traces all 81 calls to `ce8d72ffbb04e340`. Of these, 34 pass zero, 32 pass one and 15 compute the flag. Both directions remain possible. The 128 related calls supply additional evidence for input identifiers.

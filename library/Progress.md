@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 06:34:44 | Compared 791 vehicle task calls in 140 scripts. Traced 48 paired inputs and 272 literal lookup links. Two IDs still share a proposed name. Ten script names and 103 disput | 454,107 | +791 | 81 + no-match |
 | 2026-12-15 06:27:00 | Traced 209 vehicle input calls in 67 scripts. Compared 16 possible spellings and 126 metadata matches. The 81 flag calls leave the direction uncertain. Ten script names a | 453,316 | +209 | 81 + no-match |
 | 2026-12-15 06:13:22 | Checked 2,430 route comparisons and found candidate paths for 56 more calls. Added branch references to 48 recordings outside the earlier index. Ten script names and 103  | 453,107 | +2,494 | 81 + no-match |
 | 2026-12-15 05:59:46 | Replayed 1,923 disputed interaction checks. Found 187 additional nonzero matches and one shared zero continuation. Matched 419 more calls to action or modifier IDs. Ten s | 450,613 | +2,348 | 81 + no-match |
@@ -259,6 +260,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | vehicle_names | 268 |
 | vehicle_roots | 331 |
 | vehicle_sets | 7,039 |
+| vehicle_task_calls | 791 |
+| vehicle_task_pairs | 48 |
 | verified_names | 2,912 |
 | walk_weapon_documents | 154 |
 | walk_weapon_sources | 154 |
