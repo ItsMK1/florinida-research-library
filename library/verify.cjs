@@ -179,6 +179,8 @@ require('./verify-kerosene.cjs')(db,els);
 const archiveDB=new DatabaseSync('Resources.sqlite',{readOnly:true});
 require('./archive-names.cjs').verify(db,archiveDB);require('./waypoints.cjs').verify(db,archiveDB,true);archiveDB.close();
 require('./contexts.cjs').verify(db,true);
+require('./interactions.cjs').verify(db,true);
+els.kind.value='interaction';els.query.value='prompt match talk';els.search.oninput();assert(JSON.stringify(els.results.children).includes('e546133a'));
 els.kind.value='contextkey';els.query.value='PhoneUnavailable';els.search.oninput();assert(JSON.stringify(els.results.children).includes('d96f2b85'));
 els.kind.value='waypoint';els.query.value='3696363d';els.search.oninput();assert(JSON.stringify(els.results.children).includes('51d8e65c'));
 els.kind.value='archivename';els.query.value='71b02bcb59ceff0a';els.search.oninput();assert(JSON.stringify(els.results.children).includes('pickup_body_sml'));

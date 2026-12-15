@@ -43,5 +43,5 @@ exports.verify=db=>{
  for(const [k,,,,n] of samples)assert.equal(groups.get(k).size,+n);
  assert.equal(groups.size,420);assert.equal(samples.length,1333);assert.equal(other.size,268);
  assert.deepEqual([...clues.values()].map(x=>x.length),[19,50,11,4,2,42,25,7,5,6,239,12]);
- return {clues,detail:'At 47 sites in 12 programs an interaction option lookup or addition supplies the input. All 90 matches for two player functions use GET_PLAYER_INDEX'};
+ return {clues,detail:'At 47 sites in 12 programs an interaction option lookup or addition supplies the input. All 90 matches for two player functions use GET_PLAYER_INDEX. '+require('./interactions.cjs').note};
 };

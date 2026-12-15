@@ -49,6 +49,7 @@ write('Layouts.csv',scenarios.join('\r\n')+'\r\n');
 const progress=['# Florinida FR · Series X 1.0.2.1 research inventory','',preview||pending.length?'Interim audit. Scanning is incomplete. See Progress.md for the current batch.':'Offline inventory and consistency checks complete. Runtime behavior still needs testing.','',last.when+' · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)','',
 '| Coverage | Indexed | Unresolved or qualified |','| --- | ---: | --- |',
 '| Files in 22 archives | 1,255,039 | 643,935 original names and '+num(n('archive_name_matches'))+' [additional matches](Archive-names.md). '+num(611104-n('archive_name_matches'))+' unnamed. |',
+'| [Player actions](Interactions.md) | '+num(n('interaction_keys'))+' records | 17,812 of 18,366 calls have literal matches. 554 remain unlinked. 19 verb prompts match, three candidates are unverified and nine verbs are unnamed. |',
 '| [Goal context inputs](Contexts.html) | '+num(n('context_sites'))+' calls | 8,285 have a literal input. 1,824 remain unresolved. All 16 hash candidates are unverified. [Methods](Contexts.md). |',
 '| [Waypoint recordings](Waypoints.html) | '+num(n('waypoint_routes'))+' routes | 270,335 primary nodes, 102 secondary records and 6,213 linked calls. [Methods](Waypoints.md). |',
 '| [Programs](Programs.csv) | 746 | '+(746-n('program_names'))+' unnamed. All decoded to end. |',
