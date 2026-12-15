@@ -1,7 +1,7 @@
 name: Publish Florinida Library catalog
 on:
   release:
-    types: [published, released]
+    types: [released]
   workflow_dispatch:
 permissions:
   contents: read

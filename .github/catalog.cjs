@@ -25,7 +25,8 @@ const groups=[
 ['logic','Script references','routine event lead link module comparison connection scene pattern'],
 ['gear','Equipment','weaponrecord weaponpreset weaponfinish weaponmaterial weaponsurface weaponfilepart weaponoption menuweapon upstreamweapon'],
 ['catalogs','Menus & tools','menucontrol menuweather menuresearch menupreset upstreamapi upstreammission upstreampart upstream upstreamcall'],
-['kerosene','Kerosene additions','kerosene']
+['kerosene','Kerosene additions','kerosene'],
+['contexts','Goal contexts','contextkey']
 ];
 const byKind=Object.groupBy(rows,r=>r[0]);
 const known=new Set(groups.flatMap(g=>g[2].split(' ')));
