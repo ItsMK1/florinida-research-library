@@ -11,7 +11,7 @@ const scalar=(sql,d=db)=>Object.values(d.prepare(sql).get())[0],n=table=>scalar(
 const num=x=>x.toLocaleString('en-US');
 const write=(file,body)=>{fs.writeFileSync(file+'.pending',body);fs.renameSync(file+'.pending',file)};
 for(let d of [fileDB,db])assert.equal(scalar('pragma integrity_check',d),'ok');
-for(let [table,count] of Object.entries({programs:746,natives:6829,procedures:572590,procedure_frames:572590,routine_calls:1310990,module_links:274782,layouts:2275,scenes:516183,ambient_points:478746,dictionaries:52928,motion_graphs:443,archives:22,layout_sites:219189}))assert.equal(n(table),count,table);
+for(let [table,count] of Object.entries({programs:746,natives:6829,procedures:572590,procedure_frames:572590,routine_calls:1310990,module_links:274782,layouts:2309,scenes:516183,ambient_points:478746,dictionaries:52928,motion_graphs:443,archives:22,layout_sites:255414}))assert.equal(n(table),count,table);
 assert.equal(scalar('select count(*) from files',fileDB),1255039);
 assert.equal(scalar('select count(*) from checked',fileDB),22);
 assert.equal(scalar("select count(*) from files where kind='zscript'",fileDB),746);
@@ -39,7 +39,7 @@ assert.equal(loadFile('Native-reference.csv').split(/\r?\n/).length,6830);
 const scriptRows=db.prepare("select p.id,coalesce(s.name,'') as name,t.routines,t.calls,coalesce(d.n,0) as natives,coalesce(l.qty,0) as layouts,p.source from programs p join routine_totals t on t.program=p.id left join program_names s on s.id=p.id left join (select program,count(distinct rva) as n from routine_calls group by program)d on d.program=p.id left join (select program,count(distinct layout) as qty from layout_refs group by program)l on l.program=p.id order by p.id").all();
 assert.equal(scriptRows.length,746);assert.equal(scriptRows.reduce((s,r)=>s+r.calls,0),1310990);
 const lrows=db.prepare("select l.id,l.source,l.metadata,coalesce(r.scripts,'') as scripts from layouts l left join (select layout,group_concat(distinct program) as scripts from layout_refs group by layout) r on r.layout=l.id order by l.id").all();
-assert.equal(lrows.length,2275);
+assert.equal(lrows.length,2309);
 const scenarios=['layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres'];
 for(let row of lrows){
  const m=JSON.parse(row.metadata);scenarios.push([row.id,row.source,row.scripts.replaceAll(',',' '),...['stage_hashes','peds','vehicles','objects','waypoints','volumes','spheres'].map(k=>m[k].length)].join(','));
@@ -58,7 +58,7 @@ const progress=['# Florinida FR · Series X 1.0.2.1 research inventory','',previ
 '| [Native functions](Native-reference.csv) | 6,829 | '+num(n("natives where confidence='unnamed'"))+' unnamed in NativeDB. Original confidence retained. 29 lack a direct call. |',
 '| [Native label comparison](Name-review.md) | '+num(n("native_label_review where status='provisional'"))+' provisional additions | '+num(n("native_label_review where status='review'"))+' review cases and '+num(n("native_label_review where status='estimate'"))+' estimates remain unresolved. |',
 '| Native call sites | 1,310,990 | Recorded slot counts and references. Static order does not prove execution. |',
-'| [Layouts](Layouts.csv) | 2,275 | '+lrows.filter(r=>!r.scripts).length+' without a direct script ID reference. |',
+'| [Story layouts](Story-layouts.md) | 2,309 | '+lrows.filter(r=>!r.scripts).length+' without a candidate layout ID in scripts. |',
 '| Scenes | 516,183 | 48,082 two-person entries. The role of each person needs context. |',
 '| Ambient points | 478,746 | Location and scenario IDs. Some positions are relative. |',
 '| Motion graphs | 443 | 18,934 nodes. |',

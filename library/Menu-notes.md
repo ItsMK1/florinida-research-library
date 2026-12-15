@@ -48,7 +48,7 @@ Wardrobe inventory items are a different namespace from the kit/drawable referen
 
 Candidate names from the spawner and ped-body data were hashed with the local ViceRPF `name64` implementation. **822** match both local placement identifiers. Of these, **250** were newly identified ped models; they were added to `verified_names` and identity search without changing existing NativeDB names or confidence.
 
-After refreshing placement joins, the library connects **2,029** verified ped/prop identities to **37,790** placements across **1,146** layouts. The [named-placement export](Named-placements.csv) retains layout and entity references. Candidate script/layout links still do not prove execution.
+After refreshing placement joins, the library connects **2,029** verified ped/prop identities to **41,121** placements across **1,167** layouts. The [named-placement export](Named-placements.csv) retains layout and entity references. Candidate script/layout links still do not prove execution.
 
 ## Refresh and validation
 

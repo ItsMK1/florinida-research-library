@@ -40,7 +40,7 @@ Open [ViceHook reference](ViceHook.html) for commit-pinned upstream research, SD
 
 The original 0.3.2 NativeDB metadata remains unchanged. Newly corroborated model names are included in identity searches. Refresh with `snapshot-vicehook.ps1`, `node vicehook-import.cjs`, `node vicehook-crosscheck.cjs`, `node browse.cjs`, `node verify-vicehook.cjs` and `node verify.cjs "ViceHook reference refresh"`. The snapshot command needs GitHub access; imports and lookups use the local cache.
 
-Run `node named-placement-links.cjs` after a model-name import, before rebuilding and verifying the browser. [Named placements](Named-placements.csv) links 2,029 verified model identities to 37,790 placements across 1,146 layouts. Use `node --no-warnings find.cjs named_placements cash_bundle` or the named-placement category in Library. Candidate script references do not prove that an encounter uses a model at runtime.
+Run `node named-placement-links.cjs` after a model-name import, before rebuilding and verifying the browser. [Named placements](Named-placements.csv) links 2,029 verified model identities to 41,121 placements across 1,167 layouts. Use `node --no-warnings find.cjs named_placements cash_bundle` or the named-placement category in Library. Candidate script references do not prove that an encounter uses a model at runtime.
 
 The [research queue](Research-queue.md) records the next evidence gaps and the checks needed to resolve them.
 
@@ -88,13 +88,13 @@ For future lookups, record the build, source ID, routine, site, confidence, cond
 Series X 1.0.2.1, executable timestamp 1794606036, SHA-256 e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993. This copy is separate from the project repositories and test output. The databases are available in the full offline release pack.
 
 - 746 compiled program records. One in script.rpf and 745 in pack/story000/story000_script.rpf. These are metadata and references. They do not include executable script bodies.
-- 2,275 layouts in the story script archive. The layout table includes all indexed stages, waypoints and trigger placements. Only a subset of programs match a layout ID directly.
+- 2,309 [layouts in the story script archive](Story-layouts.md). The layout table includes all indexed stages, waypoints and trigger placements. Only a subset of programs match a layout ID directly.
 - [Waypoint recordings](Waypoints.html) plots 3,855 recordings and links 6,213 script calls. See [evidence and field checks](Waypoints.md).
 - [Kerosene Research](https://kerosene.gg/research/database/) by ACDevkit and contributors supplied 22,023 new searchable records and two [verified script names](Script-name-kerosene.csv). Choose **Kerosene full snapshot** in [Library](Library.html) to search all 80,961 source rows. See [comparison details](Kerosene-research.html).
 - 736 program names match both 32-bit and 64-bit identifiers. Other names need evidence. A descriptive event lead can exist without a verified program name.
 - 516,183 scene entries across anim.rpf and story000.rpf include 48,082 tagged with exactly two peds. The scene_paths view maps 42,784 indexed files to ViceRPF paths using the archive offset plus the 16-byte scene header. Repeated scene keys are possible. Use the source file alongside the key.
 - 443 motion network files map to 443 verified graphs with 18,934 nodes. SixNG grouped them into 190 ranges. Query motion_graphs for the individual graph and motion_symbols for its references. In motion_inventory the original decoded column indicates a range start. It is not the current graph count.
-- 3,879 factory preset IDs resolve to models by their complete default parts and stored color. The placed_presets view links 11,477 vehicle placements. The layout_refs table links 2,269 layouts through constants. A constant match alone is tentative.
+- 3,879 factory preset IDs resolve to models by their complete default parts and stored color. The placed_presets view links 13,941 vehicle placements. The layout_refs table links 2,303 layouts through constants. A constant match alone is tentative.
 - Additional data, common and audio archive listings cover 30,776 records. See [Findings.md](Findings.md) for dispatch, vehicle sets, scanner metadata and the archive tool comparison.
 - [Archive coverage](Archive-coverage.csv) includes recursive listings of all 22 RPF archives found in this installation. All 746 program IDs matched their respective archive and 443 motion files were counted. Of 1,255,039 listing entries, 643,935 had names. Listing an archive does not decode all of its contents. Engine-managed behavior and progress saves fall outside this index.
 - The verified_names table contains 736 program names, 147 motion names, 828 ped names and 1,201 prop names checked against both identifiers. The ViceHook addition supplied 1,438 newly verified names, and the menu comparison supplied another 250. Unresolved entries are still available by ID.

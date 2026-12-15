@@ -1,5 +1,5 @@
 layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
-0000836a,pack/story000/story000_script.rpf@4355000,1ad09e00 2fc90815 61184e47 7d7cd65e 82159daf 9a376125 b4d0c0e0 cdc14107,3,9,3,0,0,24,0
+0000836a,pack/story000/story000_script.rpf@4355000,82159daf,3,9,3,0,0,24,0
 002a556a,pack/story000/story000_script.rpf@44d7000,79996b4f,15,28,24,68,115,239,6
 002bc322,pack/story000/story000_script.rpf@471e000,fe9e9cd7,2,0,0,0,1,0,0
 0043448f,pack/story000/story000_script.rpf@38ab000,0043448f 1a704378 96c8a5c5,13,37,18,1,13,22,0
@@ -27,7 +27,9 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 0318986e,pack/story000/story000_script.rpf@32e4000,9055121a,4,8,0,0,2,30,0
 03254783,pack/story000/story000_script.rpf@4834000,0068a77e 2fc90815 5b5eeffe,3,3,3,0,12,25,0
 03351774,pack/story000/story000_script.rpf@4760000,5b5eeffe fe9e9cd7,1,0,0,0,2,2,0
+0338f73f,pack/story000/story000_script.rpf@439d000,8833c1bc,7,63,27,12,256,17,52
 033a6cae,pack/story000/story000_script.rpf@3c82000,9513bb24,5,6,0,0,0,0,6
+033d1cb3,pack/story000/story000_script.rpf@48a3000,033d1cb3,17,181,31,199,254,136,21
 03795aaf,pack/story000/story000_script.rpf@48f3000,57e655d9,6,2,3,2,12,49,0
 039088dc,pack/story000/story000_script.rpf@44c3000,79996b4f,15,28,24,68,103,250,6
 03a587bd,pack/story000/story000_script.rpf@441a000,03a587bd,2,1,0,1,5,18,0
@@ -237,6 +239,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 181fb635,pack/story000/story000_script.rpf@3d46000,394f3921,3,6,3,0,19,51,0
 182a2767,pack/story000/story000_script.rpf@32d3000,9055121a,4,8,0,0,2,27,0
 183ed3bb,pack/story000/story000_script.rpf@4267000,dea69078,6,12,5,12,25,72,0
+185701e2,pack/story000/story000_script.rpf@4505000,2ad783bd,8,26,3,0,86,182,3
 18704229,pack/story000/story000_script.rpf@47d3000,fe9e9cd7,1,0,0,1,3,0,0
 18a8565a,pack/story000/story000_script.rpf@343a000,65b14367,3,0,0,0,17,59,0
 18aff781,pack/story000/story000_script.rpf@474f000,fe9e9cd7,1,0,0,0,1,0,0
@@ -300,6 +303,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 1edf6990,pack/story000/story000_script.rpf@3e8e000,1a704378,6,20,10,0,7,49,0
 1f0a9e11,pack/story000/story000_script.rpf@3679000,8b655c1c,4,4,0,4,20,31,0
 1f18f595,pack/story000/story000_script.rpf@3eb8000,6981a5d5,5,20,5,5,10,40,0
+1f2844dc,pack/story000/story000_script.rpf@4391000,8833c1bc,7,63,27,12,255,15,52
 1f4a6562,pack/story000/story000_script.rpf@3475000,72a2cb3c,3,0,0,3,6,18,3
 1f57a5fe,pack/story000/story000_script.rpf@3bbc000,ca62933d,4,12,8,0,8,76,12
 1f960167,pack/story000/story000_script.rpf@3c71000,9513bb24,5,6,0,0,0,0,2
@@ -311,6 +315,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 20453fde,pack/story000/story000_script.rpf@36c7000,20453fde,1,0,1,7,4,16,4
 20a19c1d,pack/story000/story000_script.rpf@3f2b000,8d822471,5,8,5,0,8,27,0
 20bfd20f,pack/story000/story000_script.rpf@3e1b000,20bfd20f,3,0,1,2,12,35,0
+20c13aeb,pack/story000/story000_script.rpf@3416000,f731eb9d,6,80,6,66,75,192,0
 20d3e260,pack/story000/story000_script.rpf@4777000,fe9e9cd7,1,0,0,0,2,0,0
 20e668b7,pack/story000/story000_script.rpf@3f33000,8d822471,5,8,5,0,8,27,0
 20eef2bd,pack/story000/story000_script.rpf@326f000,530a87aa,1,0,0,0,0,1,0
@@ -318,6 +323,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 2129022c,pack/story000/story000_script.rpf@3dd9000,4688e4a2,3,6,3,3,6,76,3
 215fa30e,pack/story000/story000_script.rpf@4781000,fe9e9cd7,1,0,0,0,2,1,0
 2163727e,pack/story000/story000_script.rpf@3887000,08d17348 0e8e47d1 2163727e 6a20753b ae6567c4 b90c3361 f731eb9d,30,66,14,7,29,93,1
+21734ac6,pack/story000/story000_script.rpf@36df000,21734ac6,18,126,129,48,107,471,4
 217ef147,pack/story000/story000_script.rpf@4880000,217ef147 5b5eeffe,2,7,4,20,0,13,13
 21c339c7,pack/story000/story000_script.rpf@49c4000,3b87e6a5,2,0,0,0,18,7,0
 21ce9ff5,pack/story000/story000_script.rpf@3ac1000,21ce9ff5,5,15,44,8,7,43,18
@@ -325,6 +331,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 21e8b892,pack/story000/story000_script.rpf@3a69000,21e8b892,9,15,21,6,39,109,8
 21fc7640,pack/story000/story000_script.rpf@3b78000,77f08dca,1,0,1,0,1,0,0
 2206c7c5,pack/story000/story000_script.rpf@35a3000,d75ebaa9,2,4,2,25,4,25,0
+220b60aa,pack/story000/story000_script.rpf@33b3000,220b60aa,18,340,184,196,297,301,8
 221b8894,pack/story000/story000_script.rpf@394e000,3382cc09,3,6,6,0,18,39,0
 221ccd8f,pack/story000/story000_script.rpf@346b000,ffa3711b,3,6,0,36,8,23,8
 221fdf95,pack/story000/story000_script.rpf@4209000,f387589a,5,5,13,5,96,224,0
@@ -421,6 +428,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 2c5ce21c,pack/story000/story000_script.rpf@4177000,2c5ce21c,2,10,8,10,10,34,18
 2c721965,pack/story000/story000_script.rpf@3d56000,394f3921,3,6,3,0,19,73,9
 2c87c23d,pack/story000/story000_script.rpf@35cc000,e29ed539,4,16,12,0,38,108,0
+2ca6558a,pack/story000/story000_script.rpf@43a3000,8833c1bc,7,63,27,12,255,15,52
 2cd6af17,pack/story000/story000_script.rpf@3bdc000,b4d0c0e0,4,12,8,8,20,64,12
 2d3f945b,pack/story000/story000_script.rpf@463a000,e50f05da,6,12,13,6,20,70,0
 2d50340e,pack/story000/story000_script.rpf@45db000,2d50340e,7,5,0,0,5,6,0
@@ -512,6 +520,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 356e97bf,pack/story000/story000_script.rpf@4731000,fe9e9cd7,2,1,0,0,1,1,0
 358a4cd6,pack/story000/story000_script.rpf@3a39000,3820e152,1,0,0,0,0,2,0
 358e86df,pack/story000/story000_script.rpf@4568000,ff992f08,1,0,0,19,2,7,7
+359b4f78,pack/story000/story000_script.rpf@442e000,359b4f78,18,263,379,26,244,564,109
 359f5a1e,pack/story000/story000_script.rpf@4493000,0417c7f5,3,3,0,3,9,15,0
 35cf0301,pack/story000/story000_script.rpf@4714000,80b1dd74,4,27,9,0,17,57,16
 35ffb858,pack/story000/story000_script.rpf@316d000,26aea22e,1,1,3,0,18,20,1
@@ -612,6 +621,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 40337d51,pack/story000/story000_script.rpf@432b000,82159daf,3,6,3,0,0,19,0
 4049d28b,pack/story000/story000_script.rpf@374d000,4049d28b,28,610,325,24,625,1317,19
 404c7603,pack/story000/story000_script.rpf@3a77000,404c7603,1,0,0,0,2,6,0
+4058221e,pack/story000/story000_script.rpf@3817000,08d17348 4058221e 8588f643,24,41,12,1,16,55,16
 405b955f,pack/story000/story000_script.rpf@3664000,5b7112b4,4,0,0,0,0,3,0
 406823e4,pack/story000/story000_script.rpf@4281000,8588f643,5,12,4,0,6,27,4
 408c2ab0,pack/story000/story000_script.rpf@43d8000,3460d0ec,3,3,0,0,3,39,1
@@ -770,6 +780,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 54e02ca3,pack/story000/story000_script.rpf@371c000,54e02ca3,11,50,67,10,117,147,42
 54e44c69,pack/story000/story000_script.rpf@3653000,72708a7d,6,20,8,0,14,27,0
 55231d1e,pack/story000/story000_script.rpf@331f000,55231d1e,7,2,0,0,0,10,0
+556f1088,pack/story000/story000_script.rpf@4519000,2ad783bd,8,26,3,0,88,183,3
 557d0eb1,pack/story000/story000_script.rpf@4054000,557d0eb1 73a92201 fedf9406,14,38,69,59,426,354,17
 55909440,pack/story000/story000_script.rpf@4357000,82159daf,3,9,3,0,0,24,0
 55a12034,pack/story000/story000_script.rpf@41ad000,55a12034,1,0,0,2,4,14,0
@@ -834,6 +845,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 5c90bcf6,pack/story000/story000_script.rpf@458f000,ff992f08,1,0,0,29,2,13,7
 5c934c75,pack/story000/story000_script.rpf@42a6000,d72b258a,3,3,1,3,21,19,0
 5caa048a,pack/story000/story000_script.rpf@4343000,82159daf,3,9,3,0,0,24,0
+5cbda7ae,pack/story000/story000_script.rpf@464e000,5cbda7ae,11,31,53,0,50,156,0
 5cf49c4b,pack/story000/story000_script.rpf@4269000,dea69078,6,12,6,12,25,72,0
 5d085737,pack/story000/story000_script.rpf@40fb000,5d085737,1,0,1,0,1,9,3
 5d1f1640,pack/story000/story000_script.rpf@39c5000,7e299cb7,3,6,3,2,69,32,0
@@ -1012,6 +1024,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 70e97b95,pack/story000/story000_script.rpf@38ec000,70e97b95 ae6567c4,24,63,13,2,12,92,0
 70f694ec,pack/story000/story000_script.rpf@4657000,70f694ec,1,1,3,0,2,9,0
 70fdc1ea,pack/story000/story000_script.rpf@4661000,2ae53d60,11,22,0,17,15,99,0
+713fd424,pack/story000/story000_script.rpf@4612000,5b5eeffe 713fd424,8,65,35,86,6,115,0
 7160eed1,pack/story000/story000_script.rpf@315f000,26aea22e,1,3,6,0,18,20,3
 7164d220,pack/story000/story000_script.rpf@3978000,ea479ccd,4,20,4,4,47,40,0
 71824736,pack/story000/story000_script.rpf@3b94000,d934e3ec,3,21,9,6,27,3,24
@@ -1030,8 +1043,10 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 7295af84,pack/story000/story000_script.rpf@3b69000,77f08dca,1,0,1,0,1,0,0
 729a0445,pack/story000/story000_script.rpf@3daa000,c9bd000b,4,12,8,4,85,60,0
 729fe2e4,pack/story000/story000_script.rpf@3b5d000,77f08dca,1,0,1,0,1,0,0
+72e73a29,pack/story000/story000_script.rpf@3f7c000,6cd2eb87 72e73a29,23,332,369,76,529,522,29
 73251590,pack/story000/story000_script.rpf@4469000,73251590,4,23,7,6,107,108,1
 733c2f96,pack/story000/story000_script.rpf@3bf0000,448db034,7,11,16,9,146,187,3
+733cdc85,pack/story000/story000_script.rpf@3212000,733cdc85,12,0,101,2,50,128,14
 735a10c5,pack/story000/story000_script.rpf@3ee9000,735a10c5,3,1,0,2,6,25,0
 736b9e3d,pack/story000/story000_script.rpf@3b3c000,5cc8bb14,3,9,3,3,24,37,3
 73a03853,pack/story000/story000_script.rpf@33fb000,08d17348 0e8e47d1 73a03853,16,14,0,0,4,68,10
@@ -1153,12 +1168,14 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 7fe10bcf,pack/story000/story000_script.rpf@397b000,ea479ccd,4,20,4,4,48,42,0
 7ffa302b,pack/story000/story000_script.rpf@46ef000,774bf99e,2,6,0,2,22,39,0
 7ffe4c78,pack/story000/story000_script.rpf@3c04000,448db034,7,11,16,9,146,187,3
+8035bc3a,pack/story000/story000_script.rpf@36c9000,8035bc3a,12,107,89,33,345,515,8
 8039ef0d,pack/story000/story000_script.rpf@3c68000,9513bb24,5,6,0,0,0,0,2
 803fa01c,pack/story000/story000_script.rpf@3da2000,c9bd000b,4,12,8,8,73,68,0
 80510825,pack/story000/story000_script.rpf@3dbc000,f0e8fc3e,3,5,1,0,20,25,2
 808c0ee1,pack/story000/story000_script.rpf@3d66000,394f3921,3,6,3,0,19,73,9
 80b06131,pack/story000/story000_script.rpf@3d3c000,394f3921,3,6,3,0,27,52,0
 80b5a349,pack/story000/story000_script.rpf@3c27000,80b5a349,14,41,25,101,487,182,34
+80b6364b,pack/story000/story000_script.rpf@43a9000,8833c1bc,7,63,27,12,253,14,52
 80dcfb4b,pack/story000/story000_script.rpf@43c1000,dac40147,3,3,0,3,0,0,3
 815268be,pack/story000/story000_script.rpf@49eb000,92f98e3a,3,0,0,0,3,7,0
 815435c7,pack/story000/story000_script.rpf@4335000,82159daf,3,9,3,0,0,24,0
@@ -1169,6 +1186,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 81edd2dc,pack/story000/story000_script.rpf@408e000,3b13d5cd,4,0,0,0,8,0,0
 824ed4a4,pack/story000/story000_script.rpf@32c0000,9055121a,4,8,0,0,2,30,0
 8268f9c1,pack/story000/story000_script.rpf@3bd4000,5a4d41dc,3,9,9,3,3,32,0
+82736ca0,pack/story000/story000_script.rpf@438b000,8833c1bc,7,63,27,12,255,14,52
 8282cd9a,pack/story000/story000_script.rpf@345f000,1b980624,3,0,0,1,12,11,3
 82951d29,pack/story000/story000_script.rpf@3abe000,82951d29,1,2,14,14,6,18,0
 83476423,pack/story000/story000_script.rpf@486e000,8f5ef958,3,3,0,3,23,74,6
@@ -1271,6 +1289,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 8e838f48,pack/story000/story000_script.rpf@47c0000,fe9e9cd7,1,0,0,0,3,0,0
 8e8549d8,pack/story000/story000_script.rpf@3726000,8e8549d8,3,0,0,6,20,46,3
 8ed446e1,pack/story000/story000_script.rpf@3dbe000,f0e8fc3e,3,5,1,0,19,25,4
+8f03f4f9,pack/story000/story000_script.rpf@3503000,8f03f4f9 de343eee fd559ac6,23,1229,784,136,929,461,0
 8f1ce892,pack/story000/story000_script.rpf@3b67000,77f08dca,1,0,1,0,1,0,0
 8f608203,pack/story000/story000_script.rpf@4739000,fe9e9cd7,2,0,0,0,1,0,0
 8f67ba24,pack/story000/story000_script.rpf@3607000,cb3c169b,8,1,1,1,5,28,0
@@ -1309,6 +1328,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 92c8ebb4,pack/story000/story000_script.rpf@49cc000,3b87e6a5,2,0,0,0,8,4,0
 92cf1627,pack/story000/story000_script.rpf@47de000,fe9e9cd7,1,0,0,1,3,0,0
 92d50e30,pack/story000/story000_script.rpf@477f000,fe9e9cd7,2,0,0,0,2,0,0
+92e4b039,pack/story000/story000_script.rpf@351e000,92e4b039,21,482,407,110,1490,511,19
 92ed3e19,pack/story000/story000_script.rpf@32e6000,9055121a,4,8,0,0,2,30,0
 930ecd08,pack/story000/story000_script.rpf@3ba4000,a29b7e66,7,19,0,14,72,127,0
 931fa321,pack/story000/story000_script.rpf@3242000,931fa321,29,43,0,21,66,145,9
@@ -1401,6 +1421,7 @@ layout,source,programs,stages,peds,vehicles,objects,waypoints,volumes,spheres
 9d3e6e78,pack/story000/story000_script.rpf@3e33000,d7638991,4,4,0,0,4,20,0
 9d43b476,pack/story000/story000_script.rpf@3a09000,ca6d261c,5,11,5,5,21,34,0
 9d54da14,pack/story000/story000_script.rpf@4725000,fe9e9cd7,2,0,0,1,1,0,0
+9d7c5bdf,pack/story000/story000_script.rpf@40d7000,5358dc46 9d7c5bdf,11,58,0,0,276,54,1
 9d86d5eb,pack/story000/story000_script.rpf@4073000,08d17348 0e8e47d1 33cd097c 5b5eeffe 9d86d5eb a6ba36fb,8,0,8,312,16,168,173
 9dbe224d,pack/story000/story000_script.rpf@4757000,fe9e9cd7,1,0,0,1,1,0,0
 9dc409f7,pack/story000/story000_script.rpf@3655000,72708a7d,6,20,8,0,14,28,0
@@ -1458,6 +1479,7 @@ a2fb18f4,pack/story000/story000_script.rpf@47ab000,fe9e9cd7,1,0,0,0,2,0,0
 a31b4c6a,pack/story000/story000_script.rpf@32e8000,9055121a,4,8,0,0,2,27,0
 a36bac34,pack/story000/story000_script.rpf@44cd000,79996b4f,15,28,24,68,114,250,6
 a384d78e,pack/story000/story000_script.rpf@35ec000,2106b619,10,25,20,16,54,126,0
+a38f3719,pack/story000/story000_script.rpf@379d000,a38f3719,31,1235,681,104,1255,420,0
 a3991a1e,pack/story000/story000_script.rpf@32ff000,84386a09,6,12,6,24,6,30,0
 a3c564c4,pack/story000/story000_script.rpf@46e0000,c8a2cac4,2,0,0,0,403,13,0
 a3d17f22,pack/story000/story000_script.rpf@41b9000,a3d17f22,3,0,0,3,9,14,0
@@ -1471,6 +1493,7 @@ a47bc96d,pack/story000/story000_script.rpf@467b000,822fd795,10,0,10,10,42,185,10
 a47cf930,pack/story000/story000_script.rpf@46f3000,774bf99e,2,6,0,2,22,40,0
 a4bac538,pack/story000/story000_script.rpf@32f3000,9055121a,4,8,0,0,2,27,0
 a4da4d5b,pack/story000/story000_script.rpf@3f38000,a4da4d5b,3,0,0,0,0,0,0
+a4f96955,pack/story000/story000_script.rpf@3cac000,a4f96955,13,34,20,21,139,150,3
 a4fe9c51,pack/story000/story000_script.rpf@4305000,82159daf,3,9,3,0,0,24,0
 a507a6a9,pack/story000/story000_script.rpf@3b70000,77f08dca,1,0,1,0,1,0,0
 a51cfbb6,pack/story000/story000_script.rpf@45e3000,0d200fdc,15,88,125,22,221,275,6
@@ -1707,6 +1730,7 @@ c023c4ec,pack/story000/story000_script.rpf@3281000,c023c4ec,1,0,0,0,3,7,0
 c0280786,pack/story000/story000_script.rpf@32d0000,9055121a,4,8,0,0,2,27,0
 c02e9873,pack/story000/story000_script.rpf@3c3a000,c02e9873,1,12,0,6,6,9,0
 c02feb99,pack/story000/story000_script.rpf@4562000,ff992f08,1,0,0,59,2,6,7
+c0732f5d,pack/story000/story000_script.rpf@45fc000,0d200fdc,15,74,95,29,235,278,6
 c0a2c8f9,pack/story000/story000_script.rpf@3ef1000,c0a2c8f9,3,3,0,7,3,14,0
 c0bea4fb,pack/story000/story000_script.rpf@39d1000,7e299cb7,3,6,3,5,51,54,0
 c0c912fc,pack/story000/story000_script.rpf@3e00000,530a87aa,1,0,0,0,0,4,0
@@ -1765,6 +1789,7 @@ c6eb80d6,pack/story000/story000_script.rpf@3b1a000,2af71dd2,3,12,3,3,9,33,0
 c707cfd1,pack/story000/story000_script.rpf@3d05000,91aeeebb,5,9,3,5,33,43,2
 c711c83a,pack/story000/story000_script.rpf@3b80000,77f08dca,1,0,1,0,1,0,0
 c7175d62,pack/story000/story000_script.rpf@32c4000,9055121a,4,8,0,0,2,30,0
+c734c960,pack/story000/story000_script.rpf@40fd000,c734c960,33,813,273,63,635,814,121
 c777c03a,pack/story000/story000_script.rpf@3e17000,c777c03a,3,1,1,1,22,53,0
 c785865f,pack/story000/story000_script.rpf@3a33000,c785865f,1,6,0,1,0,5,3
 c7a4a8c4,pack/story000/story000_script.rpf@4087000,33cd097c 5b5eeffe 9d86d5eb,1,4,2,1,1,11,5
@@ -1800,6 +1825,7 @@ caff26ad,pack/story000/story000_script.rpf@4188000,6a5db9c6,3,0,0,0,9,15,0
 cb037f37,pack/story000/story000_script.rpf@3bc8000,5a4d41dc,3,9,9,3,3,32,0
 cb2f7f92,pack/story000/story000_script.rpf@35b8000,e29ed539,4,16,12,0,36,112,0
 cb3a3310,pack/story000/story000_script.rpf@4029000,cb3a3310,4,3,4,4,8,16,0
+cb5004c0,pack/story000/story000_script.rpf@4514000,2ad783bd,8,26,3,0,88,183,3
 cb5a5076,pack/story000/story000_script.rpf@3be2000,b4d0c0e0,4,12,8,8,20,64,12
 cb5abebb,pack/story000/story000_script.rpf@473a000,fe9e9cd7,2,0,0,0,1,0,0
 cb87521d,pack/story000/story000_script.rpf@39b8000,354022b2,4,12,8,4,24,36,4
@@ -1862,6 +1888,7 @@ d19699e4,pack/story000/story000_script.rpf@49f9000,8cb946ac,4,4,0,0,12,52,4
 d1cdd3bb,pack/story000/story000_script.rpf@47ed000,fe9e9cd7,1,0,0,0,2,0,0
 d1e49ff1,pack/story000/story000_script.rpf@4a11000,315c957c,5,23,8,3,44,38,0
 d1f30e76,pack/story000/story000_script.rpf@3673000,00434cc1,9,8,0,6,69,82,44
+d232246d,pack/story000/story000_script.rpf@3c5a000,d232246d,6,22,24,16,80,203,48
 d245e6fd,pack/story000/story000_script.rpf@490c000,845b6eb2,6,4,4,28,12,48,0
 d2615339,pack/story000/story000_script.rpf@3b24000,efa57afc,3,12,9,0,23,21,0
 d2a0df9d,pack/story000/story000_script.rpf@359f000,d75ebaa9,2,4,2,25,4,25,0
@@ -1874,6 +1901,7 @@ d3357818,pack/story000/story000_script.rpf@39de000,1e17f5a3,9,45,18,0,72,63,0
 d34386bb,pack/story000/story000_script.rpf@47c1000,fe9e9cd7,1,0,0,1,3,0,0
 d38fef6a,pack/story000/story000_script.rpf@4309000,82159daf,3,6,3,0,0,25,0
 d3a0b3ce,pack/story000/story000_script.rpf@4139000,d3a0b3ce,1,0,0,0,1,2,0
+d3c17d5c,pack/story000/story000_script.rpf@450a000,2ad783bd,8,26,3,0,88,184,3
 d3f189b0,pack/story000/story000_script.rpf@3286000,d3f189b0,2,0,0,2,11,6,0
 d404955e,pack/story000/story000_script.rpf@4385000,82159daf,3,6,3,0,0,21,0
 d4556a6c,pack/story000/story000_script.rpf@3d08000,91aeeebb,5,9,3,5,33,43,2
@@ -1883,6 +1911,7 @@ d48ae7aa,pack/story000/story000_script.rpf@480d000,fe9e9cd7,1,0,0,0,1,1,0
 d4e1ed87,pack/story000/story000_script.rpf@32c8000,9055121a,4,8,0,0,2,30,0
 d4f7bc54,pack/story000/story000_script.rpf@4564000,ff992f08,1,0,0,59,7,6,7
 d4ff0b94,pack/story000/story000_script.rpf@4319000,82159daf,3,6,3,0,0,19,0
+d500f50e,pack/story000/story000_script.rpf@451e000,2ad783bd,8,26,3,0,86,182,3
 d53270fa,pack/story000/story000_script.rpf@4597000,33cd097c,2,2,6,4,0,20,2
 d559bbd5,pack/story000/story000_script.rpf@32e9000,9055121a,4,8,0,0,2,30,0
 d57eb547,pack/story000/story000_script.rpf@3c79000,9513bb24,5,6,0,0,0,0,6
@@ -1912,6 +1941,7 @@ d8dde4d7,pack/story000/story000_script.rpf@3ae0000,e0fa7f78,2,6,4,0,12,30,0
 d8e66f3b,pack/story000/story000_script.rpf@3844000,d8e66f3b,13,24,15,0,6,45,0
 d8ec2e67,pack/story000/story000_script.rpf@3d71000,394f3921,3,6,3,0,19,71,9
 d8ed3f99,pack/story000/story000_script.rpf@3c9e000,ab5ca883,5,15,15,5,45,76,0
+d8fde5e2,pack/story000/story000_script.rpf@3f98000,d8fde5e2,17,234,543,113,284,388,0
 d91a07f2,pack/story000/story000_script.rpf@3ad8000,e0fa7f78,2,6,4,0,12,30,0
 d935dbed,pack/story000/story000_script.rpf@374c000,d935dbed,2,0,0,3,6,5,2
 d94ee5d3,pack/story000/story000_script.rpf@3150000,26aea22e,1,1,3,0,26,23,1
@@ -2114,6 +2144,7 @@ ede170ff,pack/story000/story000_script.rpf@3427000,7f2a03cf,8,18,8,25,39,110,0
 edfb7f73,pack/story000/story000_script.rpf@373e000,edfb7f73,16,143,44,62,198,347,79
 ee04a875,pack/story000/story000_script.rpf@499c000,3b87e6a5,2,0,0,0,18,0,0
 ee0ea4d0,pack/story000/story000_script.rpf@452d000,f37467e0,10,31,10,13,26,176,7
+ee3186af,pack/story000/story000_script.rpf@353e000,ee3186af,30,490,432,146,228,392,12
 ee39c214,pack/story000/story000_script.rpf@42d2000,6d4c9187,4,48,24,0,92,78,24
 ee3fb086,pack/story000/story000_script.rpf@4585000,ff992f08,1,0,0,11,2,8,6
 ee9c49d2,pack/story000/story000_script.rpf@3288000,ee9c49d2,1,0,0,0,3,4,0
@@ -2171,6 +2202,7 @@ f45b75e5,pack/story000/story000_script.rpf@40ba000,ca7a0f25,2,0,0,0,1,2,0
 f4631c0f,pack/story000/story000_script.rpf@426b000,2daa3de8,8,48,24,17,60,124,16
 f46b28fa,pack/story000/story000_script.rpf@3e3f000,d7638991,4,4,0,0,4,20,0
 f47425c2,pack/story000/story000_script.rpf@3e01000,31e7ec5f,1,0,0,0,85,121,0
+f49658d4,pack/story000/story000_script.rpf@4993000,3b87e6a5,7,47,47,50,69,71,138
 f4c4db20,pack/story000/story000_script.rpf@4051000,f4c4db20,5,7,0,3,17,15,0
 f4ccfb9e,pack/story000/story000_script.rpf@4a15000,f4ccfb9e,5,0,5,30,16,21,0
 f4d18c2b,pack/story000/story000_script.rpf@3446000,530a87aa,1,4,0,0,3,1,2
@@ -2183,6 +2215,7 @@ f623b8e6,pack/story000/story000_script.rpf@456a000,ff992f08,1,0,0,16,2,8,7
 f6245c94,pack/story000/story000_script.rpf@32c1000,9055121a,4,8,0,0,2,30,0
 f63b6982,pack/story000/story000_script.rpf@3ea8000,1a704378,6,20,5,0,1,48,0
 f66aa320,pack/story000/story000_script.rpf@3b88000,d934e3ec,3,12,9,6,27,3,15
+f67490d3,pack/story000/story000_script.rpf@4397000,8833c1bc,7,63,27,12,255,16,52
 f6882796,pack/story000/story000_script.rpf@4805000,fe9e9cd7,2,1,0,0,1,2,0
 f68edbb9,pack/story000/story000_script.rpf@3c6a000,9513bb24,5,6,0,0,0,0,2
 f6983b24,pack/story000/story000_script.rpf@3669000,f6983b24,4,4,0,0,16,46,0
@@ -2224,6 +2257,7 @@ f99d5287,pack/story000/story000_script.rpf@4200000,e94f3148,3,6,6,3,3,26,0
 f9b6b024,pack/story000/story000_script.rpf@32e2000,9055121a,4,8,0,0,2,27,0
 f9f205b5,pack/story000/story000_script.rpf@3a57000,28497506,5,10,10,0,0,68,0
 fa09c18d,pack/story000/story000_script.rpf@4477000,5a02b3c4,3,9,0,8,3,15,0
+fa228f21,pack/story000/story000_script.rpf@450f000,2ad783bd,8,26,3,0,87,183,3
 fa27015c,pack/story000/story000_script.rpf@39cb000,7e299cb7,3,6,3,5,75,45,0
 fa5110c5,pack/story000/story000_script.rpf@3c58000,fa5110c5,3,0,0,0,3,13,0
 fa5c5ac6,pack/story000/story000_script.rpf@3e72000,fa5c5ac6,11,16,9,104,6,150,0

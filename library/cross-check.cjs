@@ -32,7 +32,7 @@ for(let [p] of q("select id from programs")){
 }
 out(refs.size,links.length,new Set(links.map(a=>a[4])).size);
 
-assert.equal(statements.length,572590);assert.equal(links.length,219189);
+assert.equal(statements.length,572590);assert.equal(links.length,layouts.length===2309?255414:219189);
 const count=t=>db.prepare('select count(*) n from '+t).get().n;
 assert.equal(count("routine_calls r left join procedures p using(program,routine) where p.routine is null"),0);
 assert.equal(count("direct_calls c left join procedures p on p.program=c.callee_program and p.routine=c.callee where p.routine is null"),0);
@@ -50,7 +50,7 @@ try{
   csv.push([p,name,l,type,qty,keys,matched].join(','));
   add.run(l,(name||'Unnamed')+' · '+p+' · '+type+' · '+qty+' sites · '+keys+' unique keys · '+(matched?'layout ID also referenced':'indirect only'));
  }
- assert.equal(count("layout_sites e where exists(select 1 from layout_refs a where e.program=a.program and e.layout=a.layout)"),216832);
+ assert.equal(count("layout_sites e where exists(select 1 from layout_refs a where e.program=a.program and e.layout=a.layout)"),layouts.length===2309?253694:216832);
  for(let t of ['procedure_frames','layout_sites']){
   db.prepare('delete from coverage where dataset=?').run(t);
   db.prepare("insert into coverage values(?,?,'All program entry headers and unambiguous layout constants')").run(t,count(t));

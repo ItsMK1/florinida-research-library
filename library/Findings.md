@@ -115,7 +115,7 @@ The [radio event index](Radio-events.csv) covers 323 dispatch and 175 commentary
 
 Sixteen sites in nine bankheistfinale routines have a consistent sequence of eight vehicle operations and literal parameters on the same local. They include both a provisional entity-light enable and SET_VEHICLE_LIGHTS with value 2 before the unnamed setter. Test 10 signal() omits both and reverses the final two operations. These sites belong to one script. They justify comparing the native lamp sequence separately from the factory ambulance kit. They do not establish which controls headlights or emergency strobes.
 
-There are 4,359 script constants matching IDs of 2,269 of the 2,275 layouts. A constant match can be incidental. All 746 scripts were checked against their per-program native reference sets. Of these, 740 have direct native calls. The routine_calls table contains 1,310,990 sites for 6,800 distinct handlers. Every input cell count agrees with the native table. That does not establish a C++ signature, meaning or valid runtime state.
+The [layout review](Story-layouts.md) found 4,533 integer constants matching 2,303 of the 2,309 layout IDs. A constant match can be incidental. All 746 scripts were checked against their per-program native reference sets. Of these, 740 have direct native calls. The routine_calls table contains 1,310,990 sites for 6,800 distinct handlers. Every input cell count agrees with the native table. That does not establish a C++ signature, meaning or valid runtime state.
 
 Use direct_calls for 720,410 script calls grouped into 377,163 rows across 572,590 procedures. All explicit destinations match a recorded procedure. The older routine_edges table only covers long local calls. Indirect and virtual invocations are outside this graph. Static links can occur across mutually exclusive branches.
 
@@ -232,7 +232,7 @@ The 156 callers of the conditional worldevents routine do not pass these constan
 
 Every procedure address matched a script header. 965 of 572,590 entries have no readable frame declaration. Their inputs and locals are null in procedure_frames. Input counts refer to slots and can exceed the number of parameters. The library maps 1,310,990 direct native calls. All argument slot counts matched the current native table. This leaves the meanings of parameters and return values open.
 
-The [scenario cross-check](Scenario-cross-check.csv) found 219,189 uses of keys unique to one layout and role across 824 layouts. At 216,832 sites the same script also references the layout ID. Some layouts intentionally reuse actors. This test excludes keys shared across layouts or roles. The other six layouts without a direct reference still lack unique script matches. Their IDs are 442dc11f, b90da8d6, 902b43a0, 1d78614a, e13fe8d2 and d6fbd44a.
+The [scenario cross-check](Scenario-cross-check.csv) found 255,414 uses of keys unique to one layout and role across 846 layouts. At 253,694 sites the same script also references the layout ID. Some layouts intentionally reuse actors. This test excludes keys shared across layouts or roles. The other six layouts without a direct reference still lack unique script matches. Their IDs are 442dc11f, b90da8d6, 902b43a0, 1d78614a, e13fe8d2 and d6fbd44a.
 
 Use find.cjs layout_sites with a script ID and a type such as waypoints to locate the routine and instruction. A reference alone does not establish the order or path taken in game.
 

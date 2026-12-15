@@ -15,7 +15,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 | Archive file names including candidates | 716,514 | 1,255,039 | 538,525 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 736 | 746 | 10 unnamed |
-| Layouts with candidate references | 2,269 | 2,275 | 6 without candidate references |
+| Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
 | Native labels including provisional | 4,664 | 6,829 | 2,165 unresolved (110 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
 
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 03:38:52 | Recovered 34 missing story layouts with 13,285 placements. Rechecked all 2,309 files, retired 26 false matches and preserved 2,883 ambiguous sites. | 405,170 | +464 | 81 + no-match |
 | 2026-12-15 03:23:56 | Indexed 1,913 enumeration definitions and 33,900 members. Retained 1,889 conflicting mappings and 4,340 numeric script leads without relabeling. | 404,706 | +1,913 | 81 + no-match |
 | 2026-12-15 03:10:30 | Indexed 1,053 player action records and linked 17,812 calls. Matched 19 verb prompts and checked 64 paired branches. Kept the disputed native under review. | 402,793 | +1,053 | 81 + no-match |
 | 2026-12-15 02:55:51 | Indexed 314 goal context inputs across 10,109 calls. Linked 234 callback pairs and 147 calls in seven unnamed scripts. Kept 16 hash candidates unverified. | 401,740 | +314 | 81 + no-match |
@@ -147,9 +148,13 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | handling | 1,097 |
 | kerosene_research | 80,961 |
 | kerosene_sources | 17 |
-| layout_refs | 4,359 |
-| layout_sites | 219,189 |
-| layouts | 2,275 |
+| layout_ambiguous | 2,883 |
+| layout_excluded | 26 |
+| layout_files | 2,309 |
+| layout_inputs | 4,533 |
+| layout_refs | 4,533 |
+| layout_sites | 255,414 |
+| layouts | 2,309 |
 | level_links | 1,364 |
 | liveries | 14 |
 | loco_clip_refs | 2,142 |
@@ -162,13 +167,13 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | motion_graphs | 443 |
 | motion_inventory | 443 |
 | motion_symbols | 25,223 |
-| named_placements | 37,790 |
+| named_placements | 41,121 |
 | native_label_review | 4,776 |
 | native_review_decisions | 378 |
 | natives | 6,829 |
 | networks | 190 |
 | performance_part_evidence | 115 |
-| placed_presets | 11,477 |
+| placed_presets | 13,941 |
 | prefetch | 1,099 |
 | presets | 3,879 |
 | procedure_frames | 572,590 |

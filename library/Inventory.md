@@ -2,7 +2,7 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-15 03:23:56 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-15 03:38:52 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
@@ -16,7 +16,7 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | [Native functions](Native-reference.csv) | 6,829 | 4,776 unnamed in NativeDB. Original confidence retained. 29 lack a direct call. |
 | [Native label comparison](Name-review.md) | 2,611 provisional additions | 110 review cases and 2,055 estimates remain unresolved. |
 | Native call sites | 1,310,990 | Recorded slot counts and references. Static order does not prove execution. |
-| [Layouts](Layouts.csv) | 2,275 | 6 without a direct script ID reference. |
+| [Story layouts](Story-layouts.md) | 2,309 | 6 without a candidate layout ID in scripts. |
 | Scenes | 516,183 | 48,082 two-person entries. The role of each person needs context. |
 | Ambient points | 478,746 | Location and scenario IDs. Some positions are relative. |
 | Motion graphs | 443 | 18,934 nodes. |
@@ -35,7 +35,7 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | [Walking styles](Walking-styles.html) | 280 human/animal archetypes | 3,541 collections; unnamed IDs, zero references and opaque fields retained. Runtime selection untested. |
 | [Weapon options and modifications](Weapon-options.html) | 1,557 declared choices, 737 unambiguous builds | All 141 identified base metadata files scanned. All 825 raw presets retained; 88 unresolved builds, including two conflicting finish cases, documented separately. |
 | [Weapon finish variants](Weapon-finish-variants.csv) | 1,301 | 2,634 surface records; one referenced surface unresolved. Rendered appearance untested. |
-| [Named placements](Named-placements.csv) | 37,790 | Names match both identifiers; script/layout links remain candidates. |
+| [Named placements](Named-placements.csv) | 41,121 | Names match both identifiers; script/layout links remain candidates. |
 
 The inventory describes the files available to these tools for this exact build. A hash is not a verified behavior. See Progress.md for the complete dataset list. No assets were bundled and no game session was started.
 

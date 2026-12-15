@@ -27,7 +27,8 @@ const tables=['layout_refs','routine_calls','routine_edges'];
 for(const t of tables){db.exec('drop table if exists '+t);db.prepare('delete from coverage where dataset=?').run(t)}
 db.exec("DELETE FROM catalog WHERE kind IN ('link','routine'); CREATE TABLE layout_refs(program TEXT,layout TEXT,routine TEXT,site TEXT); CREATE INDEX layout_link ON layout_refs(layout,program);CREATE INDEX program_layout ON layout_refs(program,layout); CREATE TABLE routine_calls(program TEXT,routine TEXT,site TEXT,rva TEXT,argc INTEGER,results INTEGER); CREATE INDEX routine_name ON routine_calls(rva,program);CREATE INDEX routine_program ON routine_calls(program,routine); CREATE TABLE routine_edges(program TEXT,caller TEXT,callee TEXT)");
 const link=db.prepare('insert into layout_refs values(?,?,?,?)'),call=db.prepare('insert into routine_calls values(?,?,?,?,?,?)'),cat=db.prepare('insert into catalog values(?,?,?)'),edge=db.prepare('insert into routine_edges values(?,?,?)');
-for(const r of rows('layout-refs/script_code/find.jsonl'))link.run(r.script,r.value,r.function,r.offset);
+if(all("SELECT name FROM sqlite_master WHERE type='table' AND name='layout_inputs'").length)db.exec('INSERT INTO layout_refs SELECT program,layout,routine,site FROM layout_inputs');
+else for(const r of rows('layout-refs/script_code/find.jsonl'))link.run(r.script,r.value,r.function,r.offset);
 for(const id of selected){
  const list=routines(id);
  const refs=all('select rva from calls where program=?',id).map(e=>e.rva);
