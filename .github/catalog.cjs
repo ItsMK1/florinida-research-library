@@ -3,7 +3,17 @@ function build(read,out){
 const html=read('library/Library.html');
 const start=html.indexOf('const rows='),end=html.indexOf(', el=id=>',start);
 assert(start>0&&end>start);
-const rows=JSON.parse(html.slice(start+11,end));
+// Read the embedded data without evaluating code from a tagged release.
+const source=html.slice(start+11,end);
+function parseRows(text){
+ if(text.startsWith('['))return JSON.parse(text);
+ const split=text.indexOf('})([');
+ assert(text.startsWith('(function expand([keys,links,body]){')&&split>0&&text.endsWith(')'), 'Unknown inline catalog format');
+ const [kinds,links,body]=JSON.parse(text.slice(split+3,-1));
+ assert(Array.isArray(kinds)&&Array.isArray(links)&&Array.isArray(body));
+ return body.map(([i,r,t,rel=[]])=>[kinds[i],r,t,rel.map(j=>links[j])]);
+}
+const rows=parseRows(source);
 const total=JSON.parse(read('attribution.json')).denominator;
 assert.equal(rows.length,total);
 assert(rows.every(r=>Array.isArray(r)&&r.length===4&&typeof r[0]==='string'&&typeof r[1]==='string'&&typeof r[2]==='string'&&Array.isArray(r[3])&&r[3].every(ref=>typeof ref==='string')),'Unexpected search record schema');
