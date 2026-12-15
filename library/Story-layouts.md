@@ -21,6 +21,8 @@ All 2,309 ZMT files under the final story layout archive now have an entry. The 
 
 The full archive contributes 92,031 character, vehicle and object placements. Of those, 41,121 join to verified character and prop names by both model and asset ID, and 13,941 vehicles join to factory presets. A separate set of 1,452 layout names comes from the credited Kerosene comparison. Their file identities match both stored hashes, and the name following the scriptlayout prefix reproduces the internal layout ID. Thirty of these names apply to recovered records.
 
+[A further 182 layout names](Story-name-matches.csv) bring the named count to 1,634. The other 675 remain unnamed. Search **Layout identifiers** in the library for the [new comparisons](Layout-pairs.md) using both the archive key and internal ID.
+
 ## Script evidence
 
 * [Direct candidates](Story-inputs.csv) cover 2,303 layouts. They include 4,518 scalar integer constants and 15 vector components. The lane is zero-based. The 34 newly decoded layouts contribute 200 sites in 31 scripts.

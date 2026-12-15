@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Layout identifiers in unnamed scripts
+
+[Layout pairs](Layout-pairs.md) cover 38 pairs across the ten unnamed programs. Six programs share their internal ID with a layout. The Fleeca comparison now includes a local label and five related virtual tables. Twelve layouts in `28497506` fit a shared prefix and numbered suffixes. Neither pattern establishes a script spelling.
+
 ## Interaction callback evidence
 
 [Callback and field checks](Interaction-callbacks.md) link 54 bindings to 34 distinct calls to `bf3072e0cffae89e`. The same first-argument field is used in a registration and a callback equality test in `e15a8196`. The source proposal remains under review.

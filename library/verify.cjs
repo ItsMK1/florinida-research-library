@@ -177,7 +177,7 @@ require('./script-types.cjs').verify(db);
 require('./native-types.cjs').verify(db);
 require('./verify-kerosene.cjs')(db,els);
 const archiveDB=new DatabaseSync('Resources.sqlite',{readOnly:true});
-require('./archive-names.cjs').verify(db,archiveDB);require('./waypoints.cjs').verify(db,archiveDB,true);require('./enumerations.cjs').verify(db,archiveDB,true);require('./story-layouts.cjs').verify(db,archiveDB,true);archiveDB.close();
+require('./archive-names.cjs').verify(db,archiveDB);require('./waypoints.cjs').verify(db,archiveDB,true);require('./enumerations.cjs').verify(db,archiveDB,true);require('./story-layouts.cjs').verify(db,archiveDB,true);require('./layout-pairs.cjs').verify(db,archiveDB,true);archiveDB.close();
 els.kind.value='layout';els.query.value='recovered layout clubheli';els.search.oninput();assert(JSON.stringify(els.results.children).includes('21734ac6'));
 els.kind.value='enumeration';els.query.value='54095694';els.search.oninput();assert(JSON.stringify(els.results.children).includes('ce566a0f.1b533565'));
 require('./contexts.cjs').verify(db,true);
@@ -187,6 +187,7 @@ els.kind.value='callback';els.query.value='e15a8196';els.search.oninput();assert
 els.kind.value='interaction';els.query.value='prompt match talk';els.search.oninput();assert(JSON.stringify(els.results.children).includes('e546133a'));
 els.kind.value='contextkey';els.query.value='PhoneUnavailable';els.search.oninput();assert(JSON.stringify(els.results.children).includes('d96f2b85'));
 els.kind.value='waypoint';els.query.value='3696363d';els.search.oninput();assert(JSON.stringify(els.results.children).includes('51d8e65c'));
+els.kind.value='layoutpair';els.query.value='57612abc';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Fleeca Ocean Beach'));
 els.kind.value='archivename';els.query.value='71b02bcb59ceff0a';els.search.oninput();assert(JSON.stringify(els.results.children).includes('pickup_body_sml'));
 require('./progress.cjs')(db,html,tests.length,process.argv.slice(2).join(' '));
 db.close();

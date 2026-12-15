@@ -1,19 +1,19 @@
 # Attribution and entry-count methodology
 
-Snapshot: December 15, 2026. Denominator: **408,339 searchable catalog entries** in events.sqlite.
+Snapshot: December 15, 2026. Denominator: **411,118 searchable catalog entries** in events.sqlite.
 
 | Direct source category | Entries | Share |
 |---|---:|---:|
-| ViceHook/ViceMenu reference records | 31,004 | 7.6% |
+| ViceHook/ViceMenu reference records | 31,004 | 7.5% |
 | ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 1.7% |
-| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **9.3%** |
+| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **9.2%** |
 | Kerosene menu catalogs (0.11.0-alpha) | 19,742 | 4.8% |
 | Kerosene Research additions (0.12.0-alpha) | 22,023 | 5.4% |
 | Kerosene combined subtotal | 41,765 | **10.2%** |
 
 The ViceHook and Kerosene subtotals each sum the preceding two rows. Values are rounded independently. This measures this snapshot's search entry composition. It is not a percentage of authorship, original discoveries, source-code lines, bytes, input files or development effort.
 
-The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upstreammodel, upstreampart, upstreamplace, upstreammission and upstreamweapon, plus the ViceMenu rows in menu_entries. The NativeDB subtotal counts catalog kind native. Kerosene counts its own menu_entries rows plus catalog rows with kind kerosene. The full snapshot is available separately in kerosene_research and contributes no further entries to the denominator. The two verified names update existing script records. The 58,157 archive-name matches are locally computed joins and variants. Their first matching source is recorded in [Archive-name-matches.csv](library/Archive-name-matches.csv). ViceMenu supplied the first match for 13,095 distinct keys and Kerosene supplied 1,831. These links are excluded from the direct-import subtotals. The JSON breakdown is in attribution.json. The portable verification script recomputes the counts from the database.
+The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upstreammodel, upstreampart, upstreamplace, upstreammission and upstreamweapon, plus the ViceMenu rows in menu_entries. The NativeDB subtotal counts catalog kind native. Kerosene counts its own menu_entries rows plus catalog rows with kind kerosene. The full snapshot is available separately in kerosene_research and contributes no further entries to the denominator. The two verified names update existing script records. The 58,339 archive-name matches are locally computed joins and variants. Their first matching source is recorded in [Archive-name-matches.csv](library/Archive-name-matches.csv). ViceMenu supplied the first match for 13,095 distinct keys and Kerosene supplied 1,831. These links are excluded from the direct-import subtotals. The JSON breakdown is in attribution.json. The portable verification script recomputes the counts from the database.
 
 Model names and menu membership records can reference the same model but are separate search entries. Locally checked calls, independently recomputed names and locally decoded game metadata are not counted as direct imports. They can still depend on upstream tools or terminology, so the remainder must not be described as entirely original work.
 

@@ -12,7 +12,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
-| Archive file names including candidates | 716,514 | 1,255,039 | 538,525 unnamed |
+| Archive file names including candidates | 716,696 | 1,255,039 | 538,343 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 736 | 746 | 10 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 04:26:52 | Matched 182 additional story layout names on all three identifiers. Indexed 2,464 archive key literals and 2,597 script and layout pairs. Ten scripts and 107 native label | 411,118 | +2,779 | 81 + no-match |
 | 2026-12-15 04:08:38 | Indexed 1,284,365 virtual slots and 3,169 callback sites. Traced 2,711 bindings and found 34 distinct disputed checks using callback fields. Runtime meaning remains open. | 408,339 | +3,169 | 81 + no-match |
 | 2026-12-15 03:56:12 | Checked 4,367 local calls against VISE v0.6.0 research. Moved three labels to provisional and retained the source warnings. 107 native reviews and ten unnamed scripts rem | 405,170 | 0 | 81 + no-match |
 | 2026-12-15 03:38:52 | Recovered 34 missing story layouts with 13,285 placements. Rechecked all 2,309 files, retired 26 false matches and preserved 2,883 ambiguous sites. | 405,170 | +464 | 81 + no-match |
@@ -117,7 +118,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | ambient_set_usage | 42,696 |
 | animation_refs | 418 |
 | archive_entries | 325,492 |
-| archive_name_matches | 72,579 |
+| archive_name_matches | 72,761 |
 | archives | 22 |
 | audio_calls | 2,607 |
 | audio_events | 46,130 |
@@ -153,9 +154,11 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | kerosene_research | 80,961 |
 | kerosene_sources | 17 |
 | layout_ambiguous | 2,883 |
+| layout_archive_literals | 2,464 |
 | layout_excluded | 26 |
 | layout_files | 2,309 |
 | layout_inputs | 4,533 |
+| layout_pairs | 2,597 |
 | layout_refs | 4,533 |
 | layout_sites | 255,414 |
 | layouts | 2,309 |

@@ -56,6 +56,18 @@ function discover(db,res){
  scan("select json_extract(data,'$[0]') name from kerosene_research where topic in ('peds','objects','vehicles')",'Kerosene research model');
  scan("select 'scriptlayout/'||json_extract(data,'$[0]') name from kerosene_research where topic='scripts' and json_extract(data,'$[1]')='Script layout'",'Kerosene layout');
  scan("select json_extract(data,'$[0]') name from kerosene_research where topic='scripts' and json_extract(data,'$[1]')='Parsed script data'",'Kerosene parsed data');
+ const story=fs.readFileSync(file('Story-name-matches.csv'),'utf8').replaceAll('\r','');
+ assert.equal(require('node:crypto').createHash('sha256').update(story).digest('hex'),'248d1ee418c8fc97a9d6df7380b91a7790119aef660483ff5ebd193971d5997e');
+ const local=new Map(db.prepare('SELECT layout,hash FROM layout_files').all().map(r=>[r.layout,r.hash]));
+ const scripts=new Map(db.prepare('SELECT id,name FROM program_names').all().map(r=>[r.id,r.name]));
+ const keys=new Map(res.prepare("SELECT hash,joaat FROM files WHERE kind='zmt' AND archive='pack/story000/story000_script.rpf'").all().map(r=>[r.hash,r.joaat]));
+ for(const row of story.trimEnd().split('\n').slice(1)){
+  const [layout,hash,short,base,source]=row.split(','),name='scriptlayout/'+base;
+  assert.equal(local.get(layout),hash);assert.equal(keys.get(hash),short);
+  assert.equal(joaat(base),layout);assert.equal(joaat(name),short);assert.equal(name64(name),hash);
+  assert.equal(source,scripts.get(layout)===base?'Script catalog layout':'Layout family');
+  assert(!hits.has(hash));test(name,source);assert(hits.has(hash));
+ }
  const bases=new Set();
  for(const {n} of db.prepare("select label n from menu_entries where kind='spawner' union select json_extract(data,'$[0]') n from kerosene_research where topic in ('peds','vehicles','objects')").iterate())bases.add(n);
  for(const n of bases){
@@ -111,8 +123,8 @@ const review= `WITH ranked AS (SELECT hash,rva,sites,row_number() OVER(ORDER BY 
 function build(){
  const db=new DatabaseSync(file('events.sqlite')),res=new DatabaseSync(file('Resources.sqlite'),{readOnly:true});
  const entries=discover(db,res),index=titles(entries),calls=db.prepare(review).all().map(Object.values);
- assert.equal(entries.length,72579);assert.equal(index.length,58157);assert.equal(calls.length,43);
- assert.equal(entries.filter(x=>x[4]!==null).length,44495);
+ assert.equal(entries.length,72761);assert.equal(index.length,58339);assert.equal(calls.length,43);
+ assert.equal(entries.filter(x=>x[4]!==null).length,44677);
  db.exec('BEGIN IMMEDIATE');
  try{
   db.exec(`CREATE TABLE IF NOT EXISTS archive_name_matches(archive TEXT,ordinal INTEGER,kind TEXT,hash TEXT,stored_joaat TEXT,name TEXT,source TEXT,PRIMARY KEY(archive,ordinal)) WITHOUT ROWID;
@@ -133,11 +145,11 @@ function build(){
 }
 exports.verify=function(db,res){
  const expected=discover(db,res);
- assert.equal(expected.length,72579);
+ assert.equal(expected.length,72761);
  const rows=db.prepare('select * from archive_name_matches order by archive,ordinal').all().map(Object.values);
  assert.deepEqual(rows,expected);
  const ids=new Map(db.prepare("select ref,title from catalog where kind='archivename'").all().map(r=>[r.ref,r.title]));
- assert.equal(ids.size,58157);
+ assert.equal(ids.size,58339);
  for(const [hash,title] of titles(expected)){assert.equal(ids.get(hash),title);ids.delete(hash)}
  assert.equal(ids.size,0);
  const read=n=>fs.readFileSync(file(n),'utf8').replaceAll('\r','');

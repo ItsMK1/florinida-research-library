@@ -7,11 +7,11 @@ const count=(db,sql)=>db.prepare('SELECT count(*) n FROM '+sql).get().n;
 const rowset=rows=>new Set(rows.map(x=>x.join('/')));
 const changes=(before,after)=>{const keys=rowset(after);return before.filter(x=>!keys.has(x.join('/')))};
 const placements=m=>['peds','vehicles','objects'].flatMap(k=>m[k].map(e=>[m.name_hash,k,e.model_hash??null,e.asset_id??null,e.entity_hash??null]));
-const sources=db=>new Map(q(db,"SELECT hash,name FROM archive_name_matches WHERE archive=? AND source='Kerosene layout'",archive).map(x=>[x.hash,x.name.slice('scriptlayout/'.length)]));
+const sources=db=>new Map(q(db,"SELECT hash,name,source FROM archive_name_matches WHERE archive=? AND source IN ('Kerosene layout','Script catalog layout','Layout family')",archive).map(x=>[x.hash,{name:x.name.slice('scriptlayout/'.length),source:x.source}]));
 const hdr={layout_files:'layout hash relative_offset bytes chunks origin raw_sha256 xml_sha256',layout_inputs:'program layout routine site opcode lane',layout_excluded:'program layout routine site opcode lane',layout_ambiguous:'program routine site key_id layout role'};
 const csv=(headers,rows)=>[headers.split(' '),...rows].map(row=>{assert(row.every(c=>!/[,\r\n]/.test(c)));return row.join(',')}).join('\r\n')+'\r\n';
 const exportFile=t=>file('Story-'+t.slice(7)+'.csv');
-const title=(m,name,tail)=>[name?'Kerosene layout '+name:'Story layout',tail?'Recovered layout':'',m.entry_id,m.peds.length+' peds',m.vehicles.length+' vehicles',m.objects.length+' objects',m.waypoints.length+' waypoints'].filter(Boolean).join(' / ');
+const title=(m,name,tail)=>[name?name.source+' '+name.name:'Story layout',tail?'Recovered layout':'',m.entry_id,m.peds.length+' peds',m.vehicles.length+' vehicles',m.objects.length+' objects',m.waypoints.length+' waypoints'].filter(Boolean).join(' / ');
 function refresh(db,scanData){
  const {info,rows,direct,sites,excluded}=scanData;
  const old=new Map(q(db,'SELECT id,metadata FROM layouts').map(x=>[x.id,JSON.parse(x.metadata)]));
@@ -101,7 +101,7 @@ function verify(db,res,local=false){
   if(tail)assert(+chunks>1);else assert.equal(state,'baseline');
   assert.equal(m.offset,51539968+Number(off));assert.equal(m.entry_id,archive+'@'+m.offset.toString(16));
   assert(/^[a-f0-9]{64}$/.test(raw)&&/^[a-f0-9]{64}$/.test(xml));
-  if(names.has(h))assert.equal(joaat(names.get(h)),id);
+  if(names.has(h))assert.equal(joaat(names.get(h).name),id);
   assert.equal(titles.get(id),title(m,names.get(h),tail));
   (tail?extra:base).push(m);
   for(const [role,keys] of Object.entries({stage:m.stage_hashes,group:m.group_hashes,...Object.fromEntries(['peds','objects','vehicles','waypoints','volumes','spheres'].map(k=>[k,m[k].map(r=>r.entity_hash)]))})){
