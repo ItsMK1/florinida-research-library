@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**532,891 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**538,219 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Story layouts
 
@@ -38,9 +38,13 @@ The [233 recovered recording names](library/Waypoint-names.csv) match both store
 
 Open the [route browser](library/Waypoints.html) to explore **3,855 recordings** and 270,335 primary nodes. Search for **3696363d** to see the recording linked to an unnamed program. The [evidence report](library/Waypoints.md) distinguishes 6,213 matched calls from indirect choices and unresolved sites.
 
+## File name evidence
+
+[Inspect 5,328 candidate names](library/File-names.html) across 5,641 files. The [method](library/File-names.md) separates matches on one identifier from matches on two. The OpenRage contributors supplied 279 spellings. These include [a notebook page](library/Asset-list.html#0aa200e56a51322e) and [a language table](library/Language-tables.html#27dd738f5d3893d2).
+
 ## Language tables
 
-[324 candidate table names](library/Language-names.csv) match two stored hashes in [4,212 files](library/Language-name-matches.csv). Try [snapmatic](library/Language-tables.html#5a40a3009664d604) or [trackid](library/Language-tables.html#b45c3b6ff744ce46). Of 2,347 tables, 896 still lack a name.
+[324 candidate table names](library/Language-names.csv) match two stored hashes in [4,212 files](library/Language-name-matches.csv). Try [snapmatic](library/Language-tables.html#5a40a3009664d604) or [trackid](library/Language-tables.html#b45c3b6ff744ce46). [Eight further names](library/File-names.md) match 104 files. Of 2,347 tables, 888 still lack a name.
 
 [Compare 2,347 tables across 13 locales](library/Language-tables.html). The [file comparison](library/Language-tables.md) found 1,068 distinct keys that differ from the English index. All twelve additional entries are the same [Settings key](library/Language-tables.html#5cc2b01908233324). The release contains metadata only.
 
@@ -193,7 +197,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**7.1% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 532,891 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**7.0% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 538,219 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (7.8%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

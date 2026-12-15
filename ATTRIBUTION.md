@@ -1,12 +1,12 @@
 # Attribution and entry-count methodology
 
-Snapshot: December 15, 2026. Denominator: **532,891 searchable catalog entries** in events.sqlite.
+Snapshot: December 15, 2026. Denominator: **538,219 searchable catalog entries** in events.sqlite.
 
 | Direct source category | Entries | Share |
 |---|---:|---:|
 | ViceHook/ViceMenu reference records | 31,004 | 5.8% |
 | ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 1.3% |
-| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **7.1%** |
+| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 37,833 | **7.0%** |
 | Kerosene menu catalogs (0.11.0-alpha) | 19,742 | 3.7% |
 | Kerosene Research additions (0.12.0-alpha) | 22,023 | 4.1% |
 | Kerosene combined subtotal | 41,765 | **7.8%** |
@@ -29,7 +29,7 @@ Model names and menu membership records can reference the same model but are sep
 - **GTADB.ORG and contributors:** copyright 2025–2026, [GTA VI Landmarks Data](https://map.gtadb.org), **CC BY 4.0**. Kerosene reformatted positions and added groups/regions; this library further converts them to searchable database/CSV records. Positions remain community estimates.
 - **ViceViewerVI / OpenVI-CE name-list contributors:** model-name lineage credited by Kerosene and retained here.
 - **letilav0 and VISE contributors** supplied [v0.6.0 signature research](https://github.com/letilav0/VISE/tree/e3be05ee3bf494edc08623b4a35f9392225013b2) used in [three provisional native decisions](library/Native-signatures.md) across 4,367 local calls. These annotations add no separate catalog entries.
-- **OpenRage contributors** supplied the [OpenRage](https://github.com/openragee/openrage) 0.2.0 proposed labels and estimates used in [4,776 native annotations](library/Name-review.md), under MIT. The [script type index](library/Script-types.md) also uses 1,386 OpenRage names checked against both identifiers. These annotations and the separate type browser add zero entries to the main catalog denominator. See LICENSES/OpenRage-MIT.txt.
+- **OpenRage contributors** supplied the [OpenRage](https://github.com/openragee/openrage) 0.2.0 proposed labels and estimates used in [4,776 native annotations](library/Name-review.md), under MIT. The [script type index](library/Script-types.md) also uses 1,386 OpenRage names checked against both identifiers. The annotations and separate type browser add no entries to the main catalog. The two OpenRage text inventories provided 279 additional searchable spellings for 540 file entries. Each spelling contributes one entry to the catalog. See LICENSES/OpenRage-MIT.txt.
 - **RageTools OpenRage, Two-Play OpenRAGE and ViceRPF authors:** tools used for archive-name recovery, independent hash checks and format comparisons. Findings.md records the tested versions and observations. Their executables are not bundled.
 - Additional research contributors, including **letilav0/VISE**, **KillianG/gta6-mod-sdk**, **worldsmith/worldsmithh**, **Modmee**, **nvianin**, **dschmidt10**, **xuanwoa** and the contributors named upstream, retain their original attribution through the included Kerosene notices and source links.
 

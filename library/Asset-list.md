@@ -2,6 +2,8 @@
 
 Series X 1.0.2.1 · [Browser](Asset-list.html) · [Script list](Script-enums.html#48391b87.2225) · [Entries](Asset-list-entries.csv) · [Names](Asset-list-names.csv) · [Files](Asset-list-files.csv) · [Placements](Asset-list-placements.csv)
 
+[File name evidence](File-names.md) identifies 117 additional values from OpenRage. Sixteen of those values also match placement model keys. The source column distinguishes the two OpenRage lists. The 32-bit list provides the second hash for three of the 117 assets. The archive stores only the 64-bit ID on these files.
+
 ## Find an asset
 
 [Position 5510](Asset-list.html#a6e33afd43bec537) carries the 64-bit identifier a6e33afd43bec537. The name prop_am_notes_markings_puzzle_01a reproduces it and also gives the placement model key 63119be6. In the layout linked to unnamed script b1501266, the object has entity key b2c5bb33. The matching file records are levels.rpf ordinal 20504 and pack/core_bvh4/core_bvh4.rpf ordinal 179411. These observations identify a clue about the script. Its exact name remains unknown.
@@ -22,8 +24,8 @@ Vehicle identifier 01459c7a01b7f751 occurs in three rows of layout 41671dd4 (tru
 
 ## How names were checked
 
-The [builder](asset-list.cjs) uses the indexed program values, archive file inventory, existing verified name table, ViceMenu spawner records and the Kerosene menu and research tables. Every displayed spelling reproduces the stored asset ID using the low 64 bits of MurmurHash3 x64_128 with seed zero on the lowercase name. Of 16,742 matching names, 8,227 also have a matching source JOAAT. The other names have a computed JOAAT for comparison. Multiple sources can share underlying data.
+The [builder](asset-list.cjs) uses the indexed program values, archive file inventory, existing verified name table, ViceMenu spawner records and the Kerosene menu and research tables. Every displayed spelling reproduces the stored asset ID using the low 64 bits of MurmurHash3 x64_128 with seed zero on the lowercase name. Of 16,859 matching names, 8,230 also have a matching source JOAAT. The other names have a computed JOAAT for comparison. Multiple sources can share underlying data.
 
-The check mark on a placement means the computed JOAAT also matches its model key. This holds for 2,303 identifiers. An absent file record or name is an open question. No values were inferred for missing rows.
+The check mark on a placement means the computed JOAAT also matches its model key. This holds for 2,319 identifiers. An absent file record or name is an open question. No values were inferred for missing rows.
 
 Both verifiers reconstruct the joins from the packaged tables and check all four exports against their pinned digests. The local pipeline also checks the original script records. The name comparisons credit ViceHook and ViceMenu, ACDevkit and the Kerosene contributors. See the library attribution for additional source details.

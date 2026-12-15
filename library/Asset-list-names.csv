@@ -182,6 +182,7 @@ asset,name,hash32,source,stored_hash32
 01a6ea009729fe7c,prop_am_barrier_plastic_05a,be2b14c3,Kerosene research,be2b14c3
 01a6ea009729fe7c,prop_am_barrier_plastic_05a,be2b14c3,Verified,be2b14c3
 01a6ea009729fe7c,prop_am_barrier_plastic_05a,be2b14c3,ViceMenu,
+01b8bc8ca5326679,mint_elevator_door_modern_02b,1ea49099,OpenRage names-text64.tsv,
 01b8ff87cb8331b6,prop_am_dryer_ind_01a,11328c72,ViceMenu,
 01bea28744113e6c,prop_am_cement_blocks_01a,b0366aa1,Kerosene research,b0366aa1
 01bea28744113e6c,prop_am_cement_blocks_01a,b0366aa1,Verified,b0366aa1
@@ -227,6 +228,7 @@ asset,name,hash32,source,stored_hash32
 020e64c2f000bdaa,prop_am_soda_ecola_pack_01b,b2f5bcdd,ViceMenu,
 02109d94cac93059,prop_am_card_n1n_meghan_silver_01a,f2cc1594,ViceMenu,
 02148e334d57a9fa,prop_am_jar_specimen_01c,03ec2e1f,ViceMenu,
+021596df0a1f107b,breakableglass_foiled_06,e2b8c364,OpenRage names-text64.tsv,
 0215cbb0cf589ffa,prop_am_card_narcos_kasey_reg_01a,cb13405f,ViceMenu,
 021677e295606662,cs_randy_kozlov,1f076596,Archive,1f076596
 021677e295606662,cs_randy_kozlov,1f076596,Kerosene menu,
@@ -994,6 +996,7 @@ asset,name,hash32,source,stored_hash32
 08e0a12ead79ff7f,cs_nolan_crockett,1e10c522,Kerosene menu,
 08e0a12ead79ff7f,cs_nolan_crockett,1e10c522,Kerosene research,1e10c522
 08e0b3e0d53f288a,prop_am_cs_bag_gun_01a,bff667c3,ViceMenu,
+08e1f158169dc630,mint_door_36a_1m1_ba_l,d3262722,OpenRage names-text64.tsv,
 08eb66690cec309e,prop_am_mission_explosion_01a,50cbf35c,ViceMenu,
 08f65f1c18f86f7c,prop_am_mission_tshirt_bartender_01a,9cc798b4,ViceMenu,
 08f819694c464631,prop_am_coupe_cypher_shell_01a,a02c33f2,ViceMenu,
@@ -1023,6 +1026,7 @@ asset,name,hash32,source,stored_hash32
 09277d92126e5cdb,m_clb_promo_f_00,2e0df187,Kerosene menu,
 09277d92126e5cdb,m_clb_promo_f_00,2e0df187,Kerosene research,2e0df187
 09277d92126e5cdb,m_clb_promo_f_00,2e0df187,Verified,2e0df187
+092ab9a4a70a55a7,prefab_am_kenton_drug_plane_b_09,cd787b4b,OpenRage names-text64.tsv,
 092ec1ca7c71a435,prop_am_log_kit_01d,cf8559a2,ViceMenu,
 0936ed805a2aad6c,prop_am_fencetech_rail_01_post_nc,6105012c,ViceMenu,
 0938b63f6aedfde9,prop_am_desk_office_07b,cfbd2d40,ViceMenu,
@@ -1194,6 +1198,7 @@ asset,name,hash32,source,stored_hash32
 0a9c6cb85d6dce81,s_m_x_aa_warehouseworker_00,7425a110,Kerosene research,7425a110
 0a9c6cb85d6dce81,s_m_x_aa_warehouseworker_00,7425a110,Verified,7425a110
 0a9c6cb85d6dce81,s_m_x_aa_warehouseworker_00,7425a110,ViceMenu,
+0aa200e56a51322e,tl_notebook_page_08,59896431,OpenRage names-text64.tsv,
 0aa84a3f004d67ae,ie_cnvst_m_00,8e77c96a,Archive,8e77c96a
 0aa84a3f004d67ae,ie_cnvst_m_00,8e77c96a,Kerosene menu,
 0aa84a3f004d67ae,ie_cnvst_m_00,8e77c96a,Kerosene research,8e77c96a
@@ -1505,6 +1510,7 @@ asset,name,hash32,source,stored_hash32
 0d4889a68a1d79fb,a_f_x_aa_fitness_sport_xxl_mid_00,a398811d,Kerosene menu,
 0d4889a68a1d79fb,a_f_x_aa_fitness_sport_xxl_mid_00,a398811d,Kerosene research,a398811d
 0d4889a68a1d79fb,a_f_x_aa_fitness_sport_xxl_mid_00,a398811d,ViceMenu,
+0d4d7fff69b31aa3,breakableglass_foiled_07,14d8a7a3,OpenRage names-text64.tsv,
 0d4effd93b08d22e,prop_am_con_railings_01h,69ec5dde,ViceMenu,
 0d581cae8578f192,prop_am_sofa_02a_2s,0fe805e1,Kerosene research,0fe805e1
 0d581cae8578f192,prop_am_sofa_02a_2s,0fe805e1,ViceMenu,
@@ -1870,6 +1876,7 @@ asset,name,hash32,source,stored_hash32
 10cb237f2557688d,ie_cpdwn_m_02,0c2061e6,Kerosene menu,
 10cb237f2557688d,ie_cpdwn_m_02,0c2061e6,Kerosene research,0c2061e6
 10ce23a79d8ad4f6,prop_am_walllight_26a,80af1340,ViceMenu,
+10cfb140aef9be59,tl_bunker_clue_page_08_02,0db11ef4,OpenRage names-text64.tsv,
 10cfc447cee0a58b,prop_am_medical_chartholder_01a,514eaf21,ViceMenu,
 10d323d555ac74db,sanchez,2ef89e46,Archive,
 10d323d555ac74db,sanchez,2ef89e46,Kerosene menu,
@@ -1934,6 +1941,7 @@ asset,name,hash32,source,stored_hash32
 115a9525c1dfc0f3,cs_nicole_kidnap2,0b8ea2ec,Kerosene menu,
 115a9525c1dfc0f3,cs_nicole_kidnap2,0b8ea2ec,Kerosene research,0b8ea2ec
 115a9525c1dfc0f3,cs_nicole_kidnap2,0b8ea2ec,Verified,0b8ea2ec
+115cfb54594e5df9,collision_headwear_hat_brimfront_f2_b,341d2fae,OpenRage names-text64.tsv,
 115dfd3a6a9c3a57,prop_am_bed_double_ornate_01b,c23e45d4,ViceMenu,
 115f59397ef64be0,prop_am_light_sconce_orb_01a,1c04ab64,ViceMenu,
 1160bb27217e2967,prop_am_light_under_cabinet_01a,0917886a,ViceMenu,
@@ -2069,6 +2077,7 @@ asset,name,hash32,source,stored_hash32
 1269fc1b093aed46,prop_am_fence_chainlink_01a,078cadd7,ViceMenu,
 126cedf31d2949c8,prop_am_ped_bez_body_civilian_m_02a,34d7a74e,ViceMenu,
 126db68ea215d54a,prop_am_flag_leonida_state_seal_02a,d8a21a2f,ViceMenu,
+126ded406fce2c6b,w_preset_explosive_01,bcdf660a,OpenRage names-text64.tsv,
 126fc7ffd29861fd,prop_am_card_eduni_clownman_orange_01a,b7d7acd0,ViceMenu,
 12750aca0abd8455,prop_am_flag_nads_fix_02a,b91cc00a,Kerosene research,b91cc00a
 12750aca0abd8455,prop_am_flag_nads_fix_02a,b91cc00a,ViceMenu,
@@ -2131,6 +2140,7 @@ asset,name,hash32,source,stored_hash32
 12dfae46d05cbfde,prop_am_eggs_cluckinshells_01a,f05e787a,ViceMenu,
 12e3bea81d8ed333,prop_am_pipes_stack_09a,00c6729d,Kerosene research,00c6729d
 12e3bea81d8ed333,prop_am_pipes_stack_09a,00c6729d,ViceMenu,
+12e6b26102e3fcc7,mint_ky35_hse1b_new_wall_peach,3224ad56,OpenRage names-text64.tsv,
 12e9374fbe172f78,prop_am_shoe_box_01a,01da93b4,Kerosene research,01da93b4
 12e9374fbe172f78,prop_am_shoe_box_01a,01da93b4,ViceMenu,
 12ed3c80efe31982,prop_am_com_cash_strap_bagged_04a,6a58c41d,Verified,6a58c41d
@@ -2179,6 +2189,7 @@ asset,name,hash32,source,stored_hash32
 134769313a7d4bb8,crc_crab_secrearo_m_00,7332c12b,Kerosene menu,
 134769313a7d4bb8,crc_crab_secrearo_m_00,7332c12b,Kerosene research,7332c12b
 134769313a7d4bb8,crc_crab_secrearo_m_00,7332c12b,Verified,7332c12b
+1348ea720c0a2f65,prefab_am_kenton_drug_plane_b_06,28ec3235,OpenRage names-text64.tsv,
 134e68587873eb55,prop_am_rub_litter_21a,86526287,Kerosene research,86526287
 134e68587873eb55,prop_am_rub_litter_21a,86526287,ViceMenu,
 13529f65b6a19718,prop_am_electricbox_18a,7b11698e,Kerosene research,7b11698e
@@ -2939,6 +2950,7 @@ asset,name,hash32,source,stored_hash32
 1a3f9b3a2c2f3a52,a_f_x_aa_criminalcitycrime_mixed_mixed_mid_00,916360a9,Verified,916360a9
 1a3f9b3a2c2f3a52,a_f_x_aa_criminalcitycrime_mixed_mixed_mid_00,916360a9,ViceMenu,
 1a40c5e851382718,prop_am_snacks_nuts_caribbeansun_01a,996cd5f0,ViceMenu,
+1a4588c5e253a551,prefab_am_kenton_drug_plane_b_07,1b3d96d8,OpenRage names-text64.tsv,
 1a4c0ab01bf07040,prop_am_cs_hopper_01a,98ea733b,ViceMenu,
 1a4f38c9d23d432e,prop_am_food_discarded_sandwich_01b,379efdc8,ViceMenu,
 1a50064e136778b2,prop_am_barrier_hut_01a,1ee80e38,Kerosene research,1ee80e38
@@ -3475,6 +3487,7 @@ asset,name,hash32,source,stored_hash32
 1ed2885879297ec9,prop_am_sign_ferrydock_waxman_01a,0f187447,ViceMenu,
 1ed666116f5da007,prop_am_utilitypole_06c,88bc5219,Kerosene research,88bc5219
 1ed666116f5da007,prop_am_utilitypole_06c,88bc5219,ViceMenu,
+1ed9800fdcee16e4,prop_am_tl_puzzlepiece_03,47980f74,OpenRage names-text64.tsv,
 1edc082bdd46336f,prop_am_cabinet_office_02a,8ea5ec53,ViceMenu,
 1ee826d52ebc69cc,prop_am_gate_fencewood_res_02a_post,16b0aaa5,ViceMenu,
 1eec7c543132f890,prop_am_card_wrath_bowery_silver_01a,71480428,ViceMenu,
@@ -3831,6 +3844,7 @@ asset,name,hash32,source,stored_hash32
 223fdf07b41d2f43,prop_am_fencetech_wood_15_2m,913500a0,ViceMenu,
 224d9448b7501402,prop_am_fishing_net_01a,9af9b15c,Kerosene research,9af9b15c
 224d9448b7501402,prop_am_fishing_net_01a,9af9b15c,ViceMenu,
+225183d54e4e6caf,prefab_am_kenton_drug_plane_b_10,3820562d,OpenRage names-text64.tsv,
 225855f8184bf7b2,prop_am_chair_office_sn42_01b,35508e2c,ViceMenu,
 2259382ecddb66ed,prop_am_streetlight_42b,1fc76942,ViceMenu,
 225f0acf6e93c60e,prop_am_thrift_shelving_03c,16fa7aca,ViceMenu,
@@ -3977,6 +3991,7 @@ asset,name,hash32,source,stored_hash32
 238a6c9f75f899d2,prop_am_light_utility_fluoro_03e,2e4d61bd,Kerosene research,2e4d61bd
 238a6c9f75f899d2,prop_am_light_utility_fluoro_03e,2e4d61bd,ViceMenu,
 238d23ac8f18c812,prop_am_sign_vicedale_projects_01a,2e42af9e,ViceMenu,
+238fa506ac91b588,mint_relocker_release_borescope_01a,40ab0ea6,OpenRage names-text64.tsv,
 239a182bebada8b0,prop_am_car_control_alignment_01a,77374f05,ViceMenu,
 239a23eff84656e4,prop_am_card_hero_rwtruck_red_01a,23b18951,ViceMenu,
 239da6fb4e0d6a52,prop_am_card_hero_they_red_01a,3101a21d,ViceMenu,
@@ -4129,6 +4144,7 @@ asset,name,hash32,source,stored_hash32
 252a44fe153a6647,prop_am_beach_bag_02a,8ee39a83,Verified,8ee39a83
 252a44fe153a6647,prop_am_beach_bag_02a,8ee39a83,ViceMenu,
 252ca1bb3b6cba27,prop_am_trophy_fish_04a,b416a080,ViceMenu,
+252d2bf31e12fa63,mint_door_17a_1m1_xx_b,653a91d2,OpenRage names-text64.tsv,
 253b74667dcbdb4b,prop_am_luggage_12b,ddb00947,ViceMenu,
 253f301dea35b4ac,s_m_x_aa_bartenderdive_00,d2e43b99,Kerosene menu,
 253f301dea35b4ac,s_m_x_aa_bartenderdive_00,d2e43b99,Kerosene research,d2e43b99
@@ -4828,6 +4844,7 @@ asset,name,hash32,source,stored_hash32
 2b715029343dde6a,prop_am_sign_flag_usedcar_01a,b6d8ab78,ViceMenu,
 2b72d459c7c5ade1,prop_am_electricbox_03b,43a3d3da,Kerosene research,43a3d3da
 2b72d459c7c5ade1,prop_am_electricbox_03b,43a3d3da,ViceMenu,
+2b73d087954b3215,mint_sink_steel_01a,bf8bdc19,OpenRage names-text64.tsv,
 2b75e0fba05dee67,prop_am_door_com_15a_l,bdb91c54,ViceMenu,
 2b7792286d3a532e,prop_am_card_cork_ayala_reg_01a,a5fb3d4f,ViceMenu,
 2b7872bf7b5511a1,s_m_x_aa_securityguardgolfmarshal_00,d9c44b26,Kerosene menu,
@@ -4948,6 +4965,7 @@ asset,name,hash32,source,stored_hash32
 2c78f1c4056ee13e,a_f_o_aa_genpopruralretiree_mixed_mixed_mid_00,8d4c013a,ViceMenu,
 2c7bb62067d18045,prop_am_farm_horsefeeder_01a,ba41f9cb,Kerosene research,ba41f9cb
 2c7bb62067d18045,prop_am_farm_horsefeeder_01a,ba41f9cb,ViceMenu,
+2c8428a26b65c847,cvar_am_toy_adult_puzzle_01b,95894c21,OpenRage names-text64.tsv,
 2c855c24aeb18e09,prop_am_torch_01a,9c8d66bb,Kerosene research,9c8d66bb
 2c855c24aeb18e09,prop_am_torch_01a,9c8d66bb,ViceMenu,
 2c861ec8ab63e86d,prop_am_pen_holder_01a,40cdf90e,ViceMenu,
@@ -5078,6 +5096,7 @@ asset,name,hash32,source,stored_hash32
 2dabca6d89aa9336,prop_am_candlestick_02c,369e08c8,ViceMenu,
 2db6fdf8e40c308e,prop_am_pullup_bar_02a,f01b0c86,Kerosene research,f01b0c86
 2db6fdf8e40c308e,prop_am_pullup_bar_02a,f01b0c86,ViceMenu,
+2db705f092ea0462,mint_speaker_ceiling_01a,5a939c7b,OpenRage names-text64.tsv,
 2db9598b471dc556,prop_am_walllight_38c,d490257e,ViceMenu,
 2dc461588285b55c,prop_am_barrier_metal_01b,d43a844b,Kerosene research,d43a844b
 2dc461588285b55c,prop_am_barrier_metal_01b,d43a844b,Verified,d43a844b
@@ -5126,6 +5145,7 @@ asset,name,hash32,source,stored_hash32
 2e1dda12b45cc841,prop_am_fence_wood_02b,4a2709b8,Kerosene research,4a2709b8
 2e1dda12b45cc841,prop_am_fence_wood_02b,4a2709b8,ViceMenu,
 2e1ed38d49cfc9ec,prop_am_coctel_cinco_de_blotto_can_07a,1f820bbf,ViceMenu,
+2e29dbfffa8d585e,cvar_am_toy_adult_puzzle_01j,385f11c2,OpenRage names-text64.tsv,
 2e2cf8329d0416ff,des_bil_pent_crane_smash_03,0a120513,Archive,
 2e2d5583539d42ba,prop_am_bar_shisha_01a,35b1f1a0,Kerosene research,35b1f1a0
 2e2d5583539d42ba,prop_am_bar_shisha_01a,35b1f1a0,ViceMenu,
@@ -5231,6 +5251,7 @@ asset,name,hash32,source,stored_hash32
 2f0ce8223bbdba82,prop_am_sign_watkinspark_rules_01a,4003fe6a,ViceMenu,
 2f0ede0138e0f066,prop_am_rail_signals_05a,0f1600a9,Kerosene research,0f1600a9
 2f0ede0138e0f066,prop_am_rail_signals_05a,0f1600a9,ViceMenu,
+2f1933b857b9b532,mint_ky35_hse1b_new_wall_blue,8c8af92e,OpenRage names-text64.tsv,
 2f211d8cab57b8fb,prop_am_manman_row_01a,f9f09801,ViceMenu,
 2f222615661d4881,ie_csban_m_00,e9e3624e,Archive,e9e3624e
 2f222615661d4881,ie_csban_m_00,e9e3624e,Kerosene menu,
@@ -5279,6 +5300,7 @@ asset,name,hash32,source,stored_hash32
 2f6264c5fc1b2d65,csc_stu_party_m_02,a947d905,Verified,a947d905
 2f64edac72f93887,prop_am_books_cars_01a,b0b86a8d,ViceMenu,
 2f6711ee105441f6,prop_am_book_selfcare_01c,0b1ab48e,ViceMenu,
+2f675b1652a70ba8,tl_bunker_clue_page_08_08,eea760e1,OpenRage names-text64.tsv,
 2f6d92e613415e12,prop_am_custody_paper_bil_pent_01a,85df8f61,ViceMenu,
 2f73e64bd072b857,prop_am_light_utility_fluoro_02e,bb9dfd6c,ViceMenu,
 2f761db077094bc1,prop_am_broken_tv_01a,581458b3,ViceMenu,
@@ -5356,6 +5378,7 @@ asset,name,hash32,source,stored_hash32
 30034415462a23e1,vigero3,1635c007,Kerosene menu,
 30034415462a23e1,vigero3,1635c007,Kerosene research,1635c007
 30034415462a23e1,vigero3,1635c007,ViceMenu,
+3005961d7faaff82,tl_bunker_clue_page_08_06,da0937a5,OpenRage names-text64.tsv,
 300908822906a50c,cs_courtney,3fd68904,Archive,3fd68904
 300908822906a50c,cs_courtney,3fd68904,Kerosene menu,
 300908822906a50c,cs_courtney,3fd68904,Kerosene research,3fd68904
@@ -5495,6 +5518,7 @@ asset,name,hash32,source,stored_hash32
 3147b913500ef27d,prop_am_mission_light_utility_fluoro_01a,f2ddd2ff,Verified,f2ddd2ff
 3147b913500ef27d,prop_am_mission_light_utility_fluoro_01a,f2ddd2ff,ViceMenu,
 3154b7b492ad0441,prop_am_cigarettes_sphynx_01a,2c104fab,ViceMenu,
+3156430fe6e1488c,collision_headwear_hat_brimfront,2317559c,OpenRage names-text64.tsv,
 3167063cb0c69eea,prop_am_sterile_medical_01d,fe79ed8e,ViceMenu,
 31680d52537ed1ed,prop_am_cs_swreader_01a,9eeab606,ViceMenu,
 3168998db84bbb9e,prop_am_fairylight_02b,972c0965,ViceMenu,
@@ -5632,6 +5656,7 @@ asset,name,hash32,source,stored_hash32
 3282ac605a54387e,s_m_x_cellerica_security,a155cec6,Kerosene research,a155cec6
 3282ac605a54387e,s_m_x_cellerica_security,a155cec6,Verified,a155cec6
 3283a9eb789af5f9,prop_am_homeless_bed_01a,f4f2b4db,ViceMenu,
+328fbd98aa982454,cvar_am_toy_adult_puzzle_01e,dbb8587e,OpenRage names-text64.tsv,
 32908ef15d022ed9,prop_am_dj_desk_01a,7c1643e3,Kerosene research,7c1643e3
 32908ef15d022ed9,prop_am_dj_desk_01a,7c1643e3,ViceMenu,
 3290d0d0c78b961a,prop_am_tileadhesive_bag_01b,7b8dd8fb,Kerosene research,7b8dd8fb
@@ -5700,6 +5725,7 @@ asset,name,hash32,source,stored_hash32
 331272c5d56a79e4,prop_am_fencetech_rail_01_0m5,58c1975b,ViceMenu,
 33258cf9cc3b9f9f,prop_am_shelf_unit_01a,7738a73b,ViceMenu,
 33263ed64ce406d9,prop_am_ld_bk04_head_emp_old_xsml_01a,f528231b,ViceMenu,
+33273757fe24d3de,mobilityscooter_batchlod,68c74114,OpenRage names-text64.tsv,
 33278bcdc532abaf,prop_am_rub_litter_07b,a5ddb1b4,Kerosene research,a5ddb1b4
 33278bcdc532abaf,prop_am_rub_litter_07b,a5ddb1b4,ViceMenu,
 33289f18de16a6ca,s_f_x_aa_restaurantstaffhostcasual_00,e321351c,Kerosene menu,
@@ -6088,6 +6114,7 @@ asset,name,hash32,source,stored_hash32
 368842d42e48262f,cra_toad_southern_m_00,386a0370,Kerosene menu,
 368842d42e48262f,cra_toad_southern_m_00,386a0370,Kerosene research,386a0370
 36898a91d76670ef,prop_am_wall_brick_01a_end,a7576afa,ViceMenu,
+36928b85074d5648,prefab_am_kenton_drug_plane_b_04,4d68fb2e,OpenRage names-text64.tsv,
 369580e3031a4fad,prop_am_flagpole_05b,eb38d836,Kerosene research,eb38d836
 369580e3031a4fad,prop_am_flagpole_05b,eb38d836,ViceMenu,
 36963aa70fc6ecc2,prop_am_read_book_wine_01a,da6e4285,ViceMenu,
@@ -6352,6 +6379,7 @@ asset,name,hash32,source,stored_hash32
 38ad18e7eb766880,prop_am_rubbish_motel_table_03,8c74ec91,ViceMenu,
 38b395e3200f919c,prop_am_auto_oil_greasenation_02a,3e9b12a9,Kerosene research,3e9b12a9
 38b395e3200f919c,prop_am_auto_oil_greasenation_02a,3e9b12a9,ViceMenu,
+38b40540926e0829,prefab_am_const_excav_01b_batch_slod,cc15cf81,OpenRage names-text64.tsv,
 38b4a1c571153b85,des_ahat_balcony_collapse,e7c7f081,Archive,e7c7f081
 38bfe3ba0273ac2b,rebel_batchlod,b7d212eb,Archive,
 38c66830fa16089b,prop_am_door_ws_villa_01_r,4ad044e4,ViceMenu,
@@ -6513,6 +6541,7 @@ asset,name,hash32,source,stored_hash32
 3a3b70bc9faedee9,yosemite,6f946279,ViceMenu,
 3a414dad9b114ef8,prop_am_card_pene_volkov_silver_01a,8decbccf,ViceMenu,
 3a436790182017f0,prop_am_boat_cushion_01a,db0f0dbf,ViceMenu,
+3a4558ead2d010c8,veg_pot_birdofparadise_sml_01_nowind,72809985,OpenRage names-text64.tsv,
 3a4712757d8d90d2,prop_am_fairylight_02a,a4ef24eb,ViceMenu,
 3a497ed7c72c7981,prop_am_weight_plate_03c,4110d5d3,Kerosene research,4110d5d3
 3a497ed7c72c7981,prop_am_weight_plate_03c,4110d5d3,ViceMenu,
@@ -6740,6 +6769,7 @@ asset,name,hash32,source,stored_hash32
 3c6109956f0080c8,prop_am_snack_chips_bocadillos_01a_open,799a4395,ViceMenu,
 3c6a2045d2b82537,prop_am_door_ds13_01a_r,07503b05,Kerosene research,07503b05
 3c6a2045d2b82537,prop_am_door_ds13_01a_r,07503b05,ViceMenu,
+3c6e4ffbce96cd68,mint_ky35_hse1b_new_wall_blue_02,2537c728,OpenRage names-text64.tsv,
 3c706cfc47f8c451,a_f_x_aa_nudistmudpark_mixed_mixed_mid_00,dd5bc00a,Kerosene menu,
 3c706cfc47f8c451,a_f_x_aa_nudistmudpark_mixed_mixed_mid_00,dd5bc00a,Kerosene research,dd5bc00a
 3c706cfc47f8c451,a_f_x_aa_nudistmudpark_mixed_mixed_mid_00,dd5bc00a,ViceMenu,
@@ -6953,6 +6983,7 @@ asset,name,hash32,source,stored_hash32
 3e4ed5ea980f14e1,prop_am_lighter_01a,a60b2cde,ViceMenu,
 3e4f971ad7934600,prop_am_fencetech_wood_beach_01_2m_d1,2e4bccb5,Kerosene research,2e4bccb5
 3e4f971ad7934600,prop_am_fencetech_wood_beach_01_2m_d1,2e4bccb5,ViceMenu,
+3e520098b9dac554,prefab_am_const_crane_excav_01a,c767f6c2,OpenRage names-text64.tsv,
 3e55ec597d1b179e,m_int_prolo_intro_f_00,693470be,Kerosene menu,
 3e55ec597d1b179e,m_int_prolo_intro_f_00,693470be,Kerosene research,693470be
 3e59f6dafa8136fa,prop_am_statue_block_01a,7a5b0b9a,ViceMenu,
@@ -7052,6 +7083,7 @@ asset,name,hash32,source,stored_hash32
 3f27ff21280bfb38,prop_am_tool_dustpan_01c,5e6f9e72,ViceMenu,
 3f317a07f0d400bc,prop_am_crate_beer_logger_01b,8a223e35,Kerosene research,8a223e35
 3f317a07f0d400bc,prop_am_crate_beer_logger_01b,8a223e35,ViceMenu,
+3f345d6088b507a4,le_cellerica_multi_level_marketing_04,d5c6c688,OpenRage names-text64.tsv,
 3f366641e3c284da,prop_am_painting_easel_01a,04cd2abc,ViceMenu,
 3f38897497e8051d,prop_am_rub_trash_02b,a96de533,Kerosene research,a96de533
 3f38897497e8051d,prop_am_rub_trash_02b,a96de533,Verified,a96de533
@@ -7295,6 +7327,7 @@ asset,name,hash32,source,stored_hash32
 4111fb4f81db9113,prop_am_cement_bags_01a,bd2fcf27,ViceMenu,
 411529dfa70f0826,prop_am_excon_divider_01a,13e06259,ViceMenu,
 4116209f2d62a58c,prop_am_menu_table_hoghouse_02a,bb101880,ViceMenu,
+41188c29df1669a2,prefab_am_kenton_drug_plane_b_11,eadebbab,OpenRage names-text64.tsv,
 4118aa7204e2d384,prop_am_stand_iv_01a,37292c2b,ViceMenu,
 411aa43d6c06ce5d,prop_am_fencetech_chainlink_07_2m,ed315a57,ViceMenu,
 411d3df425f7b0a4,prop_am_sign_warning_bicycle_06a,162ac0e0,ViceMenu,
@@ -7995,6 +8028,7 @@ asset,name,hash32,source,stored_hash32
 46df3cf134e877b6,prop_am_sign_parking_autograph_01a,8ec48bda,ViceMenu,
 46e10c937cda75ad,prop_am_fence_wire_veg_01b,c463657c,Kerosene research,c463657c
 46e10c937cda75ad,prop_am_fence_wire_veg_01b,c463657c,ViceMenu,
+46e581dfc5e5d70b,tl_bunker_clue_page_08_09,70d9e548,OpenRage names-text64.tsv,
 46e72433154e7ddc,prop_am_desk_office_04a,21e3aa8f,ViceMenu,
 46e8b15f0d8964e4,ie_couch_f_00,8d4def53,Archive,8d4def53
 46e8b15f0d8964e4,ie_couch_f_00,8d4def53,Kerosene menu,
@@ -8037,6 +8071,7 @@ asset,name,hash32,source,stored_hash32
 473b27cb891444ac,cs_yasmani_cabrera,9f9ac0b1,Kerosene research,9f9ac0b1
 473ec34aa2c69bec,prop_am_glass_stack_04a,53ba07e9,Kerosene research,53ba07e9
 473ec34aa2c69bec,prop_am_glass_stack_04a,53ba07e9,ViceMenu,
+47403ad1e6fbb30a,tl_bunker_clue_page_08_04,29fcd78b,OpenRage names-text64.tsv,
 47406721e06c575f,s_m_x_aa_pollodiablostaff_00,8773f0af,Kerosene menu,
 47406721e06c575f,s_m_x_aa_pollodiablostaff_00,8773f0af,Kerosene research,8773f0af
 47406721e06c575f,s_m_x_aa_pollodiablostaff_00,8773f0af,ViceMenu,
@@ -8193,6 +8228,7 @@ asset,name,hash32,source,stored_hash32
 4881135a663d0970,prop_am_bk04_stonepanel_05a_1_517x3m,ae255e12,ViceMenu,
 488164b1a8c3e8a1,prop_am_door_dn_20_01a_r,2c6232d0,Kerosene research,2c6232d0
 488164b1a8c3e8a1,prop_am_door_dn_20_01a_r,2c6232d0,ViceMenu,
+489167ed36615cc7,mint_relocker_cable_borescope_01a,81dadf34,OpenRage names-text64.tsv,
 4892be1f9e76de37,banshee,c1e908d2,Archive,
 4892be1f9e76de37,banshee,c1e908d2,Kerosene menu,
 4892be1f9e76de37,banshee,c1e908d2,Kerosene research,c1e908d2
@@ -8319,6 +8355,7 @@ asset,name,hash32,source,stored_hash32
 49bcb0cd2d5cee43,coach,84718d34,Kerosene menu,
 49bcb0cd2d5cee43,coach,84718d34,Kerosene research,84718d34
 49bcb0cd2d5cee43,coach,84718d34,ViceMenu,
+49be6266d38328ce,mint_sink_01a,2c79797a,OpenRage names-text64.tsv,
 49bef38522955fc4,prop_am_shelf_runner_01b,99d31d8a,ViceMenu,
 49c477cda6e990a9,prop_am_fence_metal_construction_01a,0be25ab6,ViceMenu,
 49c71615fbaf8358,prop_am_ship_stand_01a,f7210cce,ViceMenu,
@@ -8463,6 +8500,7 @@ asset,name,hash32,source,stored_hash32
 4b1a5bae41390488,prop_am_drink_dispenser_bigchug_01a,810ecb01,ViceMenu,
 4b1a65c4fa23b23a,prop_am_balloon_display_03a,042b911e,ViceMenu,
 4b1ba8e9186fa718,prop_am_display_phone_acc_01a,15c81c1f,ViceMenu,
+4b1f1a9240288a31,mint_bunting_kitsch_01a,c4c46ee8,OpenRage names-text64.tsv,
 4b207920d356fdfa,prop_am_light_chandelier_01b,d336b7e4,ViceMenu,
 4b2101e456c4c876,prop_am_sign_aframe_seascoopcafe_01a,01a9c9a4,ViceMenu,
 4b23265838748a1d,prop_am_pu_ammo_box_sniper_01b,7c7f207d,ViceMenu,
@@ -8484,6 +8522,7 @@ asset,name,hash32,source,stored_hash32
 4b4ded7b3d712092,prop_am_food_discarded_pizza_03a,1ce98c27,Verified,1ce98c27
 4b4ded7b3d712092,prop_am_food_discarded_pizza_03a,1ce98c27,ViceMenu,
 4b4eddf7a7b0ee30,prop_am_wall_fridge_combo_03c_filler_01a,d28d5837,ViceMenu,
+4b50ae52a7ea1e29,prefab_am_minigolf_hole_01,42474178,OpenRage names-text64.tsv,
 4b522058009a1277,m_bil_red_f_00,0860b100,Kerosene menu,
 4b522058009a1277,m_bil_red_f_00,0860b100,Kerosene research,0860b100
 4b522058009a1277,m_bil_red_f_00,0860b100,Verified,0860b100
@@ -8559,6 +8598,7 @@ asset,name,hash32,source,stored_hash32
 4bfb0bb5a57f4b82,prop_am_spirit_row_04a,260d86c5,ViceMenu,
 4bfbd88e47469f0d,prop_am_tray_plastic_pw_01a,5f4679d2,Verified,5f4679d2
 4bfbd88e47469f0d,prop_am_tray_plastic_pw_01a,5f4679d2,ViceMenu,
+4bff2391b9657820,mint_door_18a_1m1_xx_b,f34153c5,OpenRage names-text64.tsv,
 4c04e5ce026355be,prop_am_shoe_box_01b,ca32a465,Kerosene research,ca32a465
 4c04e5ce026355be,prop_am_shoe_box_01b,ca32a465,ViceMenu,
 4c079bc4a2674baf,a_m_x_aa_touristbeachwear_casual_xxl_low_00,a3cc5cbd,Kerosene menu,
@@ -8937,6 +8977,7 @@ asset,name,hash32,source,stored_hash32
 4f6661c9824083b6,s_f_x_aa_hotelstaffmid_00,7a46fd94,Kerosene research,7a46fd94
 4f6661c9824083b6,s_f_x_aa_hotelstaffmid_00,7a46fd94,ViceMenu,
 4f68f2e5d1cdcd32,prop_am_dvd_row_04a,81be5c16,ViceMenu,
+4f6adf30e319945a,mint_door_refrigeration_02b_1m1_xx,0038f4d5,OpenRage names-text64.tsv,
 4f6da47f8b6202af,ie_qqint_m_00,b2828c18,Archive,b2828c18
 4f6da47f8b6202af,ie_qqint_m_00,b2828c18,Kerosene menu,
 4f6da47f8b6202af,ie_qqint_m_00,b2828c18,Kerosene research,b2828c18
@@ -9316,6 +9357,7 @@ asset,name,hash32,source,stored_hash32
 530d61d63a16f388,prop_am_bin_airport_01a,98263f32,ViceMenu,
 53100f7214aad128,prop_am_coctel_mix_baracoa_can_06a,c272b6ec,ViceMenu,
 5311656ca703639f,prop_am_high_plaster_invert_01a,74091d7d,ViceMenu,
+531790a60a0761b6,le_cellerica_multi_level_marketing_01,aee778ca,OpenRage names-text64.tsv,
 53199e80ec8de6f8,prop_am_buoy_dock_05a,8eb4bf34,ViceMenu,
 531dfd66799b5932,prop_am_target_zombie_04b,d594fac1,Verified,d594fac1
 531dfd66799b5932,prop_am_target_zombie_04b,d594fac1,ViceMenu,
@@ -9525,6 +9567,7 @@ asset,name,hash32,source,stored_hash32
 54cff44e6d195bed,prop_am_eat_chips_quads_01a,91e71bb6,ViceMenu,
 54d3a6ba1bf1a5f2,prop_am_beach_bag_01a,8e3d9a6b,Kerosene research,8e3d9a6b
 54d3a6ba1bf1a5f2,prop_am_beach_bag_01a,8e3d9a6b,ViceMenu,
+54d5b26717165265,breakableglass_foiled_06_fumigation_a,1e39f165,OpenRage names-text64.tsv,
 54d923990977ed86,prop_am_beer_noty_can_01a,78506541,ViceMenu,
 54e16a91a831001b,s_m_x_rr_salonbelle_00,d1fcbe8b,Kerosene menu,
 54e16a91a831001b,s_m_x_rr_salonbelle_00,d1fcbe8b,Kerosene research,d1fcbe8b
@@ -9748,6 +9791,7 @@ asset,name,hash32,source,stored_hash32
 56b067bc55b53e42,s_f_x_pg_stripclubdancers_00,77958696,Kerosene research,77958696
 56b067bc55b53e42,s_f_x_pg_stripclubdancers_00,77958696,ViceMenu,
 56b95496de873815,freighttrailer_batchlod,8411be4e,Archive,
+56bc7e996ea8b502,prefab_am_const_crane_excav_01c,6b50be95,OpenRage names-text64.tsv,
 56c485703db0a421,prop_am_flagpole_wall_01b,62047502,ViceMenu,
 56c905827d9c7dc4,prop_am_gate_res_29a,a0fdfbb4,ViceMenu,
 56d46e8f78895369,prop_am_cabinet_prison_01a,ff5fcdd7,ViceMenu,
@@ -10044,6 +10088,7 @@ asset,name,hash32,source,stored_hash32
 595bb379a4b453b5,prop_am_domino_dominican_box_01b,de3d5da7,ViceMenu,
 5960cb645f596892,prop_am_cs_bil_wil_lint_roller_01a,46ff9287,ViceMenu,
 5960fc2d10dec50b,prop_am_light_table_task_swing_03a,f137958b,ViceMenu,
+59621f58e57d72bd,collision_bracelet,0d111608,OpenRage names-text64.tsv,
 5964508df8007e14,prop_am_pallet_box_09a,13620e8d,Kerosene research,13620e8d
 5964508df8007e14,prop_am_pallet_box_09a,13620e8d,ViceMenu,
 596547b00a2e125f,prop_am_aircon_m_11a,b0a57ba7,Kerosene research,b0a57ba7
@@ -10053,6 +10098,7 @@ asset,name,hash32,source,stored_hash32
 5967a5d1a87459d1,prop_am_table_dining_23a,d31f7d79,ViceMenu,
 596dbc823c3a7501,prop_am_conv_shampoo_03a,a74ef988,Kerosene research,a74ef988
 596dbc823c3a7501,prop_am_conv_shampoo_03a,a74ef988,ViceMenu,
+597c914764af803c,breakableglass_foiled_02_fumigation,26b2b23c,OpenRage names-text64.tsv,
 597f86a6ad50488f,prop_am_eat_burger_01a,deeb7a2b,Verified,deeb7a2b
 597f86a6ad50488f,prop_am_eat_burger_01a,deeb7a2b,ViceMenu,
 59843894f6ec4561,prop_am_light_airport_approach_01b,4876fbb6,ViceMenu,
@@ -10284,6 +10330,7 @@ asset,name,hash32,source,stored_hash32
 5ba85d8a8c5df8ff,crf_grouper_goliathatlantic_m_00,9b963afa,Archive,9b963afa
 5ba85d8a8c5df8ff,crf_grouper_goliathatlantic_m_00,9b963afa,Kerosene menu,
 5ba85d8a8c5df8ff,crf_grouper_goliathatlantic_m_00,9b963afa,Kerosene research,9b963afa
+5bad67cbceb44e16,prefab_am_kenton_drug_plane_b_01,8426e891,OpenRage names-text64.tsv,
 5bad816de9c7add1,prop_am_tool_lock_gun_01a,d814670e,ViceMenu,
 5baf8a6894c50c38,prop_am_drink_wine_white_01a,84dd9da8,ViceMenu,
 5bb1ae42914d08d8,prop_am_com_cash_bundle_bagged_01g,12a57d7c,Verified,12a57d7c
@@ -10573,6 +10620,7 @@ asset,name,hash32,source,stored_hash32
 5e5b9bf64bcab95c,css_farmtr_m_01,f22d03a9,Archive,f22d03a9
 5e5b9bf64bcab95c,css_farmtr_m_01,f22d03a9,Kerosene menu,
 5e5b9bf64bcab95c,css_farmtr_m_01,f22d03a9,Kerosene research,f22d03a9
+5e5de611529f995f,le_cellerica_multi_level_marketing_06,643ee37a,OpenRage names-text64.tsv,
 5e5e5958d4ad69d2,trailerboats4,d0cac6ca,Archive,
 5e5e5958d4ad69d2,trailerboats4,d0cac6ca,Kerosene menu,
 5e5e5958d4ad69d2,trailerboats4,d0cac6ca,Kerosene research,d0cac6ca
@@ -10731,6 +10779,7 @@ asset,name,hash32,source,stored_hash32
 5fdbf91aa6c74f43,prop_am_chair_office_05a,675e18f1,Verified,675e18f1
 5fdbf91aa6c74f43,prop_am_chair_office_05a,675e18f1,ViceMenu,
 5fdd41d403d4cb1f,prop_am_licenceplate_01e,4a04703f,ViceMenu,
+5fe87ea22c1655f5,tl_bunker_clue_page_08_03,37c77320,OpenRage names-text64.tsv,
 5fe967ae0499867f,prop_am_walllight_41b,7d11d886,ViceMenu,
 5fea9c741d055129,prop_am_sign_airport_restrictedarea_01a,c517042a,ViceMenu,
 5feb4bf76fe30c18,prop_am_sign_tw10_09_letter_m,13770300,ViceMenu,
@@ -10836,6 +10885,7 @@ asset,name,hash32,source,stored_hash32
 60a5c2c848937d8f,prop_am_sign_reg_speedtruck_20_01a,b555a3b1,ViceMenu,
 60b0d00c1a53e1dc,prop_am_streetlight_42a,169c56ec,ViceMenu,
 60b2d76e0f8dc179,prop_am_cutlery_knife_01a,f6a4a3ab,ViceMenu,
+60b3074aa96c6bbc,borescope_camera_lp,e4c0cc5e,OpenRage names-text64.tsv,
 60b30b164bd23978,prop_am_cooker_02a,110b3079,ViceMenu,
 60b5b16ec59bbff8,prop_am_walllight_07a,a6d9d757,Kerosene research,a6d9d757
 60b5b16ec59bbff8,prop_am_walllight_07a,a6d9d757,ViceMenu,
@@ -10857,6 +10907,7 @@ asset,name,hash32,source,stored_hash32
 60d742ee603be8d5,prop_am_sprinkler_ceiling_01a,13e0daf6,ViceMenu,
 60d960e033dd1a7a,prop_am_speaker_stage_01c,de1d67d3,Kerosene research,de1d67d3
 60d960e033dd1a7a,prop_am_speaker_stage_01c,de1d67d3,ViceMenu,
+60daaf94f3b0000c,gmt_torso_armour_bb_hanging_m_01a,4eff6349,OpenRage names-text64.tsv,
 60e228ca2953c6ef,prop_am_ammo_valiant_box_01a,a1f65ba6,ViceMenu,
 60e2799915f6af39,prop_am_speedlimit_01a,2ffe278a,ViceMenu,
 60e771f7a2c5b2c9,prop_am_vase_bamboo_01a,25856a26,Kerosene research,25856a26
@@ -10875,6 +10926,7 @@ asset,name,hash32,source,stored_hash32
 60ef4825ce79bdfe,g_m_m_italian_mafia_00,d6784ee3,Verified,d6784ee3
 60ef4825ce79bdfe,g_m_m_italian_mafia_00,d6784ee3,ViceMenu,
 60ef77a048a92aa9,prop_am_window_washer_02a,e8095582,ViceMenu,
+60f4898dc68d5077,cvar_am_toy_adult_puzzle_01f,5c83da17,OpenRage names-text64.tsv,
 60f6c37f597da915,prop_am_card_rtfce_rtfce_maroon_01a,9460ecef,ViceMenu,
 60fcace8f49d86a9,buffalo_batchlod,e3077704,Archive,
 60fec4406374e4f4,prop_am_wreck_sedan_emperor_01f,a3b2d30a,Kerosene research,a3b2d30a
@@ -11164,6 +11216,7 @@ asset,name,hash32,source,stored_hash32
 63bf39d07b04dc14,prop_am_training_foam_box_45cm,5b087bd3,ViceMenu,
 63c15dfb3b6bab3f,prop_am_con_bag_player_heist_01a,907bcd98,Verified,907bcd98
 63c15dfb3b6bab3f,prop_am_con_bag_player_heist_01a,907bcd98,ViceMenu,
+63c293061b2045e6,eboost_batchlod,632ca916,OpenRage names-text64.tsv,
 63c7b4869483ee15,prop_am_orn_modern_04a,ea56c019,Kerosene research,ea56c019
 63c7b4869483ee15,prop_am_orn_modern_04a,ea56c019,ViceMenu,
 63c937ba8e56b4d6,prop_am_fencetech_wood_01_1m,c8aff8d5,ViceMenu,
@@ -11271,6 +11324,7 @@ asset,name,hash32,source,stored_hash32
 64b14f048aea74e2,prop_am_mouthwash_pack_oralite_01a,4d9c131c,ViceMenu,
 64b358e57481aa6e,prop_am_tray_air_security_01c,08366745,ViceMenu,
 64b63ebd191beed2,prop_am_door_res_05a_l,8d111ae7,ViceMenu,
+64b7fb76f5e376d4,vfx_dummy_01,e6a810f9,OpenRage names-text64.tsv,
 64bb0a3dc166a69a,prop_am_fence_cage_01a,81eb88a9,Kerosene research,81eb88a9
 64bb0a3dc166a69a,prop_am_fence_cage_01a,81eb88a9,ViceMenu,
 64c00b97dcd65192,aphid,afca1a4f,Kerosene menu,
@@ -11368,6 +11422,7 @@ asset,name,hash32,source,stored_hash32
 65a46d35b8a9cfad,ganado,cb84df29,Kerosene research,cb84df29
 65a46d35b8a9cfad,ganado,cb84df29,ViceMenu,
 65a725d75a600a83,prop_am_rob_lockbox_01a,1323f0ae,ViceMenu,
+65a77182c45d71b5,prop_am_tl_puzzlepiece_01,201b407b,OpenRage names-text64.tsv,
 65ac8ea77390e090,prop_am_food_tray_01a,d321ce30,Kerosene research,d321ce30
 65ac8ea77390e090,prop_am_food_tray_01a,d321ce30,ViceMenu,
 65acb866d3996df7,prop_am_inflatable_01a,d89c6a78,Kerosene research,d89c6a78
@@ -12144,6 +12199,7 @@ asset,name,hash32,source,stored_hash32
 6cc7f61e0e3106ae,prop_am_trafficlight_02a,49d31ce8,ViceMenu,
 6cca299c1f0295f1,fro_rshoes_m_00,c81149ad,Kerosene menu,
 6cca299c1f0295f1,fro_rshoes_m_00,c81149ad,Kerosene research,c81149ad
+6cd0c8e049fee50e,le_cellerica_multi_level_marketing_09,6274dfe6,OpenRage names-text64.tsv,
 6cd64856d4eadb19,prop_am_rob_lockbox_03c,62890ce3,ViceMenu,
 6cd9b31fb3b464af,prop_am_card_pound_quintana_reg_01a,6b93bf29,ViceMenu,
 6cdd037fa333c392,prop_am_gate_res_21c,02644817,ViceMenu,
@@ -12214,6 +12270,7 @@ asset,name,hash32,source,stored_hash32
 6d5cf699af0cdd65,s_f_x_lc_tattoopatron_00,734dd53d,Kerosene research,734dd53d
 6d5cf699af0cdd65,s_f_x_lc_tattoopatron_00,734dd53d,ViceMenu,
 6d5d422f3a31cda9,prop_am_clutter_workshop_03b,fa7476be,ViceMenu,
+6d6a6322bfdb66ed,le_tube_38mm,cc167c2d,OpenRage names-text64.tsv,
 6d6cb2926af63dd9,prop_am_trafficlight_03a,0d772301,Kerosene research,0d772301
 6d6cb2926af63dd9,prop_am_trafficlight_03a,0d772301,Verified,0d772301
 6d6cb2926af63dd9,prop_am_trafficlight_03a,0d772301,ViceMenu,
@@ -12604,6 +12661,7 @@ asset,name,hash32,source,stored_hash32
 70b312e416b5e7ca,m_mny_party_m_01,4b920999,Kerosene menu,
 70b312e416b5e7ca,m_mny_party_m_01,4b920999,Kerosene research,4b920999
 70b312e416b5e7ca,m_mny_party_m_01,4b920999,Verified,4b920999
+70b74a41ea47b688,mint_door_26a_1m1_xx_b,f72a97cf,OpenRage names-text64.tsv,
 70c60b42e2099bb7,prop_am_tyre_racing_02c,bfe103c6,ViceMenu,
 70cc73e83313b89d,prop_am_sign_aframe_joyeria_01a,30c3cd23,Kerosene research,30c3cd23
 70cc73e83313b89d,prop_am_sign_aframe_joyeria_01a,30c3cd23,ViceMenu,
@@ -12743,6 +12801,7 @@ asset,name,hash32,source,stored_hash32
 72203d01decd2655,s_m_x_aa_valet_00,7bc37ccd,ViceMenu,
 7220d4cd36fcf6e4,prop_am_drinkable_cocktail_coconut_01a,18e6f98b,ViceMenu,
 722682ac3c4e51ed,prop_am_ld_bk04_bust_emp_old_med_01a,5d0a37f8,ViceMenu,
+7226e0f7526bbf38,mint_fixing_borescope_01a,7a2fbec1,OpenRage names-text64.tsv,
 72298feb67e18b0e,prop_am_shopfront_01d_door_l,d4b4b40d,ViceMenu,
 722bba6dcad3c2f3,prop_am_desktop_holder_01a,b768b4d7,Kerosene research,b768b4d7
 722bba6dcad3c2f3,prop_am_desktop_holder_01a,b768b4d7,ViceMenu,
@@ -12813,6 +12872,7 @@ asset,name,hash32,source,stored_hash32
 72a06c0bfd1c27c8,ex_discomdd_m_00,3c421dcf,Kerosene menu,
 72a06c0bfd1c27c8,ex_discomdd_m_00,3c421dcf,Kerosene research,3c421dcf
 72a06c0bfd1c27c8,ex_discomdd_m_00,3c421dcf,Verified,3c421dcf
+72a819fadb1029e7,mint_toilet_stall_door_01a,8c828670,OpenRage names-text.tsv,8c828670
 72b0124c79bc6a9f,prop_am_utilitypole_5gantenna_01a,b97794fc,ViceMenu,
 72b512241f9bb986,shifter,ae679517,Archive,
 72b512241f9bb986,shifter,ae679517,Kerosene menu,
@@ -13219,6 +13279,7 @@ asset,name,hash32,source,stored_hash32
 760d5222ad5900e4,m_bil_wheel_f_00,8bf33ceb,Verified,8bf33ceb
 76161ca1bc099d19,prop_am_card_flam_cruz_bronze_01a,1e9f0062,ViceMenu,
 762693108466931e,prop_am_beer_stock_04a,9d8c390f,ViceMenu,
+7626d26a55b84287,prefab_am_gantry_square01a_l,ecb17b63,OpenRage names-text64.tsv,
 762b8d8803f9708d,prop_am_chair_lifeguard_01a,6cd52542,Kerosene research,6cd52542
 762b8d8803f9708d,prop_am_chair_lifeguard_01a,6cd52542,ViceMenu,
 762c6fbfaa8ed086,prop_am_conv_food_tin_pack_01e,b71ee279,ViceMenu,
@@ -13434,6 +13495,7 @@ asset,name,hash32,source,stored_hash32
 7803d4fdf8e45f98,prop_am_dumbbell_01e,59673479,Verified,59673479
 7803d4fdf8e45f98,prop_am_dumbbell_01e,59673479,ViceMenu,
 780a21a8af38d12e,prop_am_gate_fencechainlink_01a,27c24021,ViceMenu,
+780a42e718b45427,le_cellerica_multi_level_marketing_07,35f106df,OpenRage names-text64.tsv,
 780d34ca17dd268c,prop_am_excon_gold_whistle_01a,be86086f,ViceMenu,
 78128c63e6a34b28,prop_am_card_pene_marcus_gold_01a,67475f5b,ViceMenu,
 7813954962fe740e,prop_am_gate_res_54a_post,1731e689,ViceMenu,
@@ -13579,6 +13641,7 @@ asset,name,hash32,source,stored_hash32
 791cd8be171477ca,prop_am_dog_bed_01a,06c756c1,Kerosene research,06c756c1
 791cd8be171477ca,prop_am_dog_bed_01a,06c756c1,ViceMenu,
 791fe325297e8f8e,prop_am_sign_forsale_garage_01a,55c5434b,ViceMenu,
+7926410151b1d99d,cvar_am_toy_adult_puzzle_01i,824f25ad,OpenRage names-text64.tsv,
 7929be798b1d0469,calder,6c2bb75f,Kerosene menu,
 7929be798b1d0469,calder,6c2bb75f,Kerosene research,6c2bb75f
 7929be798b1d0469,calder,6c2bb75f,ViceMenu,
@@ -13636,6 +13699,7 @@ asset,name,hash32,source,stored_hash32
 79b88d477d9bb0d3,crb_cardinal_northern_m_00,460fc191,Kerosene menu,
 79b88d477d9bb0d3,crb_cardinal_northern_m_00,460fc191,Kerosene research,460fc191
 79bdc5820491e445,prop_am_runway_sign_01b,d589f005,ViceMenu,
+79cb3f370bb35b98,prefab_am_kenton_drug_plane_b_05,3fb35fc3,OpenRage names-text64.tsv,
 79d35ade3b206027,prop_am_box_cardboard_pile_04a,da25aac2,Kerosene research,da25aac2
 79d35ade3b206027,prop_am_box_cardboard_pile_04a,da25aac2,Verified,da25aac2
 79d35ade3b206027,prop_am_box_cardboard_pile_04a,da25aac2,ViceMenu,
@@ -13863,6 +13927,7 @@ asset,name,hash32,source,stored_hash32
 7bdc6eec2bd521c0,prop_am_tool_sandingblock_01a,7e51f235,Verified,7e51f235
 7bdc6eec2bd521c0,prop_am_tool_sandingblock_01a,7e51f235,ViceMenu,
 7bdd326810808385,prop_am_drinkable_snowbird_01a,7074a6b9,ViceMenu,
+7bdf326196bf4ef4,prop_am_tl_puzzlepiece_02,12dca5fe,OpenRage names-text64.tsv,
 7bece0542858499b,cs_drequan,5970d63b,Archive,5970d63b
 7bece0542858499b,cs_drequan,5970d63b,Kerosene menu,
 7bece0542858499b,cs_drequan,5970d63b,Kerosene research,5970d63b
@@ -14831,6 +14896,7 @@ asset,name,hash32,source,stored_hash32
 84484aadb4cd7370,cs_erin_henshaw,40772638,Archive,40772638
 84484aadb4cd7370,cs_erin_henshaw,40772638,Kerosene menu,
 84484aadb4cd7370,cs_erin_henshaw,40772638,Kerosene research,40772638
+8449653d0193cbf8,mint_door_shutter_ss10_pay1b_01a,51fe13bc,OpenRage names-text.tsv,51fe13bc
 844f0722dd1a237f,prop_am_shelf_magazine_01a,7fbcf3af,Kerosene research,7fbcf3af
 844f0722dd1a237f,prop_am_shelf_magazine_01a,7fbcf3af,ViceMenu,
 84520f4f513c3d39,prop_am_watchface_dress_m_003_01a,75c36fa9,ViceMenu,
@@ -15000,6 +15066,7 @@ asset,name,hash32,source,stored_hash32
 861397138549e858,cs_mx_organizer,82db0da4,Kerosene menu,
 861397138549e858,cs_mx_organizer,82db0da4,Kerosene research,82db0da4
 861397138549e858,cs_mx_organizer,82db0da4,Verified,82db0da4
+86155a00f8bbb724,cvar_am_toy_adult_puzzle_01a,effc0101,OpenRage names-text64.tsv,
 86159e7ae0a4e9c5,prop_am_juice_row_01a,5a783107,Kerosene research,5a783107
 86159e7ae0a4e9c5,prop_am_juice_row_01a,5a783107,ViceMenu,
 862a1f6fa33996df,cs_phil_jr,afc85756,Kerosene menu,
@@ -15835,6 +15902,7 @@ asset,name,hash32,source,stored_hash32
 8d516b93845642ba,prop_am_door_com_10b_l,d1565f96,ViceMenu,
 8d54546501ae2fbb,prop_am_light_wall_18a,ebf71efb,Kerosene research,ebf71efb
 8d54546501ae2fbb,prop_am_light_wall_18a,ebf71efb,ViceMenu,
+8d54c0ffd97c0243,prefab_am_kenton_drug_plane_b_03,60a3218a,OpenRage names-text64.tsv,
 8d55bc5eed718b4d,cti_deal_crsc_m_00,fa258aef,Archive,fa258aef
 8d55bc5eed718b4d,cti_deal_crsc_m_00,fa258aef,Kerosene menu,
 8d55bc5eed718b4d,cti_deal_crsc_m_00,fa258aef,Kerosene research,fa258aef
@@ -16018,6 +16086,7 @@ asset,name,hash32,source,stored_hash32
 8ecac33c816f1afa,prop_am_parasol_seahorsehotel_01b,74e2aa62,ViceMenu,
 8ed1fc2390ea5c69,prop_am_fence_chainlink_08h,d1a2ec84,Kerosene research,d1a2ec84
 8ed1fc2390ea5c69,prop_am_fence_chainlink_08h,d1a2ec84,ViceMenu,
+8ed46f4e0b093fda,breakableglass_foiled_06_fumigation_b,106c55ca,OpenRage names-text64.tsv,
 8ed52a34cae14e29,prop_am_menu_stand_buckingham_01a,9d7572c9,ViceMenu,
 8ed52f021328e784,prop_am_dumpster_07b,91819e1f,Kerosene research,91819e1f
 8ed52f021328e784,prop_am_dumpster_07b,91819e1f,ViceMenu,
@@ -16700,6 +16769,7 @@ asset,name,hash32,source,stored_hash32
 94d07ef2a436a0d3,s_f_x_kc_policeboat_00,e219cbf8,Kerosene menu,
 94d07ef2a436a0d3,s_f_x_kc_policeboat_00,e219cbf8,Kerosene research,e219cbf8
 94d07ef2a436a0d3,s_f_x_kc_policeboat_00,e219cbf8,ViceMenu,
+94d6baa013909836,mint_door_44a_1m1_xx_b,d5f99f49,OpenRage names-text64.tsv,
 94dc7b2a1b59f5e3,prop_am_towel_beach_02a,04907818,Kerosene research,04907818
 94dc7b2a1b59f5e3,prop_am_towel_beach_02a,04907818,Verified,04907818
 94dc7b2a1b59f5e3,prop_am_towel_beach_02a,04907818,ViceMenu,
@@ -16799,6 +16869,7 @@ asset,name,hash32,source,stored_hash32
 959e6d384e4c8b6e,prop_am_weight_plate_03a,d2487844,ViceMenu,
 95a0732b5632bced,prop_am_light_pendant_pooltable_02a,059a02f6,ViceMenu,
 95a07ec5e9b37d5b,prop_am_drinkable_glass_water_01a_14oz,83569739,ViceMenu,
+95a22113f77644bb,le_cellerica_multi_level_marketing_02,cb5cb1b4,OpenRage names-text64.tsv,
 95a848c06b050532,prop_am_rub_block_01b_painted_ver,5cc959aa,ViceMenu,
 95aa2d884e6429c0,prop_am_chair_arm_20a,4475782c,Kerosene research,4475782c
 95aa2d884e6429c0,prop_am_chair_arm_20a,4475782c,ViceMenu,
@@ -17201,6 +17272,7 @@ asset,name,hash32,source,stored_hash32
 9890081bbaa383b4,prop_am_sign_parking_valet_01a,9c66f910,ViceMenu,
 98982daa73d7c719,prop_am_trafficlight_04a,88be18b1,ViceMenu,
 98a1a0a5548ef80d,prop_am_fencetech_wood_beach_01_1m5,f5862e83,ViceMenu,
+98a365fbf0ce76b2,veg_tree_branch_swamp_01,091ee4bb,OpenRage names-text64.tsv,
 98aa3b8113f174f5,prop_am_shelf_com_w_02a,4f2c1a68,ViceMenu,
 98ad2e14362e90f4,prop_am_construction_lift_base_01a,ece9515d,ViceMenu,
 98ad9a7a7085244d,ie_drvai_m_03,ae516030,Kerosene menu,
@@ -17528,6 +17600,7 @@ asset,name,hash32,source,stored_hash32
 9bc5d0b9990b0a5f,prop_am_toiletries_row_2m_b,4ec4c16f,Kerosene research,4ec4c16f
 9bc5d0b9990b0a5f,prop_am_toiletries_row_2m_b,4ec4c16f,ViceMenu,
 9bc6d17b5791022e,prop_am_roadside_digital_gantry_01a,152d0282,ViceMenu,
+9bc884da10893cfd,le_cellerica_multi_level_marketing_05,e794ea24,OpenRage names-text64.tsv,
 9bcb6a10f95ce26b,dominatorbuggy_batchlod,58053cb8,Archive,
 9bcbe90817360d1a,prop_am_excon_gold_ceremonialcup_01a,0b2a6ba7,ViceMenu,
 9bcf4e2fca884ee8,prop_am_sign_reg_keepright_01a,ec9c216c,Kerosene research,ec9c216c
@@ -17689,6 +17762,7 @@ asset,name,hash32,source,stored_hash32
 9d5ec6639dbd8db6,prop_am_ped_jacket_held_01a,6c30f438,ViceMenu,
 9d61fdf387029323,prop_am_chess_01a,7c30990f,Kerosene research,7c30990f
 9d61fdf387029323,prop_am_chess_01a,7c30990f,ViceMenu,
+9d63114b190f62f1,mint_poolcue_shelf_01a,fb626668,OpenRage names-text64.tsv,
 9d6ce81487aafe39,freightcar,0afd22a6,Archive,
 9d6ce81487aafe39,freightcar,0afd22a6,Kerosene menu,
 9d6ce81487aafe39,freightcar,0afd22a6,Kerosene research,0afd22a6
@@ -17908,6 +17982,7 @@ asset,name,hash32,source,stored_hash32
 9f2a6b2103dbcc40,prop_am_door_com_17b_l,3172a69f,ViceMenu,
 9f2d84f55c717e46,prop_am_ld_sign_protest_food_01a,1a8135a9,ViceMenu,
 9f2e25b2a4bf342f,prop_am_light_helipad_rig_04a,fe5e081a,ViceMenu,
+9f389b8a69ad32e7,mint_door_36a_1m1_ba_r,0d971c0b,OpenRage names-text64.tsv,
 9f48903feac8e907,prop_am_bench_06a,5d44daf5,Kerosene research,5d44daf5
 9f48903feac8e907,prop_am_bench_06a,5d44daf5,ViceMenu,
 9f511445d2ce9541,prop_am_coctel_cincodeblotto_sachet_06a,a5ba56ef,ViceMenu,
@@ -17928,6 +18003,7 @@ asset,name,hash32,source,stored_hash32
 9fabcc650e2de018,prop_am_machinery_arm_01a,df9bb80a,ViceMenu,
 9fac89b950a87544,prop_am_box_cardboard_fruit_pile_04a,068c121e,Kerosene research,068c121e
 9fac89b950a87544,prop_am_box_cardboard_fruit_pile_04a,068c121e,ViceMenu,
+9facfd2ea6ad3421,props_am_ld_puzzsubstn01_swgr_01a,ad11a532,OpenRage names-text64.tsv,
 9faff57301b2d64b,crm_cattle_runaway_f_00,506eddd6,Archive,506eddd6
 9faff57301b2d64b,crm_cattle_runaway_f_00,506eddd6,Kerosene menu,
 9faff57301b2d64b,crm_cattle_runaway_f_00,506eddd6,Kerosene research,506eddd6
@@ -18078,6 +18154,7 @@ a0f173a923a68425,prop_am_watercooler_bottle_01a,d50d71dd,ViceMenu,
 a0f38b0f1c706a3e,prop_am_wine_row_01b,191e6ce2,Kerosene research,191e6ce2
 a0f38b0f1c706a3e,prop_am_wine_row_01b,191e6ce2,ViceMenu,
 a0f98f0408584576,prop_am_mats_bin_01a,a4f0847b,ViceMenu,
+a0fbb41b5bdd232b,cvar_am_toy_adult_puzzle_01l,5bdcd8bd,OpenRage names-text64.tsv,
 a0fc7c72f2e4da86,prop_am_parasol_beach_03a,c5a9ed5a,Kerosene research,c5a9ed5a
 a0fc7c72f2e4da86,prop_am_parasol_beach_03a,c5a9ed5a,ViceMenu,
 a1002764e4a0e233,prop_am_soda_pack_04a,0866a383,ViceMenu,
@@ -18729,6 +18806,7 @@ a63baa8e11cbbcff,dzy200,c9c60901,Kerosene research,c9c60901
 a63baa8e11cbbcff,dzy200,c9c60901,ViceMenu,
 a63c9cbb41a2900d,prop_am_napkin_disp_02a,7afbd87f,Kerosene research,7afbd87f
 a63c9cbb41a2900d,prop_am_napkin_disp_02a,7afbd87f,ViceMenu,
+a63f5127a13702c5,cvar_am_toy_adult_puzzle_01k,4a32b569,OpenRage names-text64.tsv,
 a643a772d95bf920,prop_am_turntable_02a,581e89ba,ViceMenu,
 a6450d5980b7d92a,prop_am_light_utility_fluoro_diff_01b,afbff97f,ViceMenu,
 a6476a758597b199,deviant,4c3fff49,Archive,
@@ -18763,6 +18841,7 @@ a69df66f53288ed7,prop_am_card_flam_cienfuegos_ltblue_01a,34a7016c,ViceMenu,
 a69e5a55cfea8d9e,prop_am_bk04_sky1b_office_ceil_light_01b,59de52a9,ViceMenu,
 a69f98f0c13f1d66,prop_am_binbag_05b,a91d96ed,Kerosene research,a91d96ed
 a69f98f0c13f1d66,prop_am_binbag_05b,a91d96ed,ViceMenu,
+a6a03f315510d5bf,prefab_am_cargo_ship_railing_rope_3d,20b6a9db,OpenRage names-text64.tsv,
 a6b0d817c9b7f918,prop_am_knife_block_01a,01e7f0fd,Kerosene research,01e7f0fd
 a6b0d817c9b7f918,prop_am_knife_block_01a,01e7f0fd,ViceMenu,
 a6b842049fcdd461,prop_am_box_sahara_02a_carry_firework,3b1c76e5,Verified,3b1c76e5
@@ -19086,6 +19165,7 @@ a99f4b3784debde5,a_f_o_aa_retireeparty_swim_mixed_mid_00,df74db4b,Kerosene menu,
 a99f4b3784debde5,a_f_o_aa_retireeparty_swim_mixed_mid_00,df74db4b,Kerosene research,df74db4b
 a99f4b3784debde5,a_f_o_aa_retireeparty_swim_mixed_mid_00,df74db4b,ViceMenu,
 a9a064b14966fe3a,prop_am_cake_02a,4c3a439d,ViceMenu,
+a9a0d8c31a6fd15f,mint_ky35_hse1b_new_wall_green,ad548311,OpenRage names-text64.tsv,
 a9a1280757bac16d,prop_am_champagne_vespuccio_bottle_01a,736580a5,ViceMenu,
 a9a3e926339453c5,prop_am_inflatable_pelican_01a,dc2e87d6,ViceMenu,
 a9a48451ecedb725,prop_am_statue_deepeyes_01b,96566adf,ViceMenu,
@@ -19611,6 +19691,7 @@ ae512063469e4e39,prop_am_cabinet_prison_02a,855f5640,Kerosene research,855f5640
 ae512063469e4e39,prop_am_cabinet_prison_02a,855f5640,ViceMenu,
 ae5367c8327eee36,prop_am_card_pound_butler_bronze_01a,8d0a6162,ViceMenu,
 ae543cbb7e0ceaa5,prop_am_sign_beware_02a,6cc175be,ViceMenu,
+ae5518950792b426,tl_bunker_clue_page_08_05,a89f54d2,OpenRage names-text64.tsv,
 ae588cf2fd2f4443,prop_am_streetlight_29a,2ea2d7ee,ViceMenu,
 ae59b6939549a6fa,prop_am_rub_litter_09d,f4235492,Kerosene research,f4235492
 ae59b6939549a6fa,prop_am_rub_litter_09d,f4235492,Verified,f4235492
@@ -19852,6 +19933,7 @@ b06b31783f042661,prop_am_table_dining_07c,185b2c4d,ViceMenu,
 b07406724b67d3fd,prop_am_towel_pile_2h_01a,f07b5d05,Kerosene research,f07b5d05
 b07406724b67d3fd,prop_am_towel_pile_2h_01a,f07b5d05,ViceMenu,
 b07b6314ee51c641,prop_am_fence_chainlink_04g,5fa05f09,ViceMenu,
+b07c4381256f3024,prop_am_carwash_ticket_01a_batch_slod,4e9f924c,OpenRage names-text64.tsv,
 b087db65e7210b2a,prop_am_intercom_01a,e0180b0a,Kerosene research,e0180b0a
 b087db65e7210b2a,prop_am_intercom_01a,e0180b0a,ViceMenu,
 b08ba655fc862080,prop_am_sign_reg_busonly_01a,b75a9173,ViceMenu,
@@ -20085,6 +20167,7 @@ b29bae03590904d0,prop_am_rail_sleepers_03a,a018e9ae,Kerosene research,a018e9ae
 b29bae03590904d0,prop_am_rail_sleepers_03a,a018e9ae,ViceMenu,
 b29d1fdd774acac0,prop_am_wind_chimes_05a,59af070a,Kerosene research,59af070a
 b29d1fdd774acac0,prop_am_wind_chimes_05a,59af070a,ViceMenu,
+b2a10e00da44c292,tl_bunker_clue_page_08_01,1b64ba5b,OpenRage names-text64.tsv,
 b2a3f483d7124d1d,shamal_batchlod,8bbd9537,Archive,
 b2a58cab2c352b99,prop_am_fence_chainlink_03e,f3b003b2,ViceMenu,
 b2a8350068d8ee1c,prop_am_tunnel_sprinkler_sign_01a,4cb85d30,ViceMenu,
@@ -20387,6 +20470,7 @@ b55a8b686a987349,prop_am_bollard_18a,057d5bfd,Kerosene research,057d5bfd
 b55a8b686a987349,prop_am_bollard_18a,057d5bfd,ViceMenu,
 b5632c8068507e25,prop_am_bk04_stonepanel_08a_1_186x3m,9ee4aa28,ViceMenu,
 b56486c6872e24c3,prop_am_door_glass_01a_frame,f7e5626d,ViceMenu,
+b56624354ed514fe,breakableglass_foiled_01,a380c4f1,OpenRage names-text64.tsv,
 b5683b4905d5cf72,prop_am_fencetech_wood_11_3m_d1,86b6cb9a,Kerosene research,86b6cb9a
 b5683b4905d5cf72,prop_am_fencetech_wood_11_3m_d1,86b6cb9a,ViceMenu,
 b56846a3e8d2343c,prop_am_sofa_corner_02a,6bf02a4e,Kerosene research,6bf02a4e
@@ -20394,6 +20478,7 @@ b56846a3e8d2343c,prop_am_sofa_corner_02a,6bf02a4e,ViceMenu,
 b568704c92b69eaa,prop_am_sofa_38b_l,6e255025,Kerosene research,6e255025
 b568704c92b69eaa,prop_am_sofa_38b_l,6e255025,ViceMenu,
 b56a62ddb814c782,prop_am_barge_02a,b7d012b1,ViceMenu,
+b56b4759e385497e,prefab_am_const_excav_1c_batch_slod,2ede3ae4,OpenRage names-text64.tsv,
 b56e3400a69b94cf,prop_am_card_pene_avain_navyblue_01a,33c4769b,ViceMenu,
 b56f4ffb520efeeb,prop_am_flagpole_05a,f9c1f548,ViceMenu,
 b57febc6b79b84b9,prop_am_com_station_firstaid_01a,6906d37e,ViceMenu,
@@ -21029,6 +21114,7 @@ bb883cbb64dc37d5,prop_am_dock_ropetyre_03a,21ce96bc,Kerosene research,21ce96bc
 bb883cbb64dc37d5,prop_am_dock_ropetyre_03a,21ce96bc,ViceMenu,
 bb8a2199e33b828a,prop_am_gate_fencechainlink_07a,42e1790f,Kerosene research,42e1790f
 bb8a2199e33b828a,prop_am_gate_fencechainlink_07a,42e1790f,ViceMenu,
+bb8b61c3b21bc5d1,prefab_am_kenton_drug_plane_b_02,75f54c2e,OpenRage names-text64.tsv,
 bb91a83c9d173af9,prop_am_boat_indra_door_l_01a,4e8d9b16,ViceMenu,
 bb9d8798c9d259e8,prop_am_tyrewall_single_02a,ad20f29e,ViceMenu,
 bb9ea737ace758a3,prop_am_coctel_cinco_de_blotto_box_03a,b62b7121,ViceMenu,
@@ -21339,6 +21425,7 @@ be3dfbe5e49a3b8d,cs_chuck,e41e126d,Kerosene research,e41e126d
 be3dfbe5e49a3b8d,cs_chuck,e41e126d,Verified,e41e126d
 be42ac88c1130c10,prop_am_woodpile_09a,1fe98f83,ViceMenu,
 be45ffc8632eac85,prop_am_door_ammunition_01a_r,18503b13,ViceMenu,
+be48e6558c6c0f4b,le_bulb_led_frst_01,3ffc7e78,OpenRage names-text64.tsv,
 be4ab0613efc7045,prop_am_fence_metal_construction_01b,3998b622,ViceMenu,
 be4b9f29e2521d56,prop_am_headphones_pro_01a,10283222,Kerosene research,10283222
 be4b9f29e2521d56,prop_am_headphones_pro_01a,10283222,ViceMenu,
@@ -21414,6 +21501,7 @@ bede6eeecdd89988,prop_am_tank_gas_05a,06348a93,ViceMenu,
 bedf9ea39684da72,prop_am_floodlight_01b,1cbfd578,Kerosene research,1cbfd578
 bedf9ea39684da72,prop_am_floodlight_01b,1cbfd578,ViceMenu,
 bee66d3d1e04fbd2,prop_am_jewel_bracelet_01a,10f080b9,ViceMenu,
+beeaa3ad9852688d,mint_locker_rigged_01a,ac4cd19e,OpenRage names-text64.tsv,
 beed577281bb1788,prop_am_bin_01a,74f6ec49,Verified,74f6ec49
 beed577281bb1788,prop_am_bin_01a,74f6ec49,ViceMenu,
 beefac33c99289eb,fro_golfc_m_00,57641f93,Kerosene menu,
@@ -21594,6 +21682,7 @@ c070638079135086,prop_am_football_mini_01a,46be3a9d,Kerosene research,46be3a9d
 c070638079135086,prop_am_football_mini_01a,46be3a9d,ViceMenu,
 c0722941cb3c3788,prop_am_parasol_oceanviewhotel_01a,3cc12d1c,Kerosene research,3cc12d1c
 c0722941cb3c3788,prop_am_parasol_oceanviewhotel_01a,3cc12d1c,ViceMenu,
+c07eb0653eb84291,le_cellerica_multi_level_marketing_08,0ecab893,OpenRage names-text64.tsv,
 c0817c8db570a1f5,prop_am_crutch_01a,e8b2c48c,Verified,e8b2c48c
 c0817c8db570a1f5,prop_am_crutch_01a,e8b2c48c,ViceMenu,
 c08599d342fdd027,prop_am_house_wallart_15a,85efff63,Kerosene research,85efff63
@@ -21790,6 +21879,7 @@ c2617412a35cef79,prop_am_trafficlight_01b,f27bef9b,Kerosene research,f27bef9b
 c2617412a35cef79,prop_am_trafficlight_01b,f27bef9b,ViceMenu,
 c26289b06170a9bb,prop_am_fence_rail_gate_02a,b85ef67d,Kerosene research,b85ef67d
 c26289b06170a9bb,prop_am_fence_rail_gate_02a,b85ef67d,ViceMenu,
+c2695f6bf3b16f96,veg_pot_floral_lrg_02_nowind,3a7c5d33,OpenRage names-text64.tsv,
 c26cc6e03b06eb64,prop_am_electricbox_34a,446d7353,Kerosene research,446d7353
 c26cc6e03b06eb64,prop_am_electricbox_34a,446d7353,ViceMenu,
 c27054e1487eb389,prop_am_ped_bez_body_police_01a,eab2ce9f,ViceMenu,
@@ -21945,6 +22035,7 @@ c426bc3262facaea,prop_am_tequila_chingon_bottle_01a,d6449d24,ViceMenu,
 c429af873dd2bf50,prop_am_read_book_cowboysprayer_01a,aee8b34f,ViceMenu,
 c42a6cb2923460f4,prop_am_pallet_tub_02b,6dd38f81,Kerosene research,6dd38f81
 c42a6cb2923460f4,prop_am_pallet_tub_02b,6dd38f81,ViceMenu,
+c42df46b775beeff,cvar_am_toy_adult_puzzle_01d,c8fd3308,OpenRage names-text64.tsv,
 c43975ff03066534,prop_am_utilitypole_01b,a66d99cf,Kerosene research,a66d99cf
 c43975ff03066534,prop_am_utilitypole_01b,a66d99cf,ViceMenu,
 c43a165be0bb44e0,prop_am_barrier_concrete_07a,696c2c54,Kerosene research,696c2c54
@@ -22079,6 +22170,7 @@ c57c164e343b643b,prop_am_orn_crystal_04c,fad7cda8,ViceMenu,
 c58054c896a037c9,prop_am_cs_tapeup_hand_01a,8f83d517,ViceMenu,
 c5845f6cf45af059,m_ban_carte_m_01,d9ff8348,Kerosene menu,
 c5845f6cf45af059,m_ban_carte_m_01,d9ff8348,Kerosene research,d9ff8348
+c585f2f9681db7be,mint_spacer_borescope_01a,cae583ab,OpenRage names-text64.tsv,
 c58921690067339c,prop_am_tool_topchest_01d,ec81fc09,ViceMenu,
 c589447a4f05fe60,prop_am_ld_dis_medallion_01c,4bfc8651,ViceMenu,
 c589caf3f7530589,prop_am_food_burger_01a,d89337e5,Kerosene research,d89337e5
@@ -22228,6 +22320,7 @@ c6993b8950f62e6e,prop_am_card_joh_watts_bronze_01a,2f0d6383,ViceMenu,
 c6a18c80c6f06a09,bobcatxl_batchlod,7e3c328f,Archive,
 c6a1f77436289f39,prop_am_light_track_02,1b29fcdc,ViceMenu,
 c6a6113c2a8959a1,prop_am_excon_beercan_01a,763cfb07,ViceMenu,
+c6a6bd010535433b,mint_door_30a_1m1_fo_b,139165d0,OpenRage names-text.tsv,139165d0
 c6ab7dec4de2fe33,prop_am_food_box_donut_rb_01a,fadf3e47,ViceMenu,
 c6ad7d319d0bc21c,prop_am_display_magazine_02a,6604fcb7,ViceMenu,
 c6aede011d5ae1b3,prop_am_sign_ss_72_exit_01a,f53702e8,ViceMenu,
@@ -22285,6 +22378,7 @@ c72593c8d6fb95c8,prop_am_aircon_l_01c,ff2c0455,ViceMenu,
 c7287012657efe08,prop_am_mag_rack_02a,096d5208,ViceMenu,
 c73059aa012ad751,prop_am_card_eduni_capsule_ltblue_01a,c303760a,ViceMenu,
 c732a0c3949a0396,prop_am_card_swing_velasco_bronze_01a,fc6b9e8a,ViceMenu,
+c73bab3a75e11bcf,mint_ky35_hse1b_new_wall_green_02,610420da,OpenRage names-text64.tsv,
 c73e0a4f6e402353,prop_am_soda_sprunk_pack_light_01a,d66ff7e6,ViceMenu,
 c73ea4f07821b15c,prop_am_parking_valet_03b,af8b1606,ViceMenu,
 c7416b1de292f417,prop_am_dog_bowl_01a,40d57460,Kerosene research,40d57460
@@ -22847,6 +22941,7 @@ cbf5d3471938f61f,seasparrow_batchlod,cd56a6a4,Archive,
 cbf875a922b7519a,m_bil_wheel_m_00,581d5bbd,Kerosene menu,
 cbf875a922b7519a,m_bil_wheel_m_00,581d5bbd,Kerosene research,581d5bbd
 cbf875a922b7519a,m_bil_wheel_m_00,581d5bbd,Verified,581d5bbd
+cc01aded6d210703,tl_bunker_clue_page_08_07,c5340dfb,OpenRage names-text64.tsv,
 cc05a4fa49e97f1f,prop_am_menu_stand_filo_01a,d5d72d66,ViceMenu,
 cc0865fd5d601fbd,prop_am_card_rtfce_illumin_maroon_01a,470d70c2,ViceMenu,
 cc09d3cf6f1c066e,m_clb_promo_f_01,1f4f540a,Kerosene menu,
@@ -22919,6 +23014,7 @@ cc9f9bba94c21aed,prop_am_candy_disp_01b,aa1dab0e,ViceMenu,
 cca00a502d233f2e,ie_tourp_m_00,22d3dae0,Archive,22d3dae0
 cca00a502d233f2e,ie_tourp_m_00,22d3dae0,Kerosene menu,
 cca00a502d233f2e,ie_tourp_m_00,22d3dae0,Kerosene research,22d3dae0
+cca176c5ff318ab6,prefab_am_golf_hole_01,9c505af9,OpenRage names-text64.tsv,
 cca17a0b4083c0ea,prop_am_wall_deco_debris_01a,c61e7ee8,Kerosene research,c61e7ee8
 cca17a0b4083c0ea,prop_am_wall_deco_debris_01a,c61e7ee8,ViceMenu,
 ccaea222f123298b,ft_pgift_m_00,34706cba,Archive,34706cba
@@ -23403,6 +23499,7 @@ d0d38ac73d6e9e88,zz_averagekidfemale_head_mk1_cau_000_k,d3801743,Archive,d380174
 d0d9d90b4952d157,crm_dog_chihuahuastray_m_00,b3f5c5db,Archive,b3f5c5db
 d0d9d90b4952d157,crm_dog_chihuahuastray_m_00,b3f5c5db,Kerosene menu,
 d0d9d90b4952d157,crm_dog_chihuahuastray_m_00,b3f5c5db,Kerosene research,b3f5c5db
+d0da91e7fd8cd114,le_screen_tv_16x9_02a,420fa648,OpenRage names-text64.tsv,
 d0dcaaca3a99fb77,prop_am_bag_beach_02a,063bade5,Kerosene research,063bade5
 d0dcaaca3a99fb77,prop_am_bag_beach_02a,063bade5,ViceMenu,
 d0e8be3027eaf20f,prop_am_ped_bez_body_civilian_f_04c,4084f749,ViceMenu,
@@ -23751,6 +23848,7 @@ d40a8807acd40bb6,s_m_x_ca_tacticalheavy_00,5fc0c4bd,Kerosene menu,
 d40a8807acd40bb6,s_m_x_ca_tacticalheavy_00,5fc0c4bd,Kerosene research,5fc0c4bd
 d40a8807acd40bb6,s_m_x_ca_tacticalheavy_00,5fc0c4bd,ViceMenu,
 d40d221972bba5c4,prop_am_magazine_auto_04a,ac34b1cc,ViceMenu,
+d4148f3e77d70e41,prop_am_tl_puzzlepiece_cursor,53301da5,OpenRage names-text64.tsv,
 d415200595958e51,prop_am_needle_bin_01a,d982526b,ViceMenu,
 d4164301fb8a7a7a,prop_am_notepad_killer_karen_01a,7f019c37,Verified,7f019c37
 d4164301fb8a7a7a,prop_am_notepad_killer_karen_01a,7f019c37,ViceMenu,
@@ -23831,6 +23929,7 @@ d4d5221ff93bae59,prop_am_intercom_02a,e4221442,ViceMenu,
 d4d9f55914974a99,prop_am_table_parasol_01a,b0db06ee,Kerosene research,b0db06ee
 d4d9f55914974a99,prop_am_table_parasol_01a,b0db06ee,ViceMenu,
 d4da0cd5165ca4d7,prop_am_gate_yard_03b_r_nc,752a4261,ViceMenu,
+d4db730c0e269d55,gmt_acc_display_scarves_f_tray_01a,867e1091,OpenRage names-text64.tsv,
 d4e3a3f8025bc5bd,prop_am_grocery_row_sandwich_02a,c6c42f4c,ViceMenu,
 d4e551aa1bc0bcb5,prop_am_carwash_ticket_01a,6cf4d072,ViceMenu,
 d4e835ff3f84b90a,prop_am_decor_bowl_shells_01a,00bc8164,Kerosene research,00bc8164
@@ -23870,6 +23969,7 @@ d5323ad39b94f274,prop_am_light_globe_lamp_01b,9840bf6d,ViceMenu,
 d5366e47a84b015b,prop_am_crate_plastic_02d,a578690e,Kerosene research,a578690e
 d5366e47a84b015b,prop_am_crate_plastic_02d,a578690e,ViceMenu,
 d537af39ecb04904,prop_am_headstone_03a,d17a33a7,ViceMenu,
+d53c811bf44418e5,cvar_am_toy_adult_puzzle_01g,6f1a7f44,OpenRage names-text64.tsv,
 d53cecf0a5740001,ie_psmug_f_00,33afdf38,Archive,33afdf38
 d53cecf0a5740001,ie_psmug_f_00,33afdf38,Kerosene menu,
 d53cecf0a5740001,ie_psmug_f_00,33afdf38,Kerosene research,33afdf38
@@ -23877,6 +23977,7 @@ d53d8a39d635e5d3,m_mtl_pain_f_00,b08514b3,Kerosene menu,
 d53d8a39d635e5d3,m_mtl_pain_f_00,b08514b3,Kerosene research,b08514b3
 d53d8a39d635e5d3,m_mtl_pain_f_00,b08514b3,Verified,b08514b3
 d53fd7c440e6afff,prop_am_flagpole_race_tri_2m_01a,1fce7cde,ViceMenu,
+d5451010f16a068b,prefab_am_kenton_drug_plane_b_12,dc9c1f26,OpenRage names-text64.tsv,
 d54827d4d7165237,prop_am_ld_bil_pent_b_skull_01a,f081d590,ViceMenu,
 d55764a14a694d34,prop_am_seltzer_thaw_pack_01a,9de89ef5,Kerosene research,9de89ef5
 d55764a14a694d34,prop_am_seltzer_thaw_pack_01a,9de89ef5,ViceMenu,
@@ -23981,6 +24082,7 @@ d65ce02a47b24b92,s_m_x_ca_policeboat_00,9fa4ba79,Kerosene research,9fa4ba79
 d65ce02a47b24b92,s_m_x_ca_policeboat_00,9fa4ba79,ViceMenu,
 d65ea4cc146e6b88,landstalker2_batchlod,0e3c50b1,Archive,
 d666fd2ef065eba2,prop_am_buoy_dock_06a,2f227199,ViceMenu,
+d66ddbbd495e76c9,cvar_am_toy_adult_puzzle_01c,b81b9145,OpenRage names-text64.tsv,
 d66e1006ccefcd1f,prop_am_gate_res_39a_hinge,8fbd72e0,ViceMenu,
 d673f2d722465280,prop_am_cutlery_set_01b,a634d9b1,ViceMenu,
 d67b0bb3fcfe89f3,prop_am_electricbox_08a,d7c12ce7,Kerosene research,d7c12ce7
@@ -24190,6 +24292,7 @@ d87bbadc2b78593c,prop_am_target_zombie_03a,2d842e12,ViceMenu,
 d881481491ff44e5,riot_batchlod,3bf70538,Archive,
 d882568e901d019d,prop_am_flag_feather_flag_usa_01a,657b0922,Kerosene research,657b0922
 d882568e901d019d,prop_am_flag_feather_flag_usa_01a,657b0922,ViceMenu,
+d884d966e507f39a,mint_easel_event_display_02a,37f371b5,OpenRage names-text64.tsv,
 d88676cf2d3387ec,prop_am_ld_mission_ds13_sign_01a,47f8282b,ViceMenu,
 d886e2881ada4104,prop_am_cs_blinds_bk04_01a,82ddf946,ViceMenu,
 d88eb8f0a176f9c1,prop_am_electricbox_37a,1c303149,ViceMenu,
@@ -24248,6 +24351,7 @@ d90f8af7c9e4ae63,prop_am_kiosk_cigar_box_01a,72757c53,Kerosene research,72757c53
 d90f8af7c9e4ae63,prop_am_kiosk_cigar_box_01a,72757c53,Verified,72757c53
 d90f8af7c9e4ae63,prop_am_kiosk_cigar_box_01a,72757c53,ViceMenu,
 d9128775a6400a87,prop_am_fence_barrier_metal_01a,52cc6049,ViceMenu,
+d91501761fbd1116,gmt_mannequin_proxy_m_01a,316fb0f7,OpenRage names-text64.tsv,
 d91837206b7cf88b,prop_am_cigarbox_zaldivar_01a,a551d1b2,ViceMenu,
 d919beb059dc1dc2,prop_am_drinkable_talloires_bottle_01a,25ecf174,ViceMenu,
 d91e9ce0bcee52d6,prop_am_con_railings_01c,c5a61554,Kerosene research,c5a61554
@@ -24911,6 +25015,7 @@ dec54e65a54ec670,cs_shanika_chong,7fe07125,Kerosene menu,
 dec54e65a54ec670,cs_shanika_chong,7fe07125,Kerosene research,7fe07125
 dec67c39107735d9,prop_am_towel_pile_6h_01a,35b6ce63,Kerosene research,35b6ce63
 dec67c39107735d9,prop_am_towel_pile_6h_01a,35b6ce63,ViceMenu,
+decb06d186611ed9,prefab_am_const_crane_excav_01b,7d99e327,OpenRage names-text64.tsv,
 decb98bd9a020e26,cmp_kstsh_f_00,145a84d8,Kerosene menu,
 decb98bd9a020e26,cmp_kstsh_f_00,145a84d8,Kerosene research,145a84d8
 decdcb5b179551f0,prop_am_bread_loaf_raggamuffins_01a,93f2dd77,ViceMenu,
@@ -25042,6 +25147,7 @@ dfde93eee8cd92bf,a_m_o_aa_retireebeachwearparty_mixed_mixed_mid_00,f188a014,Vice
 dfe1f7df9ba74b85,prop_am_light_airport_runway_03,d69b8edb,ViceMenu,
 dfe799f2b1c5064c,prop_am_electricbox_03a,77e93c68,Kerosene research,77e93c68
 dfe799f2b1c5064c,prop_am_electricbox_03a,77e93c68,ViceMenu,
+dfe918fe8ca7d755,mint_ky35_hse1b_new_wall_peach_02,b5e93e77,OpenRage names-text64.tsv,
 dfea66f2d6efcdc2,prop_am_cs_tool_wall_01a,bcbba018,ViceMenu,
 dfeaa99a9ce42e87,prop_am_platform_01a,fed02ece,Kerosene research,fed02ece
 dfeaa99a9ce42e87,prop_am_platform_01a,fed02ece,ViceMenu,
@@ -25160,6 +25266,7 @@ e08727f444d95a90,prop_am_sign_swing_mb_01a,50fff8c7,ViceMenu,
 e0872837e2716348,prop_am_fence_chainlink_03pole,bbee38a6,Kerosene research,bbee38a6
 e0872837e2716348,prop_am_fence_chainlink_03pole,bbee38a6,ViceMenu,
 e08802b81023e50d,prop_am_sign_neon_psychic_01a,81c83a9f,ViceMenu,
+e08ad6f1c16de187,mint_bk04_elevator_door_01c,439b3c44,OpenRage names-text64.tsv,
 e08be9616f43c95b,prop_am_drink_display_bigchug_01a,c4ba79fd,Kerosene research,c4ba79fd
 e08be9616f43c95b,prop_am_drink_display_bigchug_01a,c4ba79fd,ViceMenu,
 e0953d33e328ac66,des_mph_elevator_cable_snap_b,e690dbd1,Archive,
@@ -25416,6 +25523,7 @@ e30935864a8fdb5a,s_m_x_aa_armoredswat_00,6c5401b7,Kerosene menu,
 e30935864a8fdb5a,s_m_x_aa_armoredswat_00,6c5401b7,Kerosene research,6c5401b7
 e30935864a8fdb5a,s_m_x_aa_armoredswat_00,6c5401b7,Verified,6c5401b7
 e30935864a8fdb5a,s_m_x_aa_armoredswat_00,6c5401b7,ViceMenu,
+e309e15fdf74dd5b,collision_headwear_hat_brimfront_f2,e4fa758d,OpenRage names-text64.tsv,
 e30ccb2df4210b53,prop_am_sign_ss_72_drivethru_01a,48749be9,ViceMenu,
 e30d12e0a669c087,prop_am_escalator_16m_a,00ebdffa,ViceMenu,
 e30d6f666148e5df,prop_am_freezer_unit_01b,ae744000,ViceMenu,
@@ -26304,6 +26412,7 @@ ea6faf33f6c82d0c,cs_benedict_halifax,f9bb0b9a,Archive,f9bb0b9a
 ea6faf33f6c82d0c,cs_benedict_halifax,f9bb0b9a,Kerosene menu,
 ea6faf33f6c82d0c,cs_benedict_halifax,f9bb0b9a,Kerosene research,f9bb0b9a
 ea75552219393b0e,prop_am_code_ib_lounger_01a,0256699e,ViceMenu,
+ea77176dba4ce185,breakableglass_foiled_05,7cdd77ab,OpenRage names-text64.tsv,
 ea7edd66f887125d,prop_am_barrel_pile_05a,b23cf817,Kerosene research,b23cf817
 ea7edd66f887125d,prop_am_barrel_pile_05a,b23cf817,ViceMenu,
 ea82d3d8a8fb88fe,graintrailer_batchlod,5a3640d0,Archive,
@@ -26440,6 +26549,7 @@ ebaa6c17094c19cf,prop_am_fence_chainlink_10b,b830362a,ViceMenu,
 ebad09bf5680dd88,prop_am_ie_prosthetic_leg_01a,2044004f,ViceMenu,
 ebb19afe02667a3d,prop_am_container_tank_03a,3c570cb1,Kerosene research,3c570cb1
 ebb19afe02667a3d,prop_am_container_tank_03a,3c570cb1,ViceMenu,
+ebb633e379688b90,le_cellerica_multi_level_marketing_03,1d33d561,OpenRage names-text64.tsv,
 ebb81fce0930b766,prop_am_light_stage_01a,a6fd13fc,Kerosene research,a6fd13fc
 ebb81fce0930b766,prop_am_light_stage_01a,a6fd13fc,ViceMenu,
 ebb93d58121ad154,prop_am_door_a1_01a_r,f338eb61,ViceMenu,
@@ -26540,6 +26650,7 @@ ec7d331d763e9705,prop_am_crane_tower_boom_02a,c461e15c,ViceMenu,
 ec82d40a1a6fd6e5,prop_am_drinkable_ecola_can_01a,ca08474e,ViceMenu,
 ec837276b2f72b0a,prop_am_flag_kowaachobee_02a,d58005b1,Kerosene research,d58005b1
 ec837276b2f72b0a,prop_am_flag_kowaachobee_02a,d58005b1,ViceMenu,
+ec83bff19e5e65de,gmt_torso_armour_bb_hanging_f_01a,c6f8a13f,OpenRage names-text64.tsv,
 ec863c18f2631520,prop_am_mission_papa_cube_01a,f37fa564,ViceMenu,
 ec86cc53d246f320,prop_am_mission_sculpture_hand_bk04_01a,41067615,ViceMenu,
 ec8d4c93bd2bf1ec,prop_am_fencetech_chainlink_02_0m5,bc6fb3a3,ViceMenu,
@@ -27390,6 +27501,7 @@ f3deed813543dcb6,prop_am_card_cork_turner_silver_01a,96535019,ViceMenu,
 f3e1e8d29114838d,prop_am_ld_laptop_karim_01a,5a59e2d9,Verified,5a59e2d9
 f3e1e8d29114838d,prop_am_ld_laptop_karim_01a,5a59e2d9,ViceMenu,
 f3e8a07f718b3139,prop_am_flag_feather_stanley_01a,1253ec7b,ViceMenu,
+f3f8bb35b7111a51,prefab_am_kenton_drug_plane_b_08,05016a60,OpenRage names-text64.tsv,
 f3fd8229bf73aed6,prop_am_speaker_11a,e48167b9,ViceMenu,
 f3fe56b5cbc3e30f,a_f_x_dodos_rising_00,bbbbbdc7,Kerosene menu,
 f3fe56b5cbc3e30f,a_f_x_dodos_rising_00,bbbbbdc7,Kerosene research,bbbbbdc7
@@ -27677,6 +27789,7 @@ f5ccdb992ca0bfd0,airtug,5d0aac8f,Archive,
 f5ccdb992ca0bfd0,airtug,5d0aac8f,Kerosene menu,
 f5ccdb992ca0bfd0,airtug,5d0aac8f,Kerosene research,5d0aac8f
 f5ccdb992ca0bfd0,airtug,5d0aac8f,ViceMenu,
+f5ced3e9d8b7470a,prefab_am_kenton_drug_plane_b_13,cee583dd,OpenRage names-text64.tsv,
 f5ced99f3700900d,s_f_x_aa_restaurantstafffancymid_00,7811928a,Kerosene menu,
 f5ced99f3700900d,s_f_x_aa_restaurantstafffancymid_00,7811928a,Kerosene research,7811928a
 f5ced99f3700900d,s_f_x_aa_restaurantstafffancymid_00,7811928a,ViceMenu,
@@ -27730,6 +27843,7 @@ f638699b0d21b98e,prop_am_excon_hatch_fountainyouth_01a,4b177823,ViceMenu,
 f63bcd7e55469d35,prop_am_cutlery_desertspoon_01a,d144386d,ViceMenu,
 f63da38bb0e9eb70,prop_am_dimez_tshirt_01a,ace33537,ViceMenu,
 f63f87728aeca822,prop_am_roof_lightningrod_02a,1952a94e,ViceMenu,
+f64559b8ff7ba59f,mint_projector_screen_01a,facaa6a6,OpenRage names-text64.tsv,
 f6491e8ea7466ea1,prop_am_card_joh_kadisha_purple_01a,8917d222,ViceMenu,
 f64a5a6626c0c146,prop_am_clutter_desk_03a,7f52638d,ViceMenu,
 f64f360c0a9da917,prop_am_display_jeweller_01b,e1c92caf,ViceMenu,
@@ -27784,6 +27898,7 @@ f6a2cb1a20491340,prop_am_tool_hook_boat_01a,03ecb292,ViceMenu,
 f6a389059b372bc8,prop_am_bk04_wood_03a,ff0ee8f1,ViceMenu,
 f6abdb2480536dfe,prop_am_trophy_deer_skull_01a,993b899a,ViceMenu,
 f6af5cc02061bfbb,prop_am_runway_sign_06k,7b673869,ViceMenu,
+f6b38a09a12a7866,ec_mystery_box_01,618d0c1f,OpenRage names-text64.tsv,
 f6bed916b4bad567,prop_am_barrier_reflector_01a,fa3d4612,ViceMenu,
 f6bf8c01cf233a7c,prop_am_walllight_45b,9c6f258c,Kerosene research,9c6f258c
 f6bf8c01cf233a7c,prop_am_walllight_45b,9c6f258c,ViceMenu,
@@ -27844,6 +27959,7 @@ f72d33977c9e3bbb,blazer4,e5ba6858,Kerosene menu,
 f72d33977c9e3bbb,blazer4,e5ba6858,Kerosene research,e5ba6858
 f72d33977c9e3bbb,blazer4,e5ba6858,ViceMenu,
 f72d42943b301813,prop_am_produce_single_potato_01c,2ccd33f8,ViceMenu,
+f733ac39cd5ef6c4,cvar_am_toy_adult_puzzle_01h,6ff98102,OpenRage names-text64.tsv,
 f735c777064b232e,prop_am_flour_poco_01a,fce16fea,ViceMenu,
 f74397a3bcd5e31a,prop_am_sign_vicedale_construction_01a,966964c1,ViceMenu,
 f744572321cad7a6,prop_am_gunstore_wall_mixed_06a,a9c52d0f,ViceMenu,
@@ -28847,6 +28963,7 @@ ff86739986095a63,crb_swan_trumpeter_m_00,368146ca,Kerosene research,368146ca
 ff88991676733506,prop_am_shelf_eznuts_01a,be787d60,ViceMenu,
 ff893137a1421299,prop_am_fencetech_wire_sec_01_3m_nc_opt,68db316e,Kerosene research,68db316e
 ff893137a1421299,prop_am_fencetech_wire_sec_01_3m_nc_opt,68db316e,ViceMenu,
+ff8b3c49faa991e9,prefab_am_cargo_ship_door_dyn_01,5a92d3f9,OpenRage names-text64.tsv,
 ff8b3e411c1167fa,prop_am_excon_compass_01a,f318b525,ViceMenu,
 ff8ddd2eff7cb461,prop_am_garden_hose_02a,3d5f5abd,Kerosene research,3d5f5abd
 ff8ddd2eff7cb461,prop_am_garden_hose_02a,3d5f5abd,ViceMenu,

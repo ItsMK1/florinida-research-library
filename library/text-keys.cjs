@@ -80,7 +80,7 @@ function derive(db,privateScan=false){
   const r=inventory.get(hash);assert(r.archive===archive&&(r.name||'')===name&&r.joaat===joaat&&r.bytes===+bytes);
   assert(/^[a-f0-9]{64}$/.test(sum)&&+count>=0);
  }
- const altNames=new Map(q("select distinct hash,name from archive_name_matches where kind='zldbmt' union all select file_hash,candidate from language_names").map(x=>[x.hash,x.name]));
+ const altNames=new Map(q("select distinct hash,name from archive_name_matches where kind='zldbmt' union all select file_hash,candidate from language_names union all select distinct hash,name from file_name_evidence where kind='zldbmt'").map(x=>[x.hash,x.name]));
  const names=new Map(q("select id,name from program_names").map(x=>[x.id,x.name])),ids=new Set(q("select id from programs").map(x=>x.id));
  const native=new Map(q("select n.rva,n.hash,coalesce(v.status,'') status from natives n left join native_label_review v using(hash)").map(x=>[x.rva,x]));
  const routine=db.prepare("select rva from routine_calls where program=? and routine=? and site=?");
@@ -129,7 +129,7 @@ function browser(js){
  els.second.onclick();assert(details().includes('ie_cjbitau')&&details().includes('544ed23159356b23'));
  els.third.onclick();assert(details().includes('Native-paths.html#81f5674876e7fb8d')&&details().includes('01fc19')&&details().includes('IN REVIEW'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',19817],['single',18119],['shared',1698],['unresolved',519],['unnamed',369],['adjacent',120],['ambiguous',4],['disputed',1]]){
+ for(const [f,n] of [['',19817],['single',18119],['shared',1698],['unresolved',502],['unnamed',369],['adjacent',120],['ambiguous',4],['disputed',1]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='28497506 2c3e4deb';els.q.oninput();assert(details().includes('ie_dlsup'));

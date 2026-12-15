@@ -14,14 +14,14 @@ table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{v
 #info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
 <nav><a href="Library.html">Library</a><a href="Script-enums.html#48391b87.2225">Type 2225</a><a href="Asset-list.md">Method</a><a href="Asset-list-names.csv">Names</a><a href="Asset-list-files.csv">Files</a><a href="Asset-list-placements.csv">Placements</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
 <h1>Asset identifiers</h1>
-<p>36,510 values in native type 2225 · 31,900 with matching archive records · 16,742 with matching names. Search by name, hash, archive, layout or position.</p>
+<p>36,510 values in native type 2225 · 31,900 with matching archive records · 16,859 with matching names. Search by name, hash, archive, layout or position.</p>
 <div class="tools"><input id="q" type="search" aria-label="Search asset identifiers" placeholder="Try a6e33afd43bec537, b1501266 or prop_am_notes">
 <select id="filter" aria-label="Filter assets"><option value="">All values</option><option value="named">Name matches</option><option value="unresolved">No matching name</option><option value="archive">Archive records</option><option value="no-file">No archive record</option><option value="placed">Story placements</option><option value="unnamed-script">Layouts with unnamed scripts</option><option value="model-key">Name matches placement model</option><option value="both-hashes">Name matches both source hashes</option><option value="multiple">Multiple name sources</option></select><button id="clear">Reset</button></div>
 <div class="tabs"><small>Examples</small><button id="puzzle">Puzzle notes</button><button id="radio">Walkie-talkie</button><button id="unfiled">Placements only</button><button id="zero">First value</button></div>
 <details><summary class="accent">One placed asset is absent from this list</summary><p id="exception"></p></details>
 <div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
 <div class="panes"><div id="records"></div><section id="info" aria-label="Asset evidence" aria-live="polite"></section></div>
-<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>7.1% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>7.8% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Asset-list-data.js"></script><script>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>7.0% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>7.8% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Asset-list-data.js"></script><script>
 const $=s=>document.getElementById(s),{items:all,layouts,unnamed,missing}=window.assetIndex,info=$('info'),idx=new Map(all.map(x=>[x[0],x])),q=$('q'),filter=$('filter');
 const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
 const hay=new Map(all.map(r=>[r[0],[r[0],'position '+r[1],...r[2].flat(),...r[3].flat(),...r[4].flatMap(p=>p.concat(layouts[p[0]]||'',unnamed[p[0]]||[]))].join(' ').toLowerCase()]));
@@ -41,6 +41,7 @@ function show(r){
  add(info,'h2',n[0]?.[0]||'Name unresolved');
  add(info,'code',asset);
  add(info,'p',f.length+' archive records · '+count+' placement rows · '+new Set(p.map(x=>x[0])).size+' layouts');
+ if(n.some(r=>r[2].startsWith('OpenRage ')))add(info,'a','Candidate file name evidence').href='File-names.html#'+asset;
  if(n.length){
   add(info,'p','Every name below reproduces the 64-bit identifier. A dash means that this source supplied no second hash for comparison.');
   table('Name evidence',['Source','Name','Computed JOAAT','Source JOAAT'],n.map(([s,h,source,stored])=>[source,s,h,stored||'—']));

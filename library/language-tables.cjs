@@ -75,11 +75,18 @@ function derive(db,privateScan=false){
   candidate.set(hash,name);methods.set(hash,method);
  }
  assert.equal(methods.size,324);assert.equal(new Set(proposed.map(x=>x[2])).size,324);
+ const extra=new Map(q("select distinct hash,name from file_name_evidence where kind='zldbmt'").map(x=>[x.hash,x.name]));
+ assert.equal(extra.size,8);
+ for(const [hash,name] of extra){
+  assert(!candidate.has(hash)&&!english.get(hash).name);
+  assert.equal(joaat(name),english.get(hash).table_id);assert.equal(name64(name),hash);
+  candidate.set(hash,name);
+ }
  const matches=[];
  for(const [dir,items] of Object.entries(dirs)){
   const locale=dir.split('/').pop().split('_')[0],parent=parents.get(dir);
   for(const f of items){
-   const method=methods.get(f.hash);if(method)assert(!f.name&&f.joaat===joaat(candidate.get(f.hash))&&f.hash===name64(candidate.get(f.hash)));
+   const method=methods.get(f.hash);if(method||extra.has(f.hash))assert(!f.name&&f.joaat===joaat(candidate.get(f.hash))&&f.hash===name64(candidate.get(f.hash)));
    lookup.set(f.hash+'.'+locale,[parent.hash,String(f.ordinal),String(f.bytes),f.joaat,f.archive]);
   }
  }
@@ -93,6 +100,7 @@ function derive(db,privateScan=false){
   assert.equal(rows.length,13);assert.equal(base[5],meta.sha256);assert.equal(base[6],meta.label_count);
   const name=meta.name||candidate.get(hash)||'',tags=[name?'named':'unresolved'],keys=new Map();
   if(candidate.has(hash))tags.push('candidate');
+  if(extra.has(hash))tags.push('OpenRage');
   if(methods.has(hash)){
    tags.push('recovered',methods.get(hash));
    assert.equal(new Set(rows.map(x=>x[1])).size,13);
@@ -143,11 +151,12 @@ function browser(js){
  els.second.onclick();assert(details().includes('global')&&details().includes('11 localized tables')&&details().includes('of 869'));
  els.third.onclick();assert(details().includes('discoscs3')&&details().includes('same keys'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',2347],['named',1451],['unresolved',896],['candidate',325],['recovered',324],['same',2312],['changed',35],['extra',1],['script',18],['unnamed',2]]){
+ for(const [f,n] of [['',2347],['named',1459],['unresolved',888],['candidate',333],['OpenRage',8],['recovered',324],['same',2312],['changed',35],['extra',1],['script',18],['unnamed',2]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='global 4fdf20e8';els.q.oninput();assert(details().includes('Text-keys.html#4fdf20e8'));
  els.q.value='snapmatic';els.q.oninput();assert(details().includes('5a40a3009664d604')&&details().includes('Candidate name'));
+ els.q.value='collehunttut';els.q.oninput();assert(details().includes('File-names.html#27dd738f5d3893d2'));
  els.q.value='nowhere-invalid';els.q.oninput();assert.equal(els.info.children.length,0);
 }
 const pins={

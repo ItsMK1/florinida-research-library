@@ -68,6 +68,7 @@ function derive(db,resources){
   const a=JSON.parse(r.data),clean=v=>v.toLowerCase().replace(/^0x/,'');
   add(clean(a.at(-1)),a[0],'Kerosene research',clean(a.at(-2)));
  }
+ for(const r of q("SELECT DISTINCT hash,name,source FROM file_name_evidence WHERE method='text'"))add(r.hash,r.name,'OpenRage '+r.source,r.source==='names-text.tsv'?joaat(r.name):'');
  const names=[...spellings.keys()].sort().map(k=>spellings.get(k));
  const placed=q('SELECT asset,layout,kind,entity,model,count(*) n FROM placements WHERE asset IS NOT NULL GROUP BY asset,layout,kind,entity,model ORDER BY asset,layout,kind,entity,model').map(r=>[r.asset,r.layout,r.kind,r.entity,r.model,String(r.n),String(index.get(r.asset)??'')]);
  const N=Object.groupBy(names,r=>r[0]),F=Object.groupBy(files,r=>r[0]),P=Object.groupBy(placed,r=>r[0]);
@@ -89,8 +90,8 @@ function derive(db,resources){
  }
  assert.equal(entries.length,36510);
  assert.equal(catalog.length,2472);
- assert.equal(items.filter(x=>x[5].includes('model-key')).length,2303);
- assert.equal(items.filter(x=>x[5].includes('named')).length,16742);
+ assert.equal(items.filter(x=>x[5].includes('model-key')).length,2319);
+ assert.equal(items.filter(x=>x[5].includes('named')).length,16859);
  assert.equal(items.filter(x=>x[5].includes('archive')).length,31900);
  const missing=placed.filter(x=>!x[6]);assert.deepEqual(missing,[['01459c7a01b7f751','41671dd4','vehicles','20e92324','de0e74c5','3','']]);
  const data={asset_list_entries:entries,asset_list_names:names,asset_list_files:files,asset_list_placements:placed};
@@ -112,15 +113,16 @@ function browser(js){
  els.unfiled.onclick();assert(details().includes('No file')&&details().includes('35 placement rows'));
  els.zero.onclick();assert(details().includes('POSITION 0')&&details().includes('Name unresolved'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',36510],['archive',31900],['unresolved',19768],['placed',2472],['no-file',4610],['named',16742],['multiple',8159],['both-hashes',8227],['unnamed-script',49],['model-key',2303]]){
+ for(const [f,n] of [['',36510],['archive',31900],['unresolved',19651],['placed',2472],['no-file',4610],['named',16859],['multiple',8159],['both-hashes',8230],['unnamed-script',49],['model-key',2319]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='b1501266 notes_markings';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));
+ els.q.value='tl_notebook_page_08';els.q.oninput();assert(details().includes('File-names.html#0aa200e56a51322e')&&details().includes('59896431'));
  els.q.value='nowhere-invalid';els.q.oninput();assert.equal(els.info.children.length,0);
 }
 const pins={
- asset_list_entries:'edc041850834a61e8a99d4b9bbbb8bcee9f2881c1018f032322eb54a51359a6b',
- asset_list_names:'723a58493b5ba7e710fbfbb005df548e816e3c0fe0865b7f7a553025984af2d8',
+ asset_list_entries:'7ad8118b89298ac2ac643f24d85996a8bff48666cdf17f8f31466094822faa83',
+ asset_list_names:'9dbc77778a6e3c57ed68329b3db9f51ac1bd45303bf7dc1c04ed000740fcc3b0',
  asset_list_files:'f1b47b3d8d201bc3a040f1c63bf586b27004f846a42fe9b2f3fae592bcf08233',
  asset_list_placements:'f262211d9936d9a565018d21146ab7ba1d1aef7b0b83b11fcfc7f2e33be63bb5'};
 function verify(db,resources){
@@ -132,7 +134,7 @@ function verify(db,resources){
  }
  assert.deepEqual(db.prepare("SELECT ref,title FROM catalog WHERE kind='assetlist' ORDER BY rowid").all().map(Object.values),out.catalog);
  assert(read('Asset-list-data.js')===out.js);browser(out.js);
- console.log('Verified 36,510 asset identifiers, 16,742 matching names and 59,119 file links.');
+ console.log('Verified 36,510 asset identifiers, 16,859 matching names and 59,119 file links.');
 }
 if(require.main===module){
  const db=new DatabaseSync(file('events.sqlite')),resources=new DatabaseSync(file('Resources.sqlite'),{readOnly:true});

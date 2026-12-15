@@ -65,7 +65,7 @@ function derive(db,privateScan=false){
  const names=new Map(q("select id,name from program_names").map(x=>[x.id,x.name]));
  const handlers=new Map(q("select * from native_label_review").map(x=>[x.rva,x]));
  const old=new Map(read('Native-signature-sites.csv').trim().split('\n').slice(1).map(l=>l.split(',')).filter(x=>x[3]==='44cb470').map(x=>[x[0]+'.'+x[2],x[4]]));
- const sources=q("select file_hash,coalesce(nullif(name,''),candidate||' (candidate)','') name,table_id from text_key_sources left join language_names using(file_hash,table_id)"),byKey=new Map(sources.map(x=>[x.table_id,x])),byHash=new Map(sources.map(x=>[x.file_hash,x]));
+ const sources=q("select file_hash,coalesce(nullif(name,''),candidate||' (candidate)','') name,table_id from text_key_sources left join (select file_hash,table_id,candidate from language_names union all select distinct hash,stored_joaat,name from file_name_evidence where kind='zldbmt') using(file_hash,table_id)"),byKey=new Map(sources.map(x=>[x.table_id,x])),byHash=new Map(sources.map(x=>[x.file_hash,x]));
  const files=Object.groupBy(q('select * from text_key_files order by label,file_hash'),x=>x.label);
  const sites=new Map(q('select * from text_key_sites').map(x=>[x.program+'.'+x.site,x]));
  const linked=new Map(),prior=new Map(),matches=[],catalog=[],cards=[];

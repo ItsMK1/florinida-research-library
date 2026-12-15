@@ -22,7 +22,7 @@ const groups=[
 ['natives','Natives','native'],
 ['vehicles','Vehicles','fleet preset partmodel livery handling recovery performancecheck globalpart globalslot driving driver shop'],
 ['animation','Animations','animation clip clipset animroute animcandidate storyclip storydictionary scenariodef conditionalanim menuanimation'],
-['archives','Archives','archivename archive asset'],
+['archives','Archives','archivename archive asset filename assetlist langtable'],
 ['waypoints','Waypoints','waypoint'],
 ['wardrobe','Appearance & clothing','menuwardrobe menuappearance menubody'],
 ['places','Locations & layouts','layout placement namedplacement menulocation upstreamplace identity'],

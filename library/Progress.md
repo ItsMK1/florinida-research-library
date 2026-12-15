@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 11:03:45 | Matched 5,328 candidate names to 5,641 files. Added names for 117 assets and eight language tables. Ten scripts and 102 native reviews remain open. | 538,219 | +5,328 | 81 + no-match |
 | 2026-12-15 10:50:25 | Matched 324 table names across 4,212 files and linked 407 script keys. 896 table names remain unknown. Ten scripts and 102 native reviews remain open. | 532,891 | 0 | 81 + no-match |
 | 2026-12-15 10:42:02 | Compared 30,511 tables across 13 locales. Found 3,078 differences involving 1,068 keys. Ten scripts and 102 native reviews remain open. | 532,891 | +2,347 | 81 + no-match |
 | 2026-12-15 10:33:15 | Checked 6,580 calls to eleven functions. Traced 4,409 candidate inputs and 21 consecutive pairs. Ten scripts and 102 native reviews remain open. | 530,544 | +6,580 | 81 + no-match |
@@ -160,7 +161,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | archives | 22 |
 | asset_list_entries | 36,510 |
 | asset_list_files | 59,119 |
-| asset_list_names | 28,897 |
+| asset_list_names | 29,014 |
 | asset_list_placements | 16,308 |
 | audio_calls | 2,607 |
 | audio_events | 46,130 |
@@ -194,6 +195,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | escape_routes | 364 |
 | event_candidates | 62 |
 | extended_calls | 837 |
+| file_name_evidence | 5,641 |
 | foot_calls | 1,074 |
 | global_part_comparisons | 21,278 |
 | global_part_labels | 971 |

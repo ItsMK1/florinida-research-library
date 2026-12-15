@@ -596,7 +596,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 594,84471e052c2ed376,0,0,0,
 595,8447bfd3e0c82445,2,0,0,Kerosene research | ViceMenu
 596,84484aadb4cd7370,1,0,0,Archive | Kerosene menu | Kerosene research
-597,8449653d0193cbf8,2,0,0,
+597,8449653d0193cbf8,2,0,0,OpenRage names-text.tsv
 598,844c23dfe8ff4b3a,2,0,0,
 599,844e2d665d504c11,2,0,0,
 600,844f0722dd1a237f,2,0,0,Kerosene research | ViceMenu
@@ -850,7 +850,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 848,860db88b84dfe748,2,0,0,
 849,8611ac27d3cc8fb2,2,0,0,ViceMenu
 850,861397138549e858,1,2,2,Kerosene menu | Kerosene research | Verified
-851,86155a00f8bbb724,1,2,1,
+851,86155a00f8bbb724,1,2,1,OpenRage names-text64.tsv
 852,86159e7ae0a4e9c5,2,0,0,Kerosene research | ViceMenu
 853,86195ed4a80ac05e,0,0,0,
 854,861c63a69f20c577,2,0,0,
@@ -1891,7 +1891,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 1889,8d516b93845642ba,2,0,0,ViceMenu
 1890,8d54546501ae2fbb,2,0,0,Kerosene research | ViceMenu
 1891,8d5478b36eb37fa8,0,0,0,
-1892,8d54c0ffd97c0243,2,0,0,
+1892,8d54c0ffd97c0243,2,0,0,OpenRage names-text64.tsv
 1893,8d55bc5eed718b4d,1,2,1,Archive | Kerosene menu | Kerosene research | Verified
 1894,8d5693f71d574edf,2,0,0,
 1895,8d575bcb0fa9c2c4,2,0,0,
@@ -2099,7 +2099,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 2097,8ed1c4a583f59449,0,0,0,
 2098,8ed1fc2390ea5c69,2,0,0,Kerosene research | ViceMenu
 2099,8ed20639a9700e6c,2,0,0,
-2100,8ed46f4e0b093fda,2,0,0,
+2100,8ed46f4e0b093fda,2,0,0,OpenRage names-text64.tsv
 2101,8ed52a34cae14e29,2,0,0,ViceMenu
 2102,8ed52f021328e784,2,0,0,Kerosene research | ViceMenu
 2103,8ee10073e4ebbd82,2,0,0,ViceMenu
@@ -2916,7 +2916,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 2914,94cf0dba83b7b9aa,1,0,0,
 2915,94d07ef2a436a0d3,1,0,0,Kerosene menu | Kerosene research | ViceMenu
 2916,94d1d430d2fad924,0,0,0,
-2917,94d6baa013909836,2,0,0,
+2917,94d6baa013909836,2,0,0,OpenRage names-text64.tsv
 2918,94d70e9d9f901bfc,0,0,0,
 2919,94dc7b2a1b59f5e3,2,30,6,Kerosene research | Verified | ViceMenu
 2920,94dcecf6f2c39175,1,21,1,Archive | Kerosene menu | Kerosene research | Verified
@@ -3031,7 +3031,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 3029,959e6d384e4c8b6e,2,0,0,Kerosene research | ViceMenu
 3030,95a0732b5632bced,2,0,0,ViceMenu
 3031,95a07ec5e9b37d5b,2,0,0,ViceMenu
-3032,95a22113f77644bb,2,0,0,
+3032,95a22113f77644bb,2,0,0,OpenRage names-text64.tsv
 3033,95a848c06b050532,2,0,0,ViceMenu
 3034,95a84f74f073fcd6,1,0,0,
 3035,95aa2d884e6429c0,2,0,0,Kerosene research | ViceMenu
@@ -3481,7 +3481,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 3479,989be4ab2358267c,2,0,0,
 3480,989d38ea34d93971,0,0,0,
 3481,98a1a0a5548ef80d,2,0,0,ViceMenu
-3482,98a365fbf0ce76b2,2,0,0,
+3482,98a365fbf0ce76b2,2,0,0,OpenRage names-text64.tsv
 3483,98a7736a42a0c988,1,0,0,
 3484,98a87e28cbd98803,2,0,0,
 3485,98aa3b8113f174f5,2,0,0,ViceMenu
@@ -3927,7 +3927,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 3925,9bc5d0b9990b0a5f,2,0,0,Kerosene research | ViceMenu
 3926,9bc6d17b5791022e,2,0,0,ViceMenu
 3927,9bc6f68a11656dee,2,0,0,
-3928,9bc884da10893cfd,2,0,0,
+3928,9bc884da10893cfd,2,0,0,OpenRage names-text64.tsv
 3929,9bcaf653deac984f,2,0,0,
 3930,9bcb6a10f95ce26b,2,0,0,Archive
 3931,9bcbe90817360d1a,2,0,0,ViceMenu
@@ -4149,7 +4149,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 4147,9d5ec6639dbd8db6,2,0,0,ViceMenu
 4148,9d61fdf387029323,2,0,0,Kerosene research | ViceMenu
 4149,9d6223e19749a606,2,0,0,
-4150,9d63114b190f62f1,2,0,0,
+4150,9d63114b190f62f1,2,0,0,OpenRage names-text64.tsv
 4151,9d6b9aabc037eb59,0,0,0,
 4152,9d6ce81487aafe39,3,0,0,Archive | Kerosene menu | Kerosene research | ViceMenu
 4153,9d6e033b1bf5077c,2,0,0,ViceMenu
@@ -4408,7 +4408,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 4406,9f2bceb071cf759a,2,0,0,
 4407,9f2d84f55c717e46,2,0,0,ViceMenu
 4408,9f2e25b2a4bf342f,2,0,0,ViceMenu
-4409,9f389b8a69ad32e7,2,0,0,
+4409,9f389b8a69ad32e7,2,0,0,OpenRage names-text64.tsv
 4410,9f3b189e3363c537,2,0,0,
 4411,9f3fde658e52fd4f,1,0,0,
 4412,9f46a27c137499ae,2,0,0,
@@ -4455,7 +4455,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 4453,9fa7a932f5d5903b,2,0,0,
 4454,9fabcc650e2de018,2,0,0,ViceMenu
 4455,9fac89b950a87544,2,0,0,Kerosene research | ViceMenu
-4456,9facfd2ea6ad3421,2,0,0,
+4456,9facfd2ea6ad3421,2,0,0,OpenRage names-text64.tsv
 4457,9fad3bdce45466a2,0,0,0,
 4458,9fafe7abc9cdb5d8,0,0,0,
 4459,9faff57301b2d64b,3,0,0,Archive | Kerosene menu | Kerosene research
@@ -4637,7 +4637,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 4635,a0f52b1e9162f893,2,0,0,
 4636,a0f5c4c3426f66b3,2,0,0,
 4637,a0f98f0408584576,2,0,0,ViceMenu
-4638,a0fbb41b5bdd232b,1,2,1,
+4638,a0fbb41b5bdd232b,1,2,1,OpenRage names-text64.tsv
 4639,a0fc7c72f2e4da86,2,0,0,Kerosene research | ViceMenu
 4640,a1002764e4a0e233,2,0,0,ViceMenu
 4641,a1049361f5e5884c,1,0,0,Archive | Kerosene menu | Kerosene research
@@ -5419,7 +5419,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 5417,a63baa8e11cbbcff,1,149,71,Kerosene menu | Kerosene research | ViceMenu
 5418,a63c9cbb41a2900d,2,0,0,Kerosene research | ViceMenu
 5419,a63ed76590969021,0,0,0,
-5420,a63f5127a13702c5,1,2,1,
+5420,a63f5127a13702c5,1,2,1,OpenRage names-text64.tsv
 5421,a6428f5967d1af1d,1,0,0,
 5422,a643a772d95bf920,2,0,0,ViceMenu
 5423,a644f13d0ca67eab,2,0,0,
@@ -5471,7 +5471,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 5469,a69df66f53288ed7,2,0,0,ViceMenu
 5470,a69e5a55cfea8d9e,2,0,0,ViceMenu
 5471,a69f98f0c13f1d66,2,0,0,Kerosene research | ViceMenu
-5472,a6a03f315510d5bf,2,0,0,
+5472,a6a03f315510d5bf,2,0,0,OpenRage names-text64.tsv
 5473,a6a04295ef3d398f,2,0,0,
 5474,a6a166fccafd354e,1,0,0,
 5475,a6a3ccf42a5c3a92,0,0,0,
@@ -5896,7 +5896,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 5894,a99ea91903b0eb34,0,0,0,
 5895,a99f4b3784debde5,1,0,0,Kerosene menu | Kerosene research | ViceMenu
 5896,a9a064b14966fe3a,2,0,0,ViceMenu
-5897,a9a0d8c31a6fd15f,2,0,0,
+5897,a9a0d8c31a6fd15f,2,0,0,OpenRage names-text64.tsv
 5898,a9a1280757bac16d,2,0,0,ViceMenu
 5899,a9a23b78cb562087,2,0,0,
 5900,a9a3e926339453c5,2,0,0,ViceMenu
@@ -6541,7 +6541,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 6539,ae512063469e4e39,2,0,0,Kerosene research | ViceMenu
 6540,ae5367c8327eee36,2,0,0,ViceMenu
 6541,ae543cbb7e0ceaa5,2,0,0,ViceMenu
-6542,ae5518950792b426,2,0,0,
+6542,ae5518950792b426,2,0,0,OpenRage names-text64.tsv
 6543,ae56f477cedacc51,2,0,0,
 6544,ae588cf2fd2f4443,2,0,0,ViceMenu
 6545,ae59b6939549a6fa,2,1,1,Kerosene research | Verified | ViceMenu
@@ -6871,7 +6871,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 6869,b0786e8cba0df466,2,0,0,
 6870,b0798dbd04060dce,2,0,0,
 6871,b07b6314ee51c641,2,0,0,ViceMenu
-6872,b07c4381256f3024,2,0,0,
+6872,b07c4381256f3024,2,0,0,OpenRage names-text64.tsv
 6873,b080afa45763363b,2,0,0,
 6874,b087db65e7210b2a,2,0,0,Kerosene research | ViceMenu
 6875,b088cb3756ab5ac0,2,0,0,
@@ -7181,7 +7181,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 7179,b29abe4d85df254b,1,0,0,
 7180,b29bae03590904d0,2,0,0,Kerosene research | ViceMenu
 7181,b29d1fdd774acac0,2,0,0,Kerosene research | ViceMenu
-7182,b2a10e00da44c292,2,0,0,
+7182,b2a10e00da44c292,2,0,0,OpenRage names-text64.tsv
 7183,b2a113b6cb2e9761,1,0,0,
 7184,b2a3f483d7124d1d,2,0,0,Archive
 7185,b2a58cab2c352b99,2,0,0,ViceMenu
@@ -7551,12 +7551,12 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 7549,b56272c94e318159,2,0,0,
 7550,b5632c8068507e25,2,0,0,ViceMenu
 7551,b56486c6872e24c3,2,0,0,ViceMenu
-7552,b56624354ed514fe,2,0,0,
+7552,b56624354ed514fe,2,0,0,OpenRage names-text64.tsv
 7553,b5683b4905d5cf72,2,0,0,Kerosene research | ViceMenu
 7554,b56846a3e8d2343c,2,0,0,Kerosene research | ViceMenu
 7555,b568704c92b69eaa,2,0,0,Kerosene research | ViceMenu
 7556,b56a62ddb814c782,2,0,0,ViceMenu
-7557,b56b4759e385497e,2,0,0,
+7557,b56b4759e385497e,2,0,0,OpenRage names-text64.tsv
 7558,b56e3400a69b94cf,2,0,0,ViceMenu
 7559,b56f4ffb520efeeb,2,0,0,ViceMenu
 7560,b57046247b978958,0,0,0,
@@ -8404,7 +8404,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 8402,bb86cc29cf16f8a2,0,0,0,
 8403,bb883cbb64dc37d5,2,0,0,Kerosene research | ViceMenu
 8404,bb8a2199e33b828a,2,0,0,Kerosene research | ViceMenu
-8405,bb8b61c3b21bc5d1,2,0,0,
+8405,bb8b61c3b21bc5d1,2,0,0,OpenRage names-text64.tsv
 8406,bb8dda68ba7eacbb,1,0,0,
 8407,bb8e9f54fcfb6285,2,0,0,
 8408,bb91a83c9d173af9,2,0,0,ViceMenu
@@ -8788,7 +8788,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 8786,be45ffc8632eac85,2,0,0,ViceMenu
 8787,be4779c4f0de05ea,3,0,0,
 8788,be48bfa2db5df173,2,0,0,
-8789,be48e6558c6c0f4b,2,0,0,
+8789,be48e6558c6c0f4b,2,0,0,OpenRage names-text64.tsv
 8790,be4ab0613efc7045,2,0,0,ViceMenu
 8791,be4b9f29e2521d56,2,0,0,Kerosene research | ViceMenu
 8792,be4befbba7be8a4d,1,438,1,Kerosene menu | Kerosene research | ViceMenu
@@ -8874,7 +8874,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 8872,bee66d3d1e04fbd2,2,0,0,ViceMenu
 8873,bee82c2f55e20cce,2,0,0,
 8874,bee979a710fbc636,3,0,0,
-8875,beeaa3ad9852688d,2,0,0,
+8875,beeaa3ad9852688d,2,0,0,OpenRage names-text64.tsv
 8876,beeb72f8c70f35da,1,0,0,
 8877,beed577281bb1788,2,14,2,Verified | ViceMenu
 8878,beefac33c99289eb,1,0,0,Kerosene menu | Kerosene research
@@ -9090,7 +9090,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 9088,c0753a798541e05d,0,0,0,
 9089,c07aa8d3a291801c,2,0,0,
 9090,c07c6f2af91060ff,1,0,0,
-9091,c07eb0653eb84291,2,0,0,
+9091,c07eb0653eb84291,2,0,0,OpenRage names-text64.tsv
 9092,c08082829b042640,0,0,0,
 9093,c080fd2f198d7b47,0,0,0,
 9094,c0817c8db570a1f5,2,2,1,Verified | ViceMenu
@@ -9350,7 +9350,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 9348,c261981e4373ef27,0,0,0,
 9349,c26289b06170a9bb,2,0,0,Kerosene research | ViceMenu
 9350,c2692672ba79ec4e,0,0,0,
-9351,c2695f6bf3b16f96,2,0,0,
+9351,c2695f6bf3b16f96,2,0,0,OpenRage names-text64.tsv
 9352,c26bf1c7ce7f5e9a,3,0,0,
 9353,c26cc6e03b06eb64,2,0,0,Kerosene research | ViceMenu
 9354,c26f253423d52e16,3,0,0,
@@ -9589,7 +9589,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 9587,c42aadd4e9f609be,2,0,0,
 9588,c42b88d8a0053561,2,0,0,
 9589,c42c0961534db355,2,0,0,
-9590,c42df46b775beeff,1,2,1,
+9590,c42df46b775beeff,1,2,1,OpenRage names-text64.tsv
 9591,c42eabb10907aef8,0,0,0,
 9592,c42f00b2614e12e6,2,0,0,
 9593,c42f7d75e312db01,2,0,0,
@@ -9771,7 +9771,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 9769,c57f4ccfe1f2fce6,2,0,0,
 9770,c58054c896a037c9,2,0,0,ViceMenu
 9771,c5845f6cf45af059,1,38,1,Kerosene menu | Kerosene research
-9772,c585f2f9681db7be,2,0,0,
+9772,c585f2f9681db7be,2,0,0,OpenRage names-text64.tsv
 9773,c58921690067339c,2,0,0,ViceMenu
 9774,c589447a4f05fe60,2,0,0,ViceMenu
 9775,c589caf3f7530589,2,0,0,Kerosene research | ViceMenu
@@ -9947,7 +9947,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 9945,c6a1f77436289f39,2,0,0,ViceMenu
 9946,c6a5c7d76905cf26,0,0,0,
 9947,c6a6113c2a8959a1,2,0,0,ViceMenu
-9948,c6a6bd010535433b,2,0,0,
+9948,c6a6bd010535433b,2,0,0,OpenRage names-text.tsv
 9949,c6ab7dec4de2fe33,2,0,0,ViceMenu
 9950,c6ac00280b7d64a4,1,0,0,
 9951,c6ad7d319d0bc21c,2,0,0,ViceMenu
@@ -10044,7 +10044,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 10042,c732a0c3949a0396,2,0,0,ViceMenu
 10043,c73677a9a5ed2ba5,1,0,0,
 10044,c73a0264647d6ba8,0,0,0,
-10045,c73bab3a75e11bcf,2,0,0,
+10045,c73bab3a75e11bcf,2,0,0,OpenRage names-text64.tsv
 10046,c73c8a4895c46c85,2,0,0,
 10047,c73e0a4f6e402353,2,0,0,ViceMenu
 10048,c73ea4f07821b15c,2,0,0,ViceMenu
@@ -10749,7 +10749,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 10747,cbf68dcfa4c361eb,2,0,0,
 10748,cbf875a922b7519a,1,24,1,Kerosene menu | Kerosene research | Verified
 10749,cbfb3de9dcbf258e,2,0,0,
-10750,cc01aded6d210703,2,0,0,
+10750,cc01aded6d210703,2,0,0,OpenRage names-text64.tsv
 10751,cc05a4fa49e97f1f,2,0,0,ViceMenu
 10752,cc0865fd5d601fbd,2,0,0,ViceMenu
 10753,cc09d3cf6f1c066e,1,1,1,Kerosene menu | Kerosene research | Verified
@@ -10845,7 +10845,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 10843,cc9f9bba94c21aed,2,0,0,ViceMenu
 10844,cc9ff657789469f7,0,0,0,
 10845,cca00a502d233f2e,1,0,0,Archive | Kerosene menu | Kerosene research
-10846,cca176c5ff318ab6,2,0,0,
+10846,cca176c5ff318ab6,2,0,0,OpenRage names-text64.tsv
 10847,cca17a0b4083c0ea,2,0,0,Kerosene research | ViceMenu
 10848,cca30f0213415a83,2,0,0,
 10849,ccaa8ec8d4127486,1,0,0,
@@ -11424,7 +11424,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 11422,d0d23b6a87427e7e,2,0,0,
 11423,d0d38ac73d6e9e88,3,0,0,Archive
 11424,d0d9d90b4952d157,3,0,0,Archive | Kerosene menu | Kerosene research
-11425,d0da91e7fd8cd114,2,0,0,
+11425,d0da91e7fd8cd114,2,0,0,OpenRage names-text64.tsv
 11426,d0dcaaca3a99fb77,2,0,0,Kerosene research | ViceMenu
 11427,d0dea5d27279576b,2,0,0,
 11428,d0e2522f75f30085,0,0,0,
@@ -11896,7 +11896,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 11894,d40d221972bba5c4,2,0,0,ViceMenu
 11895,d4109410be0e276a,2,0,0,
 11896,d413f890c97e8a35,1,0,0,
-11897,d4148f3e77d70e41,1,0,0,
+11897,d4148f3e77d70e41,1,0,0,OpenRage names-text64.tsv
 11898,d415200595958e51,2,0,0,ViceMenu
 11899,d4164301fb8a7a7a,2,4,1,Verified | ViceMenu
 11900,d421b43d1fa863a2,2,0,0,Kerosene research | ViceMenu
@@ -11992,7 +11992,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 11990,d4d92fdefa653f59,0,0,0,
 11991,d4d9f55914974a99,2,0,0,Kerosene research | ViceMenu
 11992,d4da0cd5165ca4d7,2,0,0,ViceMenu
-11993,d4db730c0e269d55,2,0,0,
+11993,d4db730c0e269d55,2,0,0,OpenRage names-text64.tsv
 11994,d4dca548b5ecd60e,2,0,0,
 11995,d4e27bf5614f4455,2,0,0,
 11996,d4e3a3f8025bc5bd,2,0,0,ViceMenu
@@ -12040,14 +12040,14 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 12038,d537af39ecb04904,2,0,0,ViceMenu
 12039,d5381dce1dc45be9,1,0,0,
 12040,d53b01e3ce4986cf,0,0,0,
-12041,d53c811bf44418e5,1,2,1,
+12041,d53c811bf44418e5,1,2,1,OpenRage names-text64.tsv
 12042,d53ce20fa2dc52e4,2,0,0,
 12043,d53cecf0a5740001,1,0,0,Archive | Kerosene menu | Kerosene research
 12044,d53d8a39d635e5d3,1,3,1,Kerosene menu | Kerosene research | Verified
 12045,d53fd7c440e6afff,2,0,0,ViceMenu
 12046,d54346bd288d8806,2,0,0,
 12047,d543cce3928d6843,2,0,0,
-12048,d5451010f16a068b,2,0,0,
+12048,d5451010f16a068b,2,0,0,OpenRage names-text64.tsv
 12049,d54827d4d7165237,2,0,0,ViceMenu
 12050,d54a2a2b47450a79,0,0,0,
 12051,d54aaff52fb779d4,3,0,0,
@@ -12189,7 +12189,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 12187,d66a23899bf522b7,2,0,0,
 12188,d66bbd1b4c7224b2,1,0,0,
 12189,d66d859656f560b6,3,0,0,
-12190,d66ddbbd495e76c9,1,2,1,
+12190,d66ddbbd495e76c9,1,2,1,OpenRage names-text64.tsv
 12191,d66e1006ccefcd1f,2,0,0,ViceMenu
 12192,d673f2d722465280,2,0,0,ViceMenu
 12193,d6760cb11feed544,2,0,0,
@@ -12469,7 +12469,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 12467,d87bbadc2b78593c,2,15,1,Verified | ViceMenu
 12468,d881481491ff44e5,2,0,0,Archive
 12469,d882568e901d019d,2,0,0,Kerosene research | ViceMenu
-12470,d884d966e507f39a,2,6,1,
+12470,d884d966e507f39a,2,6,1,OpenRage names-text64.tsv
 12471,d88676cf2d3387ec,2,0,0,ViceMenu
 12472,d886e2881ada4104,2,0,0,ViceMenu
 12473,d887a2132393cbac,2,0,0,
@@ -12544,7 +12544,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 12542,d90eb374329a1b40,2,0,0,Archive
 12543,d90f8af7c9e4ae63,2,5,1,Kerosene research | Verified | ViceMenu
 12544,d9128775a6400a87,2,0,0,ViceMenu
-12545,d91501761fbd1116,2,0,0,
+12545,d91501761fbd1116,2,0,0,OpenRage names-text64.tsv
 12546,d91837206b7cf88b,2,0,0,ViceMenu
 12547,d919beb059dc1dc2,2,0,0,ViceMenu
 12548,d91ca8d3f666dd2e,1,0,0,
@@ -13381,7 +13381,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 13379,dec54e65a54ec670,1,0,0,Kerosene menu | Kerosene research
 13380,dec67c39107735d9,2,0,0,Kerosene research | ViceMenu
 13381,dec6a299648e68d0,2,0,0,
-13382,decb06d186611ed9,2,0,0,
+13382,decb06d186611ed9,2,0,0,OpenRage names-text64.tsv
 13383,decb98bd9a020e26,1,0,0,Kerosene menu | Kerosene research
 13384,decdcb5b179551f0,2,0,0,ViceMenu
 13385,decddeefb4a50567,2,0,0,ViceMenu
@@ -13547,7 +13547,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 13545,dfe50416f1d31a88,0,0,0,
 13546,dfe5789029c37e21,0,0,0,
 13547,dfe799f2b1c5064c,2,0,0,Kerosene research | ViceMenu
-13548,dfe918fe8ca7d755,2,0,0,
+13548,dfe918fe8ca7d755,2,0,0,OpenRage names-text64.tsv
 13549,dfea66f2d6efcdc2,2,0,0,ViceMenu
 13550,dfeaa99a9ce42e87,2,0,0,Kerosene research | ViceMenu
 13551,dfebcc660aed7052,2,0,0,ViceMenu
@@ -13659,7 +13659,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 13657,e08727f444d95a90,2,0,0,Kerosene research | ViceMenu
 13658,e0872837e2716348,2,0,0,Kerosene research | ViceMenu
 13659,e08802b81023e50d,2,0,0,ViceMenu
-13660,e08ad6f1c16de187,2,0,0,
+13660,e08ad6f1c16de187,2,0,0,OpenRage names-text64.tsv
 13661,e08be9616f43c95b,2,0,0,Kerosene research | ViceMenu
 13662,e08d189b5e811bf8,2,0,0,
 13663,e09392f0a80eac45,2,0,0,
@@ -13996,7 +13996,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 13994,e30241a875952055,2,0,0,
 13995,e3040879f761b797,0,0,0,
 13996,e30935864a8fdb5a,1,466,5,Kerosene menu | Kerosene research | Verified | ViceMenu
-13997,e309e15fdf74dd5b,2,0,0,
+13997,e309e15fdf74dd5b,2,0,0,OpenRage names-text64.tsv
 13998,e30b8ee16908dff3,3,0,0,
 13999,e30c487b8e068b08,1,0,0,
 14000,e30ccb2df4210b53,2,0,0,ViceMenu
@@ -15117,7 +15117,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 15115,ea74a843e6ef64c1,1,0,0,
 15116,ea75552219393b0e,2,0,0,ViceMenu
 15117,ea759796404ed60a,2,0,0,
-15118,ea77176dba4ce185,2,0,0,
+15118,ea77176dba4ce185,2,0,0,OpenRage names-text64.tsv
 15119,ea7edd66f887125d,2,0,0,Kerosene research | ViceMenu
 15120,ea80000dbeab4d62,1,0,0,
 15121,ea806acdfcacfb25,2,0,0,
@@ -15300,7 +15300,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 15298,ebae6580da0aec1e,3,0,0,
 15299,ebb19afe02667a3d,2,0,0,Kerosene research | ViceMenu
 15300,ebb5e4e31c159333,2,0,0,
-15301,ebb633e379688b90,2,0,0,
+15301,ebb633e379688b90,2,0,0,OpenRage names-text64.tsv
 15302,ebb81fce0930b766,2,0,0,Kerosene research | ViceMenu
 15303,ebb8dd949dc5bcb8,2,0,0,
 15304,ebb93d58121ad154,2,0,0,ViceMenu
@@ -15425,7 +15425,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 15423,ec80bc4540cb5a37,2,0,0,
 15424,ec82d40a1a6fd6e5,2,0,0,ViceMenu
 15425,ec837276b2f72b0a,2,0,0,Kerosene research | ViceMenu
-15426,ec83bff19e5e65de,2,0,0,
+15426,ec83bff19e5e65de,2,0,0,OpenRage names-text64.tsv
 15427,ec86273c9c3f8d54,1,0,0,
 15428,ec863c18f2631520,2,0,0,ViceMenu
 15429,ec86cc53d246f320,2,0,0,ViceMenu
@@ -16488,7 +16488,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 16486,f3f1fa22e4e587df,2,0,0,
 16487,f3f713dd2cc26fcd,0,0,0,
 16488,f3f811c80e4dd2d0,1,0,0,
-16489,f3f8bb35b7111a51,2,1,1,
+16489,f3f8bb35b7111a51,2,1,1,OpenRage names-text64.tsv
 16490,f3fd8229bf73aed6,2,0,0,ViceMenu
 16491,f3fe082044dabea5,2,0,0,
 16492,f3fe56b5cbc3e30f,1,0,0,Kerosene menu | Kerosene research | ViceMenu
@@ -16788,7 +16788,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 16786,f5cc9acb9a1243fa,2,0,0,Kerosene research | ViceMenu
 16787,f5ccdb992ca0bfd0,2,0,0,Archive | Kerosene menu | Kerosene research | ViceMenu
 16788,f5ce10386e640a60,1,0,0,
-16789,f5ced3e9d8b7470a,2,0,0,
+16789,f5ced3e9d8b7470a,2,0,0,OpenRage names-text64.tsv
 16790,f5ced99f3700900d,1,0,0,Kerosene menu | Kerosene research | ViceMenu
 16791,f5d054c292f63efa,3,0,0,
 16792,f5d10dec66c3f7e9,2,0,0,
@@ -16851,7 +16851,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 16849,f642178831ca752d,2,0,0,
 16850,f642911cd02d0522,2,0,0,
 16851,f64529b213f9e326,2,0,0,
-16852,f64559b8ff7ba59f,2,0,0,
+16852,f64559b8ff7ba59f,2,0,0,OpenRage names-text64.tsv
 16853,f6491e8ea7466ea1,2,0,0,ViceMenu
 16854,f649e4a2361c6c3c,2,0,0,
 16855,f64a5a6626c0c146,2,0,0,ViceMenu
@@ -16919,7 +16919,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 16917,f6ad197204ad2261,0,0,0,
 16918,f6af5cc02061bfbb,2,0,0,ViceMenu
 16919,f6b2b1f0cc2bb4bd,2,0,0,
-16920,f6b38a09a12a7866,1,0,0,
+16920,f6b38a09a12a7866,1,0,0,OpenRage names-text64.tsv
 16921,f6b83105a715db54,1,0,0,
 16922,f6b89cd237beb543,1,0,0,
 16923,f6bd28b0c93731b6,0,0,0,
@@ -16990,7 +16990,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 16988,f72d33977c9e3bbb,2,1,1,Archive | Kerosene menu | Kerosene research | ViceMenu
 16989,f72d42943b301813,2,0,0,ViceMenu
 16990,f733008d2ad47e32,2,0,0,
-16991,f733ac39cd5ef6c4,1,2,1,
+16991,f733ac39cd5ef6c4,1,2,1,OpenRage names-text64.tsv
 16992,f735c777064b232e,2,0,0,ViceMenu
 16993,f73829fbec18995e,0,0,0,
 16994,f73969da29af22a6,2,0,0,
@@ -18216,7 +18216,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 18214,ff88991676733506,2,0,0,ViceMenu
 18215,ff893137a1421299,2,0,0,Kerosene research | ViceMenu
 18216,ff8a9ebdd7075083,2,0,0,
-18217,ff8b3c49faa991e9,2,0,0,
+18217,ff8b3c49faa991e9,2,0,0,OpenRage names-text64.tsv
 18218,ff8b3e411c1167fa,2,0,0,ViceMenu
 18219,ff8bff13eef5bb36,0,0,0,
 18220,ff8cf5167974fc2c,3,0,0,
@@ -18521,7 +18521,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 18519,01a930b60bd25e3f,0,0,0,
 18520,01af0a5e7bf2ee1a,2,0,0,
 18521,01b70d323f6aaa21,2,0,0,
-18522,01b8bc8ca5326679,2,0,0,
+18522,01b8bc8ca5326679,2,0,0,OpenRage names-text64.tsv
 18523,01b8ff87cb8331b6,2,0,0,ViceMenu
 18524,01bb2962022779d6,2,0,0,
 18525,01bea28744113e6c,2,1,1,Kerosene research | Verified | ViceMenu
@@ -18571,7 +18571,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 18569,020e64c2f000bdaa,2,0,0,Kerosene research | ViceMenu
 18570,02109d94cac93059,2,0,0,ViceMenu
 18571,02148e334d57a9fa,2,0,0,ViceMenu
-18572,021596df0a1f107b,2,0,0,
+18572,021596df0a1f107b,2,0,0,OpenRage names-text64.tsv
 18573,0215cbb0cf589ffa,2,0,0,ViceMenu
 18574,021677e295606662,1,0,0,Archive | Kerosene menu | Kerosene research
 18575,0217d5172734ba3f,2,0,0,ViceMenu
@@ -19537,7 +19537,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 19535,08e0a12ead79ff7f,1,0,0,Kerosene menu | Kerosene research
 19536,08e0b3e0d53f288a,2,0,0,ViceMenu
 19537,08e15d32ab6d14ad,2,0,0,
-19538,08e1f158169dc630,2,0,0,
+19538,08e1f158169dc630,2,0,0,OpenRage names-text64.tsv
 19539,08e59dabc942a74f,2,0,0,
 19540,08e7eb6e9d2204ab,3,0,0,
 19541,08e8299206788e60,2,0,0,
@@ -19577,7 +19577,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 19575,092445db1f7ca6a3,0,0,0,
 19576,0926fdf81a3cc482,3,0,0,
 19577,09277d92126e5cdb,1,14,1,Kerosene menu | Kerosene research | Verified
-19578,092ab9a4a70a55a7,2,0,0,
+19578,092ab9a4a70a55a7,2,0,0,OpenRage names-text64.tsv
 19579,092ec1ca7c71a435,2,0,0,ViceMenu
 19580,092f1d6491ba1422,0,0,0,
 19581,092f5859adcc08c1,2,0,0,
@@ -19790,7 +19790,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 19788,0a9c6cb85d6dce81,1,9,2,Kerosene menu | Kerosene research | Verified | ViceMenu
 19789,0a9ee0369bbfc857,0,0,0,
 19790,0aa07a3b04c1b7f6,2,0,0,
-19791,0aa200e56a51322e,2,1,1,
+19791,0aa200e56a51322e,2,1,1,OpenRage names-text64.tsv
 19792,0aa69bd8f9567d5a,2,0,0,
 19793,0aa84a3f004d67ae,1,0,0,Archive | Kerosene menu | Kerosene research
 19794,0aac8b136e097c3c,2,0,0,ViceMenu
@@ -20157,7 +20157,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 20155,0d486c82edbf150b,2,0,0,
 20156,0d4889a68a1d79fb,1,0,0,Kerosene menu | Kerosene research | ViceMenu
 20157,0d4d25bbd9313f2f,2,0,0,
-20158,0d4d7fff69b31aa3,2,0,0,
+20158,0d4d7fff69b31aa3,2,0,0,OpenRage names-text64.tsv
 20159,0d4effd93b08d22e,2,0,0,ViceMenu
 20160,0d55eefc36eaa1f3,0,0,0,
 20161,0d5681f73b302b6f,2,0,0,
@@ -20651,7 +20651,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 20649,10cb237f2557688d,1,0,0,Archive | Kerosene menu | Kerosene research
 20650,10ce23a79d8ad4f6,2,0,0,ViceMenu
 20651,10cea1d18c2f6008,2,0,0,
-20652,10cfb140aef9be59,2,0,0,
+20652,10cfb140aef9be59,2,0,0,OpenRage names-text64.tsv
 20653,10cfc447cee0a58b,2,0,0,ViceMenu
 20654,10d323d555ac74db,2,60,13,Archive | Kerosene menu | Kerosene research | ViceMenu
 20655,10d3896d697c4f2a,2,0,0,ViceMenu
@@ -20738,7 +20738,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 20736,115a9525c1dfc0f3,1,1,1,Kerosene menu | Kerosene research | Verified
 20737,115bd50c16919d61,2,0,0,
 20738,115cc1a8be2cf7ae,1,0,0,
-20739,115cfb54594e5df9,2,0,0,
+20739,115cfb54594e5df9,2,0,0,OpenRage names-text64.tsv
 20740,115d0fece18cc7fd,2,0,0,
 20741,115dd5bb68c90ffe,2,0,0,
 20742,115dfd3a6a9c3a57,2,0,0,ViceMenu
@@ -20906,7 +20906,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 20904,126b62d2b5910c8c,1,0,0,
 20905,126cedf31d2949c8,2,0,0,ViceMenu
 20906,126db68ea215d54a,2,0,0,ViceMenu
-20907,126ded406fce2c6b,2,0,0,
+20907,126ded406fce2c6b,2,0,0,OpenRage names-text64.tsv
 20908,126fc7ffd29861fd,2,0,0,ViceMenu
 20909,1271d928327c69b6,2,0,0,
 20910,12750aca0abd8455,2,0,0,Kerosene research | ViceMenu
@@ -20978,7 +20978,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 20976,12e243f64a2a4cc4,1,0,0,
 20977,12e3bea81d8ed333,2,0,0,Kerosene research | ViceMenu
 20978,12e4a7e770ab35e4,0,0,0,
-20979,12e6b26102e3fcc7,2,0,0,
+20979,12e6b26102e3fcc7,2,0,0,OpenRage names-text64.tsv
 20980,12e9374fbe172f78,2,0,0,Kerosene research | ViceMenu
 20981,12ecb4fcb688ee1c,2,0,0,
 20982,12ed24cc47a96da2,2,0,0,
@@ -21032,7 +21032,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 21030,1345301bb57509ec,2,0,0,
 21031,134769313a7d4bb8,3,3,1,Archive | Kerosene menu | Kerosene research | Verified
 21032,13479a1071ceaf00,0,0,0,
-21033,1348ea720c0a2f65,2,0,0,
+21033,1348ea720c0a2f65,2,0,0,OpenRage names-text64.tsv
 21034,134b49f9e3e85ecb,0,0,0,
 21035,134d4458246204c9,1,0,0,
 21036,134e68587873eb55,2,0,0,Kerosene research | ViceMenu
@@ -21999,7 +21999,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 21997,1a3f9b3a2c2f3a52,1,1,1,Kerosene menu | Kerosene research | Verified | ViceMenu
 21998,1a40c5e851382718,2,0,0,ViceMenu
 21999,1a445a7a2ea57bc6,2,0,0,
-22000,1a4588c5e253a551,2,1,1,
+22000,1a4588c5e253a551,2,1,1,OpenRage names-text64.tsv
 22001,1a467930f5ebcba0,2,22,9,
 22002,1a47310d2ef2a99e,2,0,0,
 22003,1a4a1705e1add546,1,0,0,
@@ -22700,7 +22700,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 22698,1ecc158018def270,0,0,0,
 22699,1ed2885879297ec9,2,0,0,ViceMenu
 22700,1ed666116f5da007,2,0,0,Kerosene research | ViceMenu
-22701,1ed9800fdcee16e4,2,0,0,
+22701,1ed9800fdcee16e4,2,0,0,OpenRage names-text64.tsv
 22702,1edb6b237344f4b2,2,0,0,
 22703,1edc082bdd46336f,2,0,0,ViceMenu
 22704,1edcfc08121db32a,2,0,0,
@@ -23171,7 +23171,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 23169,22434c9443172e22,2,0,0,
 23170,224597945a016fbb,1,0,0,
 23171,224d9448b7501402,2,0,0,Kerosene research | ViceMenu
-23172,225183d54e4e6caf,2,0,0,
+23172,225183d54e4e6caf,2,0,0,OpenRage names-text64.tsv
 23173,2254355b0aceb1a1,2,0,0,
 23174,22554b6f552a809a,1,0,0,
 23175,225855f8184bf7b2,2,0,0,ViceMenu
@@ -23360,7 +23360,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 23358,238a6c9f75f899d2,2,0,0,Kerosene research | ViceMenu
 23359,238ae532ffa2ee00,2,0,0,
 23360,238d23ac8f18c812,2,0,0,ViceMenu
-23361,238fa506ac91b588,2,0,0,
+23361,238fa506ac91b588,2,0,0,OpenRage names-text64.tsv
 23362,2390b64dfc0ece47,2,0,0,
 23363,2394c6f3db71bf83,2,0,0,
 23364,239726e431dd6e25,2,0,0,
@@ -23567,7 +23567,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 23565,252a44fe153a6647,2,1,1,Kerosene research | Verified | ViceMenu
 23566,252b956970dd19bc,0,0,0,
 23567,252ca1bb3b6cba27,2,0,0,ViceMenu
-23568,252d2bf31e12fa63,2,0,0,
+23568,252d2bf31e12fa63,2,0,0,OpenRage names-text64.tsv
 23569,2533264f01457766,2,0,0,
 23570,25361dfad67c0289,0,0,0,
 23571,253950be2f20244b,2,0,0,
@@ -24447,7 +24447,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 24445,2b701245d6b3fff0,2,0,0,
 24446,2b715029343dde6a,2,0,0,ViceMenu
 24447,2b72d459c7c5ade1,2,0,0,Kerosene research | ViceMenu
-24448,2b73d087954b3215,2,0,0,
+24448,2b73d087954b3215,2,0,0,OpenRage names-text64.tsv
 24449,2b7585659f1bbc8f,2,0,0,
 24450,2b75e0fba05dee67,2,0,0,ViceMenu
 24451,2b7792286d3a532e,2,0,0,ViceMenu
@@ -24603,7 +24603,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 24601,2c7af1e06b4a7900,2,0,0,
 24602,2c7bb62067d18045,2,0,0,Kerosene research | ViceMenu
 24603,2c7db27130ca4122,1,0,0,
-24604,2c8428a26b65c847,1,2,1,
+24604,2c8428a26b65c847,1,2,1,OpenRage names-text64.tsv
 24605,2c855c24aeb18e09,2,0,0,Kerosene research | ViceMenu
 24606,2c861ec8ab63e86d,2,0,0,ViceMenu
 24607,2c866148bf5cc347,2,0,0,ViceMenu
@@ -24769,7 +24769,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 24767,2daea5cc5fc62a03,0,0,0,
 24768,2db2fd75b61d594e,2,0,0,
 24769,2db6fdf8e40c308e,2,0,0,Kerosene research | ViceMenu
-24770,2db705f092ea0462,2,0,0,
+24770,2db705f092ea0462,2,0,0,OpenRage names-text64.tsv
 24771,2db77fd9a79deb90,3,0,0,
 24772,2db87193e92b09ea,2,0,0,
 24773,2db8cae6ca378220,0,0,0,
@@ -24842,7 +24842,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 24840,2e1dda12b45cc841,2,0,0,Kerosene research | ViceMenu
 24841,2e1ed38d49cfc9ec,2,0,0,ViceMenu
 24842,2e1ede6a13a7877d,2,0,0,
-24843,2e29dbfffa8d585e,1,2,1,
+24843,2e29dbfffa8d585e,1,2,1,OpenRage names-text64.tsv
 24844,2e2b84ffa02c12e3,1,0,0,
 24845,2e2c31ec4e027af3,2,0,0,
 24846,2e2c84803b44fd53,0,0,0,
@@ -24975,7 +24975,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 24973,2f10a242480a3b2b,0,0,0,
 24974,2f13fcac69c1e77e,2,0,0,
 24975,2f14011fa3cdcac9,3,0,0,
-24976,2f1933b857b9b532,2,0,0,
+24976,2f1933b857b9b532,2,0,0,OpenRage names-text64.tsv
 24977,2f19fc92e2fe1801,2,0,0,
 24978,2f1b78d37253a060,0,0,0,
 24979,2f1dd84f2e87fd07,2,0,0,
@@ -25029,7 +25029,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 25027,2f64123802f83aa2,1,0,0,
 25028,2f64edac72f93887,2,0,0,ViceMenu
 25029,2f6711ee105441f6,2,0,0,ViceMenu
-25030,2f675b1652a70ba8,2,0,0,
+25030,2f675b1652a70ba8,2,0,0,OpenRage names-text64.tsv
 25031,2f6d2cb2a3daac33,2,0,0,
 25032,2f6d92e613415e12,2,0,0,ViceMenu
 25033,2f72c4b1be8f7088,2,0,0,
@@ -25123,7 +25123,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 25121,2fffcb10609f33b0,2,0,0,
 25122,3000dadf2ddb1c62,0,0,0,
 25123,30034415462a23e1,2,0,0,Kerosene menu | Kerosene research | ViceMenu
-25124,3005961d7faaff82,2,0,0,
+25124,3005961d7faaff82,2,0,0,OpenRage names-text64.tsv
 25125,3006c57e14c94075,2,0,0,
 25126,300908822906a50c,1,0,0,Archive | Kerosene menu | Kerosene research
 25127,30098d2111e1d540,0,0,0,
@@ -25304,7 +25304,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 25302,315050bad95a91ee,2,0,0,
 25303,315150dad78760de,2,0,0,
 25304,3154b7b492ad0441,2,0,0,ViceMenu
-25305,3156430fe6e1488c,2,0,0,
+25305,3156430fe6e1488c,2,0,0,OpenRage names-text64.tsv
 25306,3159ec6df1bb2e6f,2,0,0,
 25307,3167063cb0c69eea,2,0,0,ViceMenu
 25308,31680d52537ed1ed,2,0,0,ViceMenu
@@ -25462,7 +25462,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 25460,32886652f9ee7c74,2,0,0,
 25461,328b1bc50df7c898,2,0,0,
 25462,328cc9dbd1187975,2,0,0,
-25463,328fbd98aa982454,1,2,1,
+25463,328fbd98aa982454,1,2,1,OpenRage names-text64.tsv
 25464,328fc92a68719a1f,2,0,0,
 25465,32908ef15d022ed9,2,0,0,Kerosene research | ViceMenu
 25466,3290d0d0c78b961a,2,0,0,Kerosene research | ViceMenu
@@ -25552,7 +25552,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 25550,332620f1059439b1,2,0,0,
 25551,33263ed64ce406d9,2,0,0,ViceMenu
 25552,33268903ddcd16f6,2,0,0,
-25553,33273757fe24d3de,2,0,0,
+25553,33273757fe24d3de,2,0,0,OpenRage names-text64.tsv
 25554,33278bcdc532abaf,2,0,0,Kerosene research | ViceMenu
 25555,33280ea10cf257e4,2,0,0,
 25556,33289f18de16a6ca,1,0,0,Kerosene menu | Kerosene research | ViceMenu
@@ -26048,7 +26048,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 26046,368e548aedb43ea8,2,0,0,
 26047,36911372009c652b,2,0,0,
 26048,36917ff5d76faab2,2,0,0,
-26049,36928b85074d5648,2,0,0,
+26049,36928b85074d5648,2,0,0,OpenRage names-text64.tsv
 26050,369580e3031a4fad,2,0,0,Kerosene research | ViceMenu
 26051,36963aa70fc6ecc2,2,0,0,ViceMenu
 26052,3698ddf334e268ed,2,0,0,
@@ -26350,7 +26350,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 26348,38b10560db849a73,1,0,0,
 26349,38b1c68a215206ce,2,0,0,
 26350,38b395e3200f919c,2,0,0,Kerosene research | ViceMenu
-26351,38b40540926e0829,2,0,0,
+26351,38b40540926e0829,2,0,0,OpenRage names-text64.tsv
 26352,38b4480e43d8e66e,2,0,0,
 26353,38b4a1c571153b85,3,0,0,Archive
 26354,38b6cfeabe8f4a89,2,0,0,
@@ -26572,7 +26572,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 26570,3a3b70bc9faedee9,2,3,2,Archive | Kerosene menu | Kerosene research | ViceMenu
 26571,3a414dad9b114ef8,2,0,0,ViceMenu
 26572,3a436790182017f0,2,0,0,ViceMenu
-26573,3a4558ead2d010c8,2,0,0,
+26573,3a4558ead2d010c8,2,0,0,OpenRage names-text64.tsv
 26574,3a4712757d8d90d2,2,0,0,ViceMenu
 26575,3a483d71b9457205,2,0,0,
 26576,3a497ed7c72c7981,2,0,0,Kerosene research | ViceMenu
@@ -26864,7 +26864,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 26862,3c6a2045d2b82537,2,0,0,Kerosene research | ViceMenu
 26863,3c6c83d5c689d5ba,2,0,0,
 26864,3c6db9ac8eb25bed,2,0,0,
-26865,3c6e4ffbce96cd68,2,0,0,
+26865,3c6e4ffbce96cd68,2,0,0,OpenRage names-text64.tsv
 26866,3c706cfc47f8c451,1,0,0,Kerosene menu | Kerosene research | ViceMenu
 26867,3c72f32707aae196,2,0,0,
 26868,3c772b902497fe29,2,0,0,
@@ -27138,7 +27138,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 27136,3e4eb6c347f1c30d,2,0,0,ViceMenu
 27137,3e4ed5ea980f14e1,2,116,31,Kerosene research | Verified | ViceMenu
 27138,3e4f971ad7934600,2,0,0,Kerosene research | ViceMenu
-27139,3e520098b9dac554,2,0,0,
+27139,3e520098b9dac554,2,0,0,OpenRage names-text64.tsv
 27140,3e55ec597d1b179e,1,0,0,Kerosene menu | Kerosene research
 27141,3e58ccd48c1273e9,2,0,0,
 27142,3e59f6dafa8136fa,2,0,0,ViceMenu
@@ -27250,7 +27250,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 27248,3f2f5701a5126852,2,0,0,
 27249,3f2f8f6dee4ddab0,0,0,0,
 27250,3f317a07f0d400bc,2,0,0,Kerosene research | ViceMenu
-27251,3f345d6088b507a4,2,0,0,
+27251,3f345d6088b507a4,2,0,0,OpenRage names-text64.tsv
 27252,3f3542de32640c5a,1,0,0,
 27253,3f35faeebee4127b,2,0,0,
 27254,3f366641e3c284da,2,0,0,ViceMenu
@@ -27548,7 +27548,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 27546,411472657e7ee8d6,2,0,0,
 27547,411529dfa70f0826,2,0,0,ViceMenu
 27548,4116209f2d62a58c,2,0,0,ViceMenu
-27549,41188c29df1669a2,2,0,0,
+27549,41188c29df1669a2,2,0,0,OpenRage names-text64.tsv
 27550,4118aa7204e2d384,2,0,0,ViceMenu
 27551,411aa43d6c06ce5d,2,0,0,ViceMenu
 27552,411aff5e1e2034bd,2,0,0,
@@ -28389,7 +28389,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 28387,46e24771eded078e,2,0,0,
 28388,46e3d8d3be1075cd,0,0,0,
 28389,46e4136ffed457f2,0,0,0,
-28390,46e581dfc5e5d70b,2,0,0,
+28390,46e581dfc5e5d70b,2,0,0,OpenRage names-text64.tsv
 28391,46e6f3451b9ae35d,0,0,0,
 28392,46e72433154e7ddc,2,0,0,ViceMenu
 28393,46e751bf4cdd043d,2,0,0,
@@ -28448,7 +28448,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 28446,473e14002d21bec3,2,0,0,
 28447,473ec34aa2c69bec,2,0,0,Kerosene research | ViceMenu
 28448,473fc331313dbb15,1,0,0,
-28449,47403ad1e6fbb30a,2,0,0,
+28449,47403ad1e6fbb30a,2,0,0,OpenRage names-text64.tsv
 28450,47406721e06c575f,1,0,0,Kerosene menu | Kerosene research | ViceMenu
 28451,4741f8c1e78661d4,1,1,1,Kerosene menu | Kerosene research | Verified
 28452,474938d325b3e861,2,0,0,ViceMenu
@@ -28617,7 +28617,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 28615,48871123f623b118,0,0,0,
 28616,4887e5b2a48a6998,0,0,0,
 28617,488c44e8df23bd1b,2,0,0,
-28618,489167ed36615cc7,2,0,0,
+28618,489167ed36615cc7,2,0,0,OpenRage names-text64.tsv
 28619,4892be1f9e76de37,2,0,0,Archive | Kerosene menu | Kerosene research | ViceMenu
 28620,4898758bb0bb3e26,2,0,0,Kerosene research | ViceMenu
 28621,4898c7f5d854dcc8,2,0,0,
@@ -28760,7 +28760,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 28758,49b4d59ac3e26901,3,0,0,
 28759,49b92dec0d067044,2,0,0,Kerosene research | ViceMenu
 28760,49bcb0cd2d5cee43,3,1,1,Archive | Kerosene menu | Kerosene research | ViceMenu
-28761,49be6266d38328ce,2,0,0,
+28761,49be6266d38328ce,2,0,0,OpenRage names-text64.tsv
 28762,49bef38522955fc4,2,0,0,ViceMenu
 28763,49c477cda6e990a9,2,0,0,ViceMenu
 28764,49c61fbf20cc20b2,2,0,0,
@@ -28965,7 +28965,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 28963,4b1a65c4fa23b23a,2,0,0,ViceMenu
 28964,4b1ba8e9186fa718,2,0,0,ViceMenu
 28965,4b1bbc2f733d568e,1,0,0,
-28966,4b1f1a9240288a31,2,0,0,
+28966,4b1f1a9240288a31,2,0,0,OpenRage names-text64.tsv
 28967,4b1f7f5068c1596a,0,0,0,
 28968,4b207920d356fdfa,2,0,0,ViceMenu
 28969,4b2101e456c4c876,2,0,0,ViceMenu
@@ -28997,7 +28997,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 28995,4b4a126bbba4fd43,1,0,0,
 28996,4b4ded7b3d712092,2,12,1,Verified | ViceMenu
 28997,4b4eddf7a7b0ee30,2,0,0,ViceMenu
-28998,4b50ae52a7ea1e29,2,0,0,
+28998,4b50ae52a7ea1e29,2,0,0,OpenRage names-text64.tsv
 28999,4b522058009a1277,1,31,1,Kerosene menu | Kerosene research | Verified
 29000,4b52d1c53a588722,2,0,0,
 29001,4b5b247ef745ca54,2,0,0,ViceMenu
@@ -29084,7 +29084,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 29082,4bfb0bb5a57f4b82,2,0,0,Kerosene research | ViceMenu
 29083,4bfbd88e47469f0d,2,1,1,Verified | ViceMenu
 29084,4bfced250b9082b3,2,0,0,
-29085,4bff2391b9657820,2,0,0,
+29085,4bff2391b9657820,2,0,0,OpenRage names-text64.tsv
 29086,4c04e0ac104361ff,2,0,0,
 29087,4c04e5ce026355be,2,0,0,Kerosene research | ViceMenu
 29088,4c079bc4a2674baf,1,0,0,Kerosene menu | Kerosene research | ViceMenu
@@ -29603,7 +29603,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 29601,4f67a254d2140c17,2,0,0,
 29602,4f67aa0dce33efda,2,0,0,
 29603,4f68f2e5d1cdcd32,2,0,0,ViceMenu
-29604,4f6adf30e319945a,2,0,0,
+29604,4f6adf30e319945a,2,0,0,OpenRage names-text64.tsv
 29605,4f6da47f8b6202af,1,0,0,Archive | Kerosene menu | Kerosene research
 29606,4f6fcff699c3083d,0,0,0,
 29607,4f712b3b96d93e5c,2,0,0,ViceMenu
@@ -30144,7 +30144,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 30142,5313067ac2108acd,3,0,0,
 30143,5315a7715c244c91,0,0,0,
 30144,5316da85b1884fd5,2,0,0,
-30145,531790a60a0761b6,2,0,0,
+30145,531790a60a0761b6,2,0,0,OpenRage names-text64.tsv
 30146,53199e80ec8de6f8,2,0,0,ViceMenu
 30147,531dfd66799b5932,2,9,1,Verified | ViceMenu
 30148,531e7b9ef7713ebb,2,0,0,ViceMenu
@@ -30402,7 +30402,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 30400,54cff44e6d195bed,2,0,0,ViceMenu
 30401,54d239cce6c383ef,2,0,0,
 30402,54d3a6ba1bf1a5f2,2,0,0,Kerosene research | ViceMenu
-30403,54d5b26717165265,2,0,0,
+30403,54d5b26717165265,2,0,0,OpenRage names-text64.tsv
 30404,54d80227ff5b3c77,2,0,0,
 30405,54d923990977ed86,2,0,0,ViceMenu
 30406,54dae52290532740,1,0,0,
@@ -30663,7 +30663,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 30661,56b8cea3bac5f32c,1,0,0,
 30662,56b95496de873815,2,0,0,Archive
 30663,56bab62fa9613dcf,1,0,0,
-30664,56bc7e996ea8b502,2,0,0,
+30664,56bc7e996ea8b502,2,0,0,OpenRage names-text64.tsv
 30665,56c2d68de965200e,2,0,0,
 30666,56c485703db0a421,2,0,0,ViceMenu
 30667,56c869d77fccb53f,1,0,0,
@@ -31044,7 +31044,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 31042,595d63438780ddfd,1,0,0,
 31043,5960cb645f596892,2,0,0,ViceMenu
 31044,5960fc2d10dec50b,2,0,0,ViceMenu
-31045,59621f58e57d72bd,2,0,0,
+31045,59621f58e57d72bd,2,0,0,OpenRage names-text64.tsv
 31046,5962d3dd234662a5,2,0,0,
 31047,5964508df8007e14,2,0,0,Kerosene research | ViceMenu
 31048,596531153a8d73ea,2,0,0,
@@ -31058,7 +31058,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 31056,59723cd348580bcb,1,0,0,
 31057,59738d6b2e14f332,0,0,0,
 31058,5979a93795e3ce9c,1,0,0,
-31059,597c914764af803c,2,0,0,
+31059,597c914764af803c,2,0,0,OpenRage names-text64.tsv
 31060,597f86a6ad50488f,2,1,1,Verified | ViceMenu
 31061,5981b2e2a5cbab22,2,0,0,
 31062,598369149ddc403a,2,0,0,
@@ -31382,7 +31382,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 31380,5baaae560aa2ca1b,1,0,0,
 31381,5bab0e626d88a4a9,2,0,0,
 31382,5bacc1320f432974,2,0,0,
-31383,5bad67cbceb44e16,2,0,0,
+31383,5bad67cbceb44e16,2,0,0,OpenRage names-text64.tsv
 31384,5bad816de9c7add1,2,0,0,ViceMenu
 31385,5baf8a6894c50c38,2,0,0,ViceMenu
 31386,5bb1ae42914d08d8,2,6,1,Verified | ViceMenu
@@ -31756,7 +31756,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 31754,5e5b263c1de2131b,2,0,0,ViceMenu
 31755,5e5b9bf64bcab95c,1,0,0,Archive | Kerosene menu | Kerosene research
 31756,5e5de5b5e897653d,2,0,0,
-31757,5e5de611529f995f,2,0,0,
+31757,5e5de611529f995f,2,0,0,OpenRage names-text64.tsv
 31758,5e5e5958d4ad69d2,2,0,0,Archive | Kerosene menu | Kerosene research | ViceMenu
 31759,5e5e9b0d7f28eac6,1,0,0,Kerosene menu | Kerosene research | ViceMenu
 31760,5e5f5e7a5e66cf69,2,0,0,
@@ -31941,7 +31941,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 31939,5fdcc72ae33dd707,0,0,0,
 31940,5fdd41d403d4cb1f,2,0,0,ViceMenu
 31941,5fe1b77c2b668a91,3,0,0,
-31942,5fe87ea22c1655f5,2,0,0,
+31942,5fe87ea22c1655f5,2,0,0,OpenRage names-text64.tsv
 31943,5fe912625d913644,2,0,0,
 31944,5fe9606affea1f84,2,0,0,
 31945,5fe967ae0499867f,2,0,0,ViceMenu
@@ -32063,7 +32063,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 32061,60b0d00c1a53e1dc,2,0,0,ViceMenu
 32062,60b26a6e57e7cb82,2,0,0,
 32063,60b2d76e0f8dc179,2,0,0,ViceMenu
-32064,60b3074aa96c6bbc,2,0,0,
+32064,60b3074aa96c6bbc,2,0,0,OpenRage names-text64.tsv
 32065,60b30b164bd23978,2,0,0,ViceMenu
 32066,60b5b16ec59bbff8,2,0,0,Kerosene research | ViceMenu
 32067,60b67ad9b21760db,3,0,0,
@@ -32091,7 +32091,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 32089,60d3fe6d38d5b246,2,0,0,Kerosene research | ViceMenu
 32090,60d742ee603be8d5,2,0,0,ViceMenu
 32091,60d960e033dd1a7a,2,0,0,Kerosene research | ViceMenu
-32092,60daaf94f3b0000c,2,0,0,
+32092,60daaf94f3b0000c,2,0,0,OpenRage names-text64.tsv
 32093,60dbcf58cadb2304,2,0,0,
 32094,60dbed9cfd797449,2,0,0,
 32095,60defc100f93a814,0,0,0,
@@ -32112,7 +32112,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 32110,60ef4825ce79bdfe,1,176,3,Kerosene menu | Kerosene research | Verified | ViceMenu
 32111,60ef77a048a92aa9,2,0,0,ViceMenu
 32112,60f0c97309a291d5,0,0,0,
-32113,60f4898dc68d5077,1,2,1,
+32113,60f4898dc68d5077,1,2,1,OpenRage names-text64.tsv
 32114,60f6c37f597da915,2,0,0,ViceMenu
 32115,60f982704a92071e,1,0,0,
 32116,60fcace8f49d86a9,2,0,0,Archive
@@ -32524,7 +32524,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 32522,63bd54dd7d01b3f1,1,0,0,
 32523,63bf39d07b04dc14,2,0,0,Kerosene research | ViceMenu
 32524,63c15dfb3b6bab3f,2,380,1,Verified | ViceMenu
-32525,63c293061b2045e6,2,0,0,
+32525,63c293061b2045e6,2,0,0,OpenRage names-text64.tsv
 32526,63c2bc5b5fda9559,0,0,0,
 32527,63c46dcd036a7254,0,0,0,
 32528,63c5bcde79546dc4,1,0,0,
@@ -32651,7 +32651,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 32649,64b63ebd191beed2,2,0,0,ViceMenu
 32650,64b74effdf607b22,2,0,0,
 32651,64b7f3e51f7bd6d3,2,0,0,
-32652,64b7fb76f5e376d4,1,0,0,
+32652,64b7fb76f5e376d4,1,0,0,OpenRage names-text64.tsv
 32653,64b83e0c925deba7,0,0,0,
 32654,64bb0a3dc166a69a,2,0,0,Kerosene research | ViceMenu
 32655,64c00b97dcd65192,2,2,1,Kerosene menu | Kerosene research | ViceMenu
@@ -32786,7 +32786,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 32784,65a1913cb1da0925,2,0,0,ViceMenu
 32785,65a46d35b8a9cfad,2,0,0,Archive | Kerosene menu | Kerosene research | ViceMenu
 32786,65a725d75a600a83,2,0,0,ViceMenu
-32787,65a77182c45d71b5,2,0,0,
+32787,65a77182c45d71b5,2,0,0,OpenRage names-text64.tsv
 32788,65a912a075b27b1b,0,0,0,
 32789,65aa5ca1e7ac9029,2,0,0,
 32790,65aa61efe07c8fcc,1,0,0,
@@ -33798,7 +33798,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 33796,6cc7f61e0e3106ae,2,0,0,Kerosene research | ViceMenu
 33797,6cca299c1f0295f1,1,0,0,Kerosene menu | Kerosene research
 33798,6ccbe190454c5a15,2,0,0,
-33799,6cd0c8e049fee50e,2,0,0,
+33799,6cd0c8e049fee50e,2,0,0,OpenRage names-text64.tsv
 33800,6cd64856d4eadb19,2,0,0,ViceMenu
 33801,6cd674cbcf7160ae,1,2,1,
 33802,6cd9b31fb3b464af,2,0,0,ViceMenu
@@ -33870,7 +33870,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 33868,6d672c1e243f48e0,2,0,0,
 33869,6d67e14c3d18d524,2,0,0,
 33870,6d68ac24e0922df9,2,0,0,
-33871,6d6a6322bfdb66ed,2,0,0,
+33871,6d6a6322bfdb66ed,2,0,0,OpenRage names-text64.tsv
 33872,6d6aa5c1f6a6876e,2,0,0,
 33873,6d6b826d17f00d99,2,0,0,
 33874,6d6b9e3ca99c3879,2,0,0,
@@ -34360,7 +34360,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 34358,70af9b45f89e9a3c,0,0,0,
 34359,70b312e416b5e7ca,1,68,1,Kerosene menu | Kerosene research | Verified
 34360,70b33a6514a41218,1,0,0,
-34361,70b74a41ea47b688,2,0,0,
+34361,70b74a41ea47b688,2,0,0,OpenRage names-text64.tsv
 34362,70bb059ff38298ed,0,0,0,
 34363,70bbc7cb0c4ef1bb,0,0,0,
 34364,70bd963367d08581,0,0,0,
@@ -34517,7 +34517,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 34515,72258438bf1fdeff,1,0,0,
 34516,722682ac3c4e51ed,2,0,0,ViceMenu
 34517,7226dfca03251939,1,0,0,
-34518,7226e0f7526bbf38,2,0,0,
+34518,7226e0f7526bbf38,2,0,0,OpenRage names-text64.tsv
 34519,7228c98bacd34c16,2,0,0,
 34520,72291bd44bde8ee6,1,0,0,
 34521,72298feb67e18b0e,2,0,0,ViceMenu
@@ -34603,7 +34603,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 34601,72a3ef5674244f68,0,0,0,
 34602,72a3f208c68e5fc8,2,0,0,
 34603,72a49d0167accdfc,0,0,0,
-34604,72a819fadb1029e7,2,0,0,
+34604,72a819fadb1029e7,2,0,0,OpenRage names-text.tsv
 34605,72aaa8ffe8fa5957,1,0,0,
 34606,72aac76257726509,2,0,0,
 34607,72b0124c79bc6a9f,2,0,0,ViceMenu
@@ -35125,7 +35125,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 35123,7622b35428ad8237,3,0,0,
 35124,7623b0650e95704b,2,0,0,
 35125,762693108466931e,2,0,0,ViceMenu
-35126,7626d26a55b84287,2,0,0,
+35126,7626d26a55b84287,2,0,0,OpenRage names-text64.tsv
 35127,762788c3be7c8955,1,0,0,
 35128,76290f94c17c6039,0,0,0,
 35129,7629b9b68b4a0412,0,0,0,
@@ -35395,7 +35395,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 35393,7803b51459a8d51b,2,0,0,Kerosene research | ViceMenu
 35394,7803d4fdf8e45f98,2,10,1,Kerosene research | Verified | ViceMenu
 35395,780a21a8af38d12e,2,0,0,ViceMenu
-35396,780a42e718b45427,2,0,0,
+35396,780a42e718b45427,2,0,0,OpenRage names-text64.tsv
 35397,780acf87379e84b3,2,0,0,
 35398,780d34ca17dd268c,2,0,0,ViceMenu
 35399,780d7f353edf9835,2,0,0,
@@ -35542,7 +35542,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 35540,7920fbdd4641b129,0,0,0,
 35541,7922f8e54ea382d7,2,0,0,
 35542,7925ae83753a5661,2,0,0,
-35543,7926410151b1d99d,1,2,1,
+35543,7926410151b1d99d,1,2,1,OpenRage names-text64.tsv
 35544,7926cc915c91d9d9,2,0,0,
 35545,79289c0c1ec1cb88,3,0,0,
 35546,7929be798b1d0469,3,0,0,Kerosene menu | Kerosene research | ViceMenu
@@ -35628,7 +35628,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 35626,79c6ae7eb6738501,2,0,0,
 35627,79c998b3e8102966,2,0,0,
 35628,79cacc784dbaafcf,2,0,0,
-35629,79cb3f370bb35b98,2,0,0,
+35629,79cb3f370bb35b98,2,0,0,OpenRage names-text64.tsv
 35630,79cb509457a67a38,2,0,0,
 35631,79d23197f327c29c,0,0,0,
 35632,79d35ade3b206027,2,2,1,Kerosene research | Verified | ViceMenu
@@ -35916,7 +35916,7 @@ position,asset,file_hits,placement_rows,distinct_layouts,name_sources
 35914,7bdc6eec2bd521c0,2,8,1,Verified | ViceMenu
 35915,7bdd326810808385,2,0,0,ViceMenu
 35916,7bdee025f265a49e,0,0,0,
-35917,7bdf326196bf4ef4,2,0,0,
+35917,7bdf326196bf4ef4,2,0,0,OpenRage names-text64.tsv
 35918,7be2143aff358a9a,2,0,0,
 35919,7be837bd516b633b,1,0,0,
 35920,7be92d4086b3cdcd,3,0,0,

@@ -22,7 +22,7 @@ Each of 13 locales contains 2,347 table files. The scan pairs them by file hash 
 
 ## Candidate table names
 
-[324 new names](Language-names.csv) account for [4,212 files](Language-name-matches.csv). Each name covers 13 localized copies. The 2,347 distinct tables now have 1,126 original names, one earlier [archive match](Archive-names.md), 324 new candidate names and 896 unknown names. Original file records remain unchanged.
+[324 new names](Language-names.csv) account for [4,212 files](Language-name-matches.csv). Each name covers 13 localized copies. The 2,347 distinct tables now have 1,126 original names, one earlier [archive match](Archive-names.md), 324 pattern matches, [eight OpenRage matches](File-names.md) and 888 unknown names. Original file records remain unchanged.
 
 The 1,126 original lowercase names reproduce the 32-bit JOAAT table ID and the first 64 bits of MurmurHash3 x64_128 stored for the file. The same comparison holds for every proposed spelling and every copy. Each file must match the archive, ordinal, locale, hash, table ID and size in the inventory. We exclude earlier matches before counting new ones. These checks support the spellings. They cannot recover original capitalization or confirm what the game does with a table.
 
@@ -38,7 +38,7 @@ The 1,126 original lowercase names reproduce the 32-bit JOAAT table ID and the f
 
 We used recurring prefixes and an optional au ending with [the local name search](script-words.rs), then recalculated both hashes in JavaScript. The suffix meaning is unknown. The name fragments include local evidence and earlier model research credited to Kerosene. Only successful spellings are included.
 
-[Snapmatic](Language-tables.html#5a40a3009664d604) has 17,230 English keys. [Trackid](Language-tables.html#b45c3b6ff744ce46) includes [a key found in scripts](Text-keys.html#00339f40). Across 48 newly identified tables, 407 keys in the script index gained a candidate table name. There are still 519 keys with an unnamed source. The [call browser](Text-calls.html#0784d728.0757c9) shows candidate names at 65 sites. Neither comparison resolves any of the ten unnamed programs.
+[Snapmatic](Language-tables.html#5a40a3009664d604) has 17,230 English keys. [Trackid](Language-tables.html#b45c3b6ff744ce46) includes [a key found in scripts](Text-keys.html#00339f40). Across 48 newly identified tables, 407 keys in the script index gained a candidate table name. The eight OpenRage matches identify sources for another 17 keys at 23 script sites. One example is [317d48db](Text-keys.html#317d48db) in [collehunttut](Language-tables.html#27dd738f5d3893d2). There are still 502 keys with an unnamed source. The [call browser](Text-calls.html#0784d728.0757c9) shows candidate names at 65 sites. Neither comparison resolves any of the ten unnamed programs.
 
 ## Keys and scripts
 
