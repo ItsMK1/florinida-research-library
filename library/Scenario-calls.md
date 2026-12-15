@@ -21,6 +21,8 @@ In eb70469c the [standing scenario](Scenario-calls.html#eb70469c.01d27f) appears
 
 ## Missing definitions
 
+[Ambient sources](Ambient-sources.html#109ad71010) links the matching point below to spr_ap_11.zmt and lists the other point types in that file.
+
 Two candidates are absent from the current 2,309 scenario definitions. [0c3f505a in billionairefun](Scenario-calls.html#7937ee84.07a358) matches one world point, d737badf397ea6f4. [e4aac581 in separatedcouple](Scenario-calls.html#f37467e0.0431c4) has no match in the current world-point index. Both use the first word of a four-word literal followed by a float encoded as a 32-bit constant and a zero. Neither received a guessed label.
 
 ## Verification and interpretation

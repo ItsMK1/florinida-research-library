@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 09:57:39 | Matched 478,746 existing point records to 9,466 archive files. Kept 1,403 missing definitions by point and 150 partial file indexes visible. Ten scripts and 102 native reviews remain open. | 503,601 | +9,466 | 81 + no-match |
 | 2026-12-15 09:49:24 | Checked 2,307 scenario calls, traced 1,622 candidate IDs and replayed 25 switches. Two IDs lack definitions. Ten scripts and 102 native reviews remain open. | 494,135 | +2,307 | 81 + no-match |
 | 2026-12-15 09:35:14 | Compared 7,051 group references with 7,255 member entries. The two directions agree on 7,012 occurrences. Discrepancies remain in 97 layouts. | 491,828 | +3,218 | 81 + no-match |
 | 2026-12-15 09:27:43 | Decoded 10,837 points across 3,240 scenario layouts. Three scenario IDs lack a definition. Four literal matches occur in two unnamed scripts. | 488,610 | +3,240 | 81 + no-match |
@@ -138,12 +139,15 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | ambient_chains | 3,404 |
 | ambient_clusters | 73,042 |
 | ambient_edges | 14,279 |
+| ambient_missing_points | 1,403 |
 | ambient_model_members | 10,291 |
 | ambient_model_sets | 5,674 |
 | ambient_model_sources | 2 |
 | ambient_points | 478,746 |
 | ambient_refs | 3,989 |
 | ambient_set_usage | 42,696 |
+| ambient_source_types | 90,694 |
+| ambient_sources | 9,466 |
 | animation_refs | 418 |
 | archive_entries | 325,492 |
 | archive_name_matches | 72,761 |
