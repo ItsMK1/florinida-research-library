@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 08:24:45 | Checked 25,475 conversation calls and 184 stop pairs. Found 167 additional keys and traced nine keys in two unnamed scripts. Ten script names and 102 native reviews remai | 479,694 | +334 | 81 + no-match |
 | 2026-12-15 08:14:43 | Compared 589 audio keys at 1159 calls, including 14 guarded pairs. Kept both uses of the shared audio label visible. Ten script names and 102 native reviews remain open. | 479,360 | +589 | 81 + no-match |
 | 2026-12-15 08:08:54 | Checked 1,310,990 native calls against entry paths and the OpenRage summary. Preserved 351 sites outside entry paths. Ten script names and 102 native reviews remain open. | 478,771 | +590 | 81 + no-match |
 | 2026-12-15 07:57:00 | Checked 36,510 asset IDs against placements and archives. Matched 16,742 names and retained one missing vehicle ID. Ten script names and 102 native label reviews remain o | 478,181 | +2,472 | 81 + no-match |
@@ -158,6 +159,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | clip_inventory | 294,829 |
 | clip_sets | 65,673 |
 | clips | 4,679 |
+| conversation_choices | 7 |
+| conversation_sites | 25,475 |
+| conversation_stops | 184 |
 | custody_roles | 66 |
 | dictionaries | 52,928 |
 | direct_calls | 377,163 |

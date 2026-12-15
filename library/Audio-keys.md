@@ -11,6 +11,8 @@ Two handlers share the label IS_AUDIO_SCENE_ACTIVE. Both take one cell and retur
 
 The two sets have no direct keys in common. This suggests different uses. Twenty calls lack a direct key under this test, so the remaining inputs could still overlap.
 
+[Conversation paths](Conversations.html) includes 520 of these keys. Follow [4972406c](Conversations.html#4972406c) to see the stop calls guarded by all eight checks in one unnamed program.
+
 ## What the branch shows
 
 In program 9edaab12, routine 89613, [e9d9fff3](Audio-keys.html#e9d9fff3) feeds the check at 089623. A zero result skips the call at 08963b. The other path reloads the same key and passes it to 4bfaa00. All 14 pairs have this structure in the same routine. They represent one repeated pattern. The registration and removal names for 4bf7c00 and 4bfaa00 are estimates. Their use cannot settle the original name.
