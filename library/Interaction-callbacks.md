@@ -20,7 +20,7 @@ In `smallcamperspotsmithridatismguy` (`e15a8196`) the instructions show this seq
 
 This is the only linked comparison with that exact equality-and-return pattern. The field can change between reads. Neither runtime object identity nor the meaning of a positive result is established. The original label remains disputed.
 
-Unnamed script `eb70469c` has two more direct links, to routines 1eaa8 and 200dd. The latter links to the same action ID, `86466347`, through field +0x1c. Two of the eight unnamed scripts, `eb70469c` and `b1501266`, contain 17 callback sites, 14 with targets. The callbacks alone do not establish a script name.
+Script `ambientobjectiveflowtasks` (`eb70469c`) has two more direct links, to routines 1eaa8 and 200dd. The latter links to the same action ID, `86466347`, through field +0x1c. Of the six unnamed scripts, only `b1501266` contains callback sites. Both have targets. The callbacks alone do not establish a script name.
 
 ## Coverage and limitations
 

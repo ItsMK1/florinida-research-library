@@ -180,7 +180,7 @@ function browser(js){
  elements.variants.onclick();assert.equal(elements.count.textContent,'101 groups · 6,581 call sites');
  elements.next.onclick();assert.equal(elements.page.textContent,'2 / 9');elements.prev.onclick();assert.equal(elements.page.textContent,'1 / 9');
  elements.role.value='4467b80';elements.role.onchange();assert.equal(elements.count.textContent,'31 groups · 1,518 call sites');
- elements.unknown.onclick();assert.equal(elements.count.textContent,'79 groups · 1,097 call sites');
+ elements.unknown.onclick();assert.equal(elements.count.textContent,'42 groups · 949 call sites');
  elements.base.onclick();assert.equal(elements.count.textContent,'2 groups · 200 call sites');
  elements.comparisons.onclick();assert.equal(elements.count.textContent,'43 groups · 66 call sites');
  location.hash='#4688e4a2.44676d0.313462c7';window.onhashchange();assert(details().includes('Stage-records.html#0ee85592.544.313462c7'));

@@ -5,7 +5,11 @@
     "natives-gta6-labels.tsv": "8b2c32616b75d7238568440ec729a98252ad2498e8bf5b05be96fb172180365d",
     "handlers.tsv": "32db4c4e7f801fb5a896c4b8bc511646dc48bdb75b4b41f72715e3f9786d9f6c"
   },
-  "scripts": 276,
+  "scripts": 278,
+  "taskPass": {
+    "newScripts": 2,
+    "layoutMatches": 1
+  },
   "recordingPass": {
     "newScripts": 2,
     "layoutMatches": 2

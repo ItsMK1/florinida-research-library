@@ -110,7 +110,7 @@ function browser(js){
  els.route.onclick();assert(details().includes('TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING'));
  els.empty.onclick();assert(details().includes('EMPTY OWNER'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',5176],['exact',5169],['empty',7],['unnamed',30],['annotated',552],['review',20],['local',4404],['imported',1209]]){
+ for(const [f,n] of [['',5176],['exact',5169],['empty',7],['unnamed',2],['annotated',552],['review',20],['local',4404],['imported',1209]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='57612abc.3 28810676.13fa';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));

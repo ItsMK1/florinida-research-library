@@ -8,7 +8,7 @@ The seven proposed names come from the OpenRage annotations. Their relationships
 
 * All eight distinct inputs to the proposed set-current operation also occur at 3,129 activation sites. One value, `6bf475d4`, accounts for 2,888 of those sites. The concentration matters when judging the strength of the overlap.
 * Of 132 distinct literal inputs at activation sites, 82 also occur at deactivation sites. Those 82 account for 3,535 activation calls across the build. This comparison permits matches across programs.
-* Five unnamed scripts contribute 111 sites. Search for `eb70469c` to see 30 calls and four pairs of callbacks. Its three uses of `5c082c27` share the value with seven calls in `americas.worldevents.ambient` and no other script in this set. A shared key does not establish a script's name.
+* Three unnamed scripts contribute 63 sites. Search for `eb70469c` to see 30 calls and four pairs of callbacks. Its three uses of `5c082c27` share the value with seven calls in `americas.worldevents.ambient` and no other script in this set. A shared key does not establish a script's name.
 * Search for `d96f2b85` to see 187 activation and 241 deactivation sites. The proposed spelling PhoneUnavailable is a generated candidate. Use the numeric ID for comparisons.
 
 | Proposed role | All sites | At least one literal input |

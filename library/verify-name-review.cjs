@@ -34,7 +34,7 @@ function verify(db,resources){
  const q=s=>db.prepare(s).all(),report=JSON.parse(read('Name-review.json'));
  const files=new Map(resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscript'").all().map(r=>[r.joaat,r.hash]));
  const named=new Map(q("SELECT p.id,p.name,p.name64 FROM program_names p JOIN verified_names v ON v.kind='script' AND v.id=p.id AND v.hash=p.name64 AND v.name=p.name JOIN programs s ON s.id=p.id").map(r=>[r.id,r]));
- assert.equal(named.size,738);
+ assert.equal(named.size,740);
  for(const r of named.values()){assert.equal(joaat(r.name),r.id);assert.equal(name64(r.name),r.name64,r.name);assert.equal(files.get(r.id),r.name64)}
  const rows=read('Script-name-matches.csv').trim().split(/\r?\n/).slice(1);
  assert.equal(rows.length,80);assert.equal(new Set(rows.map(s=>s.split(',')[0])).size,80);
@@ -64,8 +64,18 @@ function verify(db,resources){
   assert.equal(joaat(stem),layout);
   assert.equal(db.prepare('SELECT count(*) n FROM layout_pairs WHERE program=? AND layout=? AND layout_name=? AND archive_key=? AND archive_hash=?').get(id,layout,stem,joaat(key),name64(key)).n,1);
  }
- assert.equal(prefixes.length,21);assert.equal(new Set([...rows,...extra,...latest,...families,...prefixes].map(s=>s.split(',')[0])).size,276);
- assert.equal(report.scripts,276);
+ const tasks=read('Script-name-tasks.csv').trim().split(/\r?\n/).slice(1);
+ assert.deepEqual(tasks.map(x=>x.split(',')[0]),['eb70469c','97b68a88']);latest.push(...tasks);
+ assert.deepEqual(report.taskPass,{newScripts:2,layoutMatches:1});
+ const taskLinks=q("SELECT * FROM layout_pairs WHERE program='eb70469c'");
+ assert.equal(taskLinks.length,16);
+ for(const example of ['keysgroceriesdeliver','motelhaircut','mechanicintro'])assert(taskLinks.some(x=>x.layout_name===example));
+ const trunk=named.get('97b68a88').name,key='scriptlayout/'+trunk;
+ assert.equal(db.prepare("SELECT count(*) n FROM layout_pairs WHERE program='97b68a88' AND layout=program AND layout_name=? AND archive_key=? AND archive_hash=?").get(trunk,joaat(key),name64(key)).n,1);
+ assert(q("SELECT name FROM story_motion_files WHERE dictionary='48bc100c'")[0].name.includes('gator_driver_killed'));
+ assert(q("SELECT * FROM named_placements WHERE layout='97b68a88' AND name='crr_alligator_american_m_02'").length);
+ assert.equal(prefixes.length,21);assert.equal(new Set([...rows,...extra,...latest,...families,...prefixes].map(s=>s.split(',')[0])).size,278);
+ assert.equal(report.scripts,278);
  require('./script-layout-checks.cjs').verify(db);
  latest.push(...prefixes);
  latest.push(...families);

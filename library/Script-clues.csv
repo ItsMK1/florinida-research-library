@@ -4,10 +4,10 @@ id,candidate_literals,research_lead
 3696363d,facetat chainsawman cocaine,Compare actor and prop references within the scene
 57612abc,main init,Generic tokens only. The local text lookup and nearby layout both suggest a Fleeca location
 6d980871,active vehicle event_player_prompt_triggered,Compare the vehicle prompt and the local Stanier collection hint
-97b68a88,ie_tcanm hat gator cargo rewardarea,Animal transport and reward references
+97b68a88,ie_tcanm hat gator cargo rewardarea,The gator and van in 48bc100c led to trunkcollisionpredatoralligator. Both script hashes match
 ab797626,ie_trapf paramedic doorblocked ambulance,Compare the emergency response and blocked door prompts
 b1501266,prop unlocked discoverables,Investigate the unlock check alongside other discoverable sites
 c4b4af16,civ event_entity_destroyed exit,Story dictionary 210b6720 adds the sunning guys clue. Both script hashes match
 e15a8196,discoscs3 toad put_back sec_loop,Story recording e428b918 adds the mithridatism clue. Both script hashes match
-eb70469c,keysbosscleanupintro keysbossshoprent addictrecoverycenter mechanicintro,Several known scripts are referenced here. Check for a shared task controller
+eb70469c,keysbosscleanupintro keysbossshoprent addictrecoverycenter mechanicintro,Shared tasks across 16 linked layouts led to ambientobjectiveflowtasks. Both script hashes match
 f826e688,guardiabrothers rel_gang_guardia handover_money shootout,Compare the handover and encounter branches

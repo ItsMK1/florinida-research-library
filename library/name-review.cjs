@@ -21,8 +21,8 @@ const presetNotes=require('./investigation.cjs').verify(db);
 resources.close();
 const files=new Map(archives.map(r=>[r.joaat,r.hash]));
 assert.equal(files.size,746);
-const scripts=['Script-name-matches.csv','Script-name-followup.csv','Script-name-text.csv','Script-name-families.csv','Script-name-prefixes.csv','Script-name-layouts.csv','Script-name-references.csv','Script-name-kerosene.csv','Script-name-recordings.csv'].flatMap(f=>lines(f).slice(1).map(l=>l.split(',')));
-assert.equal(new Set(scripts.map(r=>r[0])).size,276);
+const scripts=['Script-name-matches.csv','Script-name-followup.csv','Script-name-text.csv','Script-name-families.csv','Script-name-prefixes.csv','Script-name-layouts.csv','Script-name-references.csv','Script-name-kerosene.csv','Script-name-recordings.csv','Script-name-tasks.csv'].flatMap(f=>lines(f).slice(1).map(l=>l.split(',')));
+assert.equal(new Set(scripts.map(r=>r[0])).size,278);
 const researchIds=new Set(lines('Script-name-kerosene.csv').slice(1).map(line=>line.split(',')[0]));
 const aliases=new Map(lines('Native-alias-notes.csv').slice(1).map(l=>l.split(',')));
 const checks=new Map(lines('Native-conflict-checks.csv').slice(1).map(l=>l.split(',')).map(([hash,...r])=>[hash,r]));
@@ -151,7 +151,7 @@ assert.equal(records.length,4776);
 assert.equal(decisions.length,378);
 assert.equal(decisions.filter(d=>d.status==='provisional').length,276);
 const columns=Object.keys(records[0]);
-const report={build:merged.build,inputs,scripts:scripts.length,recordingPass:{newScripts:2,layoutMatches:2},baselineNames:462,baselineNativeLabels:2053,followup:{newScripts:67,reviewed:378,provisional:137,held:241,readerSites:1310990,programs:746},
+const report={build:merged.build,inputs,scripts:scripts.length,taskPass:{newScripts:2,layoutMatches:1},recordingPass:{newScripts:2,layoutMatches:2},baselineNames:462,baselineNativeLabels:2053,followup:{newScripts:67,reviewed:378,provisional:137,held:241,readerSites:1310990,programs:746},
  textPass:{newScripts:73,reviewed:241,provisional:24,held:217,sites:31725,textTables:2347,textKeys:579458},
  neighborPass:{newScripts:23,reviewed:217,provisional:37,held:180,sites:26731},
  routinePass:{newScripts:21,reviewed:180,provisional:19,held:161,sites:19766},
@@ -201,7 +201,7 @@ try{
  }
  db.exec("UPDATE coverage SET records=(SELECT count(*) FROM program_names),source='OpenRage, Kerosene Research and local vocabulary / ViceRPF dual hash' WHERE dataset='program_names'; UPDATE coverage SET records=(SELECT count(*) FROM verified_names) WHERE dataset='verified_names'; DELETE FROM coverage WHERE dataset='native_label_review'");
  db.prepare('INSERT INTO coverage VALUES(?,?,?)').run('native_label_review',records.length,'OpenRage 0.2.0 compared to local script calls. Provisional labels, review cases and estimates.');
- assert.equal(all('SELECT * FROM program_names').length,738);
+ assert.equal(all('SELECT * FROM program_names').length,740);
  db.exec('COMMIT');
 }catch(e){db.exec('ROLLBACK');throw e}
 db.close();

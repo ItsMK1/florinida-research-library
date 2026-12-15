@@ -22,7 +22,7 @@ A definition ID combines the first two 32-bit words of the local LENM header, se
 
 Search for `action key` to find the 700 values in enumeration `e04a1d44` that match the 709 action keys from the [player action research](Interactions.md). Its source is a camera metadata file. The enumeration lists possible values. Its presence does not establish that the camera code uses every action.
 
-Choose **Script leads** and search for `eb70469c` to inspect the busiest unnamed script. Across 434 scripts, 4,340 call sites have a preceding literal matching one enumeration ID in the scan. They include 32 calls in unnamed programs and 21 to a disputed native at publication. The call table includes 32 native functions and 13 enumeration IDs. Rows can overlap the player action study. No script name or native label changed from these numeric comparisons.
+Choose **Script leads** and search for `eb70469c` to inspect ambientobjectiveflowtasks. Across 434 scripts, 4,340 call sites have a preceding literal matching one enumeration ID in the scan. They include three calls in unnamed programs and 21 to a disputed native at publication. The call table includes 32 native functions and 13 enumeration IDs. Rows can overlap the player action study. No script name or native label changed from these numeric comparisons.
 
 The scanner checks the immediate 32-bit constant before a native call with at least one argument. It skips direct jump targets, small values, powers of two, the top 65,536 unsigned values and literals seen in multiple enumeration families. It compares the low 32 bits only for this step. It cannot determine the argument type, selected definition or runtime value.
 

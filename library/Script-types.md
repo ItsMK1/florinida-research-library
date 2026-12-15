@@ -20,14 +20,14 @@ Use a decimal index or prefix hexadecimal numbers with `0x`. Without a calling s
 
 | Measure | Count | Scope |
 | --- | ---: | --- |
-| Programs checked | 746 | Includes the 8 programs still awaiting archive names. One program declares no local types. |
+| Programs checked | 746 | Includes the 6 programs still awaiting archive names. One program declares no local types. |
 | Type records | 167,026 | 165,681 distinct 64-bit identifiers. Repeated declarations stay separate. |
 | Records with verified spellings | 1,799 | 1,712 OpenRage matches and 87 additional local matches. These represent 1,473 distinct spellings. |
 | Records still unnamed | 165,227 | A valid index and identifier pair do not establish a spelling. |
 | Imported module ranges | 5,617 | 19 different target programs. Each range length matches the target's declared type count. |
 | External script calls | 338,047 | All 4,576 caller and target pairs occur in the declared imports. An import alone does not imply a direct call. |
 
-After the story animation checks, the 8 scripts awaiting names contain 792 local records and 63 imports. Their five identified records carry the common compiler name `<PrivateImplementationDetails>`. These type matches supply no new script title.
+The 6 scripts awaiting names contain 425 local records and 47 imports. Their three identified records carry the common compiler name `<PrivateImplementationDetails>`. These type matches supply no new script title.
 
 The [reader](scan-script-types.cjs) checks the SHA-256 of each unpacked program against [the earlier body inventory](Native-program-checks.csv). It uses the header counts and module identities documented by SixNG 0.38.1 in `crates/sixng-core/src/scriptcode.rs`. Our local comparison identified a table at header field 0x30 with a 136-byte stride. Each record contains a 64-bit value at +16, a 32-bit value at +24 and a zero-based ordinal at +28. All 167,026 ordinals agree with position. In the 24-byte module entries the values at +16 and +20 form contiguous half-open ranges after the caller's local entries. Every target's program ID and separate header hash match. Module zero denotes the caller itself and is omitted from the import table.
 

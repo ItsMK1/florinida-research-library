@@ -11,7 +11,7 @@ The browser groups a **program, lookup function and literal key**. These three v
 - Choose **12 locations**. Unnamed script **28497506** uses two pedestrian keys and two vehicle keys at 483 calls. Each key keeps the same stored model value across the twelve linked layouts. Vehicle key **3cc9ea0d** has 94 calls and resolves through preset **16e031c4** to the Pegassi Tempesta. Key **a4d2dfbe** has 90 calls and resolves through **ffba5e01** to the Interstate '80 Yankee. Each vehicle has five placement records per layout. The two pedestrian keys are **32782ce0** and **2093475c**. See also the [event result written to field 278](Native-call-patterns.md).
 - Search **hopoutambush da8c78d3**. The 55 vehicle lookups have 18 linked layouts with three different presets. Their base models are the Gallivanter Baller, Declasse '86 Rancher and Vapid Sandking XL.
 - Choose **Same base vehicle**. Two groups with 200 calls have multiple preset IDs and just one underlying vehicle model per group. For example, **2ce757b1** maps to two Vapid Lowline presets in six layouts.
-- Search **eb70469c 8d74347d**. The vehicle key occurs in layout **5d6c72c6**, where the preset resolves to a Vapid Shifter. This layout is outside the sixteen linked to the unnamed caller. The browser shows the record for comparison only.
+- Search **eb70469c 8d74347d**. The vehicle key occurs in layout **5d6c72c6**, where the preset resolves to a Vapid Shifter. This layout is outside the sixteen linked to ambientobjectiveflowtasks. The browser shows the record for comparison only.
 
 ## Coverage
 
@@ -34,7 +34,7 @@ Choose **Additional comparisons** for 43 groups from the last row with separate 
 
 The first six rows represent 26,332 candidate groups and 212,729 sites. The [earlier layout index](Story-layouts.md) required a globally unique layout and role. Of the candidate groups here, 3,715 covering 100,696 calls lack that earlier program and key combination. The earlier index and its ambiguity records remain unchanged.
 
-Seven of the eight unnamed programs have direct keys in this set. Their 79 groups cover 1,097 calls. Of these, 77 groups covering 1,095 calls have a matching layout and usual role. Another 45 calls from unnamed programs have no direct key under this scan. A recurring vehicle or location can narrow a search for a script name. It cannot prove its spelling.
+Five of the six unnamed programs have direct keys in this set. Their 42 groups cover 949 calls. All 42 groups have a matching layout and usual role. Another 17 calls from unnamed programs have no direct key under this scan. A recurring vehicle or location can narrow a search for a script name. It cannot prove its spelling.
 
 ## Evidence and limits
 

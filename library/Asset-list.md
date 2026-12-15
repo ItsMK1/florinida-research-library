@@ -8,7 +8,7 @@ Series X 1.0.2.1 · [Browser](Asset-list.html) · [Script list](Script-enums.htm
 
 [Position 5510](Asset-list.html#a6e33afd43bec537) carries the 64-bit identifier a6e33afd43bec537. The name prop_am_notes_markings_puzzle_01a reproduces it and also gives the placement model key 63119be6. In the layout linked to unnamed script b1501266, the object has entity key b2c5bb33. The matching file records are levels.rpf ordinal 20504 and pack/core_bvh4/core_bvh4.rpf ordinal 179411. These observations identify a clue about the script. Its exact name remains unknown.
 
-The main library has 2,472 cards for identifiers with placement records. **Unnamed script assets** selects 49 whose layouts have links to unnamed scripts. The dedicated browser includes every position, even [one with placements but no file match](Asset-list.html#962a4ab7009f98a7). Search by asset hash, name, archive, model key or layout. Position numbers start at zero.
+The main library has 2,472 cards for identifiers with placement records. **Unnamed script assets** selects four whose layouts have links to unnamed scripts. The dedicated browser includes every position, even [one with placements but no file match](Asset-list.html#962a4ab7009f98a7). Search by asset hash, name, archive, model key or layout. Position numbers start at zero.
 
 ## Coverage and exceptions
 

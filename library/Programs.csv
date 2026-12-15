@@ -449,7 +449,7 @@ id,name,routines,direct_native_sites,distinct_natives,layout_ids,source
 974213cc,airportheistfinale,1001,9740,739,2,pack/story000/story000_script.rpf@18000@12c000
 9751caa8,activitypoint,3,0,0,0,pack/story000/story000_script.rpf@18000@485d0
 9794376e,hangoutpartnercollectfromwork,252,1229,168,1,pack/story000/story000_script.rpf@18000@17c1000
-97b68a88,,738,1322,208,1,pack/story000/story000_script.rpf@18000@2ec5000
+97b68a88,trunkcollisionpredatoralligator,738,1322,208,1,pack/story000/story000_script.rpf@18000@2ec5000
 981c2eb3,pilotcar,90,145,42,1,pack/story000/story000_script.rpf@18000@2288000
 981ef5ac,antiquerecover,115,74,45,1,pack/story000/story000_script.rpf@18000@37e000
 985e94e6,finalchapterwindowtoss,262,1038,163,1,pack/story000/story000_script.rpf@18000@12f1000
@@ -693,7 +693,7 @@ ea479ccd,conveniencestorerobberyfleeingrobber,259,1558,201,5,pack/story000/story
 ea6a7c88,keysbosscollectganado,88,178,60,1,pack/story000/story000_script.rpf@18000@1b8f000
 ea776004,conveniencestoregator,412,3841,310,1,pack/story000/story000_script.rpf@18000@e2d000
 eb012729,quickquestionpartygirl,186,643,167,2,pack/story000/story000_script.rpf@18000@2395000
-eb70469c,,905,4087,412,16,pack/story000/story000_script.rpf@18000@201000
+eb70469c,ambientobjectiveflowtasks,905,4087,412,16,pack/story000/story000_script.rpf@18000@201000
 ebc937a3,multilevelmarketingdelivery1,198,1609,226,1,pack/story000/story000_script.rpf@18000@1fba000
 ed912b03,streetracermeet,156,1229,220,1,pack/story000/story000_script.rpf@18000@2c86000
 edb403df,ambientgolf,5,0,0,0,pack/story000/story000_script.rpf@18000@200000

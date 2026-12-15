@@ -2,9 +2,18 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Two script names from task and encounter clues
+
+The [latest matches](Script-name-tasks.csv) bring script coverage to **740 of 746**. Each spelling matches both the stored 32-bit JOAAT and 64-bit script archive hash. ViceRPF and the independent JavaScript implementation agree. The remaining programs are `28497506`, `3696363d`, `57612abc`, `6d980871`, `b1501266` and `f826e688`.
+
+- **ambientobjectiveflowtasks** (`eb70469c`) links to 16 layouts, including [grocery delivery](Stage-records.html#4928d7aa.544.96d0ef1f), motel haircut and mechanic intro. This mix suggested the search terms. Layout `9736d046` still has no verified spelling.
+- **trunkcollisionpredatoralligator** (`97b68a88`) shares a name with its layout. The [gator and driver recording](Story-motion.html#48bc100c) and model `crr_alligator_american_m_02` in the layout provided clues. The basename matches the layout ID. The path with the `scriptlayout/` prefix matches archive key `74146ed6` and file hash `e39643faae54d79b`.
+
+The [remaining overlap](Script-review-overlap.csv) contains two calls to `24e30812cedc0559`. Naming the first program moved 37 calls out of the unnamed group. The 102 disputed native labels and all original call sites are unchanged. These checks establish names only. Gameplay remains untested.
+
 ## Two names from story animations
 
-The [two script spellings](Script-name-recordings.csv) bring the total to **738 of 746** programs. The [layout records](Story-name-matches.csv) supply a separate check. Each script name reproduces the stored JOAAT and 64-bit archive hash. Each layout basename reproduces the internal layout ID, and adding `scriptlayout/` reproduces both archive identifiers. Both layout keys occur in the same routine in each corresponding program.
+The [two script spellings](Script-name-recordings.csv) brought the earlier total to 738 of 746 programs. The [layout records](Story-name-matches.csv) supply a separate check. Each script name reproduces the stored JOAAT and 64-bit archive hash. Each layout basename reproduces the internal layout ID, and adding `scriptlayout/` reproduces both archive identifiers. Both layout keys occur in the same routine in each corresponding program.
 
 | Program | Verified name | Layout basename |
 | --- | --- | --- |
@@ -19,25 +28,25 @@ The [recording dictionary](Story-motion.html#e428b918) includes the same table n
 
 ## Text calls in unnamed scripts
 
-[Text calls](Text-calls.md) traces 37 inputs in five unnamed scripts. In a newly named program, one [proposed table request](Text-calls.html#e15a8196.000342) in e15a8196 identifies a table with just one row. The same program uses that row key before a proposed prompt call.
+[Text calls](Text-calls.md) traces 17 inputs in three unnamed scripts. In a newly named program, one [proposed table request](Text-calls.html#e15a8196.000342) in e15a8196 identifies a table with just one row. The same program uses that row key before a proposed prompt call.
 
 ## English text keys in unnamed scripts
 
-[Text keys](Text-keys.md) compares 629 occurrences in the eight unnamed scripts with local table indexes. The [Ocean Beach key](Text-keys.html#2b180578) occurs in four scripts. A [different key in murderisland](Text-keys.html#f9cbfff2) precedes a disputed call. Both questions remain open.
+[Text keys](Text-keys.md) compares 72 occurrences in the six unnamed scripts with local table indexes. The [Ocean Beach key](Text-keys.html#2b180578) occurs in four scripts. A [different key in murderisland](Text-keys.html#f9cbfff2) precedes a disputed call. Both questions remain open.
 
 ## Scenario constants in b1501266 and eb70469c
 
-[Two calls in b1501266](Scenario-calls.html#b1501266.001222) share the same scenario key and coordinates. In [eb70469c](Scenario-calls.html#eb70469c.01d27f) all six switch cases and the default branch rejoin before the scenario call. These observations leave the names open.
+[Two calls in b1501266](Scenario-calls.html#b1501266.001222) share the same scenario key and coordinates. In [eb70469c](Scenario-calls.html#eb70469c.01d27f) all six switch cases and the default branch rejoin before the scenario call. Program b1501266 remains unnamed.
 
 The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matching a standing cellphone scenario. In eb70469c, two other sites match a [standing scenario](Scenario-layouts.html#17dde815.7) and a kneeling scenario. The constants cannot establish a particular layout, action or script name.
 
 ## Other input paths at bf3072e0cffae89e
 
-[Interaction inputs](Interaction-inputs.md) accounts for the remaining 360 sites, including two alternate lookup paths and a possible action in [eb70469c](Interaction-inputs.html#eb70469c.03cfe4). The name remains disputed.
+[Interaction inputs](Interaction-inputs.md) accounts for the remaining 360 sites, including two alternate lookup paths and a possible action in [eb70469c](Interaction-inputs.html#eb70469c.03cfe4). The native label remains disputed.
 
 ## First-argument fields at bf3072e0cffae89e
 
-[Interaction fields](Interaction-fields.md) adds 721 checks outside the array sample. Of these, 267 share an offset with writes in the same program. All 30 checks in the field sample for eb70469c have a candidate action. The first argument is passed directly between the two routines for one of those checks. The exact predicate and script name remain unknown.
+[Interaction fields](Interaction-fields.md) adds 721 checks outside the array sample. Of these, 267 share an offset with writes in the same program. All 30 checks in the field sample for eb70469c have a candidate action. The first argument is passed directly between the two routines for one of those checks. The exact predicate remains unknown.
 
 ## Bison and fe34bda9fcf6b6b6
 
@@ -55,9 +64,9 @@ The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matc
 
 [Interaction arrays](Interaction-arrays.md) links 346 checks to possible writes of interaction results. Four checks retain multiple action IDs. The matches do not identify the exact condition tested.
 
-## Conversation evidence in unnamed scripts
+## Conversation evidence in two scripts
 
-[Conversation paths](Conversations.md) records eight guarded stops in f826e688 and two character checks in 97b68a88. The new paths leave both program names open.
+[Conversation paths](Conversations.md) records eight guarded stops in f826e688 and two character checks in 97b68a88. The latter now has the verified name trunkcollisionpredatoralligator.
 
 ## Reused audio label
 
@@ -73,11 +82,11 @@ The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matc
 
 ## Interface calls
 
-[Interface slots](Type-windows.md) connects candidate routines to 43 call sites for nine disputed IDs. Fifteen types in two unnamed programs have ranges for both dynamic update interfaces. Shared routines and local routines are distinguished. The associations leave the labels open.
+[Interface slots](Type-windows.md) connects candidate routines to 43 call sites for nine disputed IDs. Fifteen types in 57612abc and eb70469c have ranges for both dynamic update interfaces. Shared routines and local routines are distinguished. The associations leave the labels open.
 
-## Shared types in the eight unnamed programs
+## Shared types in the six unnamed programs
 
-[Type families](Type-families.md) finds 17 imported links to four target types. Program `57612abc` shares a target with five Cuban robbery scripts. The evidence narrows possible names without establishing the exact spelling. All eight remain open.
+[Type families](Type-families.md) finds six imported links to three target types. Program `57612abc` shares a target with five Cuban robbery scripts. The evidence narrows possible names without establishing the exact spelling. All six remain open.
 
 ## Vehicle speed and clearance
 
@@ -97,7 +106,7 @@ The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matc
 
 ## Layout identifiers in unnamed scripts
 
-[Layout pairs](Layout-pairs.md) cover 36 pairs across the eight unnamed programs. Five programs share their internal ID with a layout. The Fleeca comparison now includes a local label and five related virtual tables. Twelve layouts in `28497506` fit a shared prefix and numbered suffixes. Neither pattern establishes a script spelling.
+[Layout pairs](Layout-pairs.md) cover 19 pairs across the six unnamed programs. Four programs share their internal ID with a layout. The Fleeca comparison now includes a local label and five related virtual tables. Twelve layouts in `28497506` fit a shared prefix and numbered suffixes. Neither pattern establishes a script spelling.
 
 ## Interaction callback evidence
 
@@ -113,7 +122,7 @@ The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matc
 
 ## Script identities
 
-[Kerosene Research](https://kerosene.gg/research/database/) by ACDevkit and contributors supplied [two script names](Script-name-kerosene.csv), `atvspeedersstunt4x4` and `iecarcrashtrappedinfire`. Both matched the local JOAAT and 64-bit archive keys. At that stage 736 of 746 programs had names. The two story animation matches above bring the total to 738.
+[Kerosene Research](https://kerosene.gg/research/database/) by ACDevkit and contributors supplied [two script names](Script-name-kerosene.csv), `atvspeedersstunt4x4` and `iecarcrashtrappedinfire`. Both matched the local JOAAT and 64-bit archive keys. At that stage 736 of 746 programs had names. The two later pairs of matches brought the total to 740.
 
 The [preceding two matches](Script-name-references.csv) brought the library to 734. Search for `keysgohomeandsleep` or `compoundbikerdrugfacility` in the library or use **Called by script** in Functions.
 

@@ -93,7 +93,7 @@ function derive(db,raw){
   }).sort((a,b)=>Number(!!a[1])-Number(!!b[1])||Number(!a[4])-Number(!b[4]));
   const unknown=children.filter(c=>!c[1]),foreign=children.filter(c=>c[4]);
   const tags=[foreign.length?'imported':'local',unknown.length?'unnamed':'',children.some(c=>!c[5])?'empty':'',g[0][7]==='6'?'deepest':'',unknown.some(c=>c[4])?'lead':''].filter(Boolean);
-  const title=[name,ref,base.name,base.joaat,base.name64,g.length+' links',...tags,...unique(unknown.map(c=>c[0].slice(0,8)))].filter(Boolean).join(' ');
+  const title=[name,ref,base.name,base.joaat,base.name64,g.length+' links',...tags,...unique(children.map(c=>c[0].slice(0,8)))].filter(Boolean).join(' ');
   catalog.push([ref,title]);families.push([ref,title,parent||'',g[0][6],+g[0][7],+g[0][9],+g[0][10],tags,children]);
  }
  assert.equal(catalog.length,8308);
@@ -110,7 +110,7 @@ function browser(js){
  els.explore.onclick();assert(details().includes('3696363d.19'));
  els.open.onclick();assert(details().includes('f826e688.105'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',8308],['lead',4],['unnamed',33],['imported',255],['local',8053],['empty',66],['deepest',1]]){
+ for(const [f,n] of [['',8308],['lead',3],['unnamed',22],['imported',255],['local',8053],['empty',66],['deepest',1]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='57612abc.3 cubanbankrobberydowntown';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));

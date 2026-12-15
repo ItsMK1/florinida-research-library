@@ -17,8 +17,8 @@ table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{v
 <p>Browse 15,487 records in 775 story layouts. Each result groups one layout, field and entity key. A script can reference several layouts that use the same key.</p>
 <div class="tools"><input id="q" type="search" aria-label="Search records" placeholder="Layout, script, entity, prop, stage, native or site" autocomplete="off">
 <select id="slot" aria-label="Field offset"><option value="">All fields</option></select>
-<select id="filter" aria-label="Evidence"><option value="">All evidence</option><option value="named">Named props</option><option value="missing">Asset without a name</option><option value="literal">Literal matches</option><option value="direct">One-input native follows</option><option value="anonymous">Unnamed script layouts</option><option value="unknown">Unnamed script literals</option><option value="points">Point lists</option></select><button id="clear">Clear</button></div>
-<div class="tabs"><button id="groceries">Grocery delivery</button><button id="calls">Placed entity calls</button><button id="unnamed">Unnamed script matches</button><button id="route">77 points</button><a href="Stage-assets.csv">Asset names CSV</a><a href="Lookup-comparisons.csv">Lookup comparisons CSV</a></div>
+<select id="filter" aria-label="Evidence"><option value="">All evidence</option><option value="named">Named props</option><option value="missing">Asset without a name</option><option value="literal">Literal matches</option><option value="direct">One-input native follows</option><option value="anonymous">Unnamed script layouts</option><option value="tasks">Ambient task literals</option><option value="unknown">Unnamed script literals</option><option value="points">Point lists</option></select><button id="clear">Clear</button></div>
+<div class="tabs"><button id="groceries">Grocery delivery</button><button id="calls">Placed entity calls</button><button id="unnamed">Ambient task matches</button><button id="route">77 points</button><a href="Stage-assets.csv">Asset names CSV</a><a href="Lookup-comparisons.csv">Lookup comparisons CSV</a></div>
 <div class="paging"><span id="total" role="status"></span><button id="prev">Previous</button><button id="next">Next</button></div>
 <div class="panes"><section id="records" aria-label="Results"></section><section id="info" aria-label="Record details"></section></div></main>
 <footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>6.9% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>7.6% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Stage-data.js"></script>
@@ -35,7 +35,7 @@ const all=Object.entries(data).map(([ref,[layout,asset,name,programs,raw,sites]]
  const [id,slot,key]=ref.split('.'),count=raw.reduce((n,r)=>n+r[13].length,0);
  const anon=programs.filter(p=>p[1]==='Unnamed script').map(p=>p[0]);
  const text=[ref,layout,asset,name,...slots[slot],...programs.flat(),...raw.flatMap(r=>[r[1],r[9],r[10]]),...sites.flat(),...sites.map(x=>functions[x[8]]?.[0])].join(' ').toLowerCase();
- const filters={named:name,missing:asset&&!name,literal:sites.length,direct:sites.some(r=>r[9]==='1'&&r[3]==='02e'),anonymous:anon.length,unknown:sites.some(r=>anon.includes(r[0])),points:count};
+ const filters={named:name,missing:asset&&!name,literal:sites.length,direct:sites.some(r=>r[9]==='1'&&r[3]==='02e'),anonymous:anon.length,tasks:sites.some(r=>r[0]==='eb70469c'),unknown:sites.some(r=>anon.includes(r[0])),points:count};
  return {ref,id,slot,key,layout,asset,name,programs,raw,sites,count,text,filters};
 }).sort((a,b)=>b.sites.length-a.sites.length||b.raw.length-a.raw.length||a.ref.localeCompare(b.ref));
 let matches=[],offset=0,buttons=[];
@@ -93,7 +93,7 @@ function search(){
 }
 function choose(s='',f=''){$('q').value=s;$('slot').value='';$('filter').value=f;search()}
 $('q').oninput=search;$('slot').onchange=search;$('filter').onchange=search;
-$('clear').onclick=()=>choose();$('groceries').onclick=()=>choose('4928d7aa.544.96d0ef1f');$('calls').onclick=()=>choose('4467610','direct');$('unnamed').onclick=()=>choose('','unknown');$('route').onclick=()=>choose('5cbda7ae.592.05f5275a');
+$('clear').onclick=()=>choose();$('groceries').onclick=()=>choose('4928d7aa.544.96d0ef1f');$('calls').onclick=()=>choose('4467610','direct');$('unnamed').onclick=()=>choose('','tasks');$('route').onclick=()=>choose('5cbda7ae.592.05f5275a');
 $('next').onclick=()=>{if(offset+10<matches.length){offset+=10;render()}};$('prev').onclick=()=>{if(offset){offset-=10;render()}};
 function hashSearch(){const ref=location.hash.slice(1);choose(Object.hasOwn(data,ref)?ref:'')}
 window.onhashchange=hashSearch;hashSearch();

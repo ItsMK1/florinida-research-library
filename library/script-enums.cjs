@@ -101,7 +101,7 @@ function browser(js){
  controls[2].onclick();assert(controls[0].textContent.startsWith('51'));controls[1].onclick();
  els.anon.onclick();assert(details().includes('eb70469c.6'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',27663],['sequential',12604],['bits',3030],['wide',1609],['repeated',233],['empty',93],['unnamed',153],['keys',3],['named',6]]){
+ for(const [f,n] of [['',27663],['sequential',12604],['bits',3030],['wide',1609],['repeated',233],['empty',93],['unnamed',60],['keys',3],['named',6]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  location.hash='#eb70469c';window.onhashchange();assert(els.total.textContent.endsWith(' of 72'));

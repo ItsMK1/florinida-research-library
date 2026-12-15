@@ -140,7 +140,7 @@ function browser(js){
  els.second.onclick();assert(details().includes('1343.4421')&&details().includes('a98783f1'));
  els.third.onclick();assert(details().includes('0c3f505a')&&details().includes('NO LOCAL SCENARIO DEFINITION'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',2307],['unnamed',4],['switch',25],['packed',1031],['fields',188],['vector',192],['missing',2],['untraced',685],['defined',1620],['additional',66],['helper',26]]){
+ for(const [f,n] of [['',2307],['unnamed',2],['switch',25],['packed',1031],['fields',188],['vector',192],['missing',2],['untraced',685],['defined',1620],['additional',66],['helper',26]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='eb70469c 0e726ecf';els.q.oninput();assert(details().includes('035d09'));

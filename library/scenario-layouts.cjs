@@ -103,7 +103,7 @@ function derive(db,privateScan=false){
   function literals(kind,k){
    const rows=locs[kind+'.'+k]||[];
    if(rows.length)tags.add(kind+'_site');
-   for(const [p] of rows)if(!programs.has(p)){tags.add('unnamed');terms.add(p)}
+   for(const [p] of rows){terms.add(p);if(!programs.has(p))tags.add('unnamed')}
   }
   literals('layout',id);
   const pts=group.map(([layout,ord,key,scenario,model,x,y,z,w,refs],i)=>{
@@ -142,9 +142,9 @@ function browser(js){
  assert(details().includes('122 points')&&details().includes('Scenario-links.html#'));
  const selector=els.info.children.find(x=>x.onchange);selector.value='121';selector.onchange();assert(details().includes('Point 121 '));
  els.second.onclick();assert(details().includes('NO LOCAL SCENARIO DEFINITION')&&details().includes('b5a60b27'));
- els.third.onclick();assert(details().includes('Unnamed'));
+ els.third.onclick();assert(details().includes('Unnamed')&&details().includes('b1501266')&&details().includes('a98783f1'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',3240],['undefined_id',3],['clip',3122],['ped_set',1358],['layout_site',21],['scenario_site',2861],['world_pair',1239],['unnamed',644],['reused',2446],['references',3127]]){
+ for(const [f,n] of [['',3240],['undefined_id',3],['clip',3122],['ped_set',1358],['layout_site',21],['scenario_site',2861],['world_pair',1239],['unnamed',206],['reused',2446],['references',3127]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='b1501266 a98783f1';els.q.oninput();assert(details().includes('0011fc'));

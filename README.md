@@ -2,11 +2,11 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**547,157 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**547,160 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
-## Script names from story animations
+## Six script names still open
 
-[Two script names](library/Script-name-recordings.csv) bring coverage to **738 of 746**. The [evidence](library/Name-review.md) connects each name to a story dictionary and a layout. Both script identifiers and all three layout identifiers match. Eight scripts remain unnamed.
+The [two latest script names](library/Script-name-tasks.csv) bring coverage to **740 of 746**. Search for **ambientobjectiveflowtasks** or **trunkcollisionpredatoralligator**. The [evidence](library/Name-review.md) covers both script hashes and the alligator encounter layout. The [previous two matches](library/Script-name-recordings.csv) came from story animations.
 
 ## Story layouts
 
@@ -24,15 +24,15 @@ Choose **Interaction verbs** in the [offline library](library/Library.html) to e
 
 ## Goal context research
 
-Use the [offline call browser](library/Contexts.html) to trace 314 input IDs across seven proposed native operations. Filter by unnamed scripts to inspect 111 calls, including four callback pairs in **eb70469c**. The [evidence notes](library/Contexts.md) explain the 16 tentative hash matches and why the activation label remains disputed.
+Use the [offline call browser](library/Contexts.html) to trace 314 input IDs across seven proposed native operations. Filter by unnamed scripts to inspect 63 calls. Search **eb70469c** separately to see four callback pairs in **ambientobjectiveflowtasks**. The [evidence notes](library/Contexts.md) explain the 16 tentative hash matches and why the activation label remains disputed.
 
 ## Script lookups
 
 Inspect [interaction checks](library/Interaction-checks.html) in 158 programs. Compare the zero and nonzero paths at 1,923 calls to a disputed native. The [evidence guide](library/Interaction-checks.md) explains the 187 additional nonzero matches, including four where another branch can enter the sequence. The original label remains under review.
 
-Browse [15,487 stage records](library/Stage-records.html) and 7,085 points from seven additional layout fields. Choose **Grocery delivery** to see how a literal in unnamed script **eb70469c** links to a layout and the following native call. The [stage guide](library/Stage-records.md) covers 885 prop names and 43 additional lookup comparisons.
+Browse [15,487 stage records](library/Stage-records.html) and 7,085 points from seven additional layout fields. Choose **Grocery delivery** to see how a literal in **ambientobjectiveflowtasks** (eb70469c) links to a layout and the following native call. The [stage guide](library/Stage-records.md) covers 885 prop names and 43 additional lookup comparisons.
 
-Explore [3,689 persistent characters](library/Persistent-characters.html) and 6,861 placement records. Search **4bdc9720** to follow two calls from an unnamed script to the candidate **player_jason**. The [character guide](library/Persistent-characters.md) explains the evidence for 160 provisional names and the 40 profiles without a matched pedestrian set.
+Explore [3,689 persistent characters](library/Persistent-characters.html) and 6,861 placement records. Search **4bdc9720** to follow two calls from **ambientobjectiveflowtasks** to the candidate **player_jason**. The [character guide](library/Persistent-characters.md) explains the evidence for 160 provisional names and the 40 profiles without a matched pedestrian set.
 
 Open [Script lookups](library/Script-lookups.html) in the offline pack to search 27,131 groups from nine lookup functions. The [evidence guide](library/Script-lookups.md) explains the 658 groups that keep a model key across layouts and the 101 with different model keys. Search **28497506** for the unnamed program with twelve locations. The browser also shows unmatched keys and role differences.
 
@@ -44,7 +44,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Story animation dictionaries
 
-[Search 9,189 story dictionaries](library/Story-motion.html) with 181,472 clip records, including 256 clips from the earlier scenario pass. The browser withholds timing for 36,629 records with missing windows. [A recording](library/Story-motion.html#e428b918) shares a table name and a placement model with [an unnamed script](library/Story-motion.md). Playback remains untested.
+[Search 9,189 story dictionaries](library/Story-motion.html) with 181,472 clip records, including 256 clips from the earlier scenario pass. The browser withholds timing for 36,629 records with missing windows. [A recording](library/Story-motion.html#e428b918) shares a table name and a placement model with [smallcamperspotsmithridatismguy](library/Story-motion.md). Playback remains untested.
 
 ## File name evidence
 
@@ -62,7 +62,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Text keys in scripts
 
-[Browse 19,817 English text keys](library/Text-keys.html) that match script constants at 57,846 sites. The [comparison](library/Text-keys.md) covers all eight unnamed programs and retains [ambiguous sources](library/Text-keys.html#22216576). Check the [disputed native example](library/Text-keys.html#f9cbfff2) alongside six other programs using the same number.
+[Browse 19,817 English text keys](library/Text-keys.html) that match script constants at 57,846 sites. The [comparison](library/Text-keys.md) covers all six unnamed programs and retains [ambiguous sources](library/Text-keys.html#22216576). Check the [disputed native example](library/Text-keys.html#f9cbfff2) alongside six other programs using the same number.
 
 ## Route fields
 
@@ -70,7 +70,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Interaction inputs
 
-[Browse 360 more checks](library/Interaction-inputs.html) for the busiest disputed native. The three input samples now span 1,923 sites. [Compare two input paths](library/Interaction-inputs.html#0206057f.031356) or [inspect a pair of matching offsets](library/Interaction-inputs.html#eb70469c.03cfe4) in an unnamed script. The [evidence](library/Interaction-inputs.md) leaves the exact native label open.
+[Browse 360 more checks](library/Interaction-inputs.html) for the busiest disputed native. The three input samples now span 1,923 sites. [Compare two input paths](library/Interaction-inputs.html#0206057f.031356) or [inspect a pair of matching offsets](library/Interaction-inputs.html#eb70469c.03cfe4) in ambientobjectiveflowtasks. The [evidence](library/Interaction-inputs.md) leaves the exact native label open.
 
 ## Ambient point sources
 
@@ -78,7 +78,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Scenario calls
 
-[Inspect 2,307 calls](library/Scenario-calls.html) to six scenario functions. The [comparison](library/Scenario-calls.md) identifies 1,622 candidate inputs and keeps 685 untraced calls visible. Follow [a six-case switch](library/Scenario-calls.html#eb70469c.01d27f) or [literal coordinates](library/Scenario-calls.html#b1501266.001222) in two unnamed scripts.
+[Inspect 2,307 calls](library/Scenario-calls.html) to six scenario functions. The [comparison](library/Scenario-calls.md) identifies 1,622 candidate inputs and keeps 685 untraced calls visible. Follow [a six-case switch](library/Scenario-calls.html#eb70469c.01d27f) or [literal coordinates](library/Scenario-calls.html#b1501266.001222) in b1501266.
 
 ## Scenario groups
 
@@ -86,11 +86,11 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Scenario layouts
 
-[Explore 10,837 points in 3,240 layouts](library/Scenario-layouts.html), including [a custom layout with 122 points](library/Scenario-layouts.html#703e02f3.121). The [method](library/Scenario-layouts.md) covers three missing scenario definitions, 5,012 character set matches and four literal sites in unnamed programs. Coordinates are local to the plot.
+[Explore 10,837 points in 3,240 layouts](library/Scenario-layouts.html), including [a custom layout with 122 points](library/Scenario-layouts.html#703e02f3.121). The [method](library/Scenario-layouts.md) covers three missing scenario definitions, 5,012 character set matches and two literal sites in unnamed program b1501266. Coordinates are local to the plot.
 
 ## Interaction fields
 
-[Compare 721 field reads](library/Interaction-fields.html) at the most frequently used disputed native. Matching writes suggest one candidate action for 246 checks and several for 21. In [unnamed program eb70469c](library/Interaction-fields.html#eb70469c.0388a5), a direct call links the reading and writing routines. The [method](library/Interaction-fields.md) explains why this leaves the label open.
+[Compare 721 field reads](library/Interaction-fields.html) at the most frequently used disputed native. Matching writes suggest one candidate action for 246 checks and several for 21. In [ambientobjectiveflowtasks (eb70469c)](library/Interaction-fields.html#eb70469c.0388a5), a direct call links the reading and writing routines. The [method](library/Interaction-fields.md) explains why this leaves the label open.
 
 ## Route ID matches
 
@@ -106,7 +106,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Conversation paths
 
-[Browse 687 direct conversation keys](library/Conversations.html), including [eight check and stop pairs](library/Conversations.html#4972406c) and [a character choice](library/Conversations.html#da93840c) in two unnamed scripts. The [method](library/Conversations.md) explains when a zero result skips additional instructions and how the keys overlap with the audio index.
+[Browse 687 direct conversation keys](library/Conversations.html), including [eight check and stop pairs](library/Conversations.html#4972406c) and [a character choice](library/Conversations.html#da93840c) in trunkcollisionpredatoralligator. The [method](library/Conversations.md) explains when a zero result skips additional instructions and how the keys overlap with the audio index.
 
 ## Audio keys
 
@@ -122,11 +122,11 @@ The [asset browser](library/Asset-list.html) compares 36,510 identifiers with th
 
 ## Enum layout matches
 
-The [layout comparison](library/Enum-layouts.html) connects 40,281 script list positions to keys in story layouts. Follow [39 volume keys](library/Enum-layouts.html#eb70469c.55) in an unnamed script or compare [a stage key shared across layouts](library/Enum-layouts.html#eb70469c.102). The [method](library/Enum-layouts.md) distinguishes recorded lookup calls from numeric matches alone.
+The [layout comparison](library/Enum-layouts.html) connects 40,281 script list positions to keys in story layouts. Follow [39 volume keys](library/Enum-layouts.html#eb70469c.55) in ambientobjectiveflowtasks or compare [a stage key shared across layouts](library/Enum-layouts.html#eb70469c.102). The [method](library/Enum-layouts.md) distinguishes recorded lookup calls from numeric matches alone.
 
 ## Script enums
 
-The [script enum browser](library/Script-enums.html) shows 605,352 values from 722 programs, including seven unnamed scripts. Compare [two lists sharing three keys](library/Script-enums.html#48391b87.638) or search the original values in hexadecimal. The [evidence guide](library/Script-enums.md) explains the candidate names and how these lists differ from archived definitions.
+The [script enum browser](library/Script-enums.html) shows 605,352 values from 722 programs, including five unnamed scripts. Compare [two lists sharing three keys](library/Script-enums.html#48391b87.638) or search the original values in hexadecimal. The [evidence guide](library/Script-enums.md) explains the candidate names and how these lists differ from archived definitions.
 
 ## Slot paths to disputed calls
 
@@ -164,9 +164,9 @@ Choose **Waypoint inputs** to search [672 recording inputs](library/Waypoint-inp
 
 ## Archive names and unresolved scripts
 
-Choose **Layout identifiers** to search [2,597 script and layout links](library/Layout-pairs.md). The new [184 layout names](library/Story-name-matches.csv) match both file hashes and the internal layout ID.
+Choose **Layout identifiers** to search [2,597 script and layout links](library/Layout-pairs.md). The new [185 layout names](library/Story-name-matches.csv) match both file hashes and the internal layout ID.
 
-[Archive name search](library/Archive-names.md) links **58,343 distinct names** to 72,765 previously unnamed file entries. Of those entries, 44,681 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies 39 calls from unnamed programs to disputed natives. 102 label reviews remain open.
+[Archive name search](library/Archive-names.md) links **58,346 distinct names** to 72,768 previously unnamed file entries. Of those entries, 44,684 matched both stored identifiers and 28,084 had only a 64-bit hash. These include names from ViceMenu, Kerosene and local animation dictionaries. The [script review](library/Script-review-overlap.csv) identifies two calls from unnamed programs to the same disputed native. 102 label reviews remain open.
 
 **Native call patterns** links [401 local calls and 560 comparisons](library/Native-call-patterns.md). Four more OpenRage labels are provisional. Three of these checks use VISE v0.6.0 signature research from letilav0 and contributors.
 
@@ -184,7 +184,7 @@ Download the **full offline pack** from [Releases](https://github.com/ItsMK1/flo
 
 The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
 
-- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 738 named scripts and 4,672 native labels including provisional names. 8 scripts and 2,157 native IDs remain unresolved.
+- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 740 named scripts and 4,672 native labels including provisional names. 6 scripts and 2,157 native IDs remain unresolved.
 - [Script type browser](library/Script-types.html) · 167,026 type records with [5,617 imported module ranges](library/Script-types.md) and 1,473 distinct verified type names.
 - [Menu animation and spawner research](library/Menu-notes.md)
 - [Scenario definitions and story animation references](library/Scenario-links-notes.md)
@@ -205,7 +205,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**6.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 547,157 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**6.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 547,160 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (7.6%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

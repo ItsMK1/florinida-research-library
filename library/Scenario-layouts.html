@@ -86,7 +86,7 @@ function search(){
  start=0;active=rows[0]?.[0];paint();
 }
 function jump(ref){q.value='';filter.value='';rows=all;const i=all.indexOf(idx.get(ref));start=i<0?0:10*Math.floor(i/10);active=i<0?rows[0][0]:ref;paint()}
-for(const [id,r]of Object.entries({first:'703e02f3',second:'649d5182',third:'17dde815'}))$(id).onclick=()=>jump(r);
+for(const [id,r]of Object.entries({first:'703e02f3',second:'649d5182',third:'0db7eb40'}))$(id).onclick=()=>jump(r);
 q.oninput=filter.onchange=search;$('clear').onclick=()=>jump('');
 $('prev').onclick=()=>{start-=10;active=rows[start][0];paint()};$('next').onclick=()=>{start+=10;active=rows[start][0];paint()};
 window.onhashchange=()=>jump(location.hash.slice(1).split(".")[0]);jump(location.hash.slice(1).split(".")[0]||'703e02f3');

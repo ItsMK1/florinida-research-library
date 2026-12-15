@@ -122,7 +122,7 @@ function browser(js){
  els.second.onclick();assert(details().includes('01140a')&&details().includes('ff374d53')&&details().includes('072b3ff4'));
  els.third.onclick();assert(details().includes('006ffa')&&details().includes('jump'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',687],['unnamed',9],['paired',114],['longer',21],['character',12],['audio',520],['new',167]]){
+ for(const [f,n] of [['',687],['unnamed',1],['paired',114],['longer',21],['character',12],['audio',520],['new',167]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='f826e688 00e442';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));

@@ -5,7 +5,7 @@ const file=path.join(__dirname,'Script-layout-checks.csv');
 function build(db){
  const named=new Map(db.prepare('SELECT id,name FROM program_names').all().map(x=>[x.id,x.name]));
  const scope=db.prepare('SELECT id FROM programs EXCEPT SELECT id FROM program_names').all().map(x=>x.id);
- for(const f of ['Script-name-layouts.csv','Script-name-references.csv','Script-name-kerosene.csv','Script-name-recordings.csv'])for(const line of fs.readFileSync(path.join(__dirname,f),'utf8').trim().split(/\r?\n/).slice(1)){
+ for(const f of ['Script-name-layouts.csv','Script-name-references.csv','Script-name-kerosene.csv','Script-name-recordings.csv','Script-name-tasks.csv'])for(const line of fs.readFileSync(path.join(__dirname,f),'utf8').trim().split(/\r?\n/).slice(1)){
   const id=line.split(',')[0];assert(named.delete(id));scope.push(id);
  }
  assert.equal(scope.length,20);assert.equal(named.size,726);

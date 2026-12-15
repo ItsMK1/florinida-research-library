@@ -1,6 +1,6 @@
 # Player actions and verbs · Series X 1.0.2.1
 
-Open [Library.html](Library.html) and choose **Interaction verbs**. Search for `talk` to find ID `e546133a` and the options and presets that reference it. Choose **Player actions** and search for `offset lead eb70469c` to inspect two setup values associated with an unnamed script. Use the [call table](Interaction-calls.csv) for individual sites. Import identifiers as text to preserve leading zeroes.
+Open [Library.html](Library.html) and choose **Interaction verbs**. Search for `talk` to find ID `e546133a` and the options and presets that reference it. Choose **Player actions** and search for `offset lead eb70469c` to inspect two setup values associated with ambientobjectiveflowtasks. Use the [call table](Interaction-calls.csv) for individual sites. Import identifiers as text to preserve leading zeroes.
 
 ## What was identified
 
@@ -13,7 +13,7 @@ Five local player-action metadata files contain 709 action definitions, 173 acti
 
 ## Which scripts use these IDs?
 
-The scan checked 18,366 calls across 465 scripts. A link requires an immediately preceding 32-bit literal and a matching key in the expected table. The scanner rejects a literal if a direct jump can enter at the call. This excludes three apparent matches. All 332 distinct retained values resolve in the corresponding tables. The other 554 calls remain unlinked. Six unnamed programs account for 180 calls, of which 171 have literal links.
+The scan checked 18,366 calls across 465 scripts. A link requires an immediately preceding 32-bit literal and a matching key in the expected table. The scanner rejects a literal if a direct jump can enter at the call. This excludes three apparent matches. All 332 distinct retained values resolve in the corresponding tables. The other 554 calls remain unlinked. Two unnamed programs account for 37 calls, all with literal links.
 
 | Proposed operation | RVA | Calls | Linked | Distinct inputs |
 | --- | --- | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ The source proposes `PLAYER::IS_PLAYER_CONTROL_ON`. The evidence favors a check 
 
 The [guard table](Interaction-guards.csv) contains 295 checks followed by proposed option removal and 352 followed by proposed group removal. In each, the zero branch lands immediately after removal and the nonzero path repeats the exact load before the removal call. The scanner excludes extra explicit branch targets inside this sequence. Filter for a nonempty `prior_guard` to find the 64 adjacent pairs in ten scripts. Fifty-eight check the option first and six check the group first.
 
-In unnamed program `eb70469c`, 17 such pairs occur. Seven share the same two field offsets as a [setup sequence](Interaction-setups.csv) in that program. The setup requires a group registration result stored in a field followed by a reload of that offset, a constant action ID, an option addition and a store to a different field. The cleanup matches cover actions `881f0204` and `86466347`. Distinct objects can reuse the same field offsets. This evidence cannot identify the instance or name the program.
+In `ambientobjectiveflowtasks` (`eb70469c`), 17 such pairs occur. Seven share the same two field offsets as a [setup sequence](Interaction-setups.csv) in that program. The setup requires a group registration result stored in a field followed by a reload of that offset, a constant action ID, an option addition and a store to a different field. The cleanup matches cover actions `881f0204` and `86466347`. Distinct objects can reuse the same field offsets. This evidence cannot identify the instance or name the program.
 
 The [callback comparison](Interaction-callbacks.md) links 34 distinct disputed checks to registered or removed callbacks by field and routine. One in `e15a8196` tests a field also compared to the callback argument. The exact predicate remains open.
 

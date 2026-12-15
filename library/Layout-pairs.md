@@ -8,7 +8,7 @@ Choose **Layout identifiers** to search by program, layout, archive key or full 
 
 ## Which program has both keys?
 
-Each file has a 64-bit archive hash and a 32-bit archive key. The layout inside has a separate 32-bit ID. For all 1,636 named layouts the basename reproduces the internal ID through lowercase JOAAT. Adding `scriptlayout/` before the basename reproduces the archive key through JOAAT and the stored file hash through the low 64 bits of MurmurHash3 x64_128 with seed zero.
+Each file has a 64-bit archive hash and a 32-bit archive key. The layout inside has a separate 32-bit ID. For all 1,637 named layouts the basename reproduces the internal ID through lowercase JOAAT. Adding `scriptlayout/` before the basename reproduces the archive key through JOAAT and the stored file hash through the low 64 bits of MurmurHash3 x64_128 with seed zero.
 
 The 2,309 internal IDs and 2,309 archive keys are each unique within their set and the two sets do not overlap. The scanner found 2,464 archive-key literals and 4,533 internal-ID literals. Every archive key found in scripts occurs in exactly one program. That program also contains the corresponding internal ID. Several other programs can reference the internal ID by itself.
 
@@ -25,7 +25,7 @@ The first two groups cover 2,303 layouts in 709 programs. The six [remaining lay
 
 The [new matches](Story-name-matches.csv) include 38 existing program names and 144 names assembled from recurring prefixes, location words and variants. The search vocabulary included local resource and script names, English text fragments, Kerosene research names and place-name hints from the [VISE v0.6.0 location catalog](https://github.com/letilav0/VISE/blob/v0.6.0/plugins/vise-menu/src/world_poi_catalog.hpp) by letilav0 and contributors, which credits shyncf-source. These are search inputs. Only candidates matching all three local identifiers were accepted. The earlier 1,452 credited Kerosene layout rows retain their source.
 
-Among 531 programs that reference a layout with the same ID as the program, all 526 named programs also match the corresponding layout basename. The five unnamed ones are `3696363d`, `57612abc`, `6d980871`, `97b68a88` and `b1501266`. Matching a script name requires its own 32-bit and 64-bit identifiers. A layout association does not supply a spelling.
+Among 531 programs that reference a layout with the same ID as the program, all 527 named programs also match the corresponding layout basename. The four unnamed ones are `3696363d`, `57612abc`, `6d980871` and `b1501266`. Matching a script name requires its own 32-bit and 64-bit identifiers. A layout association does not supply a spelling.
 
 ## Two unnamed programs
 

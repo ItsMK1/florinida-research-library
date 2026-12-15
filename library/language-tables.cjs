@@ -151,7 +151,7 @@ function browser(js){
  els.second.onclick();assert(details().includes('global')&&details().includes('11 localized tables')&&details().includes('of 869'));
  els.third.onclick();assert(details().includes('discoscs3')&&details().includes('same keys'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',2347],['named',1459],['unresolved',888],['candidate',333],['OpenRage',8],['recovered',324],['same',2312],['changed',35],['extra',1],['script',18],['unnamed',2]]){
+ for(const [f,n] of [['',2347],['named',1459],['unresolved',888],['candidate',333],['OpenRage',8],['recovered',324],['same',2312],['changed',35],['extra',1],['script',18],['unnamed',1]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='global 4fdf20e8';els.q.oninput();assert(details().includes('Text-keys.html#4fdf20e8'));
@@ -164,7 +164,7 @@ const pins={
  language_name_matches:'069e07a657aa178c725aab27d80013b074245bcb614610096b5df14a0b8d92ae',
  language_tables:'e483219c65a4e7544d82d673272a09b2a1673b2d67401b31a9ae5dc653d12a14',
  language_differences:'84a39eab45626328781b0b7e619ebd98ff04ba33946dc71657b8f7c14168d01c',
- language_key_links:'652d1462505505d23ec2f4eb06e18d7978a3744b642a659c359cdf75dbc96a96'};
+ language_key_links:'a95befb6283718f5cee494b70bbf5b536c69170860f71b5fab04cb06462b2df2'};
 function verify(db,privateScan=false){
  const out=derive(db,privateScan);
  for(const [t,rows] of Object.entries(out.data)){

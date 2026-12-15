@@ -121,7 +121,8 @@ function browser(js){
  els.second.onclick();assert(details().includes('12f018')&&details().includes('Earlier in the same routine'));
  els.third.onclick();assert(details().includes('9ce3cbae')&&details().includes('ca2a4b00'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',721],['unmatched',454],['single',246],['multiple',21],['direct',20],['shared_type',4],['prior',9],['later',25],['unnamed',30]]){
+ els.filter.value='unnamed';els.filter.onchange();assert.equal(els.total.textContent,'No matching checks');assert.equal(els.info.children.length,0);
+ for(const [f,n] of [['',721],['unmatched',454],['single',246],['multiple',21],['direct',20],['shared_type',4],['prior',9],['later',25]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='eb70469c 0388a5';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));

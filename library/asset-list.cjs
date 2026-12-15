@@ -73,6 +73,8 @@ function derive(db,resources){
  const placed=q('SELECT asset,layout,kind,entity,model,count(*) n FROM placements WHERE asset IS NOT NULL GROUP BY asset,layout,kind,entity,model ORDER BY asset,layout,kind,entity,model').map(r=>[r.asset,r.layout,r.kind,r.entity,r.model,String(r.n),String(index.get(r.asset)??'')]);
  const N=Object.groupBy(names,r=>r[0]),F=Object.groupBy(files,r=>r[0]),P=Object.groupBy(placed,r=>r[0]);
  const layouts=Object.fromEntries(q("SELECT layout,layout_name FROM layout_pairs WHERE layout_name<>'' ORDER BY layout,layout_name").map(x=>[x.layout,x.layout_name]));
+ const associated=Object.groupBy(q("SELECT l.layout,l.program,n.name FROM layout_pairs l JOIN program_names n ON l.program=n.id ORDER BY l.layout,l.program"),x=>x.layout);
+ const named=Object.fromEntries(Object.entries(associated).map(([k,v])=>[k,v.map(x=>x.name+' ('+x.program+')')]));
  const unknown=new Set(q("SELECT id FROM programs EXCEPT SELECT id FROM program_names").map(x=>x.id));
  const notes=Object.groupBy(q('SELECT layout,program FROM layout_pairs ORDER BY layout,program').filter(x=>unknown.has(x.program)),x=>x.layout);
  const unnamed=Object.fromEntries(Object.entries(notes).map(([id,v])=>[id,v.map(x=>x.program)]));
@@ -95,7 +97,7 @@ function derive(db,resources){
  assert.equal(items.filter(x=>x[5].includes('archive')).length,31900);
  const missing=placed.filter(x=>!x[6]);assert.deepEqual(missing,[['01459c7a01b7f751','41671dd4','vehicles','20e92324','de0e74c5','3','']]);
  const data={asset_list_entries:entries,asset_list_names:names,asset_list_files:files,asset_list_placements:placed};
- return {catalog,items,data,js:'window.assetIndex='+JSON.stringify({items,layouts,unnamed,missing})+';\n'};
+ return {catalog,items,data,js:'window.assetIndex='+JSON.stringify({items,layouts,unnamed,named,missing})+';\n'};
 }
 
 function browser(js){
@@ -109,11 +111,11 @@ function browser(js){
 
  assert(details().includes('prop_am_notes_markings_puzzle_01a')&&details().includes('b1501266')&&details().includes('63119be6')&&details().includes('20504'));
  assert(els.exception.textContent.includes('01459c7a01b7f751')&&els.exception.textContent.includes('trunkopenpython'));
- els.radio.onclick();assert(details().includes('prop_am_walkie_talkie_01a')&&details().includes('eb70469c'));
+ els.radio.onclick();assert(details().includes('prop_am_walkie_talkie_01a')&&details().includes('ambientobjectiveflowtasks (eb70469c)'));
  els.unfiled.onclick();assert(details().includes('No file')&&details().includes('35 placement rows'));
  els.zero.onclick();assert(details().includes('POSITION 0')&&details().includes('Name unresolved'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',36510],['archive',31900],['unresolved',19651],['placed',2472],['no-file',4610],['named',16859],['multiple',8159],['both-hashes',8230],['unnamed-script',45],['model-key',2319]]){
+ for(const [f,n] of [['',36510],['archive',31900],['unresolved',19651],['placed',2472],['no-file',4610],['named',16859],['multiple',8159],['both-hashes',8230],['unnamed-script',4],['model-key',2319]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='b1501266 notes_markings';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));

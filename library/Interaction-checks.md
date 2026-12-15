@@ -4,7 +4,7 @@ Series X 1.0.2.1 · [Browse the evidence](Interaction-checks.html) · [Library](
 
 **The name of native bf3072e0cffae89e remains disputed.** OpenRage proposes PLAYER::IS_PLAYER_CONTROL_ON. Repeated reads, callback bindings and modifier keys support an interaction-related input. They do not establish the exact condition, the identity of a runtime object, or the original spelling.
 
-[Interaction fields](Interaction-fields.html) compares 721 first-argument field reads with 301 writes. A direct call connects two routines in [unnamed program eb70469c](Interaction-fields.html#eb70469c.0388a5).
+[Interaction fields](Interaction-fields.html) compares 721 first-argument field reads with 301 writes. A direct call connects two routines in [ambientobjectiveflowtasks (eb70469c)](Interaction-fields.html#eb70469c.0388a5).
 
 [Interaction arrays](Interaction-arrays.html) compares indexed reads before 842 checks with 751 stores of interaction results. Each read links back to its branch evidence here.
 
@@ -15,7 +15,7 @@ Series X 1.0.2.1 · [Browse the evidence](Interaction-checks.html) · [Library](
 - **Paired callback** opens program **0e8e47d1** at **03bf51**. The nonzero path reads field **+0x2f8** again, constructs a callback to **3b8a8** and calls the proposed trigger removal at **03bf6f**. Another read precedes the proposed standalone removal at **03bf7d**. In the same program, registration **22de90** uses the same offset and callback target. The earlier [callback index](Interaction-callbacks.md) links it to action **fa7cd27f**. Different objects can have the same offset.
 - Search **074c5c69 10170b**. In storyhubs, a nonzero result leads to a callback removal, a standalone removal, then a write of zero to field **+0x754**. The zero branch skips these instructions.
 - **Shared continuation** shows why the first instruction on one branch can also run on the other. At **0c74be**, the zero path jumps directly to **0c74d7**. The nonzero path passes through **0c74cf** and continues to the same instruction. Both paths can reach the call at **0c74df**.
-- **Unnamed script action** opens two uses of action **e7298c29** in routine **2ce31** of program **eb70469c**. The action references text key **4aa41c5d**. Three actions share that text key. It cannot identify the program by itself.
+- **Ambient task action** opens two uses of action **e7298c29** in routine **2ce31** of program **eb70469c**. The action references text key **4aa41c5d**. Three actions share that text key. It cannot identify the program by itself.
 
 ## Branch comparison
 

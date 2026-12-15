@@ -4,7 +4,7 @@ Series X 1.0.2.1 · [Character browser](Persistent-characters.html) · [Script l
 
 ## Things to try
 
-- Choose **Unnamed script link**. Two calls in routine **bc98** of **eb70469c** use the key **4bdc9720**. Layout **4928d7aa** associates this entity with **072b3ff4**, a candidate for **player_jason**. The profile links to **d058819f**, a candidate for **player_lucia**. The second profile points back. These are the only two records with a nonempty **66E8D0A0** list. This evidence leaves the script name open.
+- Choose **Ambient task link**. Two calls in routine **bc98** of **eb70469c** use the key **4bdc9720**. Layout **4928d7aa** associates this entity with **072b3ff4**, a candidate for **player_jason**. The profile links to **d058819f**, a candidate for **player_lucia**. The second profile points back. These are the only two records with a nonempty **66E8D0A0** list. The [script hash checks](Name-review.md) confirm the name ambientobjectiveflowtasks.
 - Choose **Five possible characters**. Key **2132217d** in **a29b7e66** has 18 calls and five profiles across five layouts. Follow a script link to compare them. Two more groups in **fe9e9cd7** vary by layout. The data cannot select a runtime profile.
 - Filter by **Unmatched model set**. Two profiles reference **67b1649b** and one references **102203e6**. Another 37 profiles carry a zero value. The other 3,649 map to known pedestrian model sets.
 

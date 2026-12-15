@@ -56,7 +56,7 @@ function audit(db,{sites,checks}){
  assert.deepEqual([seen.size,hits.size,targets.size,Object.keys(links).length],[64,34,1889,54]);
  const n=f=>sites.filter(f).length;
  assert.deepEqual(['inline','saved','field','untraced'].map(k=>n(r=>r[4]===k)),[2403,186,122,458]);
- assert.deepEqual([n(r=>r[7]!==''),n(r=>r[10]),n(r=>r[11]),n(r=>!programs.has(r[0])),n(r=>!programs.has(r[0])&&r[6])],[59,831,382,17,14]);
+ assert.deepEqual([n(r=>r[7]!==''),n(r=>r[10]),n(r=>r[11]),n(r=>!programs.has(r[0])),n(r=>!programs.has(r[0])&&r[6])],[59,831,382,2,2]);
  return titles.sort(([a],[b])=>a<b?-1:a>b?1:0);
 }
 function verify(db,local=false){

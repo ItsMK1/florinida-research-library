@@ -196,7 +196,7 @@ function derive(db,res,rows,points,lits){
   }
   const count=raw.reduce((n,x)=>n+x.at(-1).length,0);
   const title=[label,name||asset,asset&&!name?'asset without a name':'',list.length+' record'+(list.length>1?'s':''),count?count+' points':'',
-   seen.length?seen.length+' literal match'+(seen.length===1?'':'es'):'',...direct,...callers.filter(c=>c[1]==='Unnamed script').map(c=>'Unnamed script '+c[0])].filter(Boolean).join(' / ');
+   seen.length?seen.length+' literal match'+(seen.length===1?'':'es'):'',...direct,...callers.map(c=>c[1]+' '+c[0])].filter(Boolean).join(' / ');
   catalog.push([ref,title]);data[ref]=[label,asset,name,callers,raw,seen.map(r=>r.slice(0,12))];
  }
  const profiles=Object.fromEntries(q('SELECT c.character_id,n.candidate FROM persistent_characters c LEFT JOIN persistent_candidates n ON c.character_id=n.hash').map(r=>[r.character_id,r.candidate||'']));
@@ -212,7 +212,7 @@ function derive(db,res,rows,points,lits){
  const hits=[...distinct.values()],native=hits.filter(x=>x[8]),direct=native.filter(x=>x[9]==='1'&&x[3]==='02e');
  assert.deepEqual([rows.length,points.length,lits.length,hits.length,native.length,direct.length],[15487,7085,4580,3119,2124,2105]);
  assert.equal(new Set(rows.map(x=>x[0])).size,775);assert.equal(catalog.length,5254);assert.equal(Object.keys(traces).length,1593);
- assert.equal(hits.filter(x=>!programs[x[0]]).length,27);
+ assert.equal(hits.filter(x=>!programs[x[0]]).length,0);
  const top=direct.filter(x=>x[8]==='4467610');assert.equal(top.length,1687);assert(top.every(x=>x[13]==='544'));assert.equal(unique(top.map(x=>x[0])).length,175);
  assert.equal(hits.filter(x=>x[11]==='join').length,0);
  for(const [kind,n,total] of [['stage_key',19,30],['profile_id',24,36]]){
@@ -232,12 +232,13 @@ function browser(js){
  const document={createElement:element,getElementById:k=>els[k]??=element()},location={hash:'#2aa27345.400.5b777bb5'},window={};
  new Function('window','location','document',js+'\n'+read('Stage-records.html').split('<script>')[1].split('</script>')[0])(window,location,document);
  const details=()=>JSON.stringify(els.info.children);
- assert(details().includes('prop_am_con_crate_pallet_01a')&&details().includes('Unnamed script (eb70469c)'));
+ assert(details().includes('prop_am_con_crate_pallet_01a')&&details().includes('ambientobjectiveflowtasks (eb70469c)'));
  els.groceries.onclick();assert(details().includes('00bcc7')&&details().includes('3e87dbfd88373c07')&&details().includes('keysgroceriesdeliver'));
  els.route.onclick();assert(details().includes('77 points'));els.calls.onclick();assert(els.total.textContent.endsWith(' of 753'));
  els.unnamed.onclick();assert(els.total.textContent.endsWith(' of 21'));els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
  els.clear.onclick();assert(els.total.textContent.endsWith(' of 5,254'));
- for(const [f,n] of [['named','1,552'],['missing',108],['literal','1,593'],['direct',987],['anonymous',64],['points',405]]){
+ els.filter.value='unknown';els.filter.onchange();assert.equal(els.total.textContent,'No results');assert.equal(els.info.children.length,0);
+ for(const [f,n] of [['named','1,552'],['missing',108],['literal','1,593'],['direct',987],['anonymous',1],['points',405]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.slot.value='400';els.slot.onchange();assert(els.total.textContent.endsWith(' of 1,660'));

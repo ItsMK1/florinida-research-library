@@ -16,7 +16,7 @@ Of 1,955 point types, 47 have no match among the recorded scenario definitions, 
 
 [The spr_ap_11.zmt file](Ambient-sources.html#109ad71010) contains d737badf397ea6f4, the only point with type 0c3f505a. A candidate argument at [billionairefun site 07a358](Scenario-calls.html#7937ee84.07a358) shares the type. The other candidate without a definition, e4aac581, has no match among these points. The match cannot establish which point a script uses.
 
-The three type IDs traced in unnamed programs also occur in many files. The a98783f1 key in b1501266 appears in 620 files. The keys 240964f6 and 0e726ecf in eb70469c appear in 724 and 73 files respectively. None of these counts resolves the script name.
+The three type IDs traced in the two programs also occur in many files. The a98783f1 key in b1501266 appears in 620 files. The keys 240964f6 and 0e726ecf in ambientobjectiveflowtasks (eb70469c) appear in 724 and 73 files respectively. The counts alone cannot establish a script name.
 
 ## Verification and limits
 

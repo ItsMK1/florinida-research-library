@@ -131,7 +131,7 @@ function browser(js){
  els.second.onclick();assert(details().includes('Same key and local 1')&&details().includes('#28497506.004922')&&details().includes('5524a1b5'));
  els.third.onclick();assert(details().includes('ban_final')&&details().includes('global')&&details().includes('MATCHES A TABLE ID AND A ROW KEY'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',6580],['unnamed',79],['paired',21],['block',668],['label',5912],['table',331],['both',33],['row',4003],['neither',42],['shared',147],['untraced',2171]]){
+ for(const [f,n] of [['',6580],['unnamed',41],['paired',21],['block',668],['label',5912],['table',331],['both',33],['row',4003],['neither',42],['shared',147],['untraced',2171]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='97b68a88 0030a6';els.q.oninput();assert(details().includes('24e4b541'));

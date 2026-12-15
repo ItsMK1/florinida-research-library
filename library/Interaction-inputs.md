@@ -24,7 +24,7 @@ At [031356](Interaction-inputs.html#0206057f.031356) and [03169a](Interaction-in
 
 ## A second matching offset in eb70469c
 
-The [unnamed script](Interaction-inputs.html#eb70469c.03cfe4) reads +0x1b0 from local 52 at 03cfe0. The check at 03cfe4 leads to another read on the nonzero branch. At 03d001 the listing reads +0x1ac from local 52. In a separate routine, setup 047a33 reads +0x1ac and uses action 86466347 before writing the result to +0x1b0 at 047a3b. Both field offsets agree. The connection remains a candidate because the two routines may act on different objects.
+The [ambient task script](Interaction-inputs.html#eb70469c.03cfe4) reads +0x1b0 from local 52 at 03cfe0. The check at 03cfe4 leads to another read on the nonzero branch. At 03d001 the listing reads +0x1ac from local 52. In a separate routine, setup 047a33 reads +0x1ac and uses action 86466347 before writing the result to +0x1b0 at 047a3b. Both field offsets agree. The connection remains a candidate because the two routines may act on different objects.
 
 ## Verification and limits
 

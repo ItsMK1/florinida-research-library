@@ -6,7 +6,7 @@ Series X 1.0.2.1 · [Browser](Type-windows.html) · [Library](Library.html) · [
 
 ## Follow an update
 
-Open [57612abc, type 3](Type-windows.html#57612abc.3.5). The sixth pair points to IOnDynamicUpdate. Its one slot begins at 62 and resolves to routine 13fa in program 28810676. The [next named interface](Type-windows.html#57612abc.3.7) covers slots 63 through 65. Compare [eb70469c, type 123](Type-windows.html#eb70469c.123.4), which supplies a local routine at 53ee1 for the first interface. Across these two unnamed programs, 15 types reference both interfaces. A shared routine gives little evidence for an exact script spelling.
+Open [57612abc, type 3](Type-windows.html#57612abc.3.5). The sixth pair points to IOnDynamicUpdate. Its one slot begins at 62 and resolves to routine 13fa in program 28810676. The [next named interface](Type-windows.html#57612abc.3.7) covers slots 63 through 65. Compare [eb70469c, type 123](Type-windows.html#eb70469c.123.4), which supplies a local routine at 53ee1 for the first interface. Across these two programs, 15 types reference both interfaces. A shared routine gives little evidence for an exact script spelling.
 
 In [storyhubs](Type-windows.html#074c5c69.633.2), the referenced routine contains a call with a disputed waypoint label. Across all named references, 8,080 distinct routines include 2,029 direct sites in the native annotation table. There are 43 sites for nine disputed IDs. Search the browser by routine or native hash to see where the same evidence repeats. Each site appears once in the call export even if several ranges reuse it. A site's presence does not establish runtime dispatch or settle a label.
 

@@ -12,9 +12,9 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
-| Archive file names including candidates | 734,223 | 1,255,039 | 520,816 unnamed |
+| Archive file names including candidates | 734,226 | 1,255,039 | 520,813 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
-| Script names | 738 | 746 | 8 unnamed |
+| Script names | 740 | 746 | 6 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
 | Native labels including provisional | 4,672 | 6,829 | 2,157 unresolved (102 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 11:49:51 | Verified ambientobjectiveflowtasks, trunkcollisionpredatoralligator and one matching layout. 740 of 746 scripts named. Six scripts and 102 native reviews remain open. | 547,160 | +3 | 81 + no-match |
 | 2026-12-15 11:34:07 | Verified two script names and two layout names from story animation clues. 738 of 746 scripts named. Eight scripts and 102 native reviews remain open. | 547,157 | +4 | 81 + no-match |
 | 2026-12-15 11:17:06 | Indexed all 9,189 story dictionaries with 181,472 clips. Flagged 36,629 with missing windows. Ten scripts and 102 native reviews remain open. | 547,153 | +8,934 | 81 + no-match |
 | 2026-12-15 11:03:45 | Matched 5,328 candidate names to 5,641 files. Added names for 117 assets and eight language tables. Ten scripts and 102 native reviews remain open. | 538,219 | +5,328 | 81 + no-match |
@@ -159,7 +160,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | ambient_sources | 9,466 |
 | animation_refs | 418 |
 | archive_entries | 325,492 |
-| archive_name_matches | 72,765 |
+| archive_name_matches | 72,768 |
 | archives | 22 |
 | asset_list_entries | 36,510 |
 | asset_list_files | 59,119 |
@@ -271,7 +272,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | presets | 3,879 |
 | procedure_frames | 572,590 |
 | procedures | 572,590 |
-| program_names | 738 |
+| program_names | 740 |
 | programs | 746 |
 | race_refs | 714 |
 | radio_constants | 17 |
@@ -372,7 +373,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | vehicle_sets | 7,039 |
 | vehicle_task_calls | 791 |
 | vehicle_task_pairs | 48 |
-| verified_names | 2,914 |
+| verified_names | 2,916 |
 | walk_weapon_documents | 154 |
 | walk_weapon_sources | 154 |
 | walking_style_links | 2,005 |
