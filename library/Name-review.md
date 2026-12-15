@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Shared types in the ten unnamed programs
+
+[Type families](Type-families.md) finds 19 imported links to four target types. Program `57612abc` shares a target with five Cuban robbery scripts. The evidence narrows possible names without establishing the exact spelling. All ten remain open.
+
 ## Vehicle speed and clearance
 
 [Vehicle speed](Vehicle-speed.md) compares 44 calls to `5a75ddc1186c4668` with 42 to `097595d7b800f25d`. Five receive a measured speed. Four immediately use the same target local in a waypoint speed call. The first label stays under review and the second retains its inferred source name.

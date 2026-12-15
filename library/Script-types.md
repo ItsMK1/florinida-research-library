@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · [Search types](Script-types.html) · [Library](Library.html) · [Type records](Script-types.csv) · [Module ranges](Script-imports.csv) · [Native sites](Native-type-sites.csv)
 
+## Compare related records
+
+[Type families](Type-families.html) follows 25,244 references at byte offset 32 across the same import ranges. See the [comparison method](Type-families.md) for evidence and limits.
+
 ## Resolve a type number
 
 Open the [type browser](Script-types.html), choose **cashiercooperates** as the calling script and enter **0x7882**. Its third imported module is **native**. This module occupies indices 30,226 through 34,253 in this caller. The encoded number is 30,850, so the local type index in native is 624. The record carries JOAAT `5c0f9f1a` and 64-bit identifier `2644334787948aa2`. A matching spelling remains unknown.
