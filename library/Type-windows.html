@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interface slots · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}</style></head><body><main>
+<nav><a href="Library.html">Library</a><a href="Type-families.html">Type families</a><a href="Type-windows.md">Method</a><a href="Type-windows.csv">All ranges</a><a href="Type-window-sites.csv">Call sites</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
+<h1>Interface slots</h1>
+<p>Explore 5,176 references to named types. For each candidate interface, follow its slot range to the routines and annotated native calls it may use.</p>
+<div class="tools"><input aria-label="Search references" id="q" type="search" placeholder="Search by type, script, routine or native ID"><select id="filter" aria-label="Filter references"><option value="">All references</option><option value="unnamed">Unnamed programs</option><option value="review">Disputed native labels</option><option value="annotated">With annotated calls</option><option value="exact">Complete range</option><option value="empty">Empty owner</option><option value="local">Includes local routines</option><option value="imported">Includes imported routines</option></select><button id="clear">Reset</button></div>
+<div class="tabs"><small>Examples</small><button id="bank">Shared update</button><button id="local">Local update</button><button id="event">Three event slots</button><button id="route">Waypoint review</button><button id="empty">Missing slots</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-label="Reference details" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>8.1% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.9% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Type-window-data.js"></script><script>
+const $=s=>document.getElementById(s),{items:all,calls,labels}=window.typeWindows,info=$('info'),idx=new Map(all.map(x=>[x[0],x])),q=$('q'),filter=$('filter');
+const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
+const hay=new Map(all.map(r=>[r[0],r.flat().concat(r[11].flatMap(m=>(calls[m]||[]).map(([site,h])=>[site,h,...labels[h]].join(' ')))).join(' ').toLowerCase()]));
+let start=0,rows=[],active;
+function show(r){
+ info.replaceChildren();info.scrollTop=0;
+ const [key,ref,program,type,target,name,code,start,width,n,limit,methods,tags]=r;
+ add(info,'strong','CANDIDATE INTERFACE  /  '+target);
+ add(info,'h2',name);
+ add(info,'code',program+' · '+ref+' '+type);
+ add(info,'p','Pair '+key.split('.')[2]+' maps 0x'+code+' to '+target+'. The target declares '+width+' slots. The owner has '+n+'.');
+ if(!n){add(info,'strong','EMPTY OWNER');add(info,'p','The pair records offset '+start+', but the owner has no slot list to inspect. No routine is inferred.');return}
+ add(info,'strong','SLOT '+start+(width>1?' THROUGH '+(limit-1):'')+'  /  NEXT BOUNDARY '+limit);
+ for(const [i,m] of methods.entries()){
+  const block=add(info,'div');block.className='arm';
+  add(block,'h3','Slot '+(start+i)+' · '+(m==='-'?'Empty':m.startsWith('x')?'External code '+m:m));
+  if(!m.includes('.'))continue;
+  add(block,'small',m.slice(0,8)===ref.slice(0,8)?'Local routine':'Imported routine');
+  const list=calls[m]||[];if(!list.length){add(block,'p','No direct calls in the annotation table.');continue}
+  const wrap=add(block,'div');wrap.className='wrap';const t=add(wrap,'table'),th=add(add(t,'thead'),'tr');for(const h of ['Site','Native and source label','Status'])add(th,'th',h);
+  const body=add(t,'tbody');
+  for(const [site,h] of list){
+   const tr=add(body,'tr'),[status,label]=labels[h];add(tr,'td',site);const cell=add(tr,'td');add(cell,'code',h);add(cell,'span',label);add(tr,'td',status);
+  }
+ }
+ add(info,'p','These calls occur in the referenced routine. Static slots cannot confirm runtime dispatch or a disputed label.');
+}
+function paint(){
+ $('records').replaceChildren();info.replaceChildren();
+ $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+rows.length:'No matching references';
+ $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
+ for(const row of rows.slice(start,start+10)){
+  const btn=add($('records'),'button',row[5]);add(btn,'small',row[2]+' · '+row[1]+' · slot '+row[7]);
+  btn.setAttribute('aria-pressed',String(active===row[0]));btn.onclick=()=>{active=row[0];paint();};
+  if(row[0]===active)show(row);
+ }
+}
+function search(){
+ const words=q.value.toLowerCase().split(/\s+/);rows=all.filter(r=>(!filter.value||r[12].includes(filter.value))&&words.every(w=>hay.get(r[0]).includes(w)));
+ start=0;active=rows[0]?.[0];paint();
+}
+function jump(ref){q.value='';filter.value='';rows=all;const i=all.indexOf(idx.get(ref));start=i<0?0:10*Math.floor(i/10);active=i<0?rows[0][0]:ref;paint()}
+for(const [id,r]of Object.entries({bank:'57612abc.3.5',local:'eb70469c.123.4',event:'57612abc.3.7',route:'074c5c69.633.2',empty:'08d17348.9909.3'}))$(id).onclick=()=>jump(r);
+q.oninput=filter.onchange=search;$('clear').onclick=()=>jump('');
+$('prev').onclick=()=>{start-=10;active=rows[start][0];paint()};$('next').onclick=()=>{start+=10;active=rows[start][0];paint()};
+window.onhashchange=()=>jump(location.hash.slice(1));jump(location.hash.slice(1)||'57612abc.3.5');
+</script></main></body></html>

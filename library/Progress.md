@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 07:19:58 | Found 5,176 named interface references and 2,029 annotated calls. 43 sites involve nine disputed IDs. Ten names and 102 native label reviews remain open. | 468,712 | +5,176 | 81 + no-match |
 | 2026-12-15 07:09:32 | Mapped 25,244 type references into 8,308 families. All ten unnamed programs share four imported targets. Ten names and 102 disputed labels remain open. | 463,536 | +8,308 | 81 + no-match |
 | 2026-12-15 07:00:38 | Traced 18 measured speeds and 398 vehicle key links in 846 calls. Five speed reads reach two IDs under comparison. Ten script names and 102 disputed labels remain open. | 455,228 | +846 | 81 + no-match |
 | 2026-12-15 06:48:51 | Matched 215 investigation and emotion presets against 60 calls. Moved one label to provisional using 28 clear context paths. Ten script names and 102 disputed native labe | 454,382 | +275 | 81 + no-match |
@@ -257,6 +258,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | type_controls | 14,114 |
 | type_fields | 167,026 |
 | type_links | 25,244 |
+| type_maps | 167,026 |
+| type_window_sites | 2,029 |
+| type_windows | 93,614 |
 | upstream_call_evidence | 451 |
 | upstream_identity_matches | 1,461 |
 | upstream_native_delta | 0 |

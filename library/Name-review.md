@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Interface calls
+
+[Interface slots](Type-windows.md) connects candidate routines to 43 call sites for nine disputed IDs. Fifteen types in two unnamed programs have ranges for both dynamic update interfaces. Shared routines and local routines are distinguished. The associations leave the labels open.
+
 ## Shared types in the ten unnamed programs
 
 [Type families](Type-families.md) finds 19 imported links to four target types. Program `57612abc` shares a target with five Cuban robbery scripts. The evidence narrows possible names without establishing the exact spelling. All ten remain open.

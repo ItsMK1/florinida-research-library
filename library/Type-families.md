@@ -2,6 +2,8 @@
 
 Series X 1.0.2.1 · [Browser](Type-families.html) · [Library](Library.html) · [Fields](Type-fields.csv) · [Links](Type-links.csv) · [Comparisons](Type-controls.csv)
 
+The [interface map](Type-windows.md) at offset 96 also lists every direct and transitive base reference at offset zero.
+
 ## Four leads across ten unnamed scripts
 
 The ten programs have 96 outgoing type links. Nineteen cross into another module. Choose **Unnamed script families** in the library to see those four targets. The browser places unnamed children first. An identifier after a dot is a decimal type index within that program.
