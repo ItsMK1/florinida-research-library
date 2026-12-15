@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 09:27:43 | Decoded 10,837 points across 3,240 scenario layouts. Three scenario IDs lack a definition. Four literal matches occur in two unnamed scripts. | 488,610 | +3,240 | 81 + no-match |
 | 2026-12-15 09:13:17 | Compared 721 field reads with 301 writes. Found 267 possible matches, including 30 in unnamed script eb70469c. Ten scripts and 102 native reviews remain open. | 485,370 | +721 | 81 + no-match |
 | 2026-12-15 09:03:22 | Found 258 additional route ID matches across 415 constants and 117 enum positions. Both kinds occur in the same program for 90 recordings. Two IDs also match vehicle models. Ten script names and 102 native reviews remain open. | 484,649 | +258 | 81 + no-match |
 | 2026-12-15 08:51:43 | Compared 7,710 route endpoints with 28,124 vehicle positions. All eleven recorded switch choices in 28497506 align with their numbered layouts. Case zero lacks a recording. Ten scripts and 102 native reviews remain open. | 484,391 | +3,855 | 81 + no-match |
@@ -270,6 +271,11 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | scenario_dictionary_routes | 2,935 |
 | scenario_families | 1,017 |
 | scenario_group_refs | 2,935 |
+| scenario_layout_files | 25 |
+| scenario_layout_matches | 10,837 |
+| scenario_layout_points | 10,837 |
+| scenario_layout_sites | 2,126 |
+| scenario_layouts | 3,240 |
 | scenario_sources | 50 |
 | scenario_story_clips | 256 |
 | scenario_story_dictionaries | 255 |

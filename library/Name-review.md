@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Scenario constants in b1501266 and eb70469c
+
+The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matching a standing cellphone scenario. In eb70469c, two other sites match a [standing scenario](Scenario-layouts.html#17dde815.7) and a kneeling scenario. The constants cannot establish a particular layout, action or script name.
+
 ## First-argument fields at bf3072e0cffae89e
 
 [Interaction fields](Interaction-fields.md) adds 721 checks outside the array sample. Of these, 267 share an offset with writes in the same program. All 30 checks in the field sample for eb70469c have a candidate action. The first argument is passed directly between the two routines for one of those checks. The exact predicate and script name remain unknown.

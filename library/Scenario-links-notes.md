@@ -2,6 +2,8 @@
 
 [Browse scenario links](Scenario-links.html) · [Definitions](Scenario-definitions.csv) · [Conditionals](Scenario-conditionals.csv) · [Dictionary routes](Scenario-dictionary-routes.csv) · [Clip candidates](Scenario-clip-candidates.csv) · [New story clips](Scenario-story-clips.csv)
 
+[Scenario layouts](Scenario-layouts.html) compares the scenario IDs in a further 25 files with this definition inventory. The [comparison](Scenario-layouts.md) keeps three unmatched IDs visible.
+
 ## What the local files added
 
 The earlier family index covered 23 selected scenario-info files and recognized only the base record type `_0x4D378A77`. The new scan reads the declared root arrays of **29 identified info files and 21 conditional-animation files** in the archive inventory, including animals and specialized record types.
