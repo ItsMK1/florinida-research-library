@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Route switches in 28497506
+
+[Route endpoints](Route-endpoints.md) compares the two twelve-case switches with numbered layouts and route starts. Eleven recordings align with the corresponding layouts. Case zero has no matching recording in the local index. Neither the script name nor the task label is established by distance.
+
 ## Indexed inputs for bf3072e0cffae89e
 
 [Interaction arrays](Interaction-arrays.md) links 346 checks to possible writes of interaction results. Four checks retain multiple action IDs. The matches do not identify the exact condition tested.

@@ -12,10 +12,10 @@
 <svg viewBox="0 0 720 380" role="img" aria-label="Route plotted in the XY plane"><defs><pattern width="36" height="36" patternUnits="userSpaceOnUse" id="grid"><path d="M0 36V0H36" stroke="#244354" fill="none"/></pattern></defs><rect width="720" height="380" fill="url(#grid)"/><polyline id="track" stroke="#7ee7cf" stroke-width="3" stroke-linejoin="round" fill="none"/><circle id="start" r="7" fill="#7ee7cf"/><rect id="end" width="11" height="11" fill="#ffd599"/><circle id="point" r="10" stroke="#f6edff" stroke-width="3" fill="none"/></svg>
 <div class="line"><small>● Start &nbsp; <code>■ End</code> &nbsp; ○ Selected node</small><small>Fixed aspect ratio · game units</small></div>
 <input id="scrub" type="range" min="0" value="0" aria-label="Select route node"><div id="marker"></div>
-<h3>Script evidence</h3><a id="choicesLink" href="Route-choices.html" hidden>Route choices</a><div id="refs"></div>
+<a id="endpointLink" href="Route-endpoints.html">Compare vehicle distances</a><h3>Script evidence</h3><a id="choicesLink" href="Route-choices.html" hidden>Route choices</a><div id="refs"></div>
 </main><aside id="blank" hidden>No matching routes. Clear the search or try another filter.</aside></div>
 <p>Vehicle task names remain provisional research leads. Branch choices are alternatives in code. A reference alone does not show whether the route plays in game.</p>
-<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>7.9% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.7% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Waypoint-data.js"></script><script src="Route-index.js"></script><script>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>7.8% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>8.6% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Waypoint-data.js"></script><script src="Route-index.js"></script><script>
 const el=id=>document.getElementById(id),q=el('query'),filter=el('filter'),fmt=n=>Number(n).toLocaleString('en-US'),list=el('choices'),scrub=el('scrub');
 const searchable=routes.map(([r,p,v])=>[r[0],r[1],r[2],r[3],...p,...v.flat()].join(' ').toLowerCase());
 let page=0,found=[],active,points=[],coords=[];
@@ -27,6 +27,7 @@ const labels={request:'Request',loaded:'Loaded check',remove:'Remove',vehicle_ca
 function select(v){
  active=v;const [r,p,refs,xyz]=v;
  for(const b of list.children)b.setAttribute('aria-pressed',String(b.dataset.id===r[0]));
+ el('endpointLink').href='Route-endpoints.html#'+r[0];
  el('origin').textContent=r[14]==='recovered'?'Recovered spelling · matches both hashes':r[14]==='archive'?'Name from the original archive index':'Name unresolved';
  el('title').textContent=r[2]||'Route '+r[0];
  el('meta').textContent=r[0]+' / '+r[1]+' / '+r[3]+' · '+fmt(r[5])+' nodes · '+fmt(r[7])+' units'+(+r[6]?' · '+r[6]+' secondary records':'');

@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 08:51:43 | Compared 7,710 route endpoints with 28,124 vehicle positions. All eleven recorded switch choices in 28497506 align with their numbered layouts. Case zero lacks a recordin | 484,391 | +3,855 | 81 + no-match |
 | 2026-12-15 08:44:41 | Recovered 233 waypoint names using both stored hashes, bringing the named route total to 447 of 3855. No duplicate route entries. Ten script names and 102 native labels r | 480,536 | 0 | 81 + no-match |
 | 2026-12-15 08:31:47 | Compared 842 array reads with 751 interaction writes. Matched 346 checks by program, field and index while retaining ambiguous actions. Ten script names and 102 native re | 480,536 | +842 | 81 + no-match |
 | 2026-12-15 08:24:45 | Checked 25,475 conversation calls and 184 stop pairs. Found 167 additional keys and traced nine keys in two unnamed scripts. Ten script names and 102 native reviews remai | 479,694 | +334 | 81 + no-match |
@@ -247,6 +248,10 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | radio_slots | 2,466 |
 | recovery_links | 3,759 |
 | recovery_vectors | 4,235 |
+| route_distances | 7,710 |
+| route_neighbors | 43,461 |
+| route_switches | 12 |
+| route_vehicles | 28,124 |
 | routine_calls | 1,310,990 |
 | routine_edges | 235,244 |
 | routine_totals | 746 |
