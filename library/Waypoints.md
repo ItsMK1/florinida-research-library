@@ -4,6 +4,8 @@ Series X 1.0.2.1 · [Browse routes](Waypoints.html) · [Library](Library.html) �
 
 The route browser plots the primary nodes of **3,855 recordings** in the XY plane. Move the node selector to read individual XYZ coordinates. Positive Y is up. Distance is the sum of straight segments in three dimensions between consecutive primary nodes, in game units. No loop-closing segment is added.
 
+[Route ID matches](Route-matches.html) tracks 258 leads outside the five waypoint tables. These matches are separate from the links used for distance comparisons.
+
 [Route endpoints](Route-endpoints.html) compares all starts and ends with story vehicle positions. [Case 1](Route-endpoints.html#69e06f3d) shows both script references and the position comparison.
 
 ## A route in an unnamed program

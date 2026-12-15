@@ -2,6 +2,10 @@
 
 Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
 
+## Bison and fe34bda9fcf6b6b6
+
+[Two routines in fc5335b8](Route-matches.html#fefd644f) contain the Bison ID and calls to 4a85500. The recording shares its two identifiers with a vehicle model. Occurrence in a routine establishes neither argument flow nor a native label.
+
 ## Route switches in 28497506
 
 [Route endpoints](Route-endpoints.md) compares the two twelve-case switches with numbered layouts and route starts. Eleven recordings align with the corresponding layouts. Case zero has no matching recording in the local index. Neither the script name nor the task label is established by distance.

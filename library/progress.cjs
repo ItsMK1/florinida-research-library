@@ -7,7 +7,7 @@ module.exports=function record(db,html,tests,summary){
  const n=t=>db.prepare('select count(*) n from '+t).get().n;
  const rows=db.prepare('select dataset,records from coverage order by dataset').all();
  const snapshot=Object.fromEntries(rows.map(r=>[r.dataset,r.records]));
- const title=(summary||'Verified library refresh').trim().replace(/[\r\n|]+/g,' ').slice(0,170);
+ const title=(summary||'Verified library refresh').trim().replace(/[\r\n|]+/g,' ');
  const metrics={
   archiveMatches:n('archive_name_matches'),searches:n('catalog'),archives:n('archives'),scripts:n('programs'),names:n('program_names'),layouts:n('layouts'),
   linked:n('(select distinct layout from layout_refs)'),natives:n('natives'),unnamed:n("natives where confidence='unnamed'")-n("native_label_review where status='provisional'"),

@@ -27,13 +27,14 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
-| 2026-12-15 08:51:43 | Compared 7,710 route endpoints with 28,124 vehicle positions. All eleven recorded switch choices in 28497506 align with their numbered layouts. Case zero lacks a recordin | 484,391 | +3,855 | 81 + no-match |
-| 2026-12-15 08:44:41 | Recovered 233 waypoint names using both stored hashes, bringing the named route total to 447 of 3855. No duplicate route entries. Ten script names and 102 native labels r | 480,536 | 0 | 81 + no-match |
-| 2026-12-15 08:31:47 | Compared 842 array reads with 751 interaction writes. Matched 346 checks by program, field and index while retaining ambiguous actions. Ten script names and 102 native re | 480,536 | +842 | 81 + no-match |
-| 2026-12-15 08:24:45 | Checked 25,475 conversation calls and 184 stop pairs. Found 167 additional keys and traced nine keys in two unnamed scripts. Ten script names and 102 native reviews remai | 479,694 | +334 | 81 + no-match |
+| 2026-12-15 09:03:22 | Found 258 additional route ID matches across 415 constants and 117 enum positions. Both kinds occur in the same program for 90 recordings. Two IDs also match vehicle models. Ten script names and 102 native reviews remain open. | 484,649 | +258 | 81 + no-match |
+| 2026-12-15 08:51:43 | Compared 7,710 route endpoints with 28,124 vehicle positions. All eleven recorded switch choices in 28497506 align with their numbered layouts. Case zero lacks a recording. Ten scripts and 102 native reviews remain open. | 484,391 | +3,855 | 81 + no-match |
+| 2026-12-15 08:44:41 | Recovered 233 waypoint names using both stored hashes, bringing the named route total to 447 of 3855. No duplicate route entries. Ten script names and 102 native labels remain open. | 480,536 | 0 | 81 + no-match |
+| 2026-12-15 08:31:47 | Compared 842 array reads with 751 interaction writes. Matched 346 checks by program, field and index while retaining ambiguous actions. Ten script names and 102 native reviews remain open. | 480,536 | +842 | 81 + no-match |
+| 2026-12-15 08:24:45 | Checked 25,475 conversation calls and 184 stop pairs. Found 167 additional keys and traced nine keys in two unnamed scripts. Ten script names and 102 native reviews remain open. | 479,694 | +334 | 81 + no-match |
 | 2026-12-15 08:14:43 | Compared 589 audio keys at 1159 calls, including 14 guarded pairs. Kept both uses of the shared audio label visible. Ten script names and 102 native reviews remain open. | 479,360 | +589 | 81 + no-match |
 | 2026-12-15 08:08:54 | Checked 1,310,990 native calls against entry paths and the OpenRage summary. Preserved 351 sites outside entry paths. Ten script names and 102 native reviews remain open. | 478,771 | +590 | 81 + no-match |
-| 2026-12-15 07:57:00 | Checked 36,510 asset IDs against placements and archives. Matched 16,742 names and retained one missing vehicle ID. Ten script names and 102 native label reviews remain o | 478,181 | +2,472 | 81 + no-match |
+| 2026-12-15 07:57:00 | Checked 36,510 asset IDs against placements and archives. Matched 16,742 names and retained one missing vehicle ID. Ten script names and 102 native label reviews remain open. | 478,181 | +2,472 | 81 + no-match |
 | 2026-12-15 07:49:17 | Matched 40,281 enum positions with linked layouts. Eight unnamed programs account for 231 positions. Ten script names and 102 native label reviews remain open. | 475,709 | +5,825 | 81 + no-match |
 | 2026-12-15 07:40:36 | Indexed 605,352 values in 27,663 script enum candidates across 722 programs. Nine unnamed scripts contain 157 lists. Ten names and 102 native label reviews remain open. | 469,884 | +722 | 81 + no-match |
 | 2026-12-15 07:29:36 | Traced 1,068 slot paths to 450 disputed sites across 40 native IDs. 407 sites extend the earlier named interface matches. Ten names and 102 native label reviews remain op | 469,162 | +450 | 81 + no-match |
@@ -249,6 +250,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | recovery_links | 3,759 |
 | recovery_vectors | 4,235 |
 | route_distances | 7,710 |
+| route_literals | 415 |
+| route_members | 117 |
 | route_neighbors | 43,461 |
 | route_switches | 12 |
 | route_vehicles | 28,124 |
