@@ -2,15 +2,16 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-15 12:57:57 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-15 14:03:30 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
-| Files in 22 archives | 1,255,039 | 643,935 original names and 72,768 [archive matches](Archive-names.md) plus 4,212 [language file matches](Language-tables.md) from 324 candidate names, 233 [route names](Waypoint-names.csv), 5,641 [additional file matches](File-names.md), 7,437 [story dictionary names](Story-motion.md), 266 [world dictionary names](World-motion.md), 30,863 [embedded names](Embedded-names.md), 3,177 [matches from animations](Motion-matches.md) and 1,321 [matches from conversation files](Conversation-files.md). 485,186 unnamed entries across 347,002 distinct hashes. |
+| Files in 22 archives | 1,255,039 | 643,935 original names and 72,768 [archive matches](Archive-names.md) plus 4,212 [language file matches](Language-tables.md) from 324 candidate names, 233 [route names](Waypoint-names.csv), 5,641 [additional file matches](File-names.md), 7,437 [story dictionary names](Story-motion.md), 266 [world dictionary names](World-motion.md), 30,863 [embedded names](Embedded-names.md), 3,177 [matches from animations](Motion-matches.md), 1,321 [matches from conversation files](Conversation-files.md) and 44,059 [audio file matches](Audio-names.md). 441,127 unnamed entries across 302,948 distinct hashes. |
 | [Enumerations](Enumerations.html) | 33,900 member rows | 1,884 IDs across 1,913 definitions. 11 IDs have conflicting member values. [Scope and exclusions](Enumerations.md). |
 | [Player actions](Interactions.md) | 1,053 records | 17,812 of 18,366 calls have literal matches. 554 remain unlinked. 19 verb prompts match, three candidates are unverified and nine verbs are unnamed. |
 | [Goal context inputs](Contexts.html) | 10,109 calls | 8,285 have a literal input. 1,824 remain unresolved. All 16 hash candidates are unverified. [Methods](Contexts.md). |
 | [Waypoint recordings](Waypoints.html) | 3,855 routes | 270,335 primary nodes, 102 secondary records and 6,213 linked calls. [Methods](Waypoints.md). |
+| [Audio file names](Audio-names.html) | 60,739 files | 60,731 distinct names. 44,059 newly named entries include 44,000 in scripted speech banks. 3,270 player speech files remain unnamed. [Evidence](Audio-names.md). |
 | [Conversation lines](Conversation-lines.html) | 180,346 references | 153,095 distinct labels. 36 rows are missing from one locale, 347 from all locales and two have no table. [Evidence](Conversation-lines.md). |
 | [Conversation keys](Conversation-keys.html) | 68,695 keys | 741 lists and four indexes. 68,452 candidate labels and 243 unresolved keys. 684 keys match direct script inputs. [Evidence](Conversation-keys.md). |
 | [Conversation files](Conversation-files.html) | 745 files | 738 named lists, seven unresolved files and 585 language files with new names. 684 of 687 direct keys match named lists. [Method](Conversation-files.md). |

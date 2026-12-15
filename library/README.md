@@ -2,6 +2,8 @@
 
 ## Animation coverage
 
+[Audio file names](Audio-names.html) covers 60,739 archive entries, including 44,059 newly matched files. [Verification and limits](Audio-names.md).
+
 [Browse 180,346 conversation line references](Conversation-lines.html) with checks across 13 locales. [Method and limits](Conversation-lines.md).
 
 [Conversation keys](Conversation-keys.html) covers 68,695 records and 68,452 candidate labels. [Verification and limits](Conversation-keys.md).

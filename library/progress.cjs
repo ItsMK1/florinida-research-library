@@ -26,7 +26,7 @@ module.exports=function record(db,html,tests,summary){
  }
  const last=history.at(-1),m=last.metrics;
  // Additional names are disjoint by archive and ordinal in audit.cjs.
- const fileMatches=m.archiveMatches+n("conversation_files where origin='recovered'")+n('conversation_table_names')+n('motion_name_evidence')+n("embedded_names where origin='recovered'")+n("world_motion_files where original_name=''")+n('language_name_matches')+n('waypoint_names')+n('file_name_evidence')+n("story_motion_files where original_name='' and file_hash not in (select hash from file_name_evidence)");
+ const fileMatches=m.archiveMatches+n("audio_name_evidence where origin='recovered'")+n("conversation_files where origin='recovered'")+n('conversation_table_names')+n('motion_name_evidence')+n("embedded_names where origin='recovered'")+n("world_motion_files where original_name=''")+n('language_name_matches')+n('waypoint_names')+n('file_name_evidence')+n("story_motion_files where original_name='' and file_hash not in (select hash from file_name_evidence)");
  const flags=Object.keys(JSON.parse(fs.readFileSync('Clip-review.json','utf8'))).length;
  const pendingDictionaries=m.dictionaries-m.sampled-flags;
  assert(pendingDictionaries>=0);

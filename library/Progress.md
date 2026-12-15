@@ -12,7 +12,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
-| Archive file names including candidates | 769,853 | 1,255,039 | 485,186 unnamed |
+| Archive file names including candidates | 813,912 | 1,255,039 | 441,127 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 740 | 746 | 6 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 14:03:30 | Recovered 44,059 archive entries across 44,054 distinct hashes. All 60,213 scripted speech files have matching names. Six script names and 102 native reviews remain open. | 563,033 | +615 | 81 + no-match |
 | 2026-12-15 12:57:57 | Checked 180,346 conversation line references in 13 locales. Preserved 36 locale differences, 347 missing rows and two missing tables. Six script names and 102 native reviews remain open. | 562,418 | +738 | 81 + no-match |
 | 2026-12-15 12:47:49 | Reconciled 68,695 conversation keys across 741 lists and four indexes. Linked 684 direct keys and 106 text calls. Six script names and 102 native reviews remain open. | 561,680 | +684 | 81 + no-match |
 | 2026-12-15 12:36:41 | Named 736 conversation lists and 585 language files. Matched 684 direct script keys. Six scripts and 102 native reviews remain open. | 560,996 | +745 | 81 + no-match |
@@ -178,6 +179,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | audio_key_sites | 9,834 |
 | audio_key_totals | 11 |
 | audio_links | 340,575 |
+| audio_name_evidence | 60,739 |
 | audio_routes | 32 |
 | callback_checks | 64 |
 | callback_sites | 3,169 |
