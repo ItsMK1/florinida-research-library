@@ -13,6 +13,8 @@ All ten unnamed scripts have matches. Together they account for 652 sites and 36
 - [2b180578](Text-keys.html#2b180578) occurs at 00023c in 57612abc. The earlier [layout comparison](Layout-pairs.md) linked it to Fleeca at Ocean Beach. It also occurs in airportheistdrone, story000 and robberbankjob. A single key cannot establish the program name.
 - [2c3e4deb](Text-keys.html#2c3e4deb) in 28497506 matches a row in ie_dlsup. [2de61fa9](Text-keys.html#2de61fa9) in 97b68a88 matches a row in ie_tcanm. These are row keys within the tables referenced in the earlier [script clues](Script-clues.csv).
 
+[Language tables](Language-tables.md) compares key sets across 13 locales. Of the differing keys, 490 match script constants in this index.
+
 ## Ambiguity and native calls
 
 There are 19,821 key-to-file matches. Four keys occur in two tables each. Both sources are retained for [22216576](Text-keys.html#22216576), [10bb1e17](Text-keys.html#10bb1e17), [2a74597b](Text-keys.html#2a74597b) and [8885c892](Text-keys.html#8885c892). In the scalar scan, 18,119 keys occur in one program and 1,698 occur in several.

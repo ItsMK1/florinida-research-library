@@ -28,6 +28,8 @@ Seven unnamed programs have 87 calls here. The scan traces 43 inputs across thos
 - [28497506](Text-calls.html#28497506.004943) uses local 1 and key 5524a1b5 at 004922 and 004943. Seven such pairs occur in this program. The two proposed function names are estimates. Each of the 21 pairs across four programs loads the same local slot before constructing the same key for both calls.
 - [eb70469c](Text-calls.html#eb70469c.01903c) uses cb832294 at 01901d and 01903c. [f826e688](Text-calls.html#f826e688.015aff) uses 303860ab at 015aff and 0161cc. Both numbers lack a match in the English table and row indexes.
 
+The [13-locale comparison](Language-tables.md) also found no table or row key matching cb832294 or 303860ab. All 13 copies of discoscs3 have the same single key.
+
 ## Verification and interpretation
 
 The local scan checks call addresses, input and output cell counts and routine IDs against the SixNG listings. It recognizes a one-slot construction followed by a direct store, a preserved local value or two consecutive locals read together. The asynchronous operation additionally requires two specific trailing loads. The earlier [request analysis](Native-signatures.md) supplies an independent list of request candidates. Every one of its 227 sites agrees.

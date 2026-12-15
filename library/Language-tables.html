@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Language tables · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}td code{overflow-wrap:anywhere}#info td{min-width:62px}#info .wide{min-width:148px}#info td:last-child{min-width:105px}#info details{margin:16px 0}.wrap{margin-top:8px}#info h3{margin:14px 0 5px}#info p{margin:8px 0 16px}#info small{display:block;margin-bottom:8px}#info .ok{color:#8ee5c9}#info .warn{color:#ffc491}#info table{font-size:13px}</style></head><body><main>
+<nav><a href="Library.html">Library</a><a href="Text-keys.html">Text keys</a><a href="Text-calls.html">Text calls</a><a href="Language-tables.md">Method</a><a href="Language-tables.csv">Tables</a><a href="Language-differences.csv">Differences</a><a href="Language-key-links.csv">Script links</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
+<h1>Language tables</h1><p>Compare 2,347 tables across 13 locales. Of 28,164 comparisons against American English, 89 have a different set of keys. These differences alone cannot establish a missing translation.</p>
+<div class="tools"><input id="q" type="search" aria-label="Search language tables" placeholder="Table name, file hash, changed key or unnamed script ID">
+<select id="filter" aria-label="Filter tables"><option value="">All tables</option><option value="changed">Different keys</option><option value="same">Same keys</option><option value="extra">Extra keys</option><option value="script">Differences with script matches</option><option value="unnamed">Matches in unnamed scripts</option><option value="unresolved">Unknown names</option></select><button id="clear">Reset</button></div>
+<div class="tabs"><small>Examples</small><button id="first">Settings key</button><button id="second">Global differences</button><button id="third">One-row table</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-label="Match evidence" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>7.1% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>7.8% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="Language-data.js"></script><script>
+const $=s=>document.getElementById(s),all=window.languageTables,info=$('info'),idx=new Map(all.map(x=>[x[0],x])),q=$('q'),filter=$('filter');
+const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
+const hay=new Map(all.map(r=>[r[0],[...r.slice(0,5).flat(),...r[6].flatMap(x=>[x[0],x[5]])].join(' ').toLowerCase()]));
+let start=0,rows=[],active;
+
+
+const languages={american:'American English',brazilian:'Brazilian Portuguese',chinesesimp:'Simplified Chinese',chinesetrad:'Traditional Chinese',french:'French',german:'German',italian:'Italian',japanese:'Japanese',korean:'Korean',mexican:'Mexican Spanish',polish:'Polish',russian:'Russian',spanish:'Spanish'};
+const locale=x=>languages[x]||x;
+function grid(root,labels){
+ const wrap=add(root,'div');wrap.className='wrap';const table=add(wrap,'table'),row=add(add(table,'thead'),'tr');
+ for(const x of labels)add(row,'th',x);return add(table,'tbody');
+}
+function show([hash,name,id,archive,tags,entries,values,differences]){
+ info.scrollTop=0;
+ add(info,'h2',name||'Unresolved table name');add(info,'code',id+' · '+hash);add(info,'small',archive);
+ add(info,'a','Link to this table').href='#'+hash;
+ add(info,'p',differences?differences+' localized tables differ from English across '+values.length+' distinct keys.':'All 13 locales have the same keys.');
+ const byLocale=grid(info,['Locale','Keys','Absent','Extra','Bytes']);
+ for(const [,lang,,ord,bytes,,count] of [...entries].sort((a,b)=>a[1].localeCompare(b[1]))){
+  const changes=values.filter(x=>x[2].includes(lang)),extra=changes.filter(x=>x[1]==='added').length;
+  const row=add(byLocale,'tr');add(row,'td',locale(lang));add(row,'td',count);
+  const absent=add(row,'td',lang==='american'?'—':changes.length-extra),added=add(row,'td',lang==='american'?'—':extra);
+  if(changes.length>extra)absent.className='warn';if(extra)added.className='ok';
+  add(row,'td',Number(bytes).toLocaleString('en-US'));
+ }
+ if(!values.length)return;
+ add(info,'h3','Key differences');
+ add(info,'small','Absent and extra are relative to English. Site counts use exact scalar matches. Select a linked key to inspect its scripts.');
+ const find=add(info,'input');find.type='search';find.placeholder='Key, locale or unnamed script ID';find.setAttribute('aria-label',find.placeholder);
+ const terms=q.value.toLowerCase().split(/\s+/);
+ find.value=terms.find(w=>w.length>=6&&values.some(x=>x[0].includes(w)||x[5].includes(w)))||'';
+ const controls=add(info,'div');controls.className='tabs';const prev=add(controls,'button','Previous keys'),next=add(controls,'button','Next keys'),count=add(controls,'span'),box=add(info,'div');
+ let startAt=0;
+ function display(){
+  box.replaceChildren();const word=find.value.toLowerCase().trim();
+  const filtered=values.filter(([k,d,langs,n,m,u])=>([k,d,u,...langs,...langs.map(locale)].join(' ').toLowerCase().includes(word))&&(filter.value!=='unnamed'||u)&&(filter.value!=='script'||+n));
+  prev.disabled=!startAt;next.disabled=startAt+20>=filtered.length;
+  count.textContent=filtered.length?(startAt+1)+'–'+Math.min(startAt+20,filtered.length)+' of '+filtered.length:'No keys';
+  if(!filtered.length)return;
+  const table=grid(box,['Key','Difference','Locales','Script matches']);
+  for(const [key,kind,langs,n,m,unknown] of filtered.slice(startAt,startAt+20)){
+   const r=add(table,'tr'),cell=add(r,'td');if(+n)add(cell,'a',key).href='Text-keys.html#'+key;else add(cell,'code',key);
+   add(r,'td',kind==='added'?'Extra':'Absent');add(r,'td',langs.map(locale).join(', '));
+   const sites=add(r,'td',n+' sites · '+m+' scripts');if(unknown)add(sites,'code',unknown.split('|').join(' '));
+  }
+ }
+ find.oninput=()=>{startAt=0;display()};prev.onclick=()=>{startAt-=20;display()};next.onclick=()=>{startAt+=20;display()};display();
+}
+function paint(){
+ $('records').replaceChildren();info.replaceChildren();
+ $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+rows.length:'No matching tables';
+ $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
+ for(const row of rows.slice(start,start+10)){
+  const btn=add($('records'),'button',row[1]||row[0]);add(btn,'small',row[2]+' · '+(row[7]?row[7]+' locales differ':'Same keys'));
+  btn.setAttribute('aria-pressed',String(active===row[0]));btn.onclick=()=>{active=row[0];paint();};
+  if(row[0]===active)show(row);
+ }
+}
+function search(){
+ const words=q.value.toLowerCase().split(/\s+/);rows=all.filter(r=>(!filter.value||r[4].includes(filter.value))&&words.every(w=>hay.get(r[0]).includes(w)));
+ start=0;active=rows[0]?.[0];paint();
+}
+function jump(ref){q.value='';filter.value='';rows=all;const i=all.indexOf(idx.get(ref));start=i<0?0:10*Math.floor(i/10);active=i<0?rows[0][0]:ref;paint()}
+for(const [id,r]of Object.entries({first:'5cc2b01908233324',second:'0691181643bace08',third:'9ab599d75296e446'}))$(id).onclick=()=>jump(r);
+q.oninput=filter.onchange=search;$('clear').onclick=()=>jump('');
+$('prev').onclick=()=>{start-=10;active=rows[start][0];paint()};$('next').onclick=()=>{start+=10;active=rows[start][0];paint()};
+window.onhashchange=()=>jump(location.hash.slice(1));jump(location.hash.slice(1)||'5cc2b01908233324');
+</script></main></body></html>

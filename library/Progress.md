@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 10:42:02 | Compared 30,511 tables across 13 locales. Found 3,078 differences involving 1,068 keys. Ten scripts and 102 native reviews remain open. | 532,891 | +2,347 | 81 + no-match |
 | 2026-12-15 10:33:15 | Checked 6,580 calls to eleven functions. Traced 4,409 candidate inputs and 21 consecutive pairs. Ten scripts and 102 native reviews remain open. | 530,544 | +6,580 | 81 + no-match |
 | 2026-12-15 10:24:35 | Matched 19,817 English text keys at 57,846 script sites. All ten unnamed programs have matches. Ten scripts and 102 native reviews remain open. | 523,964 | +19,817 | 81 + no-match |
 | 2026-12-15 10:13:35 | Compared 186 waypoint field reads with 98 writes. At 31 reads a listed path connects to a matching write. Ten scripts and 102 native reviews remain open. | 504,147 | +186 | 81 + no-match |
@@ -208,6 +209,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | investigation_writes | 142 |
 | kerosene_research | 80,961 |
 | kerosene_sources | 17 |
+| language_differences | 3,078 |
+| language_key_links | 1,068 |
+| language_tables | 30,511 |
 | layout_ambiguous | 2,883 |
 | layout_archive_literals | 2,464 |
 | layout_excluded | 26 |
