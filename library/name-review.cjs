@@ -116,7 +116,7 @@ for(const {hash,rva,metadata} of base){
    assert.equal(status,'review');assert.equal(s.sites,573);
    const matched=db.prepare("SELECT count(*) n FROM waypoint_calls WHERE rva=? AND route_id IS NOT NULL").get(rva);
    assert.equal(matched.n,358);
-   decision='Keep open: vehicle waypoint role supported by 358 route literals and 161 adjacent vehicle lookups. Source signature warning remains';
+   decision='Keep open: vehicle waypoint role supported by 358 route literals and 161 adjacent vehicle lookups. Four of those vehicle sites have branch alternatives. Another 74 sites have candidates, 66 shared with named waypoint literals in the same program. Source signature warning remains';
   }
   if(signatureNotes.has(hash)){
    assert.equal(status,'review');assert.deepEqual(reasons,['source signature warning']);

@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 04:40:25 | Traced 996 recording paths and checked 672 waypoint inputs. Found candidates for 196 previously unmatched calls, including 74 vehicle tasks, and alternatives at seven ear | 411,790 | +672 | 81 + no-match |
 | 2026-12-15 04:26:52 | Matched 182 additional story layout names on all three identifiers. Indexed 2,464 archive key literals and 2,597 script and layout pairs. Ten scripts and 107 native label | 411,118 | +2,779 | 81 + no-match |
 | 2026-12-15 04:08:38 | Indexed 1,284,365 virtual slots and 3,169 callback sites. Traced 2,711 bindings and found 34 distinct disputed checks using callback fields. Runtime meaning remains open. | 408,339 | +3,169 | 81 + no-match |
 | 2026-12-15 03:56:12 | Checked 4,367 local calls against VISE v0.6.0 research. Moved three labels to provisional and retained the source warnings. 107 native reviews and ten unnamed scripts rem | 405,170 | 0 | 81 + no-match |
@@ -239,7 +240,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | walking_styles | 280 |
 | waypoint_calls | 6,878 |
 | waypoint_choices | 11 |
+| waypoint_inputs | 672 |
 | waypoint_nodes | 270,437 |
+| waypoint_paths | 996 |
 | waypoint_routes | 3,855 |
 | weapon_build_parts | 8,472 |
 | weapon_builds | 737 |

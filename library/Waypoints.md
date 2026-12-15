@@ -52,7 +52,31 @@ The [call scanner](scan-waypoint-calls.cjs) checks the original program, routine
 
 These patterns link 1,652 distinct routes across 185 programs. Another 11 appear in the separate branch analysis. The remaining 2,192 have no match under these rules. Indirect calls may use further recordings.
 
-For **24e30812cedc0559**, the scanner requires a one-cell recording construction followed by exactly 19 trailing argument cells within a straight-line sequence, ending in the observed negative-one float constant. Of 358 matched calls, 345 use a route also seen by a named waypoint operation in the same program. At 161 sites VI_GET_SCRIPT_VEHICLE_BY_NAME immediately precedes the recording literal. This supports a vehicle waypoint task. OpenRage's proposed spelling and signature remain under review because the source signature warning remains unresolved. The 215 unmatched calls are excluded from that inference.
+For **24e30812cedc0559**, the scanner requires a one-cell recording construction followed by exactly 19 trailing argument cells within a straight-line sequence, ending in the observed negative-one float constant. Of 358 matched calls, 345 use a route also seen by a named waypoint operation in the same program. At 161 sites VI_GET_SCRIPT_VEHICLE_BY_NAME immediately precedes the recording literal. This supports a vehicle waypoint task. OpenRage's proposed spelling and signature remain under review because the source signature warning remains unresolved. The 215 calls without a direct match are examined separately below.
+
+## Tracing recording inputs
+
+Choose **Waypoint inputs** in [Library](Library.html) or open the [input index](Waypoint-inputs.csv) and [literal paths](Waypoint-paths.csv). Both tables join to [call sites](Waypoint-calls.csv) on program and site. The original literal counts above stay intact.
+
+| Operation | Previously without a direct literal | One candidate | Several candidates | No literal traced |
+|---|---:|---:|---:|---:|
+| Request | 172 | 14 | 36 | 122 |
+| Loaded check | 223 | 39 | 20 | 164 |
+| Remove | 55 | 3 | 10 | 42 |
+| Vehicle task candidate | 215 | 33 | 41 | 141 |
+| Total | 665 | 89 | 107 | 469 |
+
+Seven additional sites in the original direct count have a branch join. Each previous literal is valid on one path. For example, search for **02c89d** in program **6bf9fb5b**. Both that vehicle call and request **01ca9e** have the same ten distinct recording choices. The original table recorded only ad8ace2e for each. A jump directly to a call can make the join site equal to the call site.
+
+The 672 input records yield 996 paths from literal sites, or **961 distinct call and route pairs** across 203 calls. Of 375 different routes, 179 were absent from the direct and field-choice tables. Together these methods cover 1,842 recordings, leaving 2,013 without a script link under these tests. The new links are static candidates. A single candidate can still have other possible inputs, including zero. A helper may return different values depending on its arguments.
+
+Of the 74 additional vehicle sites with a candidate, 66 share a route with a named operation's direct literal in the same script. Including candidates on the named side raises that overlap to 73. This supports the role of argument cell five. The exact native signature remains disputed.
+
+### Reading the evidence
+
+The [scanner](waypoint-inputs.cjs) follows the recording cell through packed loads, local stores, branches and same-program helpers. It reproduces the literal and instruction site for each of the original 6,213 matches. Local verification checks the literal bytes independently. Paths list the store and return sites from the call back toward the literal. The scanner retains one path per distinct literal site per call. It stops at unrecognized operations, overlapping bulk writes or exposed local addresses on the walk. It does not model runtime values, pointer aliases or branch feasibility.
+
+The source column identifies the operation supplying the value or the join. Detail gives the decimal slot, number of incoming edges, hexadecimal helper ID or field offset where available. Flow marked **limited** means a routine has omitted switch entries or an unlisted destination. Even a fully listed routine may have unexplored paths. In **28497506** the two field 270 reads at **005cea** and **005daa** still refer to the separate eleven [field choices](Waypoint-choices.csv). Their values are excluded from the new literal counts.
 
 ## Verification and provenance
 
