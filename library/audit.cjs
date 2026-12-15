@@ -47,12 +47,13 @@ for(let row of lrows){
 write('Programs.csv',['id,name,routines,direct_native_sites,distinct_natives,layout_ids,source',...scriptRows.map(r=>Object.values(r).join(','))].join('\r\n')+'\r\n');
 write('Layouts.csv',scenarios.join('\r\n')+'\r\n');
 // Reconcile supplemental file names by archive and ordinal before reporting coverage.
-const supplements=db.prepare("select archive,ordinal,file_hash from language_name_matches union all select archive,ordinal,file_hash from waypoint_names join waypoint_routes using(route_id,file_hash) union all select archive,ordinal,hash from file_name_evidence union all select 'pack/story000/story000.rpf',ordinal,file_hash from story_motion_files where original_name='' and file_hash not in (select hash from file_name_evidence)").all();
+const worldNames=scalar("select count(*) from world_motion_files where original_name=''");assert.equal(worldNames,266);
+const supplements=db.prepare("select archive,ordinal,file_hash from world_motion_files where original_name='' union all select archive,ordinal,file_hash from language_name_matches union all select archive,ordinal,file_hash from waypoint_names join waypoint_routes using(route_id,file_hash) union all select archive,ordinal,hash from file_name_evidence union all select 'pack/story000/story000.rpf',ordinal,file_hash from story_motion_files where original_name='' and file_hash not in (select hash from file_name_evidence)").all();
 const seen=new Set(db.prepare("select archive,ordinal from archive_name_matches").all().map(x=>x.archive+':'+x.ordinal));
 const candidates=new Map(supplements.map(x=>[x.archive+':'+x.ordinal,x.file_hash]));
 const storyNames=scalar("select count(*) from story_motion_files where original_name='' and file_hash not in (select hash from file_name_evidence)");
 assert.equal(storyNames,7437);
-assert.equal(candidates.size,n('waypoint_names')+n('language_name_matches')+n('file_name_evidence')+storyNames);
+assert.equal(candidates.size,n('waypoint_names')+n('language_name_matches')+n('file_name_evidence')+storyNames+worldNames);
 const stillUnknown=new Set();
 let unnamedEntries=0;
 for(const x of fileDB.prepare("select archive,ordinal,hash from files where name is null").iterate()){
@@ -67,11 +68,13 @@ assert(fs.readFileSync('Library.html','utf8').includes(num(1255039-unnamedEntrie
 assert(fs.readFileSync('Progress.md','utf8').includes('| Archive file names including candidates | '+num(1255039-unnamedEntries)+' | 1,255,039 | '+num(unnamedEntries)+' unnamed |'));
 const progress=['# Florinida FR · Series X 1.0.2.1 research inventory','',preview||pending.length?'Interim audit. Scanning is incomplete. See Progress.md for the current batch.':'Offline inventory and consistency checks complete. Runtime behavior still needs testing.','',last.when+' · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)','',
 '| Coverage | Indexed | Unresolved or qualified |','| --- | ---: | --- |',
-'| Files in 22 archives | 1,255,039 | 643,935 original names and '+num(n('archive_name_matches'))+' [archive matches](Archive-names.md) plus '+num(n('language_name_matches'))+' [language file matches](Language-tables.md) from '+num(n('language_names'))+' candidate names, '+num(n('waypoint_names'))+' [route names](Waypoint-names.csv), '+num(n('file_name_evidence'))+' [additional file matches](File-names.md) and '+num(storyNames)+' [story dictionary names](Story-motion.md). '+num(unnamedEntries)+' unnamed entries across '+num(stillUnknown.size)+' distinct hashes. |',
+'| Files in 22 archives | 1,255,039 | 643,935 original names and '+num(n('archive_name_matches'))+' [archive matches](Archive-names.md) plus '+num(n('language_name_matches'))+' [language file matches](Language-tables.md) from '+num(n('language_names'))+' candidate names, '+num(n('waypoint_names'))+' [route names](Waypoint-names.csv), '+num(n('file_name_evidence'))+' [additional file matches](File-names.md), '+num(storyNames)+' [story dictionary names](Story-motion.md) and '+num(worldNames)+' [world dictionary names](World-motion.md). '+num(unnamedEntries)+' unnamed entries across '+num(stillUnknown.size)+' distinct hashes. |',
 '| [Enumerations](Enumerations.html) | '+num(n('enum_members'))+' member rows | 1,884 IDs across 1,913 definitions. 11 IDs have conflicting member values. [Scope and exclusions](Enumerations.md). |',
 '| [Player actions](Interactions.md) | '+num(n('interaction_keys'))+' records | 17,812 of 18,366 calls have literal matches. 554 remain unlinked. 19 verb prompts match, three candidates are unverified and nine verbs are unnamed. |',
 '| [Goal context inputs](Contexts.html) | '+num(n('context_sites'))+' calls | 8,285 have a literal input. 1,824 remain unresolved. All 16 hash candidates are unverified. [Methods](Contexts.md). |',
 '| [Waypoint recordings](Waypoints.html) | '+num(n('waypoint_routes'))+' routes | 270,335 primary nodes, 102 secondary records and 6,213 linked calls. [Methods](Waypoints.md). |',
+'| [World animation dictionaries](World-motion.html) | '+num(n('world_motion_files'))+' dictionaries | '+num(n('world_motion_clips'))+' clips in five archives. '+num(n("world_motion_clips where checked='false'"))+' have missing windows. [All seven archives](World-motion.md). |',
+'| [Animation file coverage](World-motion.md) | 62,384 ZCD files | 479,287 clip occurrences. 442,233 passed metadata checks and 37,054 have timing withheld. The primary scan also encountered five files of other types. |',
 '| [Story animation dictionaries](Story-motion.html) | '+num(n('story_motion_files'))+' dictionaries | '+num(n('story_motion_clips'))+' clips, including the 256 earlier scenario clips. '+num(n("story_motion_clips where checked='false'"))+' have missing windows. [Evidence](Story-motion.md). |',
 '| [Programs](Programs.csv) | 746 | '+(746-n('program_names'))+' unnamed. All decoded to end. |',
 '| Procedures | 572,590 | '+n('procedure_frames where inputs is null')+' without a readable frame declaration. |',
@@ -84,8 +87,8 @@ const progress=['# Florinida FR · Series X 1.0.2.1 research inventory','',previ
 '| Motion graphs | 443 | 18,934 nodes. |',
 '| [Fleet](Fleet-and-uniforms.html) | 373 models, 3,879 factory configurations | 81 service or utility candidates. Equipment and livery records require compatibility checks. |',
 '| [Uniforms](Service-notes.md) | 22 kits, 493 outfit records | 429 kit-specific item variants. Includes additional outfit variations. |',
-'| Primary animation dictionaries | '+num(known)+' with verified detail | '+num(pending.length)+' pending, '+num(issues)+' excluded after validation. Additional story dictionaries are reported separately. |',
-'| [Unverified clip IDs](Unverified-clip-IDs.csv) | '+num(rawIDs)+' records | Separate from timing and preview results because the source failed validation. |',
+'| Primary animation scan inputs | '+num(known)+' with verified detail | '+num(pending.length)+' pending, '+num(issues)+' excluded after validation. Story and world dictionaries are reported separately. |',
+'| [Unverified clip IDs](Unverified-clip-IDs.csv) | '+num(rawIDs)+' records | 3,898 records are from five non-ZCD files and seven are from the excluded ZCD. All remain outside timing and preview results. |',
 '| Clip occurrences | '+num(n('clip_inventory'))+' | '+num(n('clip_inventory where variant>1'))+' repeat a clip ID within a dictionary. |','',
 ...(fs.existsSync('ViceHook-import.json')?['| [ViceHook reference](ViceHook.html) | '+num(n('upstream_sources'))+' source files | Commit-pinned upstream research, SDK and catalogs; runtime claims not repeated locally. |']:[]),
 ...(fs.existsSync('Menu-import.json')?['| [Menu catalogs](Menu-catalogs.html) | '+num(n('menu_entries'))+' records | Kerosene scenario animations, spawners and other catalogs plus ViceMenu hierarchy and appearance labels. Menu candidates are not runtime confirmations. |']:[]),

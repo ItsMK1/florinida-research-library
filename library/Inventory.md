@@ -2,15 +2,17 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-15 11:49:51 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-15 11:59:55 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
-| Files in 22 archives | 1,255,039 | 643,935 original names and 72,768 [archive matches](Archive-names.md) plus 4,212 [language file matches](Language-tables.md) from 324 candidate names, 233 [route names](Waypoint-names.csv), 5,641 [additional file matches](File-names.md) and 7,437 [story dictionary names](Story-motion.md). 520,813 unnamed entries across 380,690 distinct hashes. |
+| Files in 22 archives | 1,255,039 | 643,935 original names and 72,768 [archive matches](Archive-names.md) plus 4,212 [language file matches](Language-tables.md) from 324 candidate names, 233 [route names](Waypoint-names.csv), 5,641 [additional file matches](File-names.md), 7,437 [story dictionary names](Story-motion.md) and 266 [world dictionary names](World-motion.md). 520,547 unnamed entries across 380,424 distinct hashes. |
 | [Enumerations](Enumerations.html) | 33,900 member rows | 1,884 IDs across 1,913 definitions. 11 IDs have conflicting member values. [Scope and exclusions](Enumerations.md). |
 | [Player actions](Interactions.md) | 1,053 records | 17,812 of 18,366 calls have literal matches. 554 remain unlinked. 19 verb prompts match, three candidates are unverified and nine verbs are unnamed. |
 | [Goal context inputs](Contexts.html) | 10,109 calls | 8,285 have a literal input. 1,824 remain unresolved. All 16 hash candidates are unverified. [Methods](Contexts.md). |
 | [Waypoint recordings](Waypoints.html) | 3,855 routes | 270,335 primary nodes, 102 secondary records and 6,213 linked calls. [Methods](Waypoints.md). |
+| [World animation dictionaries](World-motion.html) | 272 dictionaries | 2,979 clips in five archives. 418 have missing windows. [All seven archives](World-motion.md). |
+| [Animation file coverage](World-motion.md) | 62,384 ZCD files | 479,287 clip occurrences. 442,233 passed metadata checks and 37,054 have timing withheld. The primary scan also encountered five files of other types. |
 | [Story animation dictionaries](Story-motion.html) | 9,189 dictionaries | 181,472 clips, including the 256 earlier scenario clips. 36,629 have missing windows. [Evidence](Story-motion.md). |
 | [Programs](Programs.csv) | 746 | 6 unnamed. All decoded to end. |
 | Procedures | 572,590 | 965 without a readable frame declaration. |
@@ -23,8 +25,8 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | Motion graphs | 443 | 18,934 nodes. |
 | [Fleet](Fleet-and-uniforms.html) | 373 models, 3,879 factory configurations | 81 service or utility candidates. Equipment and livery records require compatibility checks. |
 | [Uniforms](Service-notes.md) | 22 kits, 493 outfit records | 429 kit-specific item variants. Includes additional outfit variations. |
-| Primary animation dictionaries | 52,922 with verified detail | 0 pending, 6 excluded after validation. Additional story dictionaries are reported separately. |
-| [Unverified clip IDs](Unverified-clip-IDs.csv) | 3,905 records | Separate from timing and preview results because the source failed validation. |
+| Primary animation scan inputs | 52,922 with verified detail | 0 pending, 6 excluded after validation. Story and world dictionaries are reported separately. |
+| [Unverified clip IDs](Unverified-clip-IDs.csv) | 3,905 records | 3,898 records are from five non-ZCD files and seven are from the excluded ZCD. All remain outside timing and preview results. |
 | Clip occurrences | 294,829 | 7,514 repeat a clip ID within a dictionary. |
 
 | [ViceHook reference](ViceHook.html) | 92 source files | Commit-pinned upstream research, SDK and catalogs; runtime claims not repeated locally. |

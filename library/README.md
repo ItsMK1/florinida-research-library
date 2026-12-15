@@ -1,5 +1,9 @@
 # Florinida FR research library
 
+## Animation coverage
+
+Search [primary clips](Clip-index.html), [story clips](Story-motion.html) or [world clips](World-motion.html). The [archive audit](World-motion.md) counts 62,384 ZCD files and explains why 37,054 clip occurrences have no verified timing. Search **World animations** in the main library for dictionary names and IDs. Use the dedicated browser for individual clip names.
+
 ## Script types
 
 [Resolve type numbers](Script-types.html) against local and imported program ranges. Search for a spelling or either identifier. The [method and checks](Script-types.md) describe the 167,026 records and 5,617 imports. The main library count excludes this separate index.

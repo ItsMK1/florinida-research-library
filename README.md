@@ -2,7 +2,7 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**547,160 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**547,432 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
 ## Six script names still open
 
@@ -41,6 +41,10 @@ Open [Script lookups](library/Script-lookups.html) in the offline pack to search
 The [233 recovered recording names](library/Waypoint-names.csv) match both stored hashes, bringing the named total to 447. See [a traffic route with a vehicle task candidate](library/Waypoints.html#5c318812).
 
 Open the [route browser](library/Waypoints.html) to explore **3,855 recordings** and 270,335 primary nodes. Search for **3696363d** to see the recording linked to an unnamed program. The [evidence report](library/Waypoints.md) distinguishes 6,213 matched calls from indirect choices and unresolved sites.
+
+## World animation dictionaries
+
+[Search 272 dictionaries](library/World-motion.html) and 2,979 clips from five additional archives, including [a vehicle roof](library/World-motion.html#3b394066) and [567 lighting clips](library/World-motion.html#6216055c). The [coverage audit](library/World-motion.md) accounts for 62,384 ZCD files across all seven archives that contain them. Of 479,287 clip occurrences, 442,233 passed metadata checks. Timing is withheld for the other 37,054. Playback remains untested.
 
 ## Story animation dictionaries
 
@@ -205,7 +209,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**6.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 547,160 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**6.9% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 547,432 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (7.6%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

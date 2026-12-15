@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World animation dictionaries · Florinida Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#e5f0f6;background:#0f1d27}main{max-width:1320px;margin:auto;padding:30px 4vw}nav,.tools,.tabs,.paging{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+a,button,.accent{color:#8ee5c9}a{text-underline-offset:3px}.over{margin-left:auto}p,small,.over{color:#b5cad6}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:28px 0 10px;letter-spacing:-.025em}h2,h3{margin:0 0 8px}p{margin:6px 0 18px}
+button,input,select{background:#192f3d;border:1px solid #476677;min-width:0;padding:10px 12px;border-radius:7px;font:inherit;cursor:pointer}input,select{color:inherit}input{cursor:text;flex:1 1 310px}button:hover:not(:disabled){border-color:#8ee5c9}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ffe5a7;outline-offset:2px}
+.tabs{margin:13px 0 22px}.tabs button,.paging button{font-size:14px;background:transparent;padding:6px 11px}.paging{margin:0 0 10px}.paging span{margin-right:auto}.panes{display:grid;grid-template-columns:minmax(260px,.7fr) minmax(400px,1.7fr);align-items:start;gap:18px}
+#records,#info{background:#142936;border:1px solid #304b5a;border-radius:11px;min-width:0;overflow:hidden}#records button{border:none;width:100%;border-radius:0;text-align:left;border-bottom:1px solid #304b5a;padding:13px 16px;color:#e5f0f6;background:transparent}#records button:hover{background:#213d4c}#records button[aria-pressed=true]{background:#1c453f;box-shadow:inset 4px 0 #8ee5c9}#records button:focus-visible{outline-offset:-3px}
+#records small{display:block}#info{padding:20px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}#records:empty,#info:empty{display:none}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;color:#a3d7ff}#info code{display:block}strong{color:#ffdb9a;font-size:13px;letter-spacing:.06em}h3{margin-top:20px;font-size:1rem}#info input{width:100%}.wrap{overflow:auto;max-height:420px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}th,td{vertical-align:top;border-bottom:1px solid #315062;padding:8px 10px 8px 0;overflow-wrap:anywhere;min-width:90px}th{position:sticky;top:0;background:#142936;color:#bed4df}td:last-child{min-width:125px}
+@media(max-width:830px){.panes{display:block}#records{max-height:232px;overflow:auto;margin-bottom:14px}#info{position:static;max-height:none;padding:15px}select{width:100%}.over{margin:0}}
+#info h2{overflow-wrap:anywhere}#info p{overflow-wrap:anywhere}#records button{overflow-wrap:anywhere}#info .wrap{max-height:360px}#info table{font-variant-numeric:tabular-nums}#info summary{cursor:pointer;color:#8ee5c9}td{min-width:84px}#info .nu{color:#ffdb9a}.arm{border-left:3px solid #6ccbb0;margin:18px 0 0;padding:2px 0 2px 14px}.arm.zero{border-color:#abb9ef}.arm h3{margin:0 0 8px}.arm p{margin:6px 0}.arm code{margin:5px 0}#info h2{font-size:1.3rem}#info strong{display:block;margin-top:7px}.arm a{display:inline-block;margin:4px 0}#info code{overflow-wrap:anywhere}.tabs{margin-top:12px}td code{overflow-wrap:anywhere}#info td{min-width:62px}#info .wide{min-width:148px}#info td:last-child{min-width:105px}#info details{margin:16px 0}.wrap{margin-top:8px}#info h3{margin:14px 0 5px}#info p{margin:8px 0 16px}#info small{display:block;margin-bottom:8px}#info .ok{color:#8ee5c9}#info .warn{color:#ffc491}#info table{font-size:13px}</style></head><body><main>
+<nav><a href="Library.html">Library</a><a href="Clip-index.html">Primary clips</a><a href="World-motion.md">Method</a><a href="World-motion-files.csv">Dictionaries</a><a href="World-motion-clips.csv">Clip data</a><small class="over">SERIES X &nbsp; 1.0.2.1</small></nav>
+<h1>World animation dictionaries</h1><p>272 dictionaries across five archives · 2,979 clips · 2,561 passed metadata checks · 418 with missing windows. Playback remains untested.</p>
+<div class="tools"><input id="q" type="search" aria-label="Search world clips" placeholder="Dictionary or clip name, ID, file hash or ordinal">
+<select id="filter" aria-label="Filter dictionaries"><option value="">All dictionaries</option><option value="levels">Levels</option><option value="core_restofworld">Core rest of world</option><option value="core_restofworld001">Core rest of world 001</option><option value="shared_minigame000">Shared minigame</option><option value="story000_restofworld">Story rest of world</option><option value="original">Original file names</option><option value="recovered">Recovered file names</option><option value="checked">Has checked clips</option><option value="flagged">Has flagged clips</option><option value="mixed">Both checked and flagged</option></select><button id="clear">Reset</button></div>
+<div class="tabs"><small>Examples</small><button id="first">Convertible roof</button><button id="second">Missing windows</button><button id="third">567 lighting clips</button></div>
+<div class="paging"><span id="total" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="panes"><div id="records"></div><section id="info" aria-label="Match evidence" aria-live="polite"></section></div>
+<footer style="margin:24px 4%;font:14px/1.5 system-ui;color:#adc2ce">Source credit by searchable-entry count: <b>6.9% ViceHook/ViceMenu + ScriptHook VI NativeDB via ViceHook</b>; <b>7.6% <a href="https://kerosene.gg/research/database/">Kerosene</a> (41,765 records)</b>. Credits include Ethan Aldrich, ACDevkit and contributors, modpapi/NativeDB, SixNG/holdmysocks, and <b>KLVS and Z-ROX</b>. <a href="../ATTRIBUTION.md">Full attribution and licences</a>.</footer><script src="World-motion-data.js"></script><script>
+const $=s=>document.getElementById(s),all=window.worldMotion,info=$('info'),idx=new Map(all.map(x=>[x[0],x])),q=$('q'),filter=$('filter');
+const add=(e,t,v)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;e.append(a);return a};
+const hay=new Map(all.map(r=>[r[0],[...r.slice(0,5),...r[8],...r[9].map(c=>c[1]+' '+c[3])].join(' ').toLowerCase()]));
+let start=0,rows=[],active;
+function grid(root,labels){
+ const wrap=add(root,'div');wrap.className='wrap';const table=add(wrap,'table'),row=add(add(table,'thead'),'tr');
+ for(const x of labels)add(row,'th',x);return add(table,'tbody');
+}
+function show([id,hash,name,source,ordinal,anims,checked,flagged,tags,items]){
+ info.scrollTop=0;
+ add(info,'small',tags[0].toUpperCase()+' · '+(tags.includes('original')?'ORIGINAL NAME':'RECOVERED NAME'));
+ add(info,'h2',name);add(info,'code',id+' · '+hash);
+ add(info,'small',source+' · file ordinal '+ordinal);
+ add(info,'p',items.length+' clips · '+anims+' animations · '+checked+' passed metadata checks · '+flagged+' flagged');
+ if(+flagged)add(info,'strong','Flagged rows have unresolved animation windows. Their duration is withheld here.');
+ const find=add(info,'input');find.type='search';find.placeholder='Filter clips in this dictionary';find.setAttribute('aria-label',find.placeholder);
+ const words=q.value.toLowerCase().trim().split(/\s+/).filter(s=>s&&!(id+' '+hash+' '+name+' '+source+' '+ordinal+' '+tags.join(' ')).toLowerCase().includes(s));
+ find.value=words.join(' ');
+ const control=add(info,'div');control.className='tabs';
+ const state=add(control,'select');state.setAttribute('aria-label','Select clip status');
+ for(const [v,label] of [['','All rows'],['true','Checked'],['false','Flagged']])add(state,'option',label).value=v;
+ state.value=filter.value==='flagged'?'false':filter.value==='checked'?'true':'';
+ const prev=add(control,'button','Previous clips'),next=add(control,'button','Next clips'),total=add(control,'small'),box=add(info,'div');
+ let offset=0;
+ function render(){
+  const tokens=find.value.trim().toLowerCase().split(/\s+/);
+  const subset=items.filter(c=>(!state.value||state.value===c[13])&&tokens.every(t=>(c[1]+' '+c[3]).toLowerCase().includes(t)));
+  box.replaceChildren();prev.disabled=!offset;next.disabled=offset+20>=subset.length;
+  total.textContent=subset.length?(offset+1)+'–'+Math.min(offset+20,subset.length)+' of '+subset.length:'No matching clips';
+  if(!subset.length)return;
+  const table=grid(box,['Clip and ID','Seconds','Bones / tracks','Bindings / sections','Missing windows']);
+  for(const [index,h,v,label,time,type,sections,bindings,tracks,bones,missing,valid,duration,ok] of subset.slice(offset,offset+20)){
+   const r=add(table,'tr'),cell=add(r,'td');cell.className='wide';add(cell,'span',label);add(cell,'code',h+' #'+v);add(cell,'small','Row '+index+' · type '+type);
+   add(r,'td',ok==='true'?Number(time).toFixed(3):'Flagged');add(r,'td',bones+' / '+tracks);
+   add(r,'td',bindings+' / '+sections);add(r,'td',missing).className=+missing?'warn':'ok';
+  }
+ }
+ state.onchange=find.oninput=()=>{offset=0;render()};prev.onclick=()=>{offset-=20;render()};next.onclick=()=>{offset+=20;render()};render();
+}
+function paint(){
+ $('records').replaceChildren();info.replaceChildren();
+ $('total').textContent=rows.length?(start+1)+'–'+Math.min(start+10,rows.length)+' of '+rows.length:'No matching dictionaries';
+ $('prev').disabled=!start;$('next').disabled=start+10>=rows.length;
+ for(const row of rows.slice(start,start+10)){
+  const btn=add($('records'),'button',row[2]);add(btn,'small',row[0]+' · '+row[9].length+' clips · '+row[7]+' flagged');
+  btn.setAttribute('aria-pressed',String(active===row[0]));btn.onclick=()=>{active=row[0];paint();};
+  if(row[0]===active)show(row);
+ }
+}
+function search(){
+ const words=q.value.toLowerCase().split(/\s+/);rows=all.filter(r=>(!filter.value||r[8].includes(filter.value))&&words.every(w=>hay.get(r[0]).includes(w)));
+ start=0;active=rows[0]?.[0];paint();
+}
+function jump(ref){q.value='';filter.value='';rows=all;const i=all.indexOf(idx.get(ref));start=i<0?0:10*Math.floor(i/10);active=i<0?rows[0][0]:ref;paint()}
+for(const [id,r]of Object.entries({first:'3b394066',second:'0656b806',third:'6216055c'}))$(id).onclick=()=>jump(r);
+q.oninput=filter.onchange=search;$('clear').onclick=()=>jump('');
+$('prev').onclick=()=>{start-=10;active=rows[start][0];paint()};$('next').onclick=()=>{start+=10;active=rows[start][0];paint()};
+window.onhashchange=()=>jump(location.hash.slice(1));jump(location.hash.slice(1)||'3b394066');
+</script></main></body></html>

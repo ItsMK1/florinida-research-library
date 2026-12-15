@@ -12,7 +12,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
-| Archive file names including candidates | 734,226 | 1,255,039 | 520,813 unnamed |
+| Archive file names including candidates | 734,492 | 1,255,039 | 520,547 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 740 | 746 | 6 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 11:59:55 | Indexed 272 dictionaries and 2,979 clips across five more archives. Withheld 418 timings. Reconciled 62,384 ZCD files. Six scripts and 102 native reviews remain open. | 547,432 | +272 | 81 + no-match |
 | 2026-12-15 11:49:51 | Verified ambientobjectiveflowtasks, trunkcollisionpredatoralligator and one matching layout. 740 of 746 scripts named. Six scripts and 102 native reviews remain open. | 547,160 | +3 | 81 + no-match |
 | 2026-12-15 11:34:07 | Verified two script names and two layout names from story animation clues. 738 of 746 scripts named. Eight scripts and 102 native reviews remain open. | 547,157 | +4 | 81 + no-match |
 | 2026-12-15 11:17:06 | Indexed all 9,189 story dictionaries with 181,472 clips. Flagged 36,629 with missing windows. Ten scripts and 102 native reviews remain open. | 547,153 | +8,934 | 81 + no-match |
@@ -398,3 +399,5 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | weapon_model_names | 863 |
 | weapon_slot_options | 1,557 |
 | weapon_surfaces | 2,634 |
+| world_motion_clips | 2,979 |
+| world_motion_files | 272 |
