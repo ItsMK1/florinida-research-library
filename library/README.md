@@ -2,6 +2,8 @@
 
 ## Animation coverage
 
+[Browse 180,346 conversation line references](Conversation-lines.html) with checks across 13 locales. [Method and limits](Conversation-lines.md).
+
 [Conversation keys](Conversation-keys.html) covers 68,695 records and 68,452 candidate labels. [Verification and limits](Conversation-keys.md).
 
 [Conversation files](Conversation-files.html) links 684 direct script keys to 132 named lists. [Evidence and limitations](Conversation-files.md).

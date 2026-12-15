@@ -38,6 +38,8 @@ function show([key,id,h,at,index,off,n,table,field64,indexField,name,method]){
  add(info,'code',h+' · byte '+at);add(info,'small','Field at +64 · '+field64);
  add(info,'h3','Index entry');add(info,'a',index).href='Conversation-files.html#'+index;
  add(info,'code','Byte '+off+' · third field '+indexField);
+ if(key!=='203d8b60')add(info,'a','Inspect line references and locales').href='Conversation-lines.html#key-'+key;
+ else add(info,'p','This record has no line references.');
  add(info,'h3','Language table ID');
  if(lang[table])add(info,'a',table+' · '+lang[table]).href='Language-tables.html#'+lang[table];
  else add(info,'p',table+' · No table with this ID');

@@ -19,6 +19,8 @@ All 68,452 candidates reproduce their stored 32-bit keys in both the local scann
 
 The main catalog adds the 684 keys that also appear as direct script inputs. Use the [dedicated browser](Conversation-keys.html) for every record. Three other direct inputs, 030ebac6, 03636b17 and d271cf43, remain absent from both lists and indexes.
 
+[Follow the conversation records to their line references](Conversation-lines.html) and [compare table rows in 13 locales](Conversation-lines.md).
+
 ## Following the evidence
 
 [Key 4972406c](Conversation-keys.html#4972406c) has a candidate label of `ie_secdd_v2_ig2_intro`. The list entry starts at byte 33,536 and the index entry starts at byte 628,640 in a different file. Both point to list 303860ab, which matches the stem `ie_secdd`. The script [f826e688](Conversations.html#4972406c) uses the same list ID in [a request](Text-calls.html#f826e688.015aff) and [a deletion](Text-calls.html#f826e688.0161cc). This is additional evidence about the script's role. Its name remains unknown.
