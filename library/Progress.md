@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 10:13:35 | Compared 186 waypoint field reads with 98 writes. At 31 reads a listed path connects to a matching write. Ten scripts and 102 native reviews remain open. | 504,147 | +186 | 81 + no-match |
 | 2026-12-15 10:05:37 | Classified 360 further inputs to the busiest disputed native, including two alternate paths. Ten scripts and 102 native reviews remain open. | 503,961 | +360 | 81 + no-match |
 | 2026-12-15 09:57:39 | Matched 478,746 existing point records to 9,466 archive files. Kept 1,403 missing definitions by point and 150 partial file indexes visible. Ten scripts and 102 native reviews remain open. | 503,601 | +9,466 | 81 + no-match |
 | 2026-12-15 09:49:24 | Checked 2,307 scenario calls, traced 1,622 candidate IDs and replayed 25 switches. Two IDs lack definitions. Ten scripts and 102 native reviews remain open. | 494,135 | +2,307 | 81 + no-match |
@@ -266,6 +267,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | recovery_links | 3,759 |
 | recovery_vectors | 4,235 |
 | route_distances | 7,710 |
+| route_field_pairs | 1,308 |
+| route_field_reads | 186 |
+| route_field_writes | 98 |
 | route_literals | 415 |
 | route_members | 117 |
 | route_neighbors | 43,461 |

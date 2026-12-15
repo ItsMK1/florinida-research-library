@@ -20,6 +20,10 @@ The [layout comparison](Scenario-layouts.md) includes two sites in b1501266 matc
 
 [Two routines in fc5335b8](Route-matches.html#fefd644f) contain the Bison ID and calls to 4a85500. The recording shares its two identifiers with a vehicle model. Occurrence in a routine establishes neither argument flow nor a native label.
 
+## Waypoint field reads
+
+[Route fields](Route-fields.md) finds 21 possible matches among 38 vehicle task calls using a field. One of these calls has a matching write on a path within its own routine. The task label and the name of 28497506 remain open.
+
 ## Route switches in 28497506
 
 [Route endpoints](Route-endpoints.md) compares the two twelve-case switches with numbered layouts and route starts. Eleven recordings align with the corresponding layouts. Case zero has no matching recording in the local index. Neither the script name nor the task label is established by distance.
