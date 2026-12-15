@@ -12,7 +12,7 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
-| Archive file names including candidates | 765,355 | 1,255,039 | 489,684 unnamed |
+| Archive file names including candidates | 768,532 | 1,255,039 | 486,507 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
 | Script names | 740 | 746 | 6 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-15 12:24:59 | Matched 1,778 animation-derived candidate names to 3,177 more files, including 1,208 with two stored keys. Six scripts and 102 native reviews remain open. | 560,251 | +1,778 | 81 + no-match |
 | 2026-12-15 12:13:52 | Recovered 30,863 new archive names across 34,051 ZPM and ZAD files. Six scripts and 102 native reviews remain open. | 558,473 | +11,041 | 81 + no-match |
 | 2026-12-15 11:59:55 | Indexed 272 dictionaries and 2,979 clips across five more archives. Withheld 418 timings. Reconciled 62,384 ZCD files. Six scripts and 102 native reviews remain open. | 547,432 | +272 | 81 + no-match |
 | 2026-12-15 11:49:51 | Verified ambientobjectiveflowtasks, trunkcollisionpredatoralligator and one matching layout. 740 of 746 scripts named. Six scripts and 102 native reviews remain open. | 547,160 | +3 | 81 + no-match |
@@ -247,6 +248,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | module_links | 274,782 |
 | motion_graphs | 443 |
 | motion_inventory | 443 |
+| motion_name_evidence | 3,177 |
 | motion_symbols | 25,223 |
 | named_placements | 41,121 |
 | native_label_review | 4,776 |
