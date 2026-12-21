@@ -8,6 +8,10 @@ An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable 
 
 [Browse the update](library/Community.html) or open the [source credits and methods](library/Community-credits.md). This batch adds **293,140 searchable entries**. It links 291,189 archive names to 428,909 file locations, adds 1,391 inventory items from Kerosene and includes 560 other game records. The 16,943 supplementary comparisons are excluded from the increase. Keep Catalog-tail.js next to Library.html when copying the browser.
 
+## Weapon archive supplement
+
+[Open the research notes and CSV](library/Weapon-archive.md) or [download the standalone browser](https://raw.githubusercontent.com/ItsMK1/florinida-research-library/main/library/Weapon-archive.html) and open it locally. This follow-up covers all 2,896 weapons.rpf files and 72 related files. It accounts for 932 previously unnamed archive positions, including seven inferred base names. The supplement is separate from the December 21 ZIP and its catalog total.
+
 ## Five script names still open
 
 [utilitymarkingspuzzlestorageunit](library/Script-name-community.csv) brings script coverage to **741 of 746**. Search for **b1501266** to follow its placement and scenario references.

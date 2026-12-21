@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Weapon archive · Florinida</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102f42;background:#f7f5ed;font:16px/1.5 system-ui}header{background:#062337;color:#fff;padding:32px max(5%,16px);border-top:5px solid #fa6b38}header b{letter-spacing:.2em;font-size:12px;color:#7adac7}h1{font-size:clamp(28px,4vw,46px);margin:10px 0}header p{margin:6px 0;max-width:85ch}main{width:90%;margin:auto;padding:20px 0}nav,section{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0}input,select,button{font:inherit;border:1px solid #9bb7af;background:white;color:inherit;border-radius:8px;padding:10px}input{flex:1;min-width:220px}button{background:#07685c;color:white;cursor:pointer}button:disabled{opacity:.4;cursor:default}article{border:1px solid #ccd8d0;border-radius:10px;margin:10px 0;padding:14px;background:white;overflow-wrap:anywhere}article b{color:#066757}article small{display:block;font:14px/1.6 monospace}details{margin-top:5px}summary{cursor:pointer}a{color:#07685c}#count{margin-right:auto}footer{margin-top:24px;font-size:14px}
+</style>
+<header><b>FLORINIDA &nbsp; / &nbsp; SERIES X 1.0.2.1</b><h1>Weapon archive</h1><p>2,896 files in weapons.rpf and 72 related files in other archives. Search by model, hash, slot or archive position.</p><p>Seven base names come from matching high and medium detail variants. File names alone do not establish compatibility in the game.</p></header>
+<main><section><input id="q" aria-label="Search archive" placeholder="Try hauners, receiver, or 42f99a348b6639d3"><select id="method" aria-label="Evidence"><option value="">All evidence</option><option>Paired variants</option><option>Model link</option><option>Related file</option><option>Original</option><option>Community</option><option>Earlier archives</option><option>File names</option></select><label><input style="min-width:auto" id="slot" type="checkbox"> Direct slots only</label><button id="reset">Clear</button></section>
+<nav><b id="count" aria-live="polite"></b><button id="prev">Previous</button><button id="next">Next</button></nav><div id="list"></div>
+<footer>Each 64-bit name matches the local archive. Computed JOAAT values are labeled separately from any IDs stored in the archive. Slot links use the exact model name and identifier. Sources include the Florinida weapon tables, OpenRage, ViceHook and DurtyFree / Pleb Masters. <a href="https://github.com/ItsMK1/florinida-research-library/blob/v2026.12.21/library/Community-credits.md">Credits</a></footer></main>
+<script>
+const rows=/*ROWS*/;
+const el=id=>document.getElementById(id),items=rows.map(x=>Object.values(x).join(' ').toLowerCase());
+let page=0;
+function line(parent,tag,text){const x=document.createElement(tag);x.textContent=text;parent.append(x);return x}
+function show(reset=true){
+ if(reset)page=0;
+ const terms=el('q').value.trim().toLowerCase().split(/\s+/),kind=el('method').value;
+ const found=rows.filter((x,i)=>(!kind||kind===x.method)&&(!el('slot').checked||x.exact_weapon_slots)&&terms.every(t=>items[i].includes(t)));
+ const start=page*20,list=el('list');list.replaceChildren();
+ el('count').textContent=found.length?(start+1)+'–'+Math.min(start+20,found.length)+' of '+found.length:'No matches';
+ el('prev').disabled=!page;el('next').disabled=start+20>=found.length;
+ for(const x of found.slice(start,start+20)){
+  const article=line(list,'article','');
+  line(article,'b',x.name+'.'+x.kind+' · '+x.method);
+  line(article,'small','64-bit '+x.hash64+'   ·   JOAAT '+x.computed_joaat+(x.stored_joaat?' (also stored)':' (computed)'));
+  line(article,'small',x.archive+' #'+x.ordinal+' · '+x.bytes.toLocaleString('en-US')+' bytes · '+x.source);
+  if(x.related_names)line(article,'div','Related models · '+x.related_names);
+  if(x.exact_weapon_slots){const box=line(article,'details','');line(box,'summary','Weapons and slots ('+x.exact_weapon_slots.split(' | ').length+')');for(const a of x.exact_weapon_slots.split(' | '))line(box,'small',a)}
+ }
+}
+el('prev').onclick=()=>{page--;show(false)};el('next').onclick=()=>{page++;show(false)};
+el('reset').onclick=()=>{el('q').value=el('method').value='';el('slot').checked=false;show()};
+el('q').oninput=el('slot').onchange=el('method').onchange=()=>show();
+el('q').value=location.hash.slice(1);show();
+</script></html>
