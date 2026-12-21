@@ -45,7 +45,8 @@ function discover(db,res){
  }
  function scan(sql,origin){for(const {name} of db.prepare(sql).iterate())test(name,origin)}
  scan("select name from program_names where source like 'Kerosene Research %'",'Kerosene script');
- scan('select name from program_names','Script catalog');
+ // Names already indexed by the community archive pass stay in that pass.
+ scan('select name from program_names where name64 not in (select hash from refresh_names)','Script catalog');
  scan('select name from dictionaries','Animation dictionary');
  scan('select name from motion_inventory','Motion inventory');
  scan("select distinct name from script_types where name!=''",'Script type');

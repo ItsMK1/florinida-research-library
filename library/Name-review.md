@@ -1,10 +1,16 @@
 # Script names and native label review
 
-Series X 1.0.2.1 · December 15, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
+Series X 1.0.2.1 · December 21, 2026 · [Library](Library.html) · [Functions](Functions.html) · [Comparison CSV](Native-label-review.csv) · [Script matches](Script-name-matches.csv)
+
+## Storage unit puzzle script
+
+The OpenRage archive vocabulary supplied `utilitymarkingspuzzlestorageunit`. The script ID `b1501266` and archive key `d179106051a0e445` both match entry 2838 in the story script archive. ViceRPF confirmed the long key. The linked layout includes `prop_am_notes_markings_puzzle_01a`.
+
+**741 of 746** scripts have names. The five remaining IDs are `28497506`, `3696363d`, `57612abc`, `6d980871` and `f826e688`. Earlier investigations below refer to the set open at the time.
 
 ## Two script names from task and encounter clues
 
-The [latest matches](Script-name-tasks.csv) bring script coverage to **740 of 746**. Each spelling matches both the stored 32-bit JOAAT and 64-bit script archive hash. ViceRPF and the independent JavaScript implementation agree. The remaining programs are `28497506`, `3696363d`, `57612abc`, `6d980871`, `b1501266` and `f826e688`.
+The [task matches](Script-name-tasks.csv) brought script coverage to **740 of 746**. Each spelling matches both the stored 32-bit JOAAT and 64-bit script archive hash. ViceRPF and the independent JavaScript implementation agree.
 
 - **ambientobjectiveflowtasks** (`eb70469c`) links to 16 layouts, including [grocery delivery](Stage-records.html#4928d7aa.544.96d0ef1f), motel haircut and mechanic intro. This mix suggested the search terms. Layout `9736d046` still has no verified spelling.
 - **trunkcollisionpredatoralligator** (`97b68a88`) shares a name with its layout. The [gator and driver recording](Story-motion.html#48bc100c) and model `crr_alligator_american_m_02` in the layout provided clues. The basename matches the layout ID. The path with the `scriptlayout/` prefix matches archive key `74146ed6` and file hash `e39643faae54d79b`.

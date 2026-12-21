@@ -7,7 +7,7 @@ const count=(db,sql)=>db.prepare('SELECT count(*) n FROM '+sql).get().n;
 const rowset=rows=>new Set(rows.map(x=>x.join('/')));
 const changes=(before,after)=>{const keys=rowset(after);return before.filter(x=>!keys.has(x.join('/')))};
 const placements=m=>['peds','vehicles','objects'].flatMap(k=>m[k].map(e=>[m.name_hash,k,e.model_hash??null,e.asset_id??null,e.entity_hash??null]));
-const sources=db=>new Map(q(db,"SELECT hash,name,source FROM archive_name_matches WHERE archive=? AND source IN ('Kerosene layout','Script catalog layout','Layout family')",archive).map(x=>[x.hash,{name:x.name.slice('scriptlayout/'.length),source:x.source}]));
+const sources=db=>new Map(q(db,"SELECT hash,name,source FROM archive_name_matches WHERE archive=? AND source IN ('Kerosene layout','Script catalog layout','Layout family') UNION ALL SELECT hash,name,source FROM refresh_names WHERE name GLOB 'scriptlayout/*'",archive).map(x=>[x.hash,{name:x.name.slice('scriptlayout/'.length),source:x.source}]));
 const hdr={layout_files:'layout hash relative_offset bytes chunks origin raw_sha256 xml_sha256',layout_inputs:'program layout routine site opcode lane',layout_excluded:'program layout routine site opcode lane',layout_ambiguous:'program routine site key_id layout role'};
 const csv=(headers,rows)=>[headers.split(' '),...rows].map(row=>{assert(row.every(c=>!/[,\r\n]/.test(c)));return row.join(',')}).join('\r\n')+'\r\n';
 const exportFile=t=>file('Story-'+t.slice(7)+'.csv');

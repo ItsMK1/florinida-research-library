@@ -111,7 +111,7 @@ function derive(db,privateScan=false){
  assert.equal(new Set(sites.map(x=>x[1])).size,680);
  assert.equal(new Set(files.map(x=>x[1])).size,542);
  const anon=sites.filter(x=>!names.has(x[1]));
- assert.equal(anon.length,72);assert.equal(new Set(anon.map(x=>x[1])).size,6);
+ assert.equal(anon.length,71);assert.equal(new Set(anon.map(x=>x[1])).size,5);
  assert.equal(sites.filter(x=>x[6]).length,759);
  const data={text_key_sites:sites,text_key_files:files,text_key_sources:sources};
  return {data,catalog,cards,js:'window.textKeyData='+JSON.stringify(cards)+';\n'};
@@ -129,7 +129,7 @@ function browser(js){
  els.second.onclick();assert(details().includes('ie_cjbitau')&&details().includes('544ed23159356b23'));
  els.third.onclick();assert(details().includes('Native-paths.html#81f5674876e7fb8d')&&details().includes('01fc19')&&details().includes('IN REVIEW'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',19817],['single',18119],['shared',1698],['unresolved',502],['unnamed',23],['adjacent',120],['ambiguous',4],['disputed',1]]){
+ for(const [f,n] of [['',19817],['single',18119],['shared',1698],['unresolved',502],['unnamed',22],['adjacent',120],['ambiguous',4],['disputed',1]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='28497506 2c3e4deb';els.q.oninput();assert(details().includes('ie_dlsup'));

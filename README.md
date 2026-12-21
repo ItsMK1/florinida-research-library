@@ -2,11 +2,17 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**563,717 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**856,857 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
-## Six script names still open
+## Community update
 
-The [two latest script names](library/Script-name-tasks.csv) bring coverage to **740 of 746**. Search for **ambientobjectiveflowtasks** or **trunkcollisionpredatoralligator**. The [evidence](library/Name-review.md) covers both script hashes and the alligator encounter layout. The [previous two matches](library/Script-name-recordings.csv) came from story animations.
+[Browse the update](library/Community.html) or open the [source credits and methods](library/Community-credits.md). This batch adds **293,140 searchable entries**. It links 291,189 archive names to 428,909 file locations, adds 1,391 inventory items from Kerosene and includes 560 other game records. The 16,943 supplementary comparisons are excluded from the increase. Keep Catalog-tail.js next to Library.html when copying the browser.
+
+## Five script names still open
+
+[utilitymarkingspuzzlestorageunit](library/Script-name-community.csv) brings script coverage to **741 of 746**. Search for **b1501266** to follow its placement and scenario references.
+
+The [two earlier script names](library/Script-name-tasks.csv) brought coverage to 740 of 746. Search for **ambientobjectiveflowtasks** or **trunkcollisionpredatoralligator**. The [evidence](library/Name-review.md) covers both script hashes and the alligator encounter layout. The [previous two matches](library/Script-name-recordings.csv) came from story animations.
 
 ## Story layouts
 
@@ -94,7 +100,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Text keys in scripts
 
-[Browse 19,817 English text keys](library/Text-keys.html) that match script constants at 57,846 sites. The [comparison](library/Text-keys.md) covers all six unnamed programs and retains [ambiguous sources](library/Text-keys.html#22216576). Check the [disputed native example](library/Text-keys.html#f9cbfff2) alongside six other programs using the same number.
+[Browse 19,817 English text keys](library/Text-keys.html) that match script constants at 57,846 sites. The [comparison](library/Text-keys.md) covers all five remaining unnamed programs and retains [ambiguous sources](library/Text-keys.html#22216576). Check the [disputed native example](library/Text-keys.html#f9cbfff2) alongside six other programs using the same number.
 
 ## Route fields
 
@@ -118,7 +124,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Scenario layouts
 
-[Explore 10,837 points in 3,240 layouts](library/Scenario-layouts.html), including [a custom layout with 122 points](library/Scenario-layouts.html#703e02f3.121). The [method](library/Scenario-layouts.md) covers three missing scenario definitions, 5,012 character set matches and two literal sites in unnamed program b1501266. Coordinates are local to the plot.
+[Explore 10,837 points in 3,240 layouts](library/Scenario-layouts.html), including [a custom layout with 122 points](library/Scenario-layouts.html#703e02f3.121). The [method](library/Scenario-layouts.md) covers three missing scenario definitions, 5,012 character set matches and two literal sites in utilitymarkingspuzzlestorageunit (b1501266). Coordinates are local to the plot.
 
 ## Interaction fields
 
@@ -150,7 +156,7 @@ Open the [route browser](library/Waypoints.html) to explore **3,855 recordings**
 
 ## Asset identifiers
 
-The [asset browser](library/Asset-list.html) compares 36,510 identifiers with the archive inventory, story placements, ViceMenu and Kerosene. Follow [the puzzle notes](library/Asset-list.html#a6e33afd43bec537) to an unnamed script or inspect [a placed value with no matching file](library/Asset-list.html#962a4ab7009f98a7). The [method](library/Asset-list.md) documents one placement ID missing from the script list.
+The [asset browser](library/Asset-list.html) compares 36,510 identifiers with the archive inventory, story placements, ViceMenu and Kerosene. Follow [the puzzle notes](library/Asset-list.html#a6e33afd43bec537) to utilitymarkingspuzzlestorageunit or inspect [a placed value with no matching file](library/Asset-list.html#962a4ab7009f98a7). The [method](library/Asset-list.md) documents one placement ID missing from the script list.
 
 ## Enum layout matches
 
@@ -216,7 +222,7 @@ Download the **full offline pack** from [Releases](https://github.com/ItsMK1/flo
 
 The repository also includes the browser pages, CSV exports, research notes and scripts. Cloning it gives you the browser and exports; the large databases are release assets. Animation previews and rebuilding game-derived indexes require your own game, tools and local research caches, which are not included.
 
-- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 740 named scripts and 4,672 native labels including provisional names. 6 scripts and 2,157 native IDs remain unresolved.
+- [Script names and native label checks](library/Name-review.md) · [VISE signature comparison](library/Native-signatures.md) · 741 named scripts and 4,672 native labels including provisional names. 5 scripts and 2,157 native IDs remain unresolved.
 - [Script type browser](library/Script-types.html) · 167,026 type records with [5,617 imported module ranges](library/Script-types.md) and 1,473 distinct verified type names.
 - [Menu animation and spawner research](library/Menu-notes.md)
 - [Scenario definitions and story animation references](library/Scenario-links-notes.md)
@@ -237,9 +243,9 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**6.7% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 563,717 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
+**4.4% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **37,833 of 856,857 entries**. ViceHook/ViceMenu's own reference categories account for 31,004; NativeDB accounts for 6,829 and is credited to its original authors.
 
-**[Kerosene](https://kerosene.gg/research/) contributed 41,765 searchable entries (7.4%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
+**[Kerosene](https://kerosene.gg/research/) contributed 43,156 searchable entries (5.0%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 
 These percentages count search entries, not code, authorship, bytes or research effort. A model record and its menu membership count as separate entries. Independently checked local metadata is not counted as a direct import, and the remaining percentage is not claimed as wholly original. See [ATTRIBUTION.md](ATTRIBUTION.md) and the reproducible counts in [attribution.json](attribution.json).
 

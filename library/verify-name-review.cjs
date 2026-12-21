@@ -34,7 +34,8 @@ function verify(db,resources){
  const q=s=>db.prepare(s).all(),report=JSON.parse(read('Name-review.json'));
  const files=new Map(resources.prepare("SELECT joaat,hash FROM files WHERE kind='zscript'").all().map(r=>[r.joaat,r.hash]));
  const named=new Map(q("SELECT p.id,p.name,p.name64 FROM program_names p JOIN verified_names v ON v.kind='script' AND v.id=p.id AND v.hash=p.name64 AND v.name=p.name JOIN programs s ON s.id=p.id").map(r=>[r.id,r]));
- assert.equal(named.size,740);
+ assert.equal(named.size,741);
+ assert.equal(named.get('b1501266').name,'utilitymarkingspuzzlestorageunit');
  for(const r of named.values()){assert.equal(joaat(r.name),r.id);assert.equal(name64(r.name),r.name64,r.name);assert.equal(files.get(r.id),r.name64)}
  const rows=read('Script-name-matches.csv').trim().split(/\r?\n/).slice(1);
  assert.equal(rows.length,80);assert.equal(new Set(rows.map(s=>s.split(',')[0])).size,80);

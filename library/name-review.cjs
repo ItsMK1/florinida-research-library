@@ -201,7 +201,7 @@ try{
  }
  db.exec("UPDATE coverage SET records=(SELECT count(*) FROM program_names),source='OpenRage, Kerosene Research and local vocabulary / ViceRPF dual hash' WHERE dataset='program_names'; UPDATE coverage SET records=(SELECT count(*) FROM verified_names) WHERE dataset='verified_names'; DELETE FROM coverage WHERE dataset='native_label_review'");
  db.prepare('INSERT INTO coverage VALUES(?,?,?)').run('native_label_review',records.length,'OpenRage 0.2.0 compared to local script calls. Provisional labels, review cases and estimates.');
- assert.equal(all('SELECT * FROM program_names').length,740);
+ assert.equal(all('SELECT * FROM program_names').length,741);
  db.exec('COMMIT');
 }catch(e){db.exec('ROLLBACK');throw e}
 db.close();

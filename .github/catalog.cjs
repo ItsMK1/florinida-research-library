@@ -11,6 +11,13 @@ function parseRows(text){
  assert(text.startsWith('(function expand([keys,links,body]){')&&split>0&&text.endsWith(')'), 'Unknown inline catalog format');
  const [kinds,links,body]=JSON.parse(text.slice(split+3,-1));
  assert(Array.isArray(kinds)&&Array.isArray(links)&&Array.isArray(body));
+ if(html.includes('<script src="Catalog-tail.js"></script>')){
+  const script=read('library/Catalog-tail.js').trim(),prefix='window.florinidaTail=';
+  assert(script.startsWith(prefix)&&script.endsWith(';'));
+  const tail=JSON.parse(script.slice(prefix.length,-1));
+  assert(Array.isArray(tail));
+  for(const row of tail)body.push(row);
+ }
  return body.map(([i,r,t,rel=[]])=>[kinds[i],r,t,rel.map(j=>links[j])]);
 }
 const rows=parseRows(source);
@@ -20,20 +27,20 @@ assert(rows.every(r=>Array.isArray(r)&&r.length===4&&typeof r[0]==='string'&&typ
 const groups=[
 ['scripts','Scripts','script'],
 ['natives','Natives','native'],
-['vehicles','Vehicles','fleet preset partmodel livery handling recovery performancecheck globalpart globalslot driving driver shop'],
+['vehicles','Vehicles','gamevehicleplates gamevehiclecolors fleet preset partmodel livery handling recovery performancecheck globalpart globalslot driving driver shop'],
 ['animation','Animations','animation clip clipset animroute animcandidate storyclip storydictionary storymotion worldmotion embeddedname motionname scenariodef conditionalanim menuanimation'],
-['archives','Archives','archivename archive asset filename assetlist langtable'],
+['archives','Archives','assetname archivename archive asset filename assetlist langtable'],
 ['waypoints','Waypoints','waypoint'],
 ['wardrobe','Appearance & clothing','menuwardrobe menuappearance menubody'],
 ['places','Locations & layouts','layout placement namedplacement menulocation upstreamplace identity'],
-['models','Models & spawners','model menuspawner prop upstreammodel ambient ambientset ambientmember'],
+['models','Models & spawners','gameanimaltunings gamepedcapsules gamepednavcapabilities gamedoortunings model menuspawner prop upstreammodel ambient ambientset ambientmember'],
 ['dispatch','Police & services','dispatch custody alarm role evidence service escape flight carry guard status race'],
 ['audio','Audio & radio','audio radio sound soundusage soundcheck conversationfile dialoguekey dialogueline audioname speechstream'],
 ['movement','Movement','walkingstyle motion locorecord lococollection lococlipref'],
 ['timing','Clip timings','timings'],
 ['dictionaries','Dictionaries','dictionary'],
 ['logic','Script references','routine event lead link module comparison connection scene pattern'],
-['gear','Equipment','weaponrecord weaponpreset weaponfinish weaponmaterial weaponsurface weaponfilepart weaponoption menuweapon upstreamweapon'],
+['gear','Equipment','inventoryitem gamepickups gameexplosions weaponrecord weaponpreset weaponfinish weaponmaterial weaponsurface weaponfilepart weaponoption menuweapon upstreamweapon'],
 ['catalogs','Menus & tools','menucontrol menuweather menuresearch menupreset upstreamapi upstreammission upstreampart upstream upstreamcall'],
 ['kerosene','Kerosene additions','kerosene'],
 ['contexts','Goal contexts','contextkey']

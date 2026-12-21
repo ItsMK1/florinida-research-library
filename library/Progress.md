@@ -12,9 +12,9 @@ December 13 · [Fleet and uniforms](Fleet-and-uniforms.html) · 373 models, 3,87
 
 | Measure | Covered | Scope | Unresolved or excluded |
 | --- | ---: | ---: | --- |
-| Archive file names including candidates | 813,912 | 1,255,039 | 441,127 unnamed |
+| Archive file names including candidates | 1,242,821 | 1,255,039 | 12,218 unnamed |
 | Primary dictionaries with clip details | 52,922 | 52,928 | 6 excluded after validation; 0 pending |
-| Script names | 740 | 746 | 6 unnamed |
+| Script names | 741 | 746 | 5 unnamed |
 | Layouts with candidate references | 2,303 | 2,309 | 6 without candidate references |
 | Native labels including provisional | 4,672 | 6,829 | 2,157 unresolved (102 review, 2,055 estimates) |
 | Project vehicle names linked to models | 268 | 268 | 0 unmatched |
@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-21 13:57:20 | Community update · 291,189 archive names, inventory and tuning data, storage unit script | 856,857 | +293,140 | 81 + no-match |
 | 2026-12-15 14:21:59 | Compared 180,346 lines with 228,313 speech streams. 159,353 have a unique candidate and 20,993 remain unresolved. Six script names and 102 native reviews remain open. | 563,717 | +684 | 81 + no-match |
 | 2026-12-15 14:03:30 | Recovered 44,059 archive entries across 44,054 distinct hashes. All 60,213 scripted speech files have matching names. Six script names and 102 native reviews remain open. | 563,033 | +615 | 81 + no-match |
 | 2026-12-15 12:57:57 | Checked 180,346 conversation line references in 13 locales. Preserved 36 locale differences, 347 missing rows and two missing tables. Six script names and 102 native reviews remain open. | 562,418 | +738 | 81 + no-match |
@@ -289,7 +290,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | presets | 3,879 |
 | procedure_frames | 572,590 |
 | procedures | 572,590 |
-| program_names | 740 |
+| program_names | 741 |
 | programs | 746 |
 | race_refs | 714 |
 | radio_constants | 17 |
@@ -297,6 +298,9 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | radio_slots | 2,466 |
 | recovery_links | 3,759 |
 | recovery_vectors | 4,235 |
+| refresh_details | 18,894 |
+| refresh_files | 428,909 |
+| refresh_names | 291,189 |
 | route_distances | 7,710 |
 | route_field_pairs | 1,308 |
 | route_field_reads | 186 |
@@ -392,7 +396,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | vehicle_sets | 7,039 |
 | vehicle_task_calls | 791 |
 | vehicle_task_pairs | 48 |
-| verified_names | 2,916 |
+| verified_names | 2,917 |
 | walk_weapon_documents | 154 |
 | walk_weapon_sources | 154 |
 | walking_style_links | 2,005 |

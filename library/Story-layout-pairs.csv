@@ -97,7 +97,7 @@ program,layout,archive_key,archive_hash,program_with_both,internal_sites,archive
 08d17348,0068a77e,e923e276,16e8a9f9ab9eae02,0068a77e,2,0,0,internal_only,,dealercontact
 08d17348,0199cf00,151c8150,bed3008083a66af2,0199cf00,1,0,0,internal_only,,compoundsan4sanimportgarage
 08d17348,0c5eab74,fc6fae84,4d21742bf1be411b,0c5eab74,1,0,0,internal_only,,compoundsan4santowerblock
-08d17348,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,1,0,0,internal_only,,
+08d17348,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,1,0,0,internal_only,,showroomcartipcartheftring
 08d17348,13eaf9d3,fbc66abf,434db508d41aff15,13eaf9d3,2,0,0,internal_only,,cubancontact
 08d17348,2163727e,08e601c5,389dd6b648805830,2163727e,3,0,0,internal_only,,compoundguardiabrothersstagingpoint
 08d17348,2654c81a,8f2f6fc1,3310be1d83b8e724,2654c81a,2,0,0,internal_only,,compoundcriminalprisoncontraband
@@ -120,7 +120,7 @@ program,layout,archive_key,archive_hash,program_with_both,internal_sites,archive
 08d17348,ab25ee93,e290b38f,21cd0e2373d44523,ab25ee93,4,0,0,internal_only,,compoundkoltbowlingalley
 08d17348,ae6567c4,4e8dadf9,749b73be9a43d286,ae6567c4,2,0,0,internal_only,,compoundguardiabrothersdistributioncenter
 08d17348,ae66d898,e9ac1e25,6f22d93e7b4ecf25,ae66d898,2,0,0,internal_only,,compoundsan4sanrecordingstudio
-08d17348,b1501266,c2f85a2e,d9724c9b75781612,b1501266,2,0,0,internal_only,,
+08d17348,b1501266,c2f85a2e,d9724c9b75781612,b1501266,2,0,0,internal_only,,utilitymarkingspuzzlestorageunit
 08d17348,c41c3def,fec087fc,d8ab536d55896403,c41c3def,3,0,0,internal_only,,compoundcriminalcartheftring
 08d17348,c51852ed,dceb2750,e4a7415729033fcf,c51852ed,2,0,0,internal_only,,frontcriminalelderlypharmaceuticals
 08d17348,d07a0139,a2009fd8,328b581c8613874d,d07a0139,5,0,0,internal_only,,compoundkoltabandonedhotel
@@ -448,7 +448,7 @@ program,layout,archive_key,archive_hash,program_with_both,internal_sites,archive
 339e3dc1,339e3dc1,b8fedbb7,91f23aa6626771ac,339e3dc1,1,1,1,same_routine,,clubvideoaftermath
 33cd097c,05e84bf3,e8e802ad,5484d398375bc57b,33cd097c,4,1,1,same_routine,,mechanicvehicletipclubhouse
 33cd097c,07d1d866,58d5bcdb,e4e86c6612a33afa,33cd097c,4,1,1,same_routine,,
-33cd097c,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,3,1,1,same_routine,,
+33cd097c,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,3,1,1,same_routine,,showroomcartipcartheftring
 33cd097c,0da0d331,d76260ae,df27ea47b75de1da,33cd097c,2,2,1,same_routine,,
 33cd097c,24587817,6fd7ac06,f7ee54c90ac93cbe,33cd097c,1,1,1,same_routine,,vehicletipgeneric
 33cd097c,2ee4518f,d31bfe96,8c9ff60af0f2e833,33cd097c,1,1,1,same_routine,,mechanicstealfirstcar
@@ -769,7 +769,7 @@ program,layout,archive_key,archive_hash,program_with_both,internal_sites,archive
 530a87aa,95906207,6d836f44,8862ab4719a424ab,530a87aa,1,1,1,same_routine,,killerkarencorpses_garden
 530a87aa,9fd92de1,3f0ccf23,94a50854746d1379,530a87aa,1,1,1,same_routine,,
 530a87aa,a63d2f69,88766ff0,d92990a811a6fed2,530a87aa,1,1,1,same_routine,,crimescene
-530a87aa,a665dd2e,09c424c5,205e5699d85be60f,530a87aa,1,1,1,same_routine,,
+530a87aa,a665dd2e,09c424c5,205e5699d85be60f,530a87aa,1,1,1,same_routine,,warehousedrugcorpses
 530a87aa,b2a347d5,4d6cab50,5f793ab56b275ea0,530a87aa,1,1,1,same_routine,,fridgefind
 530a87aa,b54ea18e,c9df9e86,c670264a0eb2ee3a,530a87aa,1,1,1,same_routine,,oldfolkshomemysteryresidents
 530a87aa,c0c912fc,0dbac8c4,4eb4c1b6c2fe8172,530a87aa,1,1,1,same_routine,,ghosthotel
@@ -837,7 +837,7 @@ program,layout,archive_key,archive_hash,program_with_both,internal_sites,archive
 5b5eeffe,091ae05f,127ec634,b80a22c3009ca687,2fc90815,16,0,0,internal_only,,syntheticslabrockridgecondo
 5b5eeffe,097c1c6b,850fd3fc,22b9509150eb66cf,2fc90815,7,0,0,internal_only,,syntheticslabrockridgelockup
 5b5eeffe,0adf0651,9f0030cc,d45ecd9066d0928d,0adf0651,2,0,0,internal_only,,showroomferrycarsteal
-5b5eeffe,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,2,0,0,internal_only,,
+5b5eeffe,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,2,0,0,internal_only,,showroomcartipcartheftring
 5b5eeffe,0fec2270,a25f2fdd,a20b92cd83928d56,2fc90815,7,0,0,internal_only,,syntheticslablittlecubacondo
 5b5eeffe,0ff67528,23259dea,519574ffbe7a36b9,2fc90815,4,0,0,internal_only,,syntheticslabeastlaperletrailer
 5b5eeffe,11253515,5a33d68a,ddfc98a7f5f3cb89,fe9e9cd7,1,0,0,internal_only,,switchscenesinging
@@ -1147,7 +1147,7 @@ program,layout,archive_key,archive_hash,program_with_both,internal_sites,archive
 78efa8ec,78efa8ec,e12affe3,ecea6ac0f8a7e5ed,78efa8ec,1,1,1,same_routine,,emergencylandingcrashsite
 7915dfdf,07d1d866,58d5bcdb,e4e86c6612a33afa,33cd097c,11,0,0,internal_only,,
 7915dfdf,0adf0651,9f0030cc,d45ecd9066d0928d,0adf0651,6,0,0,internal_only,,showroomferrycarsteal
-7915dfdf,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,10,0,0,internal_only,,
+7915dfdf,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,10,0,0,internal_only,,showroomcartipcartheftring
 7915dfdf,3b70f1e8,497c7325,b056862b61f270de,3b70f1e8,14,0,0,internal_only,,showroomreward
 7915dfdf,57079dae,34ce2815,34ec0229c32dc21e,33cd097c,9,0,0,internal_only,,
 7915dfdf,61dd8cd9,72a18958,430a728e8a0ba4ca,33cd097c,12,0,0,internal_only,,
@@ -1746,7 +1746,7 @@ b0aa0dac,d01105f9,dfd959fd,afa6cb56e765704c,b0aa0dac,1,1,0,same_program,,stalked
 b0aa0dac,de2640e6,2e421b77,377597999a4dfdec,b0aa0dac,1,1,0,same_program,,stalkedhiker_grayson
 b0aa0dac,e661ae56,e8d0ddfd,8248615d201ed19c,b0aa0dac,1,1,0,same_program,,stalkedhiker_woodlanddam
 b0aa0dac,f28eaf94,51ec7fdd,8733d8b4920bcd54,b0aa0dac,1,1,0,same_program,,stalkedhiker_hayseed
-b1501266,b1501266,c2f85a2e,d9724c9b75781612,b1501266,1,1,1,same_routine,,
+b1501266,b1501266,c2f85a2e,d9724c9b75781612,b1501266,1,1,1,same_routine,,utilitymarkingspuzzlestorageunit
 b1f4e430,b1f4e430,a894f4a0,54ead4dc3d9e78f8,b1f4e430,3,1,1,same_routine,,keysgroceries
 b30272eb,b30272eb,cb4f8532,fbe21b749584519f,b30272eb,1,1,1,same_routine,,bankshorefrontoceanbeachsouth
 b31cd723,b31cd723,37c5ee7c,29b05b3fe516ec9b,b31cd723,1,1,1,same_routine,,hangoutpartnerkeyscookout
@@ -1819,7 +1819,7 @@ c02e9873,c02e9873,d7cbac72,d591e329ea437cd0,c02e9873,1,1,1,same_routine,,ecogrou
 c0a2c8f9,c0a2c8f9,adb3349b,7ea7b0ccb3c6e04c,c0a2c8f9,1,1,1,same_routine,,hotelwidowpoolside
 c2143d0d,c2143d0d,f894a2a0,e98cf02004d2cd48,c2143d0d,1,1,1,same_routine,,deviantcomplete
 c287757f,c287757f,394dc0ec,3941d9f6e59c7bdc,c287757f,13,1,1,same_routine,,keysbossshoprent
-c41c3def,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,2,0,0,internal_only,,
+c41c3def,0d1f3bb2,aa31d29e,a15ab3ce2113a960,33cd097c,2,0,0,internal_only,,showroomcartipcartheftring
 c41c3def,c41c3def,fec087fc,d8ab536d55896403,c41c3def,1,1,1,same_routine,,compoundcriminalcartheftring
 c485fe4d,c485fe4d,6badd918,6af8803889e0f5ff,c485fe4d,1,1,1,same_routine,,banklombankpeacockbay
 c4b4af16,8193cbb1,d60103bb,84c35d191e85cc77,c4b4af16,1,1,1,same_routine,,perineumsunningguys
@@ -1990,10 +1990,10 @@ d6626766,d6626766,e7ff8a05,fe05b50eecad97ee,d6626766,2,1,1,same_routine,,billboa
 d72b258a,10d689b7,c5154fa1,2e590721fe11a6d1,d72b258a,1,1,0,same_program,,overpassidiots_gellhornwest
 d72b258a,1596c20a,e92d8ae9,b2eb2fe3aa387a93,d72b258a,1,1,0,same_program,,overpassidiots_highway27west
 d72b258a,1e789088,b4aa98d4,cfb602def2242e4f,d72b258a,1,1,0,same_program,,overpassidiots_marshlandsnorth
-d72b258a,21da4832,026ea498,53b2eef1003ee980,d72b258a,1,1,0,same_program,,
+d72b258a,21da4832,026ea498,53b2eef1003ee980,d72b258a,1,1,0,same_program,,overpassidiots_highway110west
 d72b258a,22585bb4,5b2a74fd,06127866e1002328,d72b258a,1,1,0,same_program,,overpassidiots_threeneedlesnorth
 d72b258a,5c934c75,8f6e0ad9,bbef3754a7e4416e,d72b258a,1,1,0,same_program,,overpassidiots_marshlandssouth
-d72b258a,8a90fc8d,5f65e582,797299de7ca76a03,d72b258a,1,1,0,same_program,,
+d72b258a,8a90fc8d,5f65e582,797299de7ca76a03,d72b258a,1,1,0,same_program,,overpassidiots_highway110east
 d72b258a,9f780ce7,2415b14e,71daa69b4851dd92,d72b258a,1,1,0,same_program,,
 d72b258a,afe3cf8d,82ddf15a,d64f2834b303a8b5,d72b258a,1,1,0,same_program,,overpassidiots_threeneedlessouth
 d72b258a,b32e9d48,3f577cb0,a2e55e1616752616,d72b258a,1,1,0,same_program,,overpassidiots_gellhorneast

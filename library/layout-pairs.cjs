@@ -81,7 +81,7 @@ function build(db,res,rows){
  const all=s=>db.prepare(s).all();
  const scripts=new Map(all("SELECT p.id,n.name FROM programs p LEFT JOIN program_names n USING(id)").map(r=>[r.id,r.name]));
  const keys=new Map(res.prepare("SELECT hash,joaat FROM files WHERE archive='pack/story000/story000_script.rpf' AND kind='zmt'").all().map(r=>[r.hash,r.joaat]));
- const info=new Map(all('SELECT l.layout,l.hash,a.name FROM layout_files l LEFT JOIN archive_name_matches a ON a.hash=l.hash').map(r=>[r.layout,r]));
+ const info=new Map(all('SELECT l.layout,l.hash,coalesce(a.name,r.name) name FROM layout_files l LEFT JOIN archive_name_matches a ON a.hash=l.hash LEFT JOIN refresh_names r ON r.hash=l.hash AND r.name GLOB \'scriptlayout/*\'').map(r=>[r.layout,r]));
  const hasProc=db.prepare('SELECT 1 FROM procedures WHERE program=? AND routine=?');
  const ids=all('SELECT program,layout,routine,site FROM layout_inputs');
  assert.equal(rows.length,2464);assert.equal(sha(JSON.stringify(rows)),'f0ddffdd4408ac775eb62b59571bc272d1a645e35a979c8162adab2162e4114a');
@@ -117,7 +117,7 @@ function build(db,res,rows){
  assert.deepEqual([pairs.length,pairs.filter(r=>r[8]==='same_routine').length,pairs.filter(r=>r[8]==='internal_only').length],[2597,1194,294]);
  const shared=pairs.filter(r=>r[0]===r[1]);assert.equal(shared.length,531);
  for(const row of shared){assert.equal(row[10],scripts.get(row[0])||'');assert.equal(row[0],row[4])}
- assert.equal(shared.filter(r=>r[10]).length,527);
+ assert.equal(shared.filter(r=>r[10]).length,528);
  return {pairs,titles};
 }
 

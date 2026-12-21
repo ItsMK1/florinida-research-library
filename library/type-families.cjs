@@ -110,7 +110,7 @@ function browser(js){
  els.explore.onclick();assert(details().includes('3696363d.19'));
  els.open.onclick();assert(details().includes('f826e688.105'));
  els.clear.onclick();els.next.onclick();assert(els.total.textContent.startsWith('11'));els.prev.onclick();
- for(const [f,n] of [['',8308],['lead',3],['unnamed',22],['imported',255],['local',8053],['empty',66],['deepest',1]]){
+ for(const [f,n] of [['',8308],['lead',3],['unnamed',20],['imported',255],['local',8053],['empty',66],['deepest',1]]){
   els.filter.value=f;els.filter.onchange();assert(els.total.textContent.endsWith(' of '+n),f+' '+els.total.textContent);
  }
  els.clear.onclick();els.q.value='57612abc.3 cubanbankrobberydowntown';els.q.oninput();assert(els.total.textContent.endsWith(' of 1'));

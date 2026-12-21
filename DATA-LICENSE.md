@@ -10,4 +10,6 @@ This repository is a collection, not a blanket relicensing of upstream material.
 - ScriptHook VI NativeDB and GTADB.ORG community locations: CC BY 4.0; source, modifications and attribution in ATTRIBUTION.md and LICENSES.
 - Local metadata IDs, hashes, relationships and measurements are supplied as research observations. No ownership of underlying game assets, proprietary code or trademarks is asserted. An upstream item's presence in this collection does not make it independently authored here.
 
+See [the community notices](library/Community-credits.md) for the current source revisions, credits, usage details and license texts.
+
 The same notice scope applies to derived SQLite and CSV exports and the offline release pack. Keep the source notices and source links. See LICENSES/GPL-3.0.txt for the GNU GPL v3 text, LICENSES/NativeDB-CC-BY-4.0.txt for the Creative Commons terms, and the retained upstream notices for their exact scope.

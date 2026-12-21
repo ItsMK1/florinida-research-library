@@ -1,0 +1,166 @@
+{
+  "base": 563717,
+  "source": {
+    "DurtyFree": {
+      "url": "https://github.com/DurtyFree/gta-vi-data-dumps/tree/0c7751eb0e3a77bf7210c0adc2ef0124833d6d8b",
+      "files": {
+        "ammo.json": "3adf5a1462b119fbd8e0b2deb0b069049bf2b3f5e93724f26c6bd0f16174884f",
+        "animalTunings.json": "e2f482d0993ca9eef2cd73c284892931352ea190881284480c8b2f863324c2f0",
+        "animDicts.json": "0ebbfa3936edaf2c79461d985d612153a55dd1746a873798de0627e916265d75",
+        "doorTunings.json": "d91ca8f700dc653ba9e5f1713a27f900c58a7f70cdb718e28e39b10b577cbfc3",
+        "DrawableList.ini": "ab50b6e2016f6251ef58411ca71a8ef8c0b418c2bb41bd89caf0b1af58c1bab9",
+        "enums.json": "64297abef6af7963d59129ca31bbd24299a76fefb02a2e4a9390680dd6ad2118",
+        "explosions.json": "22e5cc1b59ac02098b21149be6b6a23a2ab6b77a9fd051e6e8f83355ad82fe88",
+        "FragmentList.ini": "ff1a3ba6119520f2c5302cd3d693c089b8291314a5cf6195ff564a5e0f2f2a45",
+        "pedCapsules.json": "bb87d8f8a5ecd5fb3c4e57d9de98bc681df0af4cf702d420ebb8577c2f1538f5",
+        "pedNavCapabilities.json": "9be18793331292440884bda37c9868cd8088946d35f4df99107b4128fb2309e7",
+        "peds.json": "abb5fa8f66edf7a255f52e6630aa7faf4435103821e264dcd938ee4a2c345409",
+        "pickups.json": "3f58ee0b88afb958267e3936dba0e0b5dde6d693b845051df228c8b1e8d56393",
+        "README.md": "975db014cc0b6a245a69169712aa9a49e3606180a3feb186b9be9bd0120e2ca6",
+        "vehicleColors.json": "b2243d5be25a5d0e611f7a2927eb95777c0fdbab7fce618028605f1a85e6becb",
+        "vehiclePlates.json": "2dd8a7aac397e97b522958c7a7a1497bbfa59568c2bbe3a391bb34ff9d17fa44",
+        "vehicles.json": "a65d84933f88e72d9b8e60ba6df59f12d2c71f7c23e9f3a8bb1357d8ac379edb",
+        "weaponAccuracies.json": "b26e7003e33ddd19355a8a071b6cbe0410791ec688497e7f9ee52655b3a84b42",
+        "weaponDamageModifiers.json": "54c3348e29c72270c1a9826453ab032803e703aa9ff423701190883f9ed2721f",
+        "weapons.json": "2d706b44632d9189defc336e89bf2ba6a9e56e40af19c2d6093a6e21116d267d"
+      }
+    },
+    "openrage": {
+      "url": "https://github.com/openragee/openrage/tree/5f5c0d5dd4e38c6938434a289377b9694ededafc",
+      "files": {
+        "LICENSE": "2a4ac8202654f6d9fd506aaca41e719f1c74bf02401c9f62b50e05c325cfc0e9",
+        "LICENSE-third-party.md": "bc13701d099fa22f468f876fe0efa8f38957d6ae4dcf964d661213021b4dce35",
+        "assets/gta6_script_names/names-methods.tsv": "e2f166afee269f7749988d79ca0107189ec2e97f4b4c89778a6e214077a3ee03",
+        "assets/gta6_script_names/names-programs.tsv": "b66e652dcbb3b641145544314b0701e5efa211d6b4d056601d02ef8c95b51ca1",
+        "assets/gta6_script_names/names-text.tsv": "eb59fc9710ab77b2935d10bf6f2ed15a2454e2c71149e2c490cf07c6761e0047",
+        "assets/gta6_script_names/names-text64.tsv": "3ed747230776758663b6b4cfbd048e93437073e00e7806dfd29ce86bdfe1bcc9",
+        "assets/gta6_script_names/names-types.tsv": "39d1cf6cef7f72c583b054400d21afc6f63af8f2da78f16b94fa219bd3e93332",
+        "assets/gta6_script_names/natives-gta6-labels.tsv": "75ea0a1424cdd045e46a8152af2d46da6165f97588ebc930218db54aedc0c63b",
+        "assets/gta6_names/vocabulary.txt": "45f6423bc93112212a6f5457875d2ae6d5fcc6bb1a81f1b3076251eef2687116"
+      }
+    },
+    "Kerosene": {
+      "url": "https://github.com/ACDevkit/Kerosene/tree/0fc654d9e759595af89479eea26faaaafe138d46",
+      "files": {
+        "data/items.txt": "f4e05266be4321dbe94b9c84ac51340532f8951336819f3ed72cedec638cc356",
+        "LICENSE": "b02fe5bfe7a3d44c52223b68621d5455e01a3e0e5694893b59c42a4f1e9ecd18",
+        "data/locations.txt": "e24e128e89760bb299c27ea54122e20a9f023222936bbc97633f0160b9efac5d",
+        "data/objects.txt": "dba78601b7aae0a89aefc7e842dee4fb729f2afb994602670336ad44728e9ddf",
+        "data/peds.txt": "a0cab683ccbfb48a92fa066232742fa6b36ca423b84fef4aaf10eabacf4fad1b",
+        "release/THIRD-PARTY.txt": "7ee8a9b67feb4c2ebcaf5d6a7fce30eac59b770bf822084055d8b021644c1981",
+        "data/vehicles.txt": "73c3a90d3b168d8a47b72a13b82777cae7ca14cc0e5ab26ec784a962ed984711",
+        "data/vehicle_model_parts.txt": "755fd95efe6d97f6240ad0b6eca0e694fe6dd0cc577cf5af9b3f25140d31c5b0",
+        "data/vehicle_parts.txt": "87cbf962531a55ee1f863475aaa4d69c3ce7d858577d7453526d044400f725f0",
+        "data/weapons.txt": "b6fc437fe6f6f6b85bda57c35f459a2b7113be2920da51689b6ef88656e5fc9a"
+      }
+    },
+    "VISE": {
+      "url": "https://github.com/letilav0/VISE/tree/5f08670876891d680828b344b8e0f765ee5199f9",
+      "files": {
+        "docs/re-deep/ecs-components-1.0.2.1.json": "fbf89ba76ff58ccb67be0d3087abc7d0955e8283ad2b87887fc1a386b95a0c56",
+        "site/data/ecs-index.json": "1f441debd81f3761ef95db6d1c129a93dc2bb02e89b704d3a60c055ffff93d59",
+        "LICENSE": "7d03172fe49e3f60466badac47b3ddf015c3b3c5bca7afbdf55921f21c030c3d",
+        "site/data/natives-index.json": "e03d5f4fbbc1870d428487c42befda1d1ec4cc34a34d88e435b07e3d89e52dfc",
+        "site/data/world-systems.json": "5e596030440f1f8c4282a63d314b6716a20da71f85ea4fc8f70e4d9b56c8708f"
+      }
+    },
+    "vicehook": {
+      "url": "https://github.com/0x000NULL/vicehook/tree/1923886be19d4fc2f4709a9fa43d774f0609e342",
+      "files": {
+        "LICENSE": "60427ca4ff6796cbc6cb620ceeca02187f6f4e9db3e92bda7119c59fe9a84201",
+        "data/natives-1794606036.json": "9e76405a5042fa21d99c25aa46fa9842df29f475a500fdd6f7f319b08e57df17",
+        "menu/spawnlist.h": "392451bdd7480cd792a9a460603574c4dad75be7104f7ea448226e6f31382733"
+      }
+    },
+    "research": {
+      "url": "https://kerosene.gg/research-db/manifest.json",
+      "generated": "2026-12-16",
+      "version": "0.13.0-alpha",
+      "sha256": "fc731587bfff5ae3f3b09a7b2163e3ef55605d3d3d8c4a00dc4159e02210ad61",
+      "files": {
+        "peds.json": "084cefcc42ce5d79c014f507cb909534de53e6766be3f1392855070bad21f655",
+        "vehicles.json": "5e856fc941dac11aaf5e58b214e2282a12e5637d6e04800fd3d40e0ab418c9dd",
+        "vehicle-parts.json": "bc9e174d6dca9c32957570ec38745358c3eb7b655e50aa5afb3961fb4617ee12",
+        "vehicle-mod-slots.json": "86472c60dae913d6bf0b13f49bbb81947ab1118a8f25dc2534953cc028e8e7f0",
+        "vehicle-kits.json": "64bb805b524864af51cd9d7ec86bfd0fc5e70f132713622165a4f3ca23a829df",
+        "vehicle-presets.json": "714ebaa6ed14877b40d75b6b3b2570f8df8a8643bf643b87b1170e183b497272",
+        "weapons.json": "f5be3645ebe925db148fc1643f91249611ba7589d6b5df139346cbc804b68b09",
+        "weapon-variants.json": "d29355c9cfbe5390156a980172dfaf0484fdfe6071c9f876b1395b63bdd9a579",
+        "weapon-parts.json": "c3bb0033d6047330fe08e6fb3d8d1d0dd89f542b7d967de47ce077e8ec5f0a97",
+        "weapon-finishes.json": "4e845c6629fc6edde222ce23040d16fde36b14359a75370f25d513b4d8d3bc13",
+        "weapon-builds.json": "948e19c544c349221761f3d2bec90c91b75e601b8830ce181e7bc3ffddc90e18",
+        "items.json": "bd18c39c395650d4e6d8c75e3c3b467523e663f62bbdffa9ff41c6102c848045",
+        "objects.json": "72cbea7e2325f5e93a9b31fc95384d048c0d538b52aec79ff040713032bb9887",
+        "natives.json": "da2ffe0aa77277df8b8a0bcf3403070f4bf04fc776cf50aa945c8ddfceedeb5d",
+        "animations.json": "cba3f067a3c412790c6db504eaf7b95638ed67d2e00dad3d1bdcb5038a9d7408",
+        "wardrobe.json": "663e8aebdd178587b181293370498bd8f3734e833016d905641404f21894bfa8",
+        "wardrobe-extras.json": "655e7edb61455aa28a5b62edc086f9c07154628848fb79d177d59dcf53501aa1",
+        "locations.json": "2594af5b31d5d7fb20876aa80a4c2f3a743fc9df6c9aee1e6aa0340c7243b208",
+        "weather.json": "f5f3024677937d9ed5389102254fd5d983a39bce7f23973b370ed30ebc632195",
+        "blip-styles.json": "350bd99e22769e987a56855c9013b555f68d657d595f1ba1b342fa665816a124",
+        "combat-attributes.json": "a8821fee1f99627a80480e83254c8a68a74cea4a295487b991443c8f98cb4501",
+        "scripts.json": "d7a5edc30428132ba2d611c841c5fe55835b32b9c38a7d1eb7bfdf30f26f68c9"
+      }
+    }
+  },
+  "added": {
+    "assetname": 291189,
+    "inventoryitem": 1391,
+    "gameanimaltunings": 211,
+    "gamedoortunings": 20,
+    "gamepedcapsules": 48,
+    "gamepednavcapabilities": 19,
+    "gamepickups": 29,
+    "gamevehiclecolors": 151,
+    "gamevehicleplates": 14,
+    "gameexplosions": 68
+  },
+  "enriched": {
+    "inventoryitem": 236,
+    "weapons": 130,
+    "weapon-parts": 2488,
+    "weapon-variants": 130,
+    "weapon-finishes": 1792,
+    "weapon-builds": 639,
+    "gamedoortunings": 1,
+    "gamepedcapsules": 60,
+    "gamepednavcapabilities": 3,
+    "gamepickups": 739,
+    "gameammo": 79,
+    "gameweaponaccuracies": 100,
+    "gameweapondamagemodifiers": 116,
+    "gamepeds": 2714,
+    "gamevehicles": 327,
+    "gameweapons": 112,
+    "viseflag": 397,
+    "radiogenre": 51,
+    "nativecompare": 6829
+  },
+  "nativeChecks": {
+    "matched": 6829,
+    "changedUsage": 41,
+    "alternateLabelIDs": 1614
+  },
+  "script": "utilitymarkingspuzzlestorageunit",
+  "excludedEnumNames": [
+    "(proven) Inverted flag toggled by PED::SET_PED_CAN_RAGDOLL_FROM_PLAYER_IMPACT…"
+  ],
+  "assetsByFirstSource": [
+    {
+      "source": "DurtyFree",
+      "n": 143553
+    },
+    {
+      "source": "OpenRage",
+      "n": 135806
+    },
+    {
+      "source": "ViceHook",
+      "n": 11830
+    }
+  ],
+  "files": 428909,
+  "dual": 59830,
+  "total": 856857,
+  "delta": 293140
+}

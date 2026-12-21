@@ -2,11 +2,11 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-15 14:21:59 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-21 13:57:20 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |
-| Files in 22 archives | 1,255,039 | 643,935 original names and 72,768 [archive matches](Archive-names.md) plus 4,212 [language file matches](Language-tables.md) from 324 candidate names, 233 [route names](Waypoint-names.csv), 5,641 [additional file matches](File-names.md), 7,437 [story dictionary names](Story-motion.md), 266 [world dictionary names](World-motion.md), 30,863 [embedded names](Embedded-names.md), 3,177 [matches from animations](Motion-matches.md), 1,321 [matches from conversation files](Conversation-files.md) and 44,059 [audio file matches](Audio-names.md). 441,127 unnamed entries across 302,948 distinct hashes. |
+| Files in 22 archives | 1,255,039 | 643,935 original names and 72,768 [archive matches](Archive-names.md), 428,909 [community archive links](Community.html) plus 4,212 [language file matches](Language-tables.md) from 324 candidate names, 233 [route names](Waypoint-names.csv), 5,641 [additional file matches](File-names.md), 7,437 [story dictionary names](Story-motion.md), 266 [world dictionary names](World-motion.md), 30,863 [embedded names](Embedded-names.md), 3,177 [matches from animations](Motion-matches.md), 1,321 [matches from conversation files](Conversation-files.md) and 44,059 [audio file matches](Audio-names.md). 12,218 unnamed entries across 11,759 distinct hashes. |
 | [Enumerations](Enumerations.html) | 33,900 member rows | 1,884 IDs across 1,913 definitions. 11 IDs have conflicting member values. [Scope and exclusions](Enumerations.md). |
 | [Player actions](Interactions.md) | 1,053 records | 17,812 of 18,366 calls have literal matches. 554 remain unlinked. 19 verb prompts match, three candidates are unverified and nine verbs are unnamed. |
 | [Goal context inputs](Contexts.html) | 10,109 calls | 8,285 have a literal input. 1,824 remain unresolved. All 16 hash candidates are unverified. [Methods](Contexts.md). |
@@ -21,7 +21,7 @@ Offline inventory and consistency checks complete. Runtime behavior still needs 
 | [World animation dictionaries](World-motion.html) | 272 dictionaries | 2,979 clips in five archives. 418 have missing windows. [All seven archives](World-motion.md). |
 | [Animation file coverage](World-motion.md) | 62,384 ZCD files | 479,287 clip occurrences. 442,233 passed metadata checks and 37,054 have timing withheld. The primary scan also encountered five files of other types. |
 | [Story animation dictionaries](Story-motion.html) | 9,189 dictionaries | 181,472 clips, including the 256 earlier scenario clips. 36,629 have missing windows. [Evidence](Story-motion.md). |
-| [Programs](Programs.csv) | 746 | 6 unnamed. All decoded to end. |
+| [Programs](Programs.csv) | 746 | 5 unnamed. All decoded to end. |
 | Procedures | 572,590 | 965 without a readable frame declaration. |
 | [Native functions](Native-reference.csv) | 6,829 | 4,776 unnamed in NativeDB. Original confidence retained. 29 lack a direct call. |
 | [Native label comparison](Name-review.md) | 2,619 provisional additions | 102 review cases and 2,055 estimates remain unresolved. |
