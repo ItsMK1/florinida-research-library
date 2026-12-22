@@ -2,7 +2,7 @@
 
 Offline inventory and consistency checks complete. Runtime behavior still needs testing.
 
-2026-12-21 13:57:20 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
+2026-12-22 12:15:26 · Riyadh · [Library](Library.html) · [Functions](Functions.html) · [Clip search](Clip-index.html) · [Findings](Findings.md) · [Usage](README.md)
 
 | Coverage | Indexed | Unresolved or qualified |
 | --- | ---: | --- |

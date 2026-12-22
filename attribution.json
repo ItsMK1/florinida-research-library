@@ -1,12 +1,12 @@
 {
-  "snapshot": "2026-12-21",
+  "snapshot": "2026-12-22",
   "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
-  "denominator": 856857,
+  "denominator": 857994,
   "vicehook": {
     "original_reference_entries": 31004,
     "nativedb_via_vicehook_entries": 6829,
-    "combined_entries": 37833,
-    "percentage": 4.4,
+    "combined_entries": 38968,
+    "percentage": 4.5,
     "commit": "39a09cc695c916ca10831816a7c93716db08ffd2",
     "breakdown": [
       {
@@ -38,10 +38,11 @@
         "entries": 117
       }
     ],
-    "vice_menu_memberships_and_options": 15431
+    "vice_menu_memberships_and_options": 15431,
+    "picture_links": 1135
   },
   "kerosene": {
-    "entries": 43156,
+    "entries": 43158,
     "menu_entries": 19742,
     "research_entries": 22023,
     "research": {
@@ -57,6 +58,7 @@
     },
     "percentage": 5,
     "commit": "e185d444912bb926d7f6a9d07d6467403c50535e",
+    "part_and_wardrobe": 2,
     "inventory_items": 1391
   },
   "limitations": [
@@ -78,6 +80,12 @@
     "script_type_names": 1386,
     "archive_entries": 540,
     "additional_catalog_entries": 279
+  },
+  "comparison": {
+    "date": "2026-12-22",
+    "records": 1137,
+    "source": "library/Community-merge.json",
+    "credits": "library/Community-merge.md"
   },
   "community": {
     "added": {

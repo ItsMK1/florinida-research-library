@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-22 12:15:26 | Community comparison · 1,135 UI picture links, two Kerosene records and 146 updated entries | 857,994 | +1,137 | 81 + no-match |
 | 2026-12-21 13:57:20 | Community update · 291,189 archive names, inventory and tuning data, storage unit script | 856,857 | +293,140 | 81 + no-match |
 | 2026-12-15 14:21:59 | Compared 180,346 lines with 228,313 speech streams. 159,353 have a unique candidate and 20,993 remain unresolved. Six script names and 102 native reviews remain open. | 563,717 | +684 | 81 + no-match |
 | 2026-12-15 14:03:30 | Recovered 44,059 archive entries across 44,054 distinct hashes. All 60,213 scripted speech files have matching names. Six script names and 102 native reviews remain open. | 563,033 | +615 | 81 + no-match |
@@ -191,6 +192,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | clip_inventory | 294,829 |
 | clip_sets | 65,673 |
 | clips | 4,679 |
+| community_title_changes | 146 |
+| community_updates | 1,284 |
 | conversation_choices | 7 |
 | conversation_files | 745 |
 | conversation_keys | 68,695 |

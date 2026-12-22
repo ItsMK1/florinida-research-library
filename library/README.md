@@ -1,5 +1,7 @@
 # Florinida FR research library
 
+[Weapon archive follow-up](Weapon-archive.html) · [Evidence and slot links](Weapon-archive.md)
+
 ## Animation coverage
 
 [Speech streams](Speech-streams.html) compares 180,346 line references with 228,313 streams. [Evidence and unresolved matches](Speech-streams.md).

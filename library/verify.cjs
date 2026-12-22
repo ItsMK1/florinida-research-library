@@ -235,6 +235,10 @@ els.kind.value='waypointinput';els.query.value='02c89d';els.search.oninput();ass
 els.query.value='005daa';els.search.oninput();assert(JSON.stringify(els.results.children).includes('separate field choices'));
 els.kind.value='layoutpair';els.query.value='57612abc';els.search.oninput();assert(JSON.stringify(els.results.children).includes('Fleeca Ocean Beach'));
 els.kind.value='archivename';els.query.value='71b02bcb59ceff0a';els.search.oninput();assert(JSON.stringify(els.results.children).includes('pickup_body_sml'));
+require('./community-merge.cjs').verify(db);
+for(const [kind,word,term] of [['picturelink','legendary_alligator','87539e387ded9d20'],['communitypart','46564c08','Body Armour 5'],['communitywardrobe','a187dec1','Chapter 2 Hair'],['native','vi_clear_hud_message','028f05b3db4cb0fa'],['globalpart','body armour 3','f9951ee2']]){
+ els.kind.value=kind;els.query.value=word;els.search.oninput();const view=JSON.stringify(els.results.children);assert(view.includes(term)&&view.includes('Community-merge.html#'),word)
+}
 require('./progress.cjs')(db,html,tests.length,process.argv.slice(2).join(' '));
 db.close();
 

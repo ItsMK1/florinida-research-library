@@ -27,11 +27,11 @@ assert(rows.every(r=>Array.isArray(r)&&r.length===4&&typeof r[0]==='string'&&typ
 const groups=[
 ['scripts','Scripts','script'],
 ['natives','Natives','native'],
-['vehicles','Vehicles','gamevehicleplates gamevehiclecolors fleet preset partmodel livery handling recovery performancecheck globalpart globalslot driving driver shop'],
+['vehicles','Vehicles','communitypart gamevehicleplates gamevehiclecolors fleet preset partmodel livery handling recovery performancecheck globalpart globalslot driving driver shop'],
 ['animation','Animations','animation clip clipset animroute animcandidate storyclip storydictionary storymotion worldmotion embeddedname motionname scenariodef conditionalanim menuanimation'],
 ['archives','Archives','assetname archivename archive asset filename assetlist langtable'],
 ['waypoints','Waypoints','waypoint'],
-['wardrobe','Appearance & clothing','menuwardrobe menuappearance menubody'],
+['wardrobe','Appearance & clothing','communitywardrobe menuwardrobe menuappearance menubody'],
 ['places','Locations & layouts','layout placement namedplacement menulocation upstreamplace identity'],
 ['models','Models & spawners','gameanimaltunings gamepedcapsules gamepednavcapabilities gamedoortunings model menuspawner prop upstreammodel ambient ambientset ambientmember'],
 ['dispatch','Police & services','dispatch custody alarm role evidence service escape flight carry guard status race'],
@@ -41,7 +41,7 @@ const groups=[
 ['dictionaries','Dictionaries','dictionary'],
 ['logic','Script references','routine event lead link module comparison connection scene pattern'],
 ['gear','Equipment','inventoryitem gamepickups gameexplosions weaponrecord weaponpreset weaponfinish weaponmaterial weaponsurface weaponfilepart weaponoption menuweapon upstreamweapon'],
-['catalogs','Menus & tools','menucontrol menuweather menuresearch menupreset upstreamapi upstreammission upstreampart upstream upstreamcall'],
+['catalogs','Menus & tools','picturelink menucontrol menuweather menuresearch menupreset upstreamapi upstreammission upstreampart upstream upstreamcall'],
 ['kerosene','Kerosene additions','kerosene'],
 ['contexts','Goal contexts','contextkey']
 ];
