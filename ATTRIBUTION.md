@@ -1,6 +1,6 @@
 # Attribution and entry-count methodology
 
-Snapshot: December 22, 2026. Denominator: **857,994 searchable catalog entries** in events.sqlite.
+Snapshot: December 23, 2026. Denominator: **857,994 searchable catalog entries** in events.sqlite.
 
 | Direct source category | Entries | Share |
 |---|---:|---:|
@@ -21,6 +21,8 @@ The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upst
 Model names and menu membership records can reference the same model but are separate search entries. Locally checked calls, independently recomputed names and locally decoded game metadata are not counted as direct imports. They can still depend on upstream tools or terminology, so the remainder must not be described as entirely original work.
 
 ## Community sources
+
+The [December 23 call explorer](library/Native-fieldwork.md) credits ViceHook, OpenRage and VISE for the label comparisons. Its 464 local call observations add context to 15 existing records. The [input manifest](library/Native-fieldwork.json) pins file digests and the five upstream revisions.
 
 The [December 22 source comparison](library/Community-merge.md) lists ViceHook, Kerosene and VISE updates. The [evidence file](library/Community-merge.json) includes pinned inputs and per-record credits. We excluded annotations on existing records from the direct totals.
 

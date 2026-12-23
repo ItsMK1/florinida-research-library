@@ -30,6 +30,7 @@ const rows=entries.map(({kind,ref,title})=>{
  return [kind,ref,title,related||[]];
 });
 const community=JSON.parse(fs.readFileSync('Community-sources.json','utf8'));
+const nativeEvidence=db.prepare('select id from native_field_notes order by id').all().map(x=>x.id);
 const changeKeys=Object.fromEntries(db.prepare("select kind||'/'||ref k,id from community_updates where added=0 order by id").all().map(x=>[x.k,x.id]));
 const freshLabels={picturelink:'UI picture links',communitypart:'Additional vehicle parts',communitywardrobe:'Additional wardrobe',assetname:'New archive names',inventoryitem:'Inventory items',gameanimaltunings:'Animal tuning',gamedoortunings:'Door tuning',gamepedcapsules:'Ped collision capsules',gamepednavcapabilities:'Ped navigation',gamepickups:'Pickups',gamevehiclecolors:'Vehicle colors',gamevehicleplates:'Plate styles',gameexplosions:'Explosion types'};
 const options=[...new Set(entries.map(e=>e.kind))].sort().map(k=>'<option value="'+k+'">'+(freshLabels[k]|| (k==='speechstream'?'Speech streams':k==='audioname'?'Audio file names':k==='dialogueline'?'Conversation line references':k==='dialoguekey'?'Conversation keys':k==='conversationfile'?'Conversation files':k==='motionname'?'Names from animations':k==='embeddedname'?'Embedded animation names':k==='worldmotion'?'World animation dictionaries':k==='storymotion'?'Additional story dictionaries':k==='filename'?'File name evidence':k==='archivename'?'Archive names':k==='kerosene'?'Kerosene · additions':k[0].toUpperCase()+k.slice(1)))+'</option>').join('');
@@ -70,6 +71,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 </style><main>
 <header>FLORINIDA FR &nbsp; / &nbsp; SERIES X &nbsp; 1.0.2.1</header>
 <h1>Event library</h1>
+<p><a href="Native-fieldwork.html">December 23 · Native call explorer</a> &nbsp; 464 calls across 100 scripts. Check door angles, movement, driving and light groups. <a href="Native-fieldwork.md">Research notes</a> · <a href="Native-fieldwork.csv">CSV</a></p>
 <p><a href="Community-merge.html">December 22 update · 1,137 additions</a> &nbsp; Picture IDs, vehicle part labels, wardrobe and native notes. <a href="Community-merge.md">Credits and evidence</a> · <a href="Weapon-archive.html">Weapon archive supplement</a></p>
 <p><a href="Community.html">December 21 update · ${community.delta.toLocaleString('en-US')} additions</a> &nbsp; Search item and weapon details, vehicle data and native label comparisons. <a href="Community-sources.json">Sources</a></p>
 <p><a href="Script-types.html">Script types and import lookup</a> &nbsp; 167,026 records · 1,473 distinct names · 1,284,365 virtual slots &nbsp; <a href="Script-types.md">Methods</a> &nbsp; <a href="Native-type-sites.csv">Native type evidence</a></p>
@@ -142,6 +144,7 @@ function show(){
  for(const [k,r,t,u] of found.slice(start,start+40)){
  const a=add(el('results'),'article','');add(a,'small',k.toUpperCase());add(a,'code',r);const s=add(a,'section',k==='textkey'&&t.length>310?t.slice(0,310).replace(/ [^ ]*$/,'')+' …':k==='waypointinput'?t.replace('no traced literal','no traced literal in the earlier scan'):t);
  const changes=${JSON.stringify(changeKeys)};
+ if(k==='native'&&${JSON.stringify(nativeEvidence)}.includes(r)){add(s,'br','');add(s,'a','Inspect native call sites').href='Native-fieldwork.html#'+r}
  const changeRef=['picturelink','communitypart','communitywardrobe'].includes(k)?r:changes[k+'/'+r];
  if(changeRef){add(s,'br','');add(s,'a','Inspect December 22 evidence').href='Community-merge.html#'+changeRef}
  if(k==='assetname'){add(s,'br','');add(s,'a','See every matching archive entry').href='Community.html#'+r}

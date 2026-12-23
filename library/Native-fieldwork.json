@@ -1,0 +1,5520 @@
+{
+  "date": "2026-12-23",
+  "build": "1.0.2.1",
+  "refs": {
+    "DurtyFree": {
+      "old": "https://github.com/DurtyFree/gta-vi-data-dumps/tree/0c7751eb0e3a77bf7210c0adc2ef0124833d6d8b",
+      "now": "https://github.com/DurtyFree/gta-vi-data-dumps/tree/0c7751eb0e3a77bf7210c0adc2ef0124833d6d8b"
+    },
+    "openrage": {
+      "old": "https://github.com/openragee/openrage/tree/5f5c0d5dd4e38c6938434a289377b9694ededafc",
+      "now": "https://github.com/openragee/openrage/tree/5f5c0d5dd4e38c6938434a289377b9694ededafc"
+    },
+    "Kerosene": {
+      "old": "https://github.com/ACDevkit/Kerosene/tree/b7c889337af42b31fd467815cd65faa8f42b17cd",
+      "now": "https://github.com/ACDevkit/Kerosene/tree/aabebecc18709a9af2806f5972e1ed8faa83bd23",
+      "files": 2
+    },
+    "VISE": {
+      "old": "https://github.com/letilav0/VISE/tree/55d46f99bba3b9fd47bdf99e0f54cf17b2fecd41",
+      "now": "https://github.com/letilav0/VISE/tree/a31973687a63313a3f30f4f26adac453df136f35",
+      "files": 149
+    },
+    "vicehook": {
+      "old": "https://github.com/0x000NULL/vicehook/tree/4659062588f8a5cd50ff3a6aa22f22c3a099852f",
+      "now": "https://github.com/0x000NULL/vicehook/tree/d36138a8c31ee5f8bd31d08be7590c94ad9d4d18",
+      "files": 334
+    }
+  },
+  "inputs": {
+    "vicehook/data/native-names.json": {
+      "blob": "f02e6eb43f7264b07eaf09cac2596f02958826eb",
+      "sha256": "90894fdffa6ea9d79149de54e921d4fdb7f35eaef945257e3de30909b4f6e870"
+    },
+    "vicehook/sdk/abi/natives.txt": {
+      "blob": "04ca56ca3b65ce2b3c8d5b4bf1f6650f3fb0271d",
+      "sha256": "bedea3b0fd03eca94a77fa0e8a29f21fcaf6e873954e079a20595b15ed882193"
+    },
+    "vicehook/LICENSE": {
+      "blob": "03d36ff48589ad78ba18c6b5544d1cb430c06820",
+      "sha256": "60427ca4ff6796cbc6cb620ceeca02187f6f4e9db3e92bda7119c59fe9a84201"
+    },
+    "VISE/docs/natives-verified-1.0.2.1.md": {
+      "blob": "211fa495a1e757334a8ca3339be74bcffc95fdcd",
+      "sha256": "bba7442c90d1035b091d94338bc460eee8ee7fdbda0a17b66245cbdeb67b178b"
+    },
+    "VISE/docs/native-wardrobe-store.md": {
+      "blob": "bbfdc26332d1665e4ee8ae25e8d3fa0fe74a4067",
+      "sha256": "647d4da7e93e6472a78a53432344726bcec72d92a3a494b4a93903691de26224"
+    },
+    "VISE/site/data/natives-index.json": {
+      "blob": "84c0d0bdacd254e326eb8df598acef8a4d64c7e9",
+      "sha256": "e03d5f4fbbc1870d428487c42befda1d1ec4cc34a34d88e435b07e3d89e52dfc"
+    },
+    "VISE/site/data/world-systems.json": {
+      "blob": "c914552271f4aa492f9bdd0814a20ab9890f8682",
+      "sha256": "5e596030440f1f8c4282a63d314b6716a20da71f85ea4fc8f70e4d9b56c8708f"
+    }
+  },
+  "kerosene": {
+    "version": "0.14.5-alpha",
+    "generated": "2026-12-21",
+    "manifest": "df87b7c38ebcb59a94cca064ee9f7ff4e306b10a21aaf9399b18d0b296064554",
+    "tables": {
+      "peds": {
+        "rows": 2540,
+        "sha256": "084cefcc42ce5d79c014f507cb909534de53e6766be3f1392855070bad21f655"
+      },
+      "vehicles": {
+        "rows": 361,
+        "sha256": "5e856fc941dac11aaf5e58b214e2282a12e5637d6e04800fd3d40e0ab418c9dd"
+      },
+      "vehicle-parts": {
+        "rows": 39172,
+        "sha256": "f594733d6a2cdea98f66c416ab0b93f61481ac97ab25267e3865b620ecf6ec86"
+      },
+      "vehicle-mod-slots": {
+        "rows": 198,
+        "sha256": "9ea0b8bdbb6f7e734fa80a8050ad815053045e96ed43023a072dada31159f63f"
+      },
+      "vehicle-kits": {
+        "rows": 365,
+        "sha256": "64bb805b524864af51cd9d7ec86bfd0fc5e70f132713622165a4f3ca23a829df"
+      },
+      "vehicle-presets": {
+        "rows": 3345,
+        "sha256": "714ebaa6ed14877b40d75b6b3b2570f8df8a8643bf643b87b1170e183b497272"
+      },
+      "weapons": {
+        "rows": 130,
+        "sha256": "f5be3645ebe925db148fc1643f91249611ba7589d6b5df139346cbc804b68b09"
+      },
+      "weapon-variants": {
+        "rows": 130,
+        "sha256": "d29355c9cfbe5390156a980172dfaf0484fdfe6071c9f876b1395b63bdd9a579"
+      },
+      "weapon-parts": {
+        "rows": 2488,
+        "sha256": "c3bb0033d6047330fe08e6fb3d8d1d0dd89f542b7d967de47ce077e8ec5f0a97"
+      },
+      "weapon-finishes": {
+        "rows": 1792,
+        "sha256": "4e845c6629fc6edde222ce23040d16fde36b14359a75370f25d513b4d8d3bc13"
+      },
+      "weapon-builds": {
+        "rows": 639,
+        "sha256": "948e19c544c349221761f3d2bec90c91b75e601b8830ce181e7bc3ffddc90e18"
+      },
+      "items": {
+        "rows": 1627,
+        "sha256": "bd18c39c395650d4e6d8c75e3c3b467523e663f62bbdffa9ff41c6102c848045"
+      },
+      "objects": {
+        "rows": 4760,
+        "sha256": "72cbea7e2325f5e93a9b31fc95384d048c0d538b52aec79ff040713032bb9887"
+      },
+      "natives": {
+        "rows": 6829,
+        "sha256": "78ca4d0f8fc75e7cce89e670f6b5f5d9815f94d1dae5b898deeda08731caa2e7"
+      },
+      "animations": {
+        "rows": 1424,
+        "sha256": "cba3f067a3c412790c6db504eaf7b95638ed67d2e00dad3d1bdcb5038a9d7408"
+      },
+      "wardrobe": {
+        "rows": 6312,
+        "sha256": "ca6d6749f304709c2c3c3af4ae59bfe1a0af5d3893f0019217d8858ba370f516"
+      },
+      "wardrobe-extras": {
+        "rows": 11379,
+        "sha256": "655e7edb61455aa28a5b62edc086f9c07154628848fb79d177d59dcf53501aa1"
+      },
+      "locations": {
+        "rows": 1414,
+        "sha256": "2594af5b31d5d7fb20876aa80a4c2f3a743fc9df6c9aee1e6aa0340c7243b208"
+      },
+      "weather": {
+        "rows": 166,
+        "sha256": "f5f3024677937d9ed5389102254fd5d983a39bce7f23973b370ed30ebc632195"
+      },
+      "blip-styles": {
+        "rows": 106,
+        "sha256": "350bd99e22769e987a56855c9013b555f68d657d595f1ba1b342fa665816a124"
+      },
+      "combat-attributes": {
+        "rows": 190,
+        "sha256": "a8821fee1f99627a80480e83254c8a68a74cea4a295487b991443c8f98cb4501"
+      },
+      "scripts": {
+        "rows": 2116,
+        "sha256": "d7a5edc30428132ba2d611c841c5fe55835b32b9c38a7d1eb7bfdf30f26f68c9"
+      }
+    }
+  },
+  "output": [
+    {
+      "id": "098a5d55219febd4",
+      "rva": "4a86410",
+      "topic": "Door opening",
+      "title": "Door angle ratio",
+      "note": "carjackingadvancedai checks door indices 0 and 2 at 001f72 and 001f90. A 0.2 threshold follows the first call. A door angle does not identify an occupant.",
+      "alias": {
+        "name": "VEHICLE::GET_VEHICLE_DOOR_ANGLE_RATIO",
+        "confidence": "inferred-medium",
+        "prior": "VEHICLE::GET_VEHICLE_DOOR_ANGLE_RATIO",
+        "reportedSites": 150
+      },
+      "base": "_0x098A5D55219FEBD4",
+      "inputs": [
+        "entity",
+        "int"
+      ],
+      "sites": [
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "afc4e",
+          "site": "0afd62",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "afc4e",
+          "site": "0afd9b",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "191cee",
+          "site": "191d24",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "098c0329",
+          "script": "clubdeal",
+          "routine": "b6cd",
+          "site": "00b734",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "098c0329",
+          "script": "clubdeal",
+          "routine": "b6cd",
+          "site": "00b770",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "12eb4cc4",
+          "script": "carjackingadvancedai",
+          "routine": "1ed4",
+          "site": "001f72",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "gt 0.2",
+          "next": null
+        },
+        {
+          "program": "12eb4cc4",
+          "script": "carjackingadvancedai",
+          "routine": "1ed4",
+          "site": "001f90",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.2",
+          "next": null
+        },
+        {
+          "program": "12eb4cc4",
+          "script": "carjackingadvancedai",
+          "routine": "8d23",
+          "site": "008f2f",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "lt 0.2",
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "18b656",
+          "site": "18b8b4",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "18b656",
+          "site": "18b8c4",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "18b656",
+          "site": "18b8d6",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1a152111",
+          "script": "hauntedfreewaytrunkhaunting",
+          "routine": "75a9",
+          "site": "007924",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": "gt 0.07",
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "1aef7",
+          "site": "01affc",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "41483",
+          "site": "041657",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "4b69d",
+          "site": "04b7e6",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "4b69d",
+          "site": "04b957",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "4b69d",
+          "site": "04ba56",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "4b69d",
+          "site": "04bae8",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "4c124",
+          "site": "04c2d4",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "28645789",
+          "script": "vanloadrobberymotherdaughter",
+          "routine": "134fe",
+          "site": "01390f",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "28645789",
+          "script": "vanloadrobberymotherdaughter",
+          "routine": "134fe",
+          "site": "01392f",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "203f1",
+          "site": "020629",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "203f1",
+          "site": "02070c",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "20728",
+          "site": "0207ac",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "20728",
+          "site": "0207e3",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "025bc4",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "025bfc",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "025d14",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "025d4c",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "025e54",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "025e8c",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "025fa7",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "025fdf",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "02610b",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "25ae4",
+          "site": "026143",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "38434",
+          "site": "0385a4",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "38434",
+          "site": "0385de",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "38434",
+          "site": "038b35",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "38434",
+          "site": "038b6f",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "38434",
+          "site": "038d45",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "38434",
+          "site": "038d7f",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "3a443",
+          "site": "03a53f",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "3a443",
+          "site": "03a579",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "3a443",
+          "site": "03a7e7",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "3a443",
+          "site": "03a821",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "3a443",
+          "site": "03abcc",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "3a443",
+          "site": "03ac06",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "3a443",
+          "site": "03addb",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "3a443",
+          "site": "03ae15",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "469a0",
+          "site": "0475a4",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "469a0",
+          "site": "0475de",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "469a0",
+          "site": "047738",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "2ad783bd",
+          "script": "seniorvigilante",
+          "routine": "469a0",
+          "site": "047772",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "6a20753b",
+          "script": "armoredcarrobbery",
+          "routine": "136f5",
+          "site": "013739",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6a20753b",
+          "script": "armoredcarrobbery",
+          "routine": "136f5",
+          "site": "013787",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6a20753b",
+          "script": "armoredcarrobbery",
+          "routine": "136f5",
+          "site": "01382b",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6a20753b",
+          "script": "armoredcarrobbery",
+          "routine": "136f5",
+          "site": "013876",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6b668875",
+          "script": "planesmugglingdoublecross",
+          "routine": "21e9d",
+          "site": "02297c",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6b668875",
+          "script": "planesmugglingdoublecross",
+          "routine": "21e9d",
+          "site": "0229a6",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "5536",
+          "site": "0059a8",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "5536",
+          "site": "0059f1",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "5536",
+          "site": "005a1b",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "28351",
+          "site": "028ee1",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "28351",
+          "site": "028f50",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "28351",
+          "site": "028f7a",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78bc8dd8",
+          "script": "keysbosscleanup",
+          "routine": "12461",
+          "site": "0124c2",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78bc8dd8",
+          "script": "keysbosscleanup",
+          "routine": "12461",
+          "site": "012558",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78bc8dd8",
+          "script": "keysbosscleanup",
+          "routine": "2ef08",
+          "site": "02f087",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78bc8dd8",
+          "script": "keysbosscleanup",
+          "routine": "37cb8",
+          "site": "037e90",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7915dfdf",
+          "script": "showroomcontact",
+          "routine": "5b8a",
+          "site": "005be8",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": "le 0.2",
+          "next": null
+        },
+        {
+          "program": "7915dfdf",
+          "script": "showroomcontact",
+          "routine": "6e54",
+          "site": "006e7d",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "lt 0.2",
+          "next": null
+        },
+        {
+          "program": "7915dfdf",
+          "script": "showroomcontact",
+          "routine": "19495",
+          "site": "01970f",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": "le 0.05",
+          "next": null
+        },
+        {
+          "program": "7e299cb7",
+          "script": "copscatter",
+          "routine": "e8f3",
+          "site": "00e96d",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7e299cb7",
+          "script": "copscatter",
+          "routine": "ecbc",
+          "site": "00ecc5",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7e32d3bd",
+          "script": "vehicleinfluencer",
+          "routine": "1ba9",
+          "site": "001c69",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "gt 0.6",
+          "next": null
+        },
+        {
+          "program": "83742d90",
+          "script": "roguedeputyplayerkidnapping",
+          "routine": "5577f",
+          "site": "055cb5",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": "le 0.85",
+          "next": null
+        },
+        {
+          "program": "91247c37",
+          "script": "coastguardcargoship",
+          "routine": "58573",
+          "site": "0585f3",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": "gt 0.99",
+          "next": null
+        },
+        {
+          "program": "91247c37",
+          "script": "coastguardcargoship",
+          "routine": "5b540",
+          "site": "05c2a8",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91247c37",
+          "script": "coastguardcargoship",
+          "routine": "5b540",
+          "site": "05c2c9",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91247c37",
+          "script": "coastguardcargoship",
+          "routine": "65f6b",
+          "site": "066396",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91aeeebb",
+          "script": "freewayprotests",
+          "routine": "2bfac",
+          "site": "02c27d",
+          "argc": 3,
+          "results": 1,
+          "tail": "bit 1<<4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91aeeebb",
+          "script": "freewayprotests",
+          "routine": "2bfac",
+          "site": "02c2a8",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91aeeebb",
+          "script": "freewayprotests",
+          "routine": "4bd2d",
+          "site": "04db0e",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "97b68a88",
+          "script": "trunkcollisionpredatoralligator",
+          "routine": "170f4",
+          "site": "017f21",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": "ge 0.05",
+          "next": null
+        },
+        {
+          "program": "97b68a88",
+          "script": "trunkcollisionpredatoralligator",
+          "routine": "170f4",
+          "site": "017f40",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": "ge 0.05",
+          "next": null
+        },
+        {
+          "program": "97b68a88",
+          "script": "trunkcollisionpredatoralligator",
+          "routine": "1adc6",
+          "site": "01ae66",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": "lt 0.1",
+          "next": null
+        },
+        {
+          "program": "9d86d5eb",
+          "script": "mechaniccontact",
+          "routine": "955d",
+          "site": "009686",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": "le 0.2",
+          "next": null
+        },
+        {
+          "program": "9d86d5eb",
+          "script": "mechaniccontact",
+          "routine": "148a9",
+          "site": "014b23",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": "le 0.05",
+          "next": null
+        },
+        {
+          "program": "a6ba36fb",
+          "script": "mechanicintro",
+          "routine": "69e4",
+          "site": "006b7f",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": "le 0.05",
+          "next": null
+        },
+        {
+          "program": "a6ba36fb",
+          "script": "mechanicintro",
+          "routine": "11a25",
+          "site": "012839",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a6ba36fb",
+          "script": "mechanicintro",
+          "routine": "11a25",
+          "site": "01284e",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ab0000a4",
+          "script": "carjackingcat",
+          "routine": "3ca7",
+          "site": "003cf8",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "lt 0.2",
+          "next": null
+        },
+        {
+          "program": "ab0000a4",
+          "script": "carjackingcat",
+          "routine": "3ca7",
+          "site": "003d31",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "lt 0.2",
+          "next": null
+        },
+        {
+          "program": "ab0000a4",
+          "script": "carjackingcat",
+          "routine": "42b7",
+          "site": "0044a0",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "lt 0.2",
+          "next": null
+        },
+        {
+          "program": "ab0000a4",
+          "script": "carjackingcat",
+          "routine": "42b7",
+          "site": "0044da",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "lt 0.2",
+          "next": null
+        },
+        {
+          "program": "ab0000a4",
+          "script": "carjackingcat",
+          "routine": "42b7",
+          "site": "00451d",
+          "argc": 3,
+          "results": 1,
+          "tail": "4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ab0000a4",
+          "script": "carjackingcat",
+          "routine": "6cf3",
+          "site": "006f0c",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "lt 0.2",
+          "next": null
+        },
+        {
+          "program": "ab0000a4",
+          "script": "carjackingcat",
+          "routine": "6cf3",
+          "site": "006f46",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "lt 0.2",
+          "next": null
+        },
+        {
+          "program": "ab0000a4",
+          "script": "carjackingcat",
+          "routine": "6cf3",
+          "site": "006f89",
+          "argc": 3,
+          "results": 1,
+          "tail": "4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ab25ee93",
+          "script": "compoundkoltbowlingalley",
+          "routine": "2da4",
+          "site": "002e21",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ab25ee93",
+          "script": "compoundkoltbowlingalley",
+          "routine": "2da4",
+          "site": "002e40",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ab25ee93",
+          "script": "compoundkoltbowlingalley",
+          "routine": "2da4",
+          "site": "002e91",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ab25ee93",
+          "script": "compoundkoltbowlingalley",
+          "routine": "2da4",
+          "site": "002f22",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ab25ee93",
+          "script": "compoundkoltbowlingalley",
+          "routine": "2da4",
+          "site": "002fad",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ab25ee93",
+          "script": "compoundkoltbowlingalley",
+          "routine": "2da4",
+          "site": "002fcc",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "b87825f4",
+          "script": "robberboatchase",
+          "routine": "37eaf",
+          "site": "0387ba",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "b87825f4",
+          "script": "robberboatchase",
+          "routine": "37eaf",
+          "site": "0387cf",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "b87825f4",
+          "script": "robberboatchase",
+          "routine": "37eaf",
+          "site": "0387e6",
+          "argc": 3,
+          "results": 1,
+          "tail": "7",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "b87825f4",
+          "script": "robberboatchase",
+          "routine": "37eaf",
+          "site": "0387fd",
+          "argc": 3,
+          "results": 1,
+          "tail": "8",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "7240",
+          "site": "007370",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "ge 0.15",
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "7240",
+          "site": "0073a2",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "ge 0.15",
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "8cba",
+          "site": "008e09",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.01",
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "8cba",
+          "site": "008e5f",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "ge 0.01",
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "8cba",
+          "site": "008ecd",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.01",
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "8cba",
+          "site": "008f27",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "ge 0.01",
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "91a9",
+          "site": "009270",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "91a9",
+          "site": "0092a0",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "9527",
+          "site": "00960b",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "bd0a8d9b",
+          "script": "multilevelmarketingleaderjob2",
+          "routine": "9527",
+          "site": "00963b",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "bd8809a2",
+          "script": "gangescape",
+          "routine": "5047c",
+          "site": "0505f9",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "c41c3def",
+          "script": "compoundcriminalcartheftring",
+          "routine": "13943",
+          "site": "0148e4",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "gt 0.2",
+          "next": null
+        },
+        {
+          "program": "cb3c169b",
+          "script": "brokendowncarshady",
+          "routine": "e05d",
+          "site": "00e418",
+          "argc": 3,
+          "results": 1,
+          "tail": "4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "cb3c169b",
+          "script": "brokendowncarshady",
+          "routine": "2227e",
+          "site": "022e50",
+          "argc": 3,
+          "results": 1,
+          "tail": "4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "cb3c169b",
+          "script": "brokendowncarshady",
+          "routine": "253a9",
+          "site": "025d6c",
+          "argc": 3,
+          "results": 1,
+          "tail": "4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "d4bff336",
+          "script": "vanloadrobbery",
+          "routine": "1682f",
+          "site": "016b58",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "d4bff336",
+          "script": "vanloadrobbery",
+          "routine": "1682f",
+          "site": "016b78",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "d5258221",
+          "script": "backseatholdup",
+          "routine": "2f2c",
+          "site": "002f8f",
+          "argc": 3,
+          "results": 1,
+          "tail": "4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "d5258221",
+          "script": "backseatholdup",
+          "routine": "202a7",
+          "site": "0205aa",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "d934e3ec",
+          "script": "droneracinghub",
+          "routine": "8093",
+          "site": "008819",
+          "argc": 3,
+          "results": 1,
+          "tail": "9",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "d934e3ec",
+          "script": "droneracinghub",
+          "routine": "976c",
+          "site": "0097e8",
+          "argc": 3,
+          "results": 1,
+          "tail": "9",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "e0fa7f78",
+          "script": "dirtycopshakedownfounddrugs",
+          "routine": "10113",
+          "site": "010316",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": "ge 0.05",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "d8ad",
+          "site": "00d8b6",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "d8ad",
+          "site": "00d8ed",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "d8ad",
+          "site": "00d924",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "d8ad",
+          "site": "00d958",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "d8ad",
+          "site": "00d98c",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "70e41",
+          "site": "070f70",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "70e41",
+          "site": "070fa7",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "70e41",
+          "site": "070fde",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "70e41",
+          "site": "071012",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "70e41",
+          "site": "071046",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": "le 0.1",
+          "next": null
+        },
+        {
+          "program": "e5b42696",
+          "script": "couchloader",
+          "routine": "5d54",
+          "site": "005e11",
+          "argc": 3,
+          "results": 1,
+          "tail": "0",
+          "compare": "gt 0.2",
+          "next": null
+        },
+        {
+          "program": "e5b42696",
+          "script": "couchloader",
+          "routine": "5d54",
+          "site": "005e35",
+          "argc": 3,
+          "results": 1,
+          "tail": "2",
+          "compare": "le 0.2",
+          "next": null
+        },
+        {
+          "program": "eb70469c",
+          "script": "ambientobjectiveflowtasks",
+          "routine": "8dcd",
+          "site": "008e02",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": "gt 0.1",
+          "next": null
+        },
+        {
+          "program": "eb70469c",
+          "script": "ambientobjectiveflowtasks",
+          "routine": "8dcd",
+          "site": "008e26",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "eb70469c",
+          "script": "ambientobjectiveflowtasks",
+          "routine": "22b24",
+          "site": "0232dd",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": "gt 0.1",
+          "next": null
+        },
+        {
+          "program": "eb70469c",
+          "script": "ambientobjectiveflowtasks",
+          "routine": "22b24",
+          "site": "023301",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "eb70469c",
+          "script": "ambientobjectiveflowtasks",
+          "routine": "387df",
+          "site": "0387f2",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": "ge 0.1",
+          "next": null
+        },
+        {
+          "program": "eb70469c",
+          "script": "ambientobjectiveflowtasks",
+          "routine": "387df",
+          "site": "03883a",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": "ge 0.1",
+          "next": null
+        },
+        {
+          "program": "eb70469c",
+          "script": "ambientobjectiveflowtasks",
+          "routine": "508a2",
+          "site": "0509b4",
+          "argc": 3,
+          "results": 1,
+          "tail": "1",
+          "compare": "gt 0.1",
+          "next": null
+        },
+        {
+          "program": "eb70469c",
+          "script": "ambientobjectiveflowtasks",
+          "routine": "508a2",
+          "site": "0509d8",
+          "argc": 3,
+          "results": 1,
+          "tail": "3",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "f387589a",
+          "script": "muggingplayerdrunkthief",
+          "routine": "12f5b",
+          "site": "01305d",
+          "argc": 3,
+          "results": 1,
+          "tail": "5",
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "08dec77710f86aaa",
+      "rva": "4a863a0",
+      "topic": "Vehicle condition",
+      "title": "Dirt level",
+      "note": "The local scripts use a two-slot vehicle input and one return slot. Treat the suggested scale as unverified.",
+      "alias": {
+        "name": "VEHICLE::GET_VEHICLE_DIRT_LEVEL",
+        "confidence": "inferred-medium",
+        "prior": "VEHICLE::GET_VEHICLE_DIRT_LEVEL",
+        "reportedSites": 7
+      },
+      "base": "_0x08DEC77710F86AAA",
+      "inputs": [
+        "entity"
+      ],
+      "sites": [
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "40d2c9",
+          "site": "40d330",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": "ge 0.4",
+          "next": null
+        },
+        {
+          "program": "4558298e",
+          "script": "quickquestiondressedpoorly",
+          "routine": "d6d",
+          "site": "000f36",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": "lt 0.7",
+          "next": null
+        },
+        {
+          "program": "54e02ca3",
+          "script": "clubpromoter",
+          "routine": "233bd",
+          "site": "02378c",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "9edaab12",
+          "script": "americas.worldevents.activities",
+          "routine": "58552",
+          "site": "05858e",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "e47a9882",
+          "script": "worldevents.shops",
+          "routine": "266e1",
+          "site": "026754",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "eb012729",
+          "script": "quickquestionpartygirl",
+          "routine": "1297",
+          "site": "00147a",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": "lt 0.7",
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "d49f6a56cc71810a",
+      "rva": "44c6610",
+      "topic": "Movement",
+      "title": "Go to entity with XY offset",
+      "note": "hammerladyvehicleattack at 009464 passes a character and a script vehicle. The six following values under the proposed types are 1, 0.5, 2, 0, 2, 0. The axes and stopping behavior still need testing.",
+      "alias": {
+        "name": "TASK::TASK_GOTO_ENTITY_OFFSET_XY",
+        "confidence": "inferred-medium",
+        "prior": "TASK::TASK_GOTO_ENTITY_OFFSET_XY",
+        "reportedSites": 25
+      },
+      "base": "_0xD49F6A56CC71810A",
+      "inputs": [
+        "entity",
+        "entity",
+        "int",
+        "float",
+        "float",
+        "float",
+        "float",
+        "int"
+      ],
+      "sites": [
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "1116c9",
+          "site": "111714",
+          "argc": 10,
+          "results": 0,
+          "tail": "bit 1<<4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "11179b",
+          "site": "111852",
+          "argc": 10,
+          "results": 0,
+          "tail": "bit 1<<4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1e17f5a3",
+          "script": "copstun_psychedelics",
+          "routine": "1123d",
+          "site": "011308",
+          "argc": 10,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "20bfd20f",
+          "script": "hammerladyvehicleattack",
+          "routine": "9268",
+          "site": "009464",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "359b4f78",
+          "script": "robbergetawaydriver",
+          "routine": "4fc4e",
+          "site": "050658",
+          "argc": 10,
+          "results": 0,
+          "tail": "4",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "aa818",
+          "site": "0ad621",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7a8ee38d",
+          "script": "smashandgrab",
+          "routine": "fc0b",
+          "site": "00ff66",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7a8ee38d",
+          "script": "smashandgrab",
+          "routine": "10102",
+          "site": "0102a2",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7f62b89e",
+          "script": "lifeguardtower",
+          "routine": "59424",
+          "site": "059bcc",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7f62b89e",
+          "script": "lifeguardtower",
+          "routine": "723c4",
+          "site": "072d95",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91aeeebb",
+          "script": "freewayprotests",
+          "routine": "3c4d9",
+          "site": "03d56e",
+          "argc": 10,
+          "results": 0,
+          "tail": "9",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91aeeebb",
+          "script": "freewayprotests",
+          "routine": "4420c",
+          "site": "044447",
+          "argc": 10,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91aeeebb",
+          "script": "freewayprotests",
+          "routine": "4bd2d",
+          "site": "04d51f",
+          "argc": 10,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "9bfd44e8",
+          "script": "quickquestionmoneyforadvice",
+          "routine": "e4f2",
+          "site": "00e6be",
+          "argc": 10,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "9bfd44e8",
+          "script": "quickquestionmoneyforadvice",
+          "routine": "e759",
+          "site": "00eba2",
+          "argc": 10,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ad32f71b",
+          "script": "gangsterholdoutrant",
+          "routine": "3a88",
+          "site": "003b79",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ad32f71b",
+          "script": "gangsterholdoutrant",
+          "routine": "483c",
+          "site": "0048d1",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ad32f71b",
+          "script": "gangsterholdoutrant",
+          "routine": "e012",
+          "site": "00e31e",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ad32f71b",
+          "script": "gangsterholdoutrant",
+          "routine": "f225",
+          "site": "00fed6",
+          "argc": 10,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "caf5431c",
+          "script": "pantherchaseworkout",
+          "routine": "20b5",
+          "site": "002407",
+          "argc": 10,
+          "results": 0,
+          "tail": "6",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "caf5431c",
+          "script": "pantherchaseworkout",
+          "routine": "cdb0",
+          "site": "00d246",
+          "argc": 10,
+          "results": 0,
+          "tail": "6",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "fb6941c8",
+          "script": "mistermangrovemeetperson",
+          "routine": "30671",
+          "site": "0312e6",
+          "argc": 10,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "fb6941c8",
+          "script": "mistermangrovemeetperson",
+          "routine": "30671",
+          "site": "0316eb",
+          "argc": 10,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "353680c7eff988be",
+      "rva": "3cd68a0",
+      "topic": "Camera",
+      "title": "Cinematic shake amplitude",
+      "note": "The local scripts supply one input slot. ViceHook uses the unnamed namespace for this alias. OpenRage groups it with camera calls.",
+      "alias": {
+        "name": "_UNNAMED::SET_CINEMATIC_CAM_SHAKE_AMPLITUDE",
+        "confidence": "inferred-medium",
+        "prior": "CAMERA::SET_CINEMATIC_CAM_SHAKE_AMPLITUDE",
+        "reportedSites": 3
+      },
+      "base": "_0x353680C7EFF988BE",
+      "inputs": [
+        "float"
+      ],
+      "sites": [
+        {
+          "program": "8f03f4f9",
+          "script": "billionairepenthouse",
+          "routine": "45c06",
+          "site": "04612c",
+          "argc": 1,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "fc5335b8",
+          "script": "bankheistprepstealsafe",
+          "routine": "4e761",
+          "site": "04ecb8",
+          "argc": 1,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "fc5335b8",
+          "script": "bankheistprepstealsafe",
+          "routine": "4e761",
+          "site": "04ee12",
+          "argc": 1,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "1561a233a564614a",
+      "rva": "4a938a0",
+      "topic": "Indicators",
+      "title": "Individual indicator",
+      "note": "airportheistbondbeach enables left then right at 00c52a and 00c544. Its callback disables both at 00c2e6 and 00c2f5.",
+      "alias": null,
+      "base": "SET_VEHICLE_INDICATOR_LIGHTS",
+      "inputs": [
+        "entity",
+        "bool",
+        "bool"
+      ],
+      "sites": [
+        {
+          "program": "774bf99e",
+          "script": "swampskunkroadcrossings",
+          "routine": "10ef7",
+          "site": "0112cf",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "8ce3",
+          "site": "009d3c",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "8ce3",
+          "site": "009d4c",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "3c84c",
+          "site": "03c8ea",
+          "argc": 4,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "3c84c",
+          "site": "03c902",
+          "argc": 4,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "a0795",
+          "site": "0a0cab",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "a0795",
+          "site": "0a0cbb",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b3678",
+          "site": "0b42fb",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b3678",
+          "site": "0b430b",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b3678",
+          "site": "0b43f3",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b3678",
+          "site": "0b4403",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b5f8c",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b5f9c",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b6044",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b6054",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b60fc",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b610c",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b61b4",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b61c4",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b626c",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b627c",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b6324",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b6334",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b63dc",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b63ec",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b6494",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b64a4",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b6505",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b5d4e",
+          "site": "0b6515",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a2845437",
+          "script": "airportheistbondbeach",
+          "routine": "c2ce",
+          "site": "00c2e6",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a2845437",
+          "script": "airportheistbondbeach",
+          "routine": "c2ce",
+          "site": "00c2f5",
+          "argc": 4,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a2845437",
+          "script": "airportheistbondbeach",
+          "routine": "c30d",
+          "site": "00c52a",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a2845437",
+          "script": "airportheistbondbeach",
+          "routine": "c30d",
+          "site": "00c544",
+          "argc": 4,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "330984446da4d737",
+      "rva": "4a91c00",
+      "topic": "Indicators",
+      "title": "Hazards candidate",
+      "note": "VISE associates this call with both indicator groups. The earlier ViceHook homing lock label conflicts. carthieffail toggles the same vehicle field at 001917 and 0019e4.",
+      "alias": null,
+      "base": "SET_VEHICLE_ALLOW_HOMING_MISSLE_LOCKON_SYNCED",
+      "inputs": [
+        "entity",
+        "bool"
+      ],
+      "sites": [
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "934e0b",
+          "site": "935221",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "3941c7",
+          "site": "394c09",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3d093ae9",
+          "script": "carthieffail",
+          "routine": "1863",
+          "site": "001917",
+          "argc": 3,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3d093ae9",
+          "script": "carthieffail",
+          "routine": "19b3",
+          "site": "0019e4",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3d093ae9",
+          "script": "carthieffail",
+          "routine": "11b9b",
+          "site": "01220a",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3d093ae9",
+          "script": "carthieffail",
+          "routine": "127c7",
+          "site": "0128f1",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3d093ae9",
+          "script": "carthieffail",
+          "routine": "16381",
+          "site": "016951",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "4a7a98ec",
+          "script": "bulletproofdemonstration",
+          "routine": "36d69",
+          "site": "036f39",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "4a7a98ec",
+          "script": "bulletproofdemonstration",
+          "routine": "3d706",
+          "site": "03dc06",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "4b3cabc3",
+          "script": "compoundcriminalindustrialweedgrow",
+          "routine": "2ba1",
+          "site": "002d00",
+          "argc": 3,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6bda3a96",
+          "script": "clubscuffle",
+          "routine": "3b5a",
+          "site": "003b65",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6bda3a96",
+          "script": "clubscuffle",
+          "routine": "bf58",
+          "site": "00bfc9",
+          "argc": 3,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "3c90c",
+          "site": "03c9a8",
+          "argc": 3,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "57f23",
+          "site": "0580b6",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "9bffa",
+          "site": "09c57a",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "9bffa",
+          "site": "09c626",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "7937ee84",
+          "script": "billionairefun",
+          "routine": "b3678",
+          "site": "0b4465",
+          "argc": 3,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "79996b4f",
+          "script": "saharadelivery",
+          "routine": "137f2",
+          "site": "013890",
+          "argc": 3,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "8588f643",
+          "script": "nodrunkpassengers",
+          "routine": "136b3",
+          "site": "01379b",
+          "argc": 3,
+          "results": 0,
+          "tail": "1",
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "fc9d0ad97d30a03c",
+      "rva": "4a88110",
+      "topic": "Indicators",
+      "title": "Light group query guard",
+      "note": "gamemodes checks this predicate before three queries for each side. A false result skips the reads.",
+      "alias": null,
+      "base": "_0xFC9D0AD97D30A03C",
+      "inputs": [
+        "entity",
+        "int"
+      ],
+      "sites": [
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "c5a91",
+          "site": "0c5a98",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f4fbd",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f508f",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5161",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5233",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5305",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "695a2b04",
+          "script": "clubvideointro",
+          "routine": "3f68",
+          "site": "00413b",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.z32"
+        },
+        {
+          "program": "695a2b04",
+          "script": "clubvideointro",
+          "routine": "4896",
+          "site": "0059b5",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.z32"
+        },
+        {
+          "program": "74d0be71",
+          "script": "ecogroupaquariumintro",
+          "routine": "4d1",
+          "site": "00076d",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.z32"
+        }
+      ]
+    },
+    {
+      "id": "79ce36f6a8616fa2",
+      "rva": "4a7ea70",
+      "topic": "Indicators",
+      "title": "Group restore guard",
+      "note": "gamemodes saves this result at +0x19. If true the restore routine returns early. The mechanical reason remains uncertain.",
+      "alias": null,
+      "base": "_0x79CE36F6A8616FA2",
+      "inputs": [
+        "entity",
+        "int"
+      ],
+      "sites": [
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "c5a91",
+          "site": "0c5ab7",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f4fe1",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f50b3",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5185",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5257",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5329",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "67ab7a0838693a63",
+      "rva": "4a83f70",
+      "topic": "Indicators",
+      "title": "Light group state",
+      "note": "gamemodes reads right at 0f5275 and left at 0f5347. A state bit alone cannot prove visible flashing.",
+      "alias": null,
+      "base": "_0x67AB7A0838693A63",
+      "inputs": [
+        "entity",
+        "int"
+      ],
+      "sites": [
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "934e0b",
+          "site": "9351fd",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.z32"
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "c5a91",
+          "site": "0c5ad3",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f4fff",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f50d1",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f51a3",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5275",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5347",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f999f",
+          "site": "0f99cd",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f9c68",
+          "site": "0f9c96",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f9ca0",
+          "site": "0f9cce",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f9d0f",
+          "site": "0f9d3d",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "4d649d5a69c1bd17",
+      "rva": "4a83f10",
+      "topic": "Indicators",
+      "title": "Light group flag",
+      "note": "gamemodes saves this separately from the state. The flag selects a restore branch at 0a224c.",
+      "alias": null,
+      "base": "_0x4D649D5A69C1BD17",
+      "inputs": [
+        "entity",
+        "int"
+      ],
+      "sites": [
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "c5a91",
+          "site": "0c5ac5",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f4ff0",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f50c2",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5194",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5266",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f4c50",
+          "site": "0f5338",
+          "argc": 3,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "322dbcf7d628e999",
+      "rva": "4a90310",
+      "topic": "Indicators",
+      "title": "Write light group",
+      "note": "gamemodes at 0a2261 writes the saved state with trailing arguments 0, 0 when the saved flag was set.",
+      "alias": null,
+      "base": "_0x322DBCF7D628E999",
+      "inputs": [
+        "entity",
+        "int",
+        "bool",
+        "int",
+        "int"
+      ],
+      "sites": [
+        {
+          "program": "0045711d",
+          "script": "ecogroupmonkeylab",
+          "routine": "15658",
+          "site": "01578b",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0045711d",
+          "script": "ecogroupmonkeylab",
+          "routine": "15658",
+          "site": "0157ad",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0045711d",
+          "script": "ecogroupmonkeylab",
+          "routine": "1c583",
+          "site": "01c945",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0045711d",
+          "script": "ecogroupmonkeylab",
+          "routine": "1c583",
+          "site": "01c96a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "054f6c98",
+          "script": "motelambulance",
+          "routine": "1cc20",
+          "site": "01d060",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "054f6c98",
+          "script": "motelambulance",
+          "routine": "1d2a2",
+          "site": "01d5dd",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "054f6c98",
+          "script": "motelambulance",
+          "routine": "25ba5",
+          "site": "025e51",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "054f6c98",
+          "script": "motelambulance",
+          "routine": "292d6",
+          "site": "02957f",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "054f6c98",
+          "script": "motelambulance",
+          "routine": "2a0a1",
+          "site": "02a64d",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a2543",
+          "site": "3a2583",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a2543",
+          "site": "3a25ac",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a2543",
+          "site": "3a25d5",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a2543",
+          "site": "3a2600",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a2543",
+          "site": "3a262b",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a2543",
+          "site": "3a2656",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0d200fdc",
+          "script": "smugglerdeliverymission",
+          "routine": "1aee2",
+          "site": "01bbb0",
+          "argc": 6,
+          "results": 0,
+          "tail": "u32 0x190",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0d200fdc",
+          "script": "smugglerdeliverymission",
+          "routine": "1aee2",
+          "site": "01bbd6",
+          "argc": 6,
+          "results": 0,
+          "tail": "u32 0x190",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0d200fdc",
+          "script": "smugglerdeliverymission",
+          "routine": "1aee2",
+          "site": "01bbf9",
+          "argc": 6,
+          "results": 0,
+          "tail": "u32 0x190",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "325386",
+          "site": "32555c",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "1ba78",
+          "site": "01bb6b",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "1ba78",
+          "site": "01bbae",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "1ba78",
+          "site": "01bbd6",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "1ba78",
+          "site": "01bbfb",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "4ba1f",
+          "site": "04bae3",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "4ba1f",
+          "site": "04bb0a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "4ba1f",
+          "site": "04bb2e",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "4cb53",
+          "site": "04cdcd",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "4cb53",
+          "site": "04cdf5",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "4cb53",
+          "site": "04ce1a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "52b97",
+          "site": "052be9",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "52b97",
+          "site": "052c0f",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "52b97",
+          "site": "052c32",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "549c1",
+          "site": "054b4d",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "549c1",
+          "site": "054b75",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "549c1",
+          "site": "054b9a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "55ef9",
+          "site": "056173",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "55ef9",
+          "site": "05619b",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "55ef9",
+          "site": "0561c0",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "59027",
+          "site": "0591d7",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "59027",
+          "site": "0591fe",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "59027",
+          "site": "059222",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "59027",
+          "site": "059265",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "5abfe",
+          "site": "05ad36",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "5abfe",
+          "site": "05ad5d",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "5abfe",
+          "site": "05ad81",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "16966c32",
+          "script": "airportheistdrone",
+          "routine": "4e96",
+          "site": "004f2e",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "16966c32",
+          "script": "airportheistdrone",
+          "routine": "4e96",
+          "site": "004f56",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "a221f",
+          "site": "0a2261",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f9968",
+          "site": "0f998e",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9a0e",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9a35",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9a5c",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9a85",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9aac",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9ad3",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9afd",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9b26",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9b4f",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9b7a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9ba3",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f99d7",
+          "site": "0f9bcc",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f9c31",
+          "site": "0f9c57",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f9cd8",
+          "site": "0f9cfe",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "f9d47",
+          "site": "0f9d6d",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1ad09e00",
+          "script": "coastguardstealhelis",
+          "routine": "310bd",
+          "site": "031441",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1ad09e00",
+          "script": "coastguardstealhelis",
+          "routine": "310bd",
+          "site": "03146a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1ad09e00",
+          "script": "coastguardstealhelis",
+          "routine": "310bd",
+          "site": "031a0f",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1ad09e00",
+          "script": "coastguardstealhelis",
+          "routine": "310bd",
+          "site": "031b7c",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1ad09e00",
+          "script": "coastguardstealhelis",
+          "routine": "310bd",
+          "site": "031c92",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1ad09e00",
+          "script": "coastguardstealhelis",
+          "routine": "6314a",
+          "site": "063583",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "1ad09e00",
+          "script": "coastguardstealhelis",
+          "routine": "6563b",
+          "site": "06576f",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "72d0",
+          "site": "007497",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "72d0",
+          "site": "007a60",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "394f3921",
+          "script": "gangcarfollow",
+          "routine": "710e",
+          "site": "007204",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "394f3921",
+          "script": "gangcarfollow",
+          "routine": "16c96",
+          "site": "0173d9",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3dbf3026",
+          "script": "dirtracermallrobbery",
+          "routine": "1ec0f",
+          "site": "01ef3e",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3dbf3026",
+          "script": "dirtracermallrobbery",
+          "routine": "1ec0f",
+          "site": "01ef67",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "4049d28b",
+          "script": "clubtowerblock",
+          "routine": "550a3",
+          "site": "055668",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "695a2b04",
+          "script": "clubvideointro",
+          "routine": "94a",
+          "site": "000a5f",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6b668875",
+          "script": "planesmugglingdoublecross",
+          "routine": "3f7a",
+          "site": "00418c",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6b668875",
+          "script": "planesmugglingdoublecross",
+          "routine": "3f7a",
+          "site": "0041bc",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6b668875",
+          "script": "planesmugglingdoublecross",
+          "routine": "18fe6",
+          "site": "01945a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6b668875",
+          "script": "planesmugglingdoublecross",
+          "routine": "18fe6",
+          "site": "01948c",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6b668875",
+          "script": "planesmugglingdoublecross",
+          "routine": "18fe6",
+          "site": "0196a8",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6b668875",
+          "script": "planesmugglingdoublecross",
+          "routine": "18fe6",
+          "site": "0196da",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6bda3a96",
+          "script": "clubscuffle",
+          "routine": "367c8",
+          "site": "0369ce",
+          "argc": 6,
+          "results": 0,
+          "tail": "u32 0x3e8",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6bda3a96",
+          "script": "clubscuffle",
+          "routine": "52be2",
+          "site": "052dbb",
+          "argc": 6,
+          "results": 0,
+          "tail": "u32 0x3e8",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "f00d",
+          "site": "00f038",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "f042",
+          "site": "00f06d",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "10fde",
+          "site": "011471",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "10fde",
+          "site": "0114a3",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "232bf",
+          "site": "023530",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "232bf",
+          "site": "023559",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "232bf",
+          "site": "023582",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "232bf",
+          "site": "0235ab",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "2d46d",
+          "site": "02d9ab",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "2d46d",
+          "site": "02d9dd",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "2d46d",
+          "site": "02daef",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "6d4c9187",
+          "script": "planesmuggling",
+          "routine": "2d46d",
+          "site": "02db21",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "72e73a29",
+          "script": "introboatchase",
+          "routine": "30691",
+          "site": "030b2d",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "72e73a29",
+          "script": "introboatchase",
+          "routine": "30691",
+          "site": "030b55",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "72e73a29",
+          "script": "introboatchase",
+          "routine": "52427",
+          "site": "052552",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "72e73a29",
+          "script": "introboatchase",
+          "routine": "52427",
+          "site": "052585",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "74d0be71",
+          "script": "ecogroupaquariumintro",
+          "routine": "262f",
+          "site": "0027d9",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78efa8ec",
+          "script": "emergencylandingcrashsite",
+          "routine": "9392",
+          "site": "0095ce",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78efa8ec",
+          "script": "emergencylandingcrashsite",
+          "routine": "9392",
+          "site": "009601",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78efa8ec",
+          "script": "emergencylandingcrashsite",
+          "routine": "c3f6",
+          "site": "00c55b",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78efa8ec",
+          "script": "emergencylandingcrashsite",
+          "routine": "c3f6",
+          "site": "00c652",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "79ee0444",
+          "script": "bikinirobbergolfcart",
+          "routine": "20fbf",
+          "site": "0210cf",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "82951d29",
+          "script": "dirtracermallrobberyintro",
+          "routine": "d0a",
+          "site": "000f38",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "82951d29",
+          "script": "dirtracermallrobberyintro",
+          "routine": "d0a",
+          "site": "000f60",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "87478ab6",
+          "script": "robbergetvehicle",
+          "routine": "3d0eb",
+          "site": "03d255",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "87478ab6",
+          "script": "robbergetvehicle",
+          "routine": "3d0eb",
+          "site": "03d27e",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "87478ab6",
+          "script": "robbergetvehicle",
+          "routine": "3d0eb",
+          "site": "03d2a7",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "87478ab6",
+          "script": "robbergetvehicle",
+          "routine": "3d0eb",
+          "site": "03d2d0",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "87478ab6",
+          "script": "robbergetvehicle",
+          "routine": "3d0eb",
+          "site": "03d2f9",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "8833c1bc",
+          "script": "policechopperhunt",
+          "routine": "11e17",
+          "site": "011e4d",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "8833c1bc",
+          "script": "policechopperhunt",
+          "routine": "11e17",
+          "site": "011e7d",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "8833c1bc",
+          "script": "policechopperhunt",
+          "routine": "11e17",
+          "site": "01207a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "8833c1bc",
+          "script": "policechopperhunt",
+          "routine": "11e17",
+          "site": "0120ad",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "974213cc",
+          "script": "airportheistfinale",
+          "routine": "50d5",
+          "site": "005156",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "974213cc",
+          "script": "airportheistfinale",
+          "routine": "99d00",
+          "site": "09a30f",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a38f3719",
+          "script": "coastguardraid",
+          "routine": "37b94",
+          "site": "037dae",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a38f3719",
+          "script": "coastguardraid",
+          "routine": "37b94",
+          "site": "037dd6",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "c734c960",
+          "script": "moneyescort",
+          "routine": "7cd2",
+          "site": "007d00",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "c734c960",
+          "script": "moneyescort",
+          "routine": "1b4ce",
+          "site": "01baf9",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "da8b7054",
+          "script": "clublaunchparty",
+          "routine": "376af",
+          "site": "0379ca",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "da8b7054",
+          "script": "clublaunchparty",
+          "routine": "376af",
+          "site": "0379fc",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "e27526d0",
+          "script": "freewaychallenge",
+          "routine": "2d242",
+          "site": "02d9cf",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "e28d7f79",
+          "script": "ecogroupmonkeylabintro",
+          "routine": "d28",
+          "site": "00106a",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "e28d7f79",
+          "script": "ecogroupmonkeylabintro",
+          "routine": "d28",
+          "site": "00108e",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "fb6941c8",
+          "script": "mistermangrovemeetperson",
+          "routine": "26121",
+          "site": "026a64",
+          "argc": 6,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "7da10fe89c13a666",
+      "rva": "4a7fb30",
+      "topic": "Indicators",
+      "title": "Clear named vehicle control candidate",
+      "note": "gamemodes at 0a2278 takes the other restore branch with vehicle, group, 0, 0. Whether this restores automatic blinking remains untested.",
+      "alias": null,
+      "base": "_0x7DA10FE89C13A666",
+      "inputs": [
+        "entity",
+        "int",
+        "int",
+        "int"
+      ],
+      "sites": [
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a268c",
+          "site": "3a26b8",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a268c",
+          "site": "3a26de",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a268c",
+          "site": "3a2704",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a268c",
+          "site": "3a272c",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a268c",
+          "site": "3a2754",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "08d17348",
+          "script": "shared",
+          "routine": "3a268c",
+          "site": "3a277c",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "ff267",
+          "site": "0ff286",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "ff267",
+          "site": "0ff2aa",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "ff267",
+          "site": "0ff2ce",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "ff267",
+          "site": "0ff2f4",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "ff267",
+          "site": "0ff31a",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "ff267",
+          "site": "0ff340",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0e8e47d1",
+          "script": "gamemodes.story000",
+          "routine": "ff267",
+          "site": "0ff366",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "14407421",
+          "script": "bankheistprepacquireexplosives",
+          "routine": "47403",
+          "site": "0481ad",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "17ca1d94",
+          "script": "gamemodes",
+          "routine": "a221f",
+          "site": "0a2278",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "21734ac6",
+          "script": "clubheli",
+          "routine": "ae20",
+          "site": "00b2f6",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "695a2b04",
+          "script": "clubvideointro",
+          "routine": "3f68",
+          "site": "004167",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "695a2b04",
+          "script": "clubvideointro",
+          "routine": "4896",
+          "site": "0059d9",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "74d0be71",
+          "script": "ecogroupaquariumintro",
+          "routine": "4d1",
+          "site": "00079a",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a38f3719",
+          "script": "coastguardraid",
+          "routine": "2974f",
+          "site": "0297f5",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a38f3719",
+          "script": "coastguardraid",
+          "routine": "2974f",
+          "site": "029818",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "c9bd000b",
+          "script": "gangexecution",
+          "routine": "39b7e",
+          "site": "039cae",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "c9bd000b",
+          "script": "gangexecution",
+          "routine": "39b7e",
+          "site": "039cdc",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "c9bd000b",
+          "script": "gangexecution",
+          "routine": "39b7e",
+          "site": "039d86",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "c9bd000b",
+          "script": "gangexecution",
+          "routine": "39b7e",
+          "site": "039db4",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "fb6941c8",
+          "script": "mistermangrovemeetperson",
+          "routine": "211fe",
+          "site": "0212a0",
+          "argc": 5,
+          "results": 0,
+          "tail": "0",
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "1a12b354acb51459",
+      "rva": "44be3e0",
+      "topic": "Driving",
+      "title": "Active vehicle mission type",
+      "note": "A mission type is useful for comparison over time. It cannot confirm that a vehicle reached a destination.",
+      "alias": null,
+      "base": "GET_ACTIVE_VEHICLE_MISSION_TYPE",
+      "inputs": [
+        "entity"
+      ],
+      "sites": [
+        {
+          "program": "7f62b89e",
+          "script": "lifeguardtower",
+          "routine": "601e2",
+          "site": "06114f",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.nz32"
+        },
+        {
+          "program": "7f62b89e",
+          "script": "lifeguardtower",
+          "routine": "8649f",
+          "site": "08707e",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.nz32"
+        },
+        {
+          "program": "7f62b89e",
+          "script": "lifeguardtower",
+          "routine": "8649f",
+          "site": "087474",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.nz32"
+        },
+        {
+          "program": "7f62b89e",
+          "script": "lifeguardtower",
+          "routine": "8649f",
+          "site": "0877f4",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.nz32"
+        }
+      ]
+    },
+    {
+      "id": "a6f8f9eadd35f464",
+      "rva": "4a8a900",
+      "topic": "Driving",
+      "title": "Stopped at traffic lights",
+      "note": "carthiefplayervehiclehotwiring at 0024cf checks the vehicle after a stopped check. The traffic light label is inferred.",
+      "alias": null,
+      "base": "IS_VEHICLE_STOPPED_AT_TRAFFIC_LIGHTS",
+      "inputs": [
+        "entity"
+      ],
+      "sites": [
+        {
+          "program": "4a7a98ec",
+          "script": "bulletproofdemonstration",
+          "routine": "284fc",
+          "site": "0287e3",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "71bd9cf7",
+          "script": "nieauthored",
+          "routine": "2d5e",
+          "site": "00319a",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.z32"
+        },
+        {
+          "program": "8588f643",
+          "script": "nodrunkpassengers",
+          "routine": "4b41",
+          "site": "004c57",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "8588f643",
+          "script": "nodrunkpassengers",
+          "routine": "1cf5f",
+          "site": "01d0fc",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a06a51d6",
+          "script": "airportheistcateringtruck",
+          "routine": "b087",
+          "site": "00b17a",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "f37467e0",
+          "script": "separatedcouple",
+          "routine": "389d7",
+          "site": "038cd3",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "f6983b24",
+          "script": "carthiefplayervehiclehotwiring",
+          "routine": "2369",
+          "site": "0024cf",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.nz32"
+        },
+        {
+          "program": "f6983b24",
+          "script": "carthiefplayervehiclehotwiring",
+          "routine": "2369",
+          "site": "002612",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "f6983b24",
+          "script": "carthiefplayervehiclehotwiring",
+          "routine": "c172",
+          "site": "00c2dc",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": "br.nz32"
+        },
+        {
+          "program": "f6983b24",
+          "script": "carthiefplayervehiclehotwiring",
+          "routine": "c172",
+          "site": "00c41f",
+          "argc": 2,
+          "results": 1,
+          "tail": null,
+          "compare": null,
+          "next": null
+        }
+      ]
+    },
+    {
+      "id": "9a6288581d5d55d0",
+      "rva": "44c9120",
+      "topic": "Driving",
+      "title": "Drive to coordinates",
+      "note": "The script input count includes two slots per entity and two for a vector. A requested drive does not establish arrival.",
+      "alias": null,
+      "base": "TASK_VEHICLE_DRIVE_TO_COORD",
+      "inputs": [
+        "entity",
+        "entity",
+        "vector3",
+        "float",
+        "int",
+        "uint",
+        "int",
+        "float",
+        "float"
+      ],
+      "sites": [
+        {
+          "program": "022daa7f",
+          "script": "clubregularconversation",
+          "routine": "4a1f",
+          "site": "004b14",
+          "argc": 12,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "0b496285",
+          "script": "billionairemotel",
+          "routine": "1a476",
+          "site": "01abce",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0x41200000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3a73c1ad",
+          "script": "clubvideo",
+          "routine": "33e7a",
+          "site": "034604",
+          "argc": 12,
+          "results": 0,
+          "tail": "1f",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "3a73c1ad",
+          "script": "clubvideo",
+          "routine": "33e7a",
+          "site": "0346db",
+          "argc": 12,
+          "results": 0,
+          "tail": "1f",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "48391b87",
+          "script": "native",
+          "routine": "26375",
+          "site": "02638e",
+          "argc": 12,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "78bc8dd8",
+          "script": "keysbosscleanup",
+          "routine": "31f35",
+          "site": "0328f9",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0x40400000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "91247c37",
+          "script": "coastguardcargoship",
+          "routine": "4351c",
+          "site": "043b53",
+          "argc": 12,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "99a94129",
+          "script": "airportheistarmouredtruck",
+          "routine": "17ee",
+          "site": "001b7e",
+          "argc": 12,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "9edaab12",
+          "script": "americas.worldevents.activities",
+          "routine": "11446c",
+          "site": "1145a1",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "a2845437",
+          "script": "airportheistbondbeach",
+          "routine": "16cc7",
+          "site": "016d54",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0x40400000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "abe30df4",
+          "script": "emergencyvehicledruglab",
+          "routine": "15739",
+          "site": "0164bc",
+          "argc": 12,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ae6567c4",
+          "script": "compoundguardiabrothersdistributioncenter",
+          "routine": "4eaa",
+          "site": "005052",
+          "argc": 12,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "e1986541",
+          "script": "billionairehouseattack",
+          "routine": "251f6",
+          "site": "025a32",
+          "argc": 12,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "e379e0d9",
+          "script": "stuntpromotertrials",
+          "routine": "4df8",
+          "site": "004f98",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ee3186af",
+          "script": "billionaireprecinctassault",
+          "routine": "350d",
+          "site": "0035d2",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ee3186af",
+          "script": "billionaireprecinctassault",
+          "routine": "350d",
+          "site": "003631",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ee3186af",
+          "script": "billionaireprecinctassault",
+          "routine": "350d",
+          "site": "003690",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ee3186af",
+          "script": "billionaireprecinctassault",
+          "routine": "350d",
+          "site": "00375e",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ee3186af",
+          "script": "billionaireprecinctassault",
+          "routine": "350d",
+          "site": "0037bd",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ee3186af",
+          "script": "billionaireprecinctassault",
+          "routine": "350d",
+          "site": "00388b",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "ee3186af",
+          "script": "billionaireprecinctassault",
+          "routine": "350d",
+          "site": "0038ea",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0xbf800000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "f88ecfb8",
+          "script": "dirtracerconvoyrobbery",
+          "routine": "e362",
+          "site": "00e4a0",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0x40a00000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "f88ecfb8",
+          "script": "dirtracerconvoyrobbery",
+          "routine": "1f715",
+          "site": "01fb43",
+          "argc": 12,
+          "results": 0,
+          "tail": "u32 0x41200000",
+          "compare": null,
+          "next": null
+        },
+        {
+          "program": "f88ecfb8",
+          "script": "dirtracerconvoyrobbery",
+          "routine": "23566",
+          "site": "023683",
+          "argc": 12,
+          "results": 0,
+          "tail": null,
+          "compare": null,
+          "next": null
+        }
+      ]
+    }
+  ]
+}

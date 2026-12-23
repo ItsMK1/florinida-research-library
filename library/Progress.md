@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-23 17:25:00 | Linked 464 calls across 100 scripts to 15 natives and cross-checked four ViceHook aliases | 857,994 | 0 | 81 + no-match |
 | 2026-12-22 12:15:26 | Community comparison · 1,135 UI picture links, two Kerosene records and 146 updated entries | 857,994 | +1,137 | 81 + no-match |
 | 2026-12-21 13:57:20 | Community update · 291,189 archive names, inventory and tuning data, storage unit script | 856,857 | +293,140 | 81 + no-match |
 | 2026-12-15 14:21:59 | Compared 180,346 lines with 228,313 speech streams. 159,353 have a unique candidate and 20,993 remain unresolved. Six script names and 102 native reviews remain open. | 563,717 | +684 | 81 + no-match |
@@ -267,6 +268,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | motion_name_evidence | 3,177 |
 | motion_symbols | 25,223 |
 | named_placements | 41,121 |
+| native_field_notes | 15 |
+| native_field_sites | 464 |
 | native_label_review | 4,776 |
 | native_path_sites | 351 |
 | native_path_totals | 6,829 |

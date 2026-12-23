@@ -1,5 +1,7 @@
 # Florinida FR research library
 
+[Native call explorer](Native-fieldwork.html) · [Checks and sources](Native-fieldwork.md) · [CSV](Native-fieldwork.csv)
+
 [Weapon archive follow-up](Weapon-archive.html) · [Evidence and slot links](Weapon-archive.md)
 
 ## Animation coverage

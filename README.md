@@ -4,6 +4,12 @@ An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable 
 
 **857,994 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
+## December 23 update
+
+[Native call explorer](library/Native-fieldwork.html) · [Source checks and credits](library/Native-fieldwork.md) · [CSV](library/Native-fieldwork.csv) · [JSON](library/Native-fieldwork.json)
+
+Inspect 464 call sites across 100 scripts. The update enriches 15 existing natives with evidence about doors, driving, light groups, movement and camera control. Four ViceHook aliases agree with earlier provisional OpenRage names. These annotations leave the catalog total unchanged.
+
 ## December 22 update
 
 [Browse this update](library/Community-merge.html) · [Source comparison and notices](library/Community-merge.md) · [Change data](library/Community-merge.json)

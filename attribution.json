@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-22",
+  "snapshot": "2026-12-23",
   "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
   "denominator": 857994,
   "vicehook": {
@@ -86,6 +86,14 @@
     "records": 1137,
     "source": "library/Community-merge.json",
     "credits": "library/Community-merge.md"
+  },
+  "native_fieldwork": {
+    "date": "2026-12-23",
+    "enriched": 15,
+    "calls": 464,
+    "source": "library/Native-fieldwork.json",
+    "credits": "library/Native-fieldwork.md",
+    "additional_catalog_entries": 0
   },
   "community": {
     "added": {
