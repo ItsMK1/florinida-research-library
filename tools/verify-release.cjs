@@ -15,6 +15,7 @@ assert.equal(pictures,credit.vicehook.picture_links);
 assert.equal(pictures,1135);assert.equal(kerExtra,2);
 require('../library/community-merge.cjs').verify(db);
 require('../library/native-fieldwork.cjs').verify(db);
+require('../library/tuning-check.cjs').verify();
 assert.equal(kerItems,credit.kerosene.inventory_items);
 const update=JSON.parse(fs.readFileSync(path.join(lib,'Community-sources.json'),'utf8'));
 assert.equal(update.total+kerExtra+pictures,credit.denominator);

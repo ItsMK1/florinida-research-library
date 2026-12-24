@@ -4,6 +4,12 @@ An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable 
 
 **857,994 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
 
+## December 25 update
+
+[Tuning and dispatch](library/Tuning.html) · [Checks and VISE credits](library/Tuning.md) · [CSV](library/Tuning.csv) · [JSON](library/Tuning.json)
+
+Search 828 fields from letilav0’s VISE in a separate offline supplement. Local definitions confirm 91 numeric entries across six tables, including all 14 dispatch values. Twelve matched entries still lack names. The supplement leaves the catalog total unchanged.
+
 ## December 23 update
 
 [Native call explorer](library/Native-fieldwork.html) · [Source checks and credits](library/Native-fieldwork.md) · [CSV](library/Native-fieldwork.csv) · [JSON](library/Native-fieldwork.json)

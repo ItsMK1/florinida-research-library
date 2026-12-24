@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-25 01:00:41 | Added a separate tuning reference with 828 VISE fields and 91 local numeric matches | 857,994 | 0 | 81 + no-match |
 | 2026-12-23 17:25:00 | Linked 464 calls across 100 scripts to 15 natives and cross-checked four ViceHook aliases | 857,994 | 0 | 81 + no-match |
 | 2026-12-22 12:15:26 | Community comparison · 1,135 UI picture links, two Kerosene records and 146 updated entries | 857,994 | +1,137 | 81 + no-match |
 | 2026-12-21 13:57:20 | Community update · 291,189 archive names, inventory and tuning data, storage unit script | 856,857 | +293,140 | 81 + no-match |

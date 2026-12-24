@@ -71,6 +71,7 @@ code{font-size:15px}summary{cursor:pointer;color:#85e3c1;font-size:.9em}#status{
 </style><main>
 <header>FLORINIDA FR &nbsp; / &nbsp; SERIES X &nbsp; 1.0.2.1</header>
 <h1>Event library</h1>
+<p><a href="Tuning.html">December 25 · Tuning and dispatch</a> &nbsp; Search 828 VISE fields, including 91 numeric matches in local definitions. <a href="Tuning.md">Methods and credits</a> · <a href="Tuning.csv">CSV</a></p>
 <p><a href="Native-fieldwork.html">December 23 · Native call explorer</a> &nbsp; 464 calls across 100 scripts. Check door angles, movement, driving and light groups. <a href="Native-fieldwork.md">Research notes</a> · <a href="Native-fieldwork.csv">CSV</a></p>
 <p><a href="Community-merge.html">December 22 update · 1,137 additions</a> &nbsp; Picture IDs, vehicle part labels, wardrobe and native notes. <a href="Community-merge.md">Credits and evidence</a> · <a href="Weapon-archive.html">Weapon archive supplement</a></p>
 <p><a href="Community.html">December 21 update · ${community.delta.toLocaleString('en-US')} additions</a> &nbsp; Search item and weapon details, vehicle data and native label comparisons. <a href="Community-sources.json">Sources</a></p>

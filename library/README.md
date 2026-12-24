@@ -1,5 +1,7 @@
 # Florinida FR research library
 
+[Tuning and dispatch](Tuning.html) · [VISE credits and local checks](Tuning.md) · [828 fields](Tuning.csv)
+
 [Native call explorer](Native-fieldwork.html) · [Checks and sources](Native-fieldwork.md) · [CSV](Native-fieldwork.csv)
 
 [Weapon archive follow-up](Weapon-archive.html) · [Evidence and slot links](Weapon-archive.md)

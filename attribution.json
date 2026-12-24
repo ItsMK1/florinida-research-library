@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-23",
+  "snapshot": "2026-12-25",
   "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
   "denominator": 857994,
   "vicehook": {
@@ -93,6 +93,14 @@
     "calls": 464,
     "source": "library/Native-fieldwork.json",
     "credits": "library/Native-fieldwork.md",
+    "additional_catalog_entries": 0
+  },
+  "tuning": {
+    "date": "2026-12-25",
+    "fields": 828,
+    "local_numeric_matches": 91,
+    "source": "library/Tuning.json",
+    "credits": "library/Tuning.md",
     "additional_catalog_entries": 0
   },
   "community": {
