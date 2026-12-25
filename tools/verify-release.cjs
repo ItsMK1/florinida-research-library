@@ -18,7 +18,9 @@ require('../library/native-fieldwork.cjs').verify(db);
 require('../library/tuning-check.cjs').verify();
 assert.equal(kerItems,credit.kerosene.inventory_items);
 const update=JSON.parse(fs.readFileSync(path.join(lib,'Community-sources.json'),'utf8'));
-assert.equal(update.total+kerExtra+pictures,credit.denominator);
+const locations=count('SELECT count(*) FROM business_locations');
+assert.equal(credit.locations.additional_catalog_entries,locations);
+assert.equal(update.total+kerExtra+pictures+locations,credit.denominator);
 assert.equal(update.delta,293140);
 assert.deepEqual(update.added,credit.community.added);
 for(const [kind,n] of Object.entries(update.added))assert.equal(count('SELECT count(DISTINCT ref) FROM catalog WHERE kind=?',kind),n,kind);
@@ -95,6 +97,7 @@ for(const line of fs.readFileSync(path.join(lib,'Native-operand-notes.csv'),'utf
  if(status!=='provisional')continue;
  ui.kind.value='native';ui.query.value=id;ui.search.oninput();assert(JSON.stringify(ui.results.children).includes(text),id);
 }
+require('../library/business-locations.cjs').verify(db,ui);
 ui.kind.value='';ui.query.value='__no_public_library_result__';ui.search.oninput();assert.equal(ui.results.children.length,0);
 require('../library/verify-kerosene.cjs')(db,ui);
 db.close();console.log('Portable release passed: SQLite checks, dataset counts, source percentages, critical joins, HTML scripts/links, visible credits and offline search.');

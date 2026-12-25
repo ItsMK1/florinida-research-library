@@ -2,7 +2,13 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**857,994 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**858,904 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+
+## December 25 location update
+
+[Business directory](library/Business-locations.html) · [Sources and limits](library/Business-locations.md) · [CSV](library/Business-locations.csv) · [JSON](library/Business-locations.json)
+
+Search 863 business records and 47 venue references by name, key or coordinates. The businesses occupy 770 distinct XY positions. Check shared markers and elevation before using a position in game.
 
 ## December 25 update
 
@@ -265,7 +271,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**4.5% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **38,968 of 857,994 entries**. This includes 31,004 earlier reference entries, 1,135 picture links and 6,829 NativeDB records credited to their original authors.
+**4.5% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **38,968 of 858,904 entries**. This includes 31,004 earlier reference entries, 1,135 picture links and 6,829 NativeDB records credited to their original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 43,158 searchable entries (5.0%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

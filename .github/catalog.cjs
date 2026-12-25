@@ -32,7 +32,7 @@ const groups=[
 ['archives','Archives','assetname archivename archive asset filename assetlist langtable'],
 ['waypoints','Waypoints','waypoint'],
 ['wardrobe','Appearance & clothing','communitywardrobe menuwardrobe menuappearance menubody'],
-['places','Locations & layouts','layout placement namedplacement menulocation upstreamplace identity'],
+['places','Locations & layouts','layout placement namedplacement menulocation upstreamplace identity business venue'],
 ['models','Models & spawners','gameanimaltunings gamepedcapsules gamepednavcapabilities gamedoortunings model menuspawner prop upstreammodel ambient ambientset ambientmember'],
 ['dispatch','Police & services','dispatch custody alarm role evidence service escape flight carry guard status race'],
 ['audio','Audio & radio','audio radio sound soundusage soundcheck conversationfile dialoguekey dialogueline audioname speechstream'],
