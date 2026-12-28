@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-28 20:21:24 | Agency kits, vehicle markings, animation pairs and script evidence. Community aliases and weapon updates are annotations. | 859,454 | +550 | 81 + no-match |
 | 2026-12-25 07:15:28 | Added 863 commercial business records and 47 venue references with coordinates and source checks | 858,904 | +910 | 81 + no-match |
 | 2026-12-25 01:00:41 | Added a separate tuning reference with 828 VISE fields and 91 local numeric matches | 857,994 | 0 | 81 + no-match |
 | 2026-12-23 17:25:00 | Linked 464 calls across 100 scripts to 15 natives and cross-checked four ViceHook aliases | 857,994 | 0 | 81 + no-match |
@@ -310,6 +311,8 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | refresh_details | 18,894 |
 | refresh_files | 428,909 |
 | refresh_names | 291,189 |
+| research_notes | 2,681 |
+| research_notes | 2,681 |
 | route_distances | 7,710 |
 | route_field_pairs | 1,308 |
 | route_field_reads | 186 |

@@ -1,5 +1,7 @@
 # Florinida FR research library
 
+[Agency and field research](Research.html) · [Methods and credits](Research.md) · [Research records](Research.json)
+
 [Commercial businesses and venues](Business-locations.html) · [Sources and limits](Business-locations.md) · [910 locations and references](Business-locations.csv)
 
 [Tuning and dispatch](Tuning.html) · [VISE credits and local checks](Tuning.md) · [828 fields](Tuning.csv)

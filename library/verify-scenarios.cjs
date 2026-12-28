@@ -3,7 +3,7 @@ function verify(db){
  const root=__dirname,base=path.resolve(root,'../Lab/bench/scenario-chain'),read=file=>fs.readFileSync(path.join(root,file),'utf8'),report=JSON.parse(read('Scenario-links-report.json')),sources=JSON.parse(read('Scenario-source-manifest.json'));
  const digest=b=>createHash('sha256').update(b).digest('hex'),parsedBytes=fs.readFileSync(path.join(base,'records.json')),records=JSON.parse(parsedBytes);
  assert.equal(digest(parsedBytes),report.parsed_records_sha256);assert.equal(sources.records.length,50);
- const game=fs.readFileSync(path.resolve(root,'../../Florinida FR Pursuit Test/out/Series X/game-dir.txt'),'utf8').trim(),exe=fs.openSync(path.join(game,'game_scarlett_master.exe'),'r'),dos=Buffer.alloc(64),pe=Buffer.alloc(12);fs.readSync(exe,dos,0,64,0);fs.readSync(exe,pe,0,12,dos.readUInt32LE(60));fs.closeSync(exe);assert.equal(pe.readUInt32LE(0),0x4550);assert.equal(pe.readUInt32LE(8),sources.pe_timestamp);
+ const game=process.env.FLORINIDA_GAME_DIR||fs.readFileSync(path.resolve(root,'../../Florinida FR Pursuit Test/out/Series X/game-dir.txt'),'utf8').trim(),exe=fs.openSync(path.join(game,'game_scarlett_master.exe'),'r'),dos=Buffer.alloc(64),pe=Buffer.alloc(12);fs.readSync(exe,dos,0,64,0);fs.readSync(exe,pe,0,12,dos.readUInt32LE(60));fs.closeSync(exe);assert.equal(pe.readUInt32LE(0),0x4550);assert.equal(pe.readUInt32LE(8),sources.pe_timestamp);
  const j32=s=>{let h=0;for(const c of Buffer.from(s.toLowerCase())){h=(h+c)|0;h+=h<<10;h^=h>>>6}h+=h<<3;h^=h>>>11;h+=h<<15;return(h>>>0).toString(16).padStart(8,'0')};
  const norm=s=>/^0x[0-9a-f]{1,8}$/i.test(s)?s.slice(2).toLowerCase().padStart(8,'0'):j32(s);
  const byKey=new Map(records.map(r=>[r.source+'#'+r.ordinal,r])),scalar=(q,...a)=>Object.values(db.prepare(q).get(...a))[0];

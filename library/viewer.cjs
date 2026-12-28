@@ -1,8 +1,8 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const read=name=>fs.readFileSync(path.resolve(__dirname,name),'utf8').replace(/^\ufeff/,'').trim();
-const gui=path.resolve(__dirname,'../../TKFR-work/out/vehicle-research/sixng-gui.exe');
-const game=read('../../Florinida FR Pursuit Test/out/Series X/game-dir.txt');
+const gui=process.env.FLORINIDA_SIXNG_GUI||path.resolve(__dirname,'../../TKFR-work/out/vehicle-research/sixng-gui.exe');
+const game=process.env.FLORINIDA_GAME_DIR||read('../../Florinida FR Pursuit Test/out/Series X/game-dir.txt');
 const work=path.resolve(__dirname,'../Lab/bench/md-index');
 const duty=JSON.parse(read('Service-data.js').slice('const serviceData='.length,-1)).duty;
 const example='gameplay@locomotion@male_generic@handcuffed/walk';

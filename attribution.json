@@ -1,11 +1,11 @@
 {
-  "snapshot": "2026-12-25",
+  "snapshot": "2026-12-28",
   "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
-  "denominator": 858904,
+  "denominator": 859454,
   "vicehook": {
     "original_reference_entries": 31004,
     "nativedb_via_vicehook_entries": 6829,
-    "combined_entries": 38968,
+    "combined_entries": 38976,
     "percentage": 4.5,
     "commit": "39a09cc695c916ca10831816a7c93716db08ffd2",
     "breakdown": [
@@ -39,6 +39,7 @@
       }
     ],
     "vice_menu_memberships_and_options": 15431,
+    "sdk_additions": 8,
     "picture_links": 1135
   },
   "kerosene": {
@@ -80,6 +81,192 @@
     "script_type_names": 1386,
     "archive_entries": 540,
     "additional_catalog_entries": 279
+  },
+  "field_research": {
+    "source": "library/Research.json",
+    "credits": "library/Research.md",
+    "additional_catalog_entries": 550,
+    "annotations": 2131,
+    "by_kind": {
+      "agency": 22,
+      "officer": 105,
+      "fleet": 128,
+      "motorunit": 7,
+      "vestart": 46,
+      "laptop": 13,
+      "dispatchsite": 17,
+      "arrestpair": 173,
+      "handoff": 8,
+      "bridge": 8,
+      "clipset": 4,
+      "fieldguide": 10,
+      "viseapi": 1,
+      "hookapi": 8,
+      "native": 2057,
+      "weaponrecord": 74
+    },
+    "upstream": {
+      "DurtyFree": {
+        "prior": "https://github.com/DurtyFree/gta-vi-data-dumps/tree/0c7751eb0e3a77bf7210c0adc2ef0124833d6d8b",
+        "current": "https://github.com/DurtyFree/gta-vi-data-dumps/tree/0c7751eb0e3a77bf7210c0adc2ef0124833d6d8b",
+        "blobs": {}
+      },
+      "openrage": {
+        "prior": "https://github.com/openragee/openrage/tree/5f5c0d5dd4e38c6938434a289377b9694ededafc",
+        "current": "https://github.com/openragee/openrage/tree/5f5c0d5dd4e38c6938434a289377b9694ededafc",
+        "blobs": {}
+      },
+      "Kerosene": {
+        "prior": "https://github.com/ACDevkit/Kerosene/tree/f0157f2056a4cd4ac6b1caf2d02772bef0da61c3",
+        "current": "https://github.com/ACDevkit/Kerosene/tree/b811081d50ae3c2062f5ef79d50c26043cdca6e1",
+        "blobs": {
+          "research/wardrobe/NOTES.md": "7ea44d841bbfa00775c895d60e8514c04ccc31e3",
+          "data/weapons.txt": "1dbddb183225b8312e1c7a89e266ac8f169dda1d"
+        },
+        "database": {
+          "url": "https://kerosene.gg/research/database/",
+          "version": "0.15.0-alpha",
+          "generated": "2026-12-25",
+          "manifest": "0986b48f5dfb94f784a6aefe25e6a9abc08ef822cd265072873b8fee9845ef9e",
+          "tables": {
+            "peds": {
+              "sha256": "084cefcc42ce5d79c014f507cb909534de53e6766be3f1392855070bad21f655",
+              "rows": 2540,
+              "unchanged": true
+            },
+            "vehicles": {
+              "sha256": "5e856fc941dac11aaf5e58b214e2282a12e5637d6e04800fd3d40e0ab418c9dd",
+              "rows": 361,
+              "unchanged": true
+            },
+            "vehicle-parts": {
+              "sha256": "f594733d6a2cdea98f66c416ab0b93f61481ac97ab25267e3865b620ecf6ec86",
+              "rows": 39172,
+              "unchanged": true
+            },
+            "vehicle-mod-slots": {
+              "sha256": "9ea0b8bdbb6f7e734fa80a8050ad815053045e96ed43023a072dada31159f63f",
+              "rows": 198,
+              "unchanged": true
+            },
+            "vehicle-kits": {
+              "sha256": "64bb805b524864af51cd9d7ec86bfd0fc5e70f132713622165a4f3ca23a829df",
+              "rows": 365,
+              "unchanged": true
+            },
+            "vehicle-presets": {
+              "sha256": "714ebaa6ed14877b40d75b6b3b2570f8df8a8643bf643b87b1170e183b497272",
+              "rows": 3345,
+              "unchanged": true
+            },
+            "weapons": {
+              "sha256": "10dc0b19d59b4e08501d46c65979e1b194b183f389bae0d3463617c28b6c14db",
+              "rows": 130,
+              "unchanged": false
+            },
+            "weapon-variants": {
+              "sha256": "30ad2769b2bede3295039fa3e9de7c7b348a4a7c43e5bf5880b2cf591ed41086",
+              "rows": 130,
+              "unchanged": false
+            },
+            "weapon-parts": {
+              "sha256": "c3bb0033d6047330fe08e6fb3d8d1d0dd89f542b7d967de47ce077e8ec5f0a97",
+              "rows": 2488,
+              "unchanged": true
+            },
+            "weapon-finishes": {
+              "sha256": "4e845c6629fc6edde222ce23040d16fde36b14359a75370f25d513b4d8d3bc13",
+              "rows": 1792,
+              "unchanged": true
+            },
+            "weapon-builds": {
+              "sha256": "948e19c544c349221761f3d2bec90c91b75e601b8830ce181e7bc3ffddc90e18",
+              "rows": 639,
+              "unchanged": true
+            },
+            "items": {
+              "sha256": "b1e2e9f1136f75b82dd34248dc4a1bde54043d0b01203435e56da82d8a6a17dc",
+              "rows": 1627,
+              "unchanged": false
+            },
+            "objects": {
+              "sha256": "72cbea7e2325f5e93a9b31fc95384d048c0d538b52aec79ff040713032bb9887",
+              "rows": 4760,
+              "unchanged": true
+            },
+            "natives": {
+              "sha256": "08662d6b373779fcc842a25f95d9e4999920af6397da25a635eea17f0a31da78",
+              "rows": 6829,
+              "unchanged": false
+            },
+            "animations": {
+              "sha256": "cba3f067a3c412790c6db504eaf7b95638ed67d2e00dad3d1bdcb5038a9d7408",
+              "rows": 1424,
+              "unchanged": true
+            },
+            "wardrobe": {
+              "sha256": "ca6d6749f304709c2c3c3af4ae59bfe1a0af5d3893f0019217d8858ba370f516",
+              "rows": 6312,
+              "unchanged": true
+            },
+            "wardrobe-extras": {
+              "sha256": "655e7edb61455aa28a5b62edc086f9c07154628848fb79d177d59dcf53501aa1",
+              "rows": 11379,
+              "unchanged": true
+            },
+            "locations": {
+              "sha256": "2594af5b31d5d7fb20876aa80a4c2f3a743fc9df6c9aee1e6aa0340c7243b208",
+              "rows": 1414,
+              "unchanged": true
+            },
+            "weather": {
+              "sha256": "f5f3024677937d9ed5389102254fd5d983a39bce7f23973b370ed30ebc632195",
+              "rows": 166,
+              "unchanged": true
+            },
+            "blip-styles": {
+              "sha256": "350bd99e22769e987a56855c9013b555f68d657d595f1ba1b342fa665816a124",
+              "rows": 106,
+              "unchanged": true
+            },
+            "combat-attributes": {
+              "sha256": "a8821fee1f99627a80480e83254c8a68a74cea4a295487b991443c8f98cb4501",
+              "rows": 190,
+              "unchanged": true
+            },
+            "scripts": {
+              "sha256": "d7a5edc30428132ba2d611c841c5fe55835b32b9c38a7d1eb7bfdf30f26f68c9",
+              "rows": 2116,
+              "unchanged": true
+            }
+          }
+        }
+      },
+      "VISE": {
+        "prior": "https://github.com/letilav0/VISE/tree/fc9d801d8073aa74219ef3e0cc254d4ef41c3ef8",
+        "current": "https://github.com/letilav0/VISE/tree/7ad90ab41d207dfa78957ff72d8c78492c7c7314",
+        "blobs": {
+          "LICENSE": "1e7f61161d12b4b3b36446030c2481321cbf539c",
+          "site/data/natives-index.json": "a136ba36b5861220544587b5ba4def4015bd4faa",
+          "docs/re-deep/scarlett-1.0.2.1-assets.json": "e349a2f1ee5216ba03c5ccf2b21ef28484f5d15a",
+          "docs/vehicle-kits.md": "7be90ae998ca26b328701a056460274e2396b45d",
+          "docs/re-deep/vehicle-paints-cosmetics-1.0.2.1.json": "059c80bf7f1c16f09e22514885f03df916ae57b7",
+          "docs/re-deep/vehicle-physics-controls-1.0.2.1.json": "37e47e7b95410c0e09805ed9595b4dcfc91a285f",
+          "site/data/world-systems.json": "2df6efd9e54c252b6d51bed37c31a44e9dfacb1b"
+        }
+      },
+      "vicehook": {
+        "prior": "https://github.com/0x000NULL/vicehook/tree/9202bb202d5b42b334338e1690c9f6eb4d9cbdb1",
+        "current": "https://github.com/0x000NULL/vicehook/tree/cc6d716949e9d01c3fb5f896552adfd5a3e00d97",
+        "blobs": {
+          "sdk/abi/exports.txt": "cd63c0cf826e1d661c240baedb883479ab42573d",
+          "data/native-names.json": "1651433020237d068211b79329c62cdaa03138fc",
+          "data/natives-1794606036.json": "816e5014ad94a025f32187555507a22934f7215f",
+          "sdk/abi/natives.txt": "2ceecc6914cd151ee2923b953f9bc8afd06f66c5",
+          "NOTICE.md": "f65d51f98645033307b3cd8d8a41a31232d764dd"
+        }
+      }
+    }
   },
   "comparison": {
     "date": "2026-12-22",

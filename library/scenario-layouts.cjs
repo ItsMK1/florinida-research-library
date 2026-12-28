@@ -12,7 +12,7 @@ const tables={
 const csv=(t,rows)=>[tables[t][1].replaceAll(' ',','),...rows.map(r=>r.join(','))].join('\n')+'\n';
 function replay(q){
  const {unpack}=require('./scan-story-layouts.cjs');
- const vice=file('../Lab/0x000NULL/vicerpf-v0.3.3-windows-x64/vicerpf.exe'),game=read('../../Florinida FR Pursuit Test/out/Series X/game-dir.txt').trim();
+ const vice=file('../Lab/0x000NULL/vicerpf-v0.3.3-windows-x64/vicerpf.exe'),game=process.env.FLORINIDA_GAME_DIR||read('../../Florinida FR Pursuit Test/out/Series X/game-dir.txt').trim();
  const resources=new DatabaseSync(file('Resources.sqlite'),{readOnly:true});
  const rows=resources.prepare("select path,hash,bytes from files where kind='zmt' and path like 'data.rpf/data/scenario/layouts/%' order by path").all();
  resources.close();assert.equal(rows.length,25);

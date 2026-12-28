@@ -2,8 +2,8 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
 const root=path.resolve(__dirname,'../Lab/bench');
-const six=path.resolve(__dirname,'../../TKFR-work/out/vehicle-research/sixng.exe');
-const game=fs.readFileSync(path.resolve(__dirname,'../../Florinida FR Pursuit Test/out/Series X/game-dir.txt'),'utf8').replace(/^\ufeff/,'').trim();
+const six=process.env.FLORINIDA_SIXNG_CLI||path.resolve(__dirname,'../../TKFR-work/out/vehicle-research/sixng.exe');
+const game=process.env.FLORINIDA_GAME_DIR||fs.readFileSync(path.resolve(__dirname,'../../Florinida FR Pursuit Test/out/Series X/game-dir.txt'),'utf8').replace(/^\ufeff/,'').trim();
 const field=x=>'"'+String(x).replaceAll('"','""')+'"';
 module.exports=function(missing,reviewed,write) {
  const data=['dictionary,source,clip_id,record,decoded_bindings,reason'];

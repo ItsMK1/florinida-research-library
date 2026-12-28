@@ -9,7 +9,7 @@ const tables={
 };
 const csv=(t,rows)=>[tables[t][1].replaceAll(' ',','),...rows.map(r=>r.join(','))].join('\n')+'\n';
 function replay(q){
-const vice=file('../Lab/0x000NULL/vicerpf-v0.3.3-windows-x64/vicerpf.exe'),game=read('../../Florinida FR Pursuit Test/out/Series X/game-dir.txt').trim();
+const vice=file('../Lab/0x000NULL/vicerpf-v0.3.3-windows-x64/vicerpf.exe'),game=process.env.FLORINIDA_GAME_DIR||read('../../Florinida FR Pursuit Test/out/Series X/game-dir.txt').trim();
 
 const v=require("node:child_process").execFileSync(vice,['ls',game+'/levels.rpf','--json','-l'],{windowsHide:true,maxBuffer:67108864,encoding:'utf8'}).trim().split(/\r?\n/).map(JSON.parse);const points=q("select source,count(*) n from ambient_points group by source").map(x=>[parseInt(x.source.split('@')[1],16),x.n]);
 const valid=v.filter(x=>x.type==='rpf'&&points.some(([i])=>i>=x.offset&&i<x.offset+x.size));

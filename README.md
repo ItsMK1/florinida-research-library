@@ -2,7 +2,15 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**858,904 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**859,454 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+
+## December 28 research update
+
+[Browse agency and field research](library/Research.html) · [Methods and credits](library/Research.md) · [CSV](library/Research.csv) · [JSON](library/Research.json)
+
+This update adds 550 searchable records and annotates 2,131 existing records. Explore 105 officer profiles, 128 vehicle marking links, seven motorcycle units, vest lettering, cruiser laptops, paired arrest clips and script observations. The 22 agency records include unconfirmed leads. Four Highway Patrol officers were located in the later kit search.
+
+New ViceHook labels are searchable aliases. Kerosene supplied updated usage and weapon information. VISE reports a revised emergency siren control and documents a vehicle kit extension. Community claims and offline pose measurements still need gameplay checks.
 
 ## December 25 location update
 
@@ -271,7 +279,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**4.5% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **38,968 of 858,904 entries**. This includes 31,004 earlier reference entries, 1,135 picture links and 6,829 NativeDB records credited to their original authors.
+**4.5% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **38,976 of 859,454 entries**. This includes 31,004 earlier reference entries, 1,135 picture links, eight additional SDK exports and 6,829 NativeDB records credited to their original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 43,158 searchable entries (5.0%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

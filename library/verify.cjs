@@ -239,6 +239,7 @@ require('./community-merge.cjs').verify(db);
 require('./native-fieldwork.cjs').verify(db);
 require('./tuning-check.cjs').verify();
 require('./business-locations.cjs').verify(db,els);
+require('./research.cjs').verify(db,els);
 for(const [term,id] of [['vicehook door_angle_ratio','098a5d55219febd4'],['clear named vehicle control','7da10fe89c13a666'],['hazards candidate','330984446da4d737']]){
  els.kind.value='native';els.query.value=term;els.search.oninput();assert(JSON.stringify(els.results.children).includes('Native-fieldwork.html#'+id),term);
 }

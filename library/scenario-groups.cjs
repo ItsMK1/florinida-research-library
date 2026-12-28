@@ -13,7 +13,7 @@ const tables={
 const csv=(t,rows)=>[tables[t][1].replaceAll(' ',','),...rows.map(r=>r.join(','))].join('\n')+'\n';
 function replay(q){
  const {unpack}=require('./scan-story-layouts.cjs');
- const vice=file('../Lab/0x000NULL/vicerpf-v0.3.3-windows-x64/vicerpf.exe'),game=read('../../Florinida FR Pursuit Test/out/Series X/game-dir.txt').trim();
+ const vice=file('../Lab/0x000NULL/vicerpf-v0.3.3-windows-x64/vicerpf.exe'),game=process.env.FLORINIDA_GAME_DIR||read('../../Florinida FR Pursuit Test/out/Series X/game-dir.txt').trim();
 
  const keys=[],refs=[],groups=[],members=[];
  const expected=new Map(q("select layout,ordinal,point_key,reference_count from scenario_layout_points").map(x=>[x.layout+'.'+x.ordinal,x]));
