@@ -1,11 +1,11 @@
 {
-  "snapshot": "2026-12-28",
+  "snapshot": "2026-12-29",
   "metric": "Share of searchable catalog entries, counted once per entry; not an authorship, code, byte, research-effort or unique-fact percentage.",
-  "denominator": 859454,
+  "denominator": 860343,
   "vicehook": {
     "original_reference_entries": 31004,
     "nativedb_via_vicehook_entries": 6829,
-    "combined_entries": 38976,
+    "combined_entries": 38980,
     "percentage": 4.5,
     "commit": "39a09cc695c916ca10831816a7c93716db08ffd2",
     "breakdown": [
@@ -39,7 +39,7 @@
       }
     ],
     "vice_menu_memberships_and_options": 15431,
-    "sdk_additions": 8,
+    "sdk_additions": 12,
     "picture_links": 1135
   },
   "kerosene": {
@@ -81,6 +81,40 @@
     "script_type_names": 1386,
     "archive_entries": 540,
     "additional_catalog_entries": 279
+  },
+  "patrol": {
+    "source": "library/Patrol.json",
+    "credits": "library/Patrol.md",
+    "additional_catalog_entries": 889,
+    "by_kind": {
+      "patrolguide": 4,
+      "mapcheck": 14,
+      "hookkey": 4,
+      "hudnode": 17,
+      "patroltrace": 850
+    },
+    "upstream": {
+      "VISE": {
+        "prior": "https://github.com/letilav0/VISE/tree/7ad90ab41d207dfa78957ff72d8c78492c7c7314",
+        "current": "https://github.com/letilav0/VISE/tree/eb3991de3c08a5c76374113cb79ac1ba35ed3c96"
+      },
+      "vicehook": {
+        "prior": "https://github.com/0x000NULL/vicehook/tree/cc6d716949e9d01c3fb5f896552adfd5a3e00d97",
+        "current": "https://github.com/0x000NULL/vicehook/tree/c975e42767b852e2459774e117ab2423672fc8ab"
+      },
+      "DurtyFree": {
+        "prior": "https://github.com/DurtyFree/gta-vi-data-dumps/tree/0c7751eb0e3a77bf7210c0adc2ef0124833d6d8b",
+        "current": "https://github.com/DurtyFree/gta-vi-data-dumps/tree/0c7751eb0e3a77bf7210c0adc2ef0124833d6d8b"
+      },
+      "Kerosene": {
+        "prior": "https://github.com/ACDevkit/Kerosene/tree/b811081d50ae3c2062f5ef79d50c26043cdca6e1",
+        "current": "https://github.com/ACDevkit/Kerosene/tree/b811081d50ae3c2062f5ef79d50c26043cdca6e1"
+      },
+      "openrage": {
+        "prior": "https://github.com/openragee/openrage/tree/5f5c0d5dd4e38c6938434a289377b9694ededafc",
+        "current": "https://github.com/openragee/openrage/tree/5f5c0d5dd4e38c6938434a289377b9694ededafc"
+      }
+    }
   },
   "field_research": {
     "source": "library/Research.json",

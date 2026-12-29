@@ -27,6 +27,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 
 | Time | Addition | Search entries | Change | Search checks |
 | --- | --- | ---: | ---: | --- |
+| 2026-12-29 14:47:57 | Linked custody and transport calls, checked marker visibility, HUD observations and ViceHook key APIs. | 860,343 | +889 | 81 + no-match |
 | 2026-12-28 20:21:24 | Agency kits, vehicle markings, animation pairs and script evidence. Community aliases and weapon updates are annotations. | 859,454 | +550 | 81 + no-match |
 | 2026-12-25 07:15:28 | Added 863 commercial business records and 47 venue references with coordinates and source checks | 858,904 | +910 | 81 + no-match |
 | 2026-12-25 01:00:41 | Added a separate tuning reference with 828 VISE fields and 91 local numeric matches | 857,994 | 0 | 81 + no-match |
@@ -290,6 +291,7 @@ The inventory covers 22 local archives. Search entries include selected summarie
 | option_input_branches | 2 |
 | option_input_candidates | 32 |
 | option_remaining_inputs | 360 |
+| patrol_research | 889 |
 | performance_part_evidence | 115 |
 | persistent_candidates | 261 |
 | persistent_characters | 3,689 |

@@ -1,14 +1,14 @@
 # Attribution and entry-count methodology
 
-Snapshot: December 28, 2026. Denominator: **859,454 searchable catalog entries** in events.sqlite.
+Snapshot: December 29, 2026. Denominator: **860,343 searchable catalog entries** in events.sqlite.
 
 | Direct source category | Entries | Share |
 |---|---:|---:|
 | ViceHook/ViceMenu reference records | 31,004 | 3.6% |
 | ScriptHook VI NativeDB, distributed through ViceHook | 6,829 | 0.8% |
 | ViceHook picture links | 1,135 | 0.1% |
-| Additional ViceHook SDK exports | 8 | <0.1% |
-| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 38,976 | **4.5%** |
+| Additional ViceHook SDK exports | 12 | <0.1% |
+| ViceHook/ViceMenu plus NativeDB supplied through ViceHook | 38,980 | **4.5%** |
 | Kerosene menu catalogs (0.11.0-alpha) | 19,742 | 2.3% |
 | Kerosene Research additions (0.12.0-alpha) | 22,023 | 2.6% |
 | Kerosene inventory additions | 1,391 | 0.2% |
@@ -17,11 +17,13 @@ Snapshot: December 28, 2026. Denominator: **859,454 searchable catalog entries**
 
 The ViceHook subtotal combines three rows and the Kerosene subtotal combines four. Values are rounded independently. This measures this snapshot's search entry composition. It is not a percentage of authorship, original discoveries, source-code lines, bytes, input files or development effort.
 
-The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upstreammodel, upstreampart, upstreamplace, upstreammission and upstreamweapon, plus the ViceMenu rows in menu_entries and picturelink and hookapi catalog records. The NativeDB subtotal counts catalog kind native. Kerosene counts its own menu_entries rows plus catalog rows with kinds kerosene, inventoryitem, communitypart and communitywardrobe. The full snapshot is available separately in kerosene_research and contributes no further entries to the denominator. The two verified names update existing script records. The 58,346 archive-name matches are locally computed joins and variants. Their first matching source is recorded in [Archive-name-matches.csv](library/Archive-name-matches.csv). ViceMenu supplied the first match for 13,095 distinct keys and Kerosene supplied 1,831. These links are excluded from the direct-import subtotals. The JSON breakdown is in attribution.json. The portable verification script recomputes the counts from the database.
+The ViceHook reference subtotal counts catalog kinds upstream, upstreamapi, upstreammodel, upstreampart, upstreamplace, upstreammission and upstreamweapon, plus the ViceMenu rows in menu_entries and picturelink, hookapi and hookkey catalog records. The NativeDB subtotal counts catalog kind native. Kerosene counts its own menu_entries rows plus catalog rows with kinds kerosene, inventoryitem, communitypart and communitywardrobe. The full snapshot is available separately in kerosene_research and contributes no further entries to the denominator. The two verified names update existing script records. The 58,346 archive-name matches are locally computed joins and variants. Their first matching source is recorded in [Archive-name-matches.csv](library/Archive-name-matches.csv). ViceMenu supplied the first match for 13,095 distinct keys and Kerosene supplied 1,831. These links are excluded from the direct-import subtotals. The JSON breakdown is in attribution.json. The portable verification script recomputes the counts from the database.
 
 Model names and menu membership records can reference the same model but are separate search entries. Locally checked calls, independently recomputed names and locally decoded game metadata are not counted as direct imports. They can still depend on upstream tools or terminology, so the remainder must not be described as entirely original work.
 
 ## Community sources
+
+The [December 29 evidence guide](library/Patrol.md) credits letilav0 / VISE for 17 HUD records and marker observations, and Ethan Aldrich / ViceHook for four keyboard exports, scene documentation and ViceMenu observations. The 14 marker comparisons combine community reports with local name checks. Only the four direct SDK additions enter the ViceHook subtotal for this batch.
 
 The [December 28 research notes](library/Research.md) credit ViceHook and NativeDB, ACDevkit and Kerosene contributors, letilav0 / VISE and skicarver522 / VI-Emotes. The notes include the VISE license. Revisions to existing records count as annotations. The eight new ViceHook SDK records are counted once. See [source hashes](library/Research.json).
 

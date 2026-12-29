@@ -2,7 +2,13 @@
 
 An offline, searchable GTA VI reference for Xbox Series **1.0.2.1**, executable timestamp **1794606036**: scripts and native references, animation clips and scenarios, vehicles and parts, uniforms, spawner catalogs, audio links and research evidence.
 
-**859,454 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+**860,343 searchable entries.** Records distinguish observed metadata, inferred labels, upstream reports and runtime checks. A matching identifier does not establish gameplay behavior.
+
+## December 29 research update
+
+[Browse custody, transport and map evidence](library/Patrol.html) · [Methods and credits](library/Patrol.md) · [CSV](library/Patrol.csv) · [JSON](library/Patrol.json)
+
+The 889 additions include 850 routine profiles connecting 4,058 existing call sites across 194 game scripts, 14 map visibility checks, 17 HUD elements, four ViceHook 0.38.0 keyboard APIs and four guides. Try **Seat recovery** in the Library. Three player-driver branches show why checking for an exit can matter while the seat is occupied. NPC passenger behavior remains unverified.
 
 ## December 28 research update
 
@@ -279,7 +285,7 @@ node --no-warnings find.cjs native TASK_HANDS_UP
 
 ## Credit and the requested percentage
 
-**4.5% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **38,976 of 859,454 entries**. This includes 31,004 earlier reference entries, 1,135 picture links, eight additional SDK exports and 6,829 NativeDB records credited to their original authors.
+**4.5% of this snapshot's searchable entries are imported reference records from ViceHook/ViceMenu or the ScriptHook VI NativeDB distributed through ViceHook**: **38,980 of 860,343 entries**. This includes 31,004 earlier reference entries, 1,135 picture links, twelve additional SDK exports and 6,829 NativeDB records credited to their original authors.
 
 **[Kerosene](https://kerosene.gg/research/) contributed 43,158 searchable entries (5.0%).** Thank you to Ethan Aldrich / 0x000NULL, ACDevkit and the Kerosene contributors, and modpapi / ScriptHook VI NativeDB contributors.
 

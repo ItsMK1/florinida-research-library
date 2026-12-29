@@ -1,5 +1,7 @@
 # Florinida FR research library
 
+[Custody, transport and map evidence](Patrol.html) · [Methods](Patrol.md) · [Patrol records](Patrol.json)
+
 [Agency and field research](Research.html) · [Methods and credits](Research.md) · [Research records](Research.json)
 
 [Commercial businesses and venues](Business-locations.html) · [Sources and limits](Business-locations.md) · [910 locations and references](Business-locations.csv)
@@ -147,7 +149,7 @@ After every import, run node browse.cjs and then node verify.cjs "Short descript
 
 The snapshot was built with SixNG 0.38.1 indexes and the [ViceHook 0.3.2 table](https://github.com/0x000NULL/vicehook/blob/v0.3.2/data/natives-1794606036.json) derived from [ScriptHook VI NativeDB](https://github.com/modpapi/scripthook-vi) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Native addresses were normalized and linked to program metadata. Event descriptions are project notes.
 
-Use `node browse.cjs` to regenerate the page from events.sqlite. Run `node verify.cjs` to check joins, coverage and offline search. The optional importer `node catalog.cjs build <absolute-event-index-directory>` builds the initial snapshot in a fresh folder with the same natives.json, index structure and build. The original snapshot is also backed up under Lab/baseline.sqlite. Keep other builds separate and verify the counts again.
+Use `node browse.cjs` to regenerate the page from events.sqlite. Run `node verify.cjs` to check joins, coverage and offline search. The optional importer `node catalog.cjs build <absolute-event-index-directory>` builds the initial snapshot in a fresh folder with the same natives.json, index structure and build. The working Library keeps a temporary database backup during imports and retires it after verification and confirmed GitHub publication. Keep other builds separate and verify the counts again.
 
 With the local Lab and vehicle research directories in their original locations, run the Node importers in order.
 

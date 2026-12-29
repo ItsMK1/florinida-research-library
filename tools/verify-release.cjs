@@ -20,9 +20,9 @@ assert.equal(kerItems,credit.kerosene.inventory_items);
 const update=JSON.parse(fs.readFileSync(path.join(lib,'Community-sources.json'),'utf8'));
 const locations=count('SELECT count(*) FROM business_locations');
 assert.equal(credit.locations.additional_catalog_entries,locations);
-const sdk=count("SELECT count(*) FROM catalog WHERE kind='hookapi'");
+const sdk=count("SELECT count(*) FROM catalog WHERE kind IN ('hookapi','hookkey')");
 assert.equal(sdk,credit.vicehook.sdk_additions);
-assert.equal(update.total+kerExtra+pictures+locations+credit.field_research.additional_catalog_entries,credit.denominator);
+assert.equal(update.total+kerExtra+pictures+locations+credit.field_research.additional_catalog_entries+credit.patrol.additional_catalog_entries,credit.denominator);
 assert.equal(update.delta,293140);
 assert.deepEqual(update.added,credit.community.added);
 for(const [kind,n] of Object.entries(update.added))assert.equal(count('SELECT count(DISTINCT ref) FROM catalog WHERE kind=?',kind),n,kind);
@@ -101,6 +101,8 @@ for(const line of fs.readFileSync(path.join(lib,'Native-operand-notes.csv'),'utf
 }
 require('../library/business-locations.cjs').verify(db,ui);
 require('../library/research.cjs').verify(db,ui);
+require('../library/patrol-research.cjs').verify(db,ui);
+assert.equal(credit.patrol.additional_catalog_entries,count('SELECT count(*) FROM patrol_research'));
 ui.kind.value='';ui.query.value='__no_public_library_result__';ui.search.oninput();assert.equal(ui.results.children.length,0);
 require('../library/verify-kerosene.cjs')(db,ui);
 db.close();console.log('Portable release passed: SQLite checks, dataset counts, source percentages, critical joins, HTML scripts/links, visible credits and offline search.');
